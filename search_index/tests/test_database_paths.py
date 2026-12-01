@@ -1,5 +1,6 @@
 import json
 import io
+import hashlib
 import os
 from pathlib import Path
 import sqlite3
@@ -13,6 +14,16 @@ from tools import migrate_databases
 
 
 class DatabasePathsTest(unittest.TestCase):
+    def test_network_hash_preserves_block_order_and_partial_last_block(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "blocks"
+            data = b"first" * (2 * 1024 * 1024) + b"second" * (2 * 1024 * 1024) + b"tail"
+            path.write_bytes(data)
+            with patch.object(migrate_databases, "is_network_path", return_value=True):
+                self.assertEqual(migrate_databases.sha256(path), hashlib.sha256(data).hexdigest())
+                path.write_bytes(b"")
+                self.assertEqual(migrate_databases.sha256(path), hashlib.sha256(b"").hexdigest())
+
     def test_shared_root_routes_only_primary_databases(self):
         with tempfile.TemporaryDirectory() as directory, patch.dict(os.environ, {}, clear=True):
             root = Path(directory).resolve()

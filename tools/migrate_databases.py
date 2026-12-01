@@ -5,6 +5,8 @@ The copy phase retains originals; --remove-originals verifies them again.
 """
 import argparse
 from contextlib import closing
+from collections import deque
+from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import json
 from pathlib import Path
@@ -13,11 +15,36 @@ import sqlite3
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from tools.database_paths import DATABASES, ROOT, sqlite_uri
+from tools.database_paths import DATABASES, ROOT, sqlite_uri, is_network_path
 
 
 def sha256(path):
     digest = hashlib.sha256()
+    if is_network_path(path):
+        # Keep a few SMB reads in flight instead of paying a network round trip
+        # for each serial read. Consume blocks in order and bound memory use.
+        size, block_size = path.stat().st_size, 8 * 1024 * 1024
+
+        def read_block(offset):
+            length = min(block_size, size - offset)
+            with path.open("rb") as stream:
+                stream.seek(offset)
+                block = stream.read(length)
+            if len(block) != length:
+                raise ValueError("Database size changed: " + str(path))
+            return block
+
+        offsets = iter(range(0, size, block_size))
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            pending = deque(pool.submit(read_block, offset)
+                            for offset in [next(offsets, None) for _ in range(4)]
+                            if offset is not None)
+            while pending:
+                digest.update(pending.popleft().result())
+                offset = next(offsets, None)
+                if offset is not None:
+                    pending.append(pool.submit(read_block, offset))
+        return digest.hexdigest()
     with path.open("rb") as stream:
         for chunk in iter(lambda: stream.read(8 * 1024 * 1024), b""):
             digest.update(chunk)
