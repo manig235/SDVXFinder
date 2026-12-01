@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "review_status": "pending_user",
+  "structural_errors": [],
+  "previous_sample_regressions": [
+    {
+      "measures": [
+        35,
+        40
+      ],
+      "previous_chips": 42,
+      "current_chips": 42,
+      "previous_only": [],
+      "current_only": []
+    },
+    {
+      "measures": [
+        55,
+        60
+      ],
+      "previous_chips": 88,
+      "current_chips": 88,
+      "previous_only": [],
+      "current_only": []
+    },
+    {
+      "measures": [
+        91,
+        100
+      ],
+      "previous_chips": 103,
+      "current_chips": 103,
+      "previous_only": [],
+      "current_only": []
+    },
+    {
+      "measures": [
+        116,
+        120
+      ],
+      "previous_chips": 59,
+      "current_chips": 59,
+      "previous_only": [],
+      "current_only": []
+    }
+  ],
+  "component_validation_files": [
+    "buttons-validation.json",
+    "knobs-validation.json"
+  ],
+  "summary": {
+    "chips": 1226,
+    "holds": 90,
+    "slams": 175,
+    "knob_paths": 144,
+    "knob_moves": 48,
+    "knob_connections": 32,
+    "rendered_measures": 135,
+    "rendered_timeline_seconds": 141.917243,
+    "last_observed_action_seconds": 138.391602
+  },
+  "difficulty_prediction_evaluated": false
+}

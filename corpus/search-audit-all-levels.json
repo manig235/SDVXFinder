@@ -1,0 +1,14 @@
+{
+  "checked_at_kst": "2026-10-25T10:02:51.438728+09:00",
+  "manifest_sha256": "5e9737fdb15fa01b4bcadb7c3c403c8dbd42133f5eff0cd916d92bf96ec39557",
+  "expected_manifest_charts": 8658,
+  "indexed_charts": 8659,
+  "missing_keys": [],
+  "sha256_mismatch_keys": [],
+  "sqlite_quick_check": [
+    [
+      "ok"
+    ]
+  ],
+  "complete": true
+}

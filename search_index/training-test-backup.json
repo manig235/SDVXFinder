@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "active": "default",
+  "profiles": [
+    {
+      "id": "default",
+      "name": "기본 사용자",
+      "records": [
+        {
+          "chart_key": "1103-mxm",
+          "song": "Dyscontrolled Galaxy",
+          "difficulty": "MXM",
+          "start": "16:0",
+          "end": "16:2",
+          "sha": "417d8022df575e6f9adc0d54e5fa26baeca24874c4c2530fcafccc109a956acf",
+          "weakness": true,
+          "feedback": [
+            {
+              "id": "d1ede844-f09e-4dd7-838c-74e1e5deea65",
+              "kind": "hard",
+              "at": "2026-10-24T12:36:37.856Z",
+              "author": "기본 사용자",
+              "note": "양 FX 유지 중 계단이 개인적으로 어렵다",
+              "source": "explicit_local_user_feedback",
+              "proposed_primary": "",
+              "proposed_subtype": "",
+              "classification_before": {
+                "primary": "롱잡·BT·FX 복합",
+                "subtype": "왕복계단",
+                "category": "staircase"
+              },
+              "reference": null
+            }
+          ],
+          "plays": []
+        },
+        {
+          "chart_key": "0124-exh",
+          "song": "croiX",
+          "difficulty": "EXH",
+          "start": "46:0",
+          "end": "46:2",
+          "sha": "ea93927eb943fe715a9b59d3e07c3dff050fd2a6e0eb95c7d24b5d444956f66f",
+          "weakness": true,
+          "feedback": [
+            {
+              "id": "138fe90a-dd1a-49b5-a7d6-d0bb63555c2c",
+              "kind": "hard",
+              "at": "2026-10-24T12:36:38.452Z",
+              "author": "기본 사용자",
+              "note": "",
+              "source": "explicit_local_user_feedback",
+              "proposed_primary": "",
+              "proposed_subtype": "",
+              "classification_before": {
+                "primary": "단순 트릴",
+                "subtype": "한손 BT 트릴",
+                "category": "period_two"
+              },
+              "reference": null
+            }
+          ],
+          "plays": [
+            {
+              "id": "f5a23520-9005-49bd-8bf8-a6cb7e4a225e",
+              "kind": "fail",
+              "at": "2026-10-24T12:36:00.000Z",
+              "author": "기본 사용자",
+              "note": "",
+              "score": null,
+              "misses": 7
+            }
+          ]
+        },
+        {
+          "chart_key": "0580-exh",
+          "song": "Vampire's Territory",
+          "difficulty": "EXH",
+          "start": "5:0",
+          "end": "5:2.5",
+          "sha": "d29c0bd8cb717f7cbc4c14360668accf38ad51789d33d5eaea453c5396a42442",
+          "weakness": false,
+          "feedback": [
+            {
+              "id": "fa9f0cff-0c03-4911-92ab-ce432df40380",
+              "kind": "useful",
+              "at": "2026-10-24T12:36:39.785Z",
+              "author": "기본 사용자",
+              "note": "",
+              "source": "explicit_local_user_feedback",
+              "proposed_primary": "",
+              "proposed_subtype": "",
+              "classification_before": {
+                "primary": "노브·버튼 복합",
+                "subtype": "한손 BT 트릴",
+                "category": "period_two"
+              },
+              "reference": {
+                "chart_key": "0124-exh",
+                "song": "croiX",
+                "difficulty": "EXH",
+                "start": "46:0",
+                "end": "46:2",
+                "sha": "ea93927eb943fe715a9b59d3e07c3dff050fd2a6e0eb95c7d24b5d444956f66f"
+              }
+            }
+          ],
+          "plays": [
+            {
+              "id": "069891fa-a3b5-4b0c-b33a-dcc75276333f",
+              "kind": "stable",
+              "at": "2026-10-24T12:36:00.000Z",
+              "author": "기본 사용자",
+              "note": "",
+              "score": 9876543,
+              "misses": 0
+            },
+            {
+              "id": "ebe99b91-1845-4c13-8d53-40dd1c087a0e",
+              "kind": "fail",
+              "at": "2000-01-01T03:00:00.000Z",
+              "author": "기본 사용자",
+              "note": "",
+              "score": null,
+              "misses": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b5eeee58-3696-4fe3-81a8-9598287671d8",
+      "name": "두 번째 사용자",
+      "records": []
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0.0",
+  "review_status": "automated_checks_passed_pending_human_review",
+  "scope": "entire_rendered_chart",
+  "structural_errors": [],
+  "summary": {
+    "chips": 769,
+    "holds": 62,
+    "slams": 289,
+    "knob_paths": 212,
+    "knob_moves": 32,
+    "knob_connections": 83,
+    "rendered_measures": 89,
+    "rendered_timeline_seconds": 118.13609467,
+    "last_observed_action_seconds": 114.58579882
+  },
+  "calibration": {
+    "printed_measure_labels_exactly_decoded": 111,
+    "consecutive_measure_numbers_verified": true,
+    "quarter_grid_pitch_px": 48,
+    "grid_interval_histogram": {
+      "48": 328,
+      "24": 9,
+      "12": 1
+    },
+    "measure_count": 89,
+    "columns": 23
+  },
+  "buttons": {
+    "unassigned_chip_pixels": 0,
+    "unassigned_hold_pixels": 0,
+    "independent_chip_scan_disagreements": 0,
+    "independent_hold_scan_disagreements": 0,
+    "source_chip_count": 769,
+    "extracted_chip_count": 769,
+    "chip_count_matches_source": true,
+    "excluded_runs_without_owned_match": []
+  },
+  "knobs": {
+    "columns": 23,
+    "counts": {
+      "slams": 289,
+      "paths": 212,
+      "moves": 32,
+      "connections": 83
+    },
+    "issues_by_kind": {
+      "post_slam_motion_onset_ambiguous": 2
+    },
+    "unresolved_slam_directions": 0,
+    "maximum_simplification_residual_px": 1.166667,
+    "maximum_raw_rendered_center_residual_px": 1.222222,
+    "extrapolated_post_slam_paths": 0,
+    "ambiguous_post_slam_motion_onsets": 2,
+    "unrepresented_source_rows": 0,
+    "source_nonempty_rows": 11400,
+    "range_slam_counts": {
+      "35-40": 44,
+      "55-60": 5,
+      "91-100": 0,
+      "116-120": 0
+    },
+    "independent_icon_coverage": {
+      "owned_icons": 113,
+      "matched_slam": 100,
+      "matched_path_start": 13
+    },
+    "all_pending_user_review": true
+  },
+  "known_issues": [
+    {
+      "kind": "post_slam_motion_onset_ambiguous",
+      "knob": "left",
+      "column_id": 5,
+      "measure": 18,
+      "beat_offset": 2.0,
+      "source_y_range": [
+        852,
+        942
+      ],
+      "detail": {
+        "slam_time": {
+          "measure": 18,
+          "beat_offset": 2.0
+        },
+        "interior_fit": {
+          "slope_position_per_pixel_y": 0.006101134215500943,
+          "through_y": 912,
+          "fit_residual_px": 0.42840579710145854,
+          "extrapolated_endpoint_error_px": 1.8398188405797171,
+          "basis": "straight_interior_trace_extrapolated_to_slam_time"
+        },
+        "decision": "Measured geometry retained; actual pause versus renderer end-cap timing needs user review."
+      }
+    },
+    {
+      "kind": "post_slam_motion_onset_ambiguous",
+      "knob": "right",
+      "column_id": 5,
+      "measure": 19,
+      "beat_offset": 2.0,
+      "source_y_range": [
+        660,
+        750
+      ],
+      "detail": {
+        "slam_time": {
+          "measure": 19,
+          "beat_offset": 2.0
+        },
+        "interior_fit": {
+          "slope_position_per_pixel_y": -0.006101134215500945,
+          "through_y": 720,
+          "fit_residual_px": 0.42840579710145854,
+          "extrapolated_endpoint_error_px": 1.8398188405797171,
+          "basis": "straight_interior_trace_extrapolated_to_slam_time"
+        },
+        "decision": "Measured geometry retained; actual pause versus renderer end-cap timing needs user review."
+      }
+    }
+  ],
+  "human_review": "not_performed_by_user",
+  "visual_qa": {
+    "review_manifest": "../visual-review-manifest.json",
+    "snapshot_hashes_match": true,
+    "all_four_pages_inspected_by_model": true,
+    "reviewer": "/root/bi",
+    "review_date": "2026-10-24",
+    "automatic_render_is_visual_inspection": false,
+    "human_review": false
+  },
+  "limits": [
+    "Complete raster transcription is not native chart-file verification.",
+    "Two post-slam motion onsets remain ambiguous; preserved in raw geometry.",
+    "Physical hold object count 62 differs from source chain-tick count 209."
+  ]
+}

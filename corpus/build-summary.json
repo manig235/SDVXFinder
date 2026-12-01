@@ -1,0 +1,46 @@
+{
+  "status": "finished_with_failures",
+  "pid": 39532,
+  "started_at_kst": "2026-10-24T03:03:23.058136+09:00",
+  "python": "C:\\Users\\Manig\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+  "total_charts": 1886,
+  "workers": [
+    {
+      "shard": 0,
+      "pid": 47060,
+      "stdout": "C:\\Users\\Manig\\SDVX_HELPER\\corpus\\logs\\worker-0.out.log",
+      "stderr": "C:\\Users\\Manig\\SDVX_HELPER\\corpus\\logs\\worker-0.err.log",
+      "exit_code": 1
+    },
+    {
+      "shard": 1,
+      "pid": 22188,
+      "stdout": "C:\\Users\\Manig\\SDVX_HELPER\\corpus\\logs\\worker-1.out.log",
+      "stderr": "C:\\Users\\Manig\\SDVX_HELPER\\corpus\\logs\\worker-1.err.log",
+      "exit_code": 1
+    },
+    {
+      "shard": 2,
+      "pid": 45860,
+      "stdout": "C:\\Users\\Manig\\SDVX_HELPER\\corpus\\logs\\worker-2.out.log",
+      "stderr": "C:\\Users\\Manig\\SDVX_HELPER\\corpus\\logs\\worker-2.err.log",
+      "exit_code": 1
+    }
+  ],
+  "updated_at_kst": "2026-10-24T04:15:48.577196+09:00",
+  "elapsed_seconds": 4345.55,
+  "counts": {
+    "success": 1813,
+    "failed": 73
+  },
+  "finalization": {
+    "merge_corpus_db.py": {
+      "exit_code": 0,
+      "log": "C:\\Users\\Manig\\SDVX_HELPER\\corpus\\logs\\merge_corpus_db.py.log"
+    },
+    "verify_corpus.py": {
+      "exit_code": 0,
+      "log": "C:\\Users\\Manig\\SDVX_HELPER\\corpus\\logs\\verify_corpus.py.log"
+    }
+  }
+}

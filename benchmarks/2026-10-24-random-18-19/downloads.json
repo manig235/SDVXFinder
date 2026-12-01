@@ -1,0 +1,572 @@
+[
+  {
+    "songid": "2060",
+    "title": "累乗のカルマ",
+    "type": "maximum",
+    "difficulty": "MXM",
+    "level": 18.3,
+    "integer_level": 18,
+    "source_url": "https://sdvxindex.com/s/2060/5/",
+    "key": "random-2060-mxm",
+    "status": "downloaded",
+    "download_seconds": 1.858245,
+    "files": [
+      {
+        "file": "lane.png",
+        "url": "https://sdvxindexasset.com/img/2060_ruijounokarma_meto/2060_ruijounokarma_meto_5m_xl_layers/lane.png",
+        "bytes": 52570,
+        "size": [
+          151,
+          17483
+        ],
+        "sha256": "26bcb188769aab9edf1adfc149fa05e6219192c6941f44595278f86e73b959c5"
+      },
+      {
+        "file": "holds_normal.png",
+        "url": "https://sdvxindexasset.com/img/2060_ruijounokarma_meto/2060_ruijounokarma_meto_5m_xl_layers/holds_normal.png",
+        "bytes": 49218,
+        "size": [
+          151,
+          17483
+        ],
+        "sha256": "93659c5bb2de385044e128d78b40f41eba01ca5e469e8017d4b03b1831d41856"
+      },
+      {
+        "file": "laser_left_normal.png",
+        "url": "https://sdvxindexasset.com/img/2060_ruijounokarma_meto/2060_ruijounokarma_meto_5m_xl_layers/laser_left_normal.png",
+        "bytes": 115020,
+        "size": [
+          151,
+          17483
+        ],
+        "sha256": "ecffed0c5c1a6353e03f3c66693d8083ce7d9bdc629bd93ce01ac1ea9aad649b"
+      },
+      {
+        "file": "laser_left_icon_normal.png",
+        "url": "https://sdvxindexasset.com/img/2060_ruijounokarma_meto/2060_ruijounokarma_meto_5m_xl_layers/laser_left_icon_normal.png",
+        "bytes": 54766,
+        "size": [
+          151,
+          17483
+        ],
+        "sha256": "a7b865d140293eb17322a42543e8f58e0ff95fb0784e45f3cfe21b05f6f2ad52"
+      },
+      {
+        "file": "laser_right_normal.png",
+        "url": "https://sdvxindexasset.com/img/2060_ruijounokarma_meto/2060_ruijounokarma_meto_5m_xl_layers/laser_right_normal.png",
+        "bytes": 113769,
+        "size": [
+          151,
+          17483
+        ],
+        "sha256": "ffa881d6b0835ef9760c0f3a4d09695e5cafc48195bfb6021e14949c8ad33f13"
+      },
+      {
+        "file": "laser_right_icon_normal.png",
+        "url": "https://sdvxindexasset.com/img/2060_ruijounokarma_meto/2060_ruijounokarma_meto_5m_xl_layers/laser_right_icon_normal.png",
+        "bytes": 55131,
+        "size": [
+          151,
+          17483
+        ],
+        "sha256": "afcd8d891a638d1f82a455db3008eaf93ef9142884f7524337a6e425b7e3d5f1"
+      },
+      {
+        "file": "text_normal.png",
+        "url": "https://sdvxindexasset.com/img/2060_ruijounokarma_meto/2060_ruijounokarma_meto_5m_xl_layers/text_normal.png",
+        "bytes": 48824,
+        "size": [
+          151,
+          17483
+        ],
+        "sha256": "28b74eff9919591f586045a488d75fa85ed9d800eb07219df7663174bfdb466d"
+      },
+      {
+        "file": "buttons_normal.png",
+        "url": "https://sdvxindexasset.com/img/2060_ruijounokarma_meto/2060_ruijounokarma_meto_5m_xl_layers/buttons_normal.png",
+        "bytes": 55257,
+        "size": [
+          151,
+          17483
+        ],
+        "sha256": "55adbe5d696ab2c30785128e5c4aba85b3fb9879fe3f3574ad94205d5deebda8"
+      }
+    ],
+    "source_bytes": 583735
+  },
+  {
+    "songid": "1043",
+    "title": "Legendary Road",
+    "type": "maximum",
+    "difficulty": "MXM",
+    "level": 18.8,
+    "integer_level": 18,
+    "source_url": "https://sdvxindex.com/s/1043/5/",
+    "key": "random-1043-mxm",
+    "status": "downloaded",
+    "download_seconds": 1.989795,
+    "files": [
+      {
+        "file": "lane.png",
+        "url": "https://sdvxindexasset.com/img/1043_legendary_road_kanone/1043_legendary_road_kanone_5m_xl_layers/lane.png",
+        "bytes": 72173,
+        "size": [
+          151,
+          24011
+        ],
+        "sha256": "2f668fcd8dcb55dcdfd7c37e379e1c7be36a2c896421b96bd79072a84568d943"
+      },
+      {
+        "file": "holds_normal.png",
+        "url": "https://sdvxindexasset.com/img/1043_legendary_road_kanone/1043_legendary_road_kanone_5m_xl_layers/holds_normal.png",
+        "bytes": 65987,
+        "size": [
+          151,
+          24011
+        ],
+        "sha256": "de66a9a8c56fcce774e02cf0f509d1fb98c64fae34b6718ca10e0fd7d6577c0a"
+      },
+      {
+        "file": "laser_left_normal.png",
+        "url": "https://sdvxindexasset.com/img/1043_legendary_road_kanone/1043_legendary_road_kanone_5m_xl_layers/laser_left_normal.png",
+        "bytes": 124473,
+        "size": [
+          151,
+          24011
+        ],
+        "sha256": "d1331b91265143d07438ba09b1d19bd69eebe9dfa1704b07d6a11c137b2c77cf"
+      },
+      {
+        "file": "laser_left_icon_normal.png",
+        "url": "https://sdvxindexasset.com/img/1043_legendary_road_kanone/1043_legendary_road_kanone_5m_xl_layers/laser_left_icon_normal.png",
+        "bytes": 69670,
+        "size": [
+          151,
+          24011
+        ],
+        "sha256": "141131b997b266b029a24d81072d295f41721fe21416a0c34b981978e1f97e9e"
+      },
+      {
+        "file": "laser_right_normal.png",
+        "url": "https://sdvxindexasset.com/img/1043_legendary_road_kanone/1043_legendary_road_kanone_5m_xl_layers/laser_right_normal.png",
+        "bytes": 128280,
+        "size": [
+          151,
+          24011
+        ],
+        "sha256": "534de6200befcb47929a37336856a43131c4bd776c71fc2aa50f05d25529686e"
+      },
+      {
+        "file": "laser_right_icon_normal.png",
+        "url": "https://sdvxindexasset.com/img/1043_legendary_road_kanone/1043_legendary_road_kanone_5m_xl_layers/laser_right_icon_normal.png",
+        "bytes": 68910,
+        "size": [
+          151,
+          24011
+        ],
+        "sha256": "a55682a23d0d7ce781901cdf3a83a2baa2ef9895bede1131ec9413318bc56e15"
+      },
+      {
+        "file": "text_normal.png",
+        "url": "https://sdvxindexasset.com/img/1043_legendary_road_kanone/1043_legendary_road_kanone_5m_xl_layers/text_normal.png",
+        "bytes": 67267,
+        "size": [
+          151,
+          24011
+        ],
+        "sha256": "c1c0ebbbd3b85ba4e71e1f9baec81057a8f1d662cac8fcfe7ec55b65eea07d7d"
+      },
+      {
+        "file": "buttons_normal.png",
+        "url": "https://sdvxindexasset.com/img/1043_legendary_road_kanone/1043_legendary_road_kanone_5m_xl_layers/buttons_normal.png",
+        "bytes": 74954,
+        "size": [
+          151,
+          24011
+        ],
+        "sha256": "27bc2f2066afca85727b4c9e90914aadc7ea1d1835b8e6a5f5b5b9f9a49e3c9c"
+      }
+    ],
+    "source_bytes": 712585
+  },
+  {
+    "songid": "2316",
+    "title": "Blessed Horizon",
+    "type": "maximum",
+    "difficulty": "MXM",
+    "level": 18.6,
+    "integer_level": 18,
+    "source_url": "https://sdvxindex.com/s/2316/5/",
+    "key": "random-2316-mxm",
+    "status": "downloaded",
+    "download_seconds": 2.024241,
+    "files": [
+      {
+        "file": "lane.png",
+        "url": "https://sdvxindexasset.com/img/2316_blessedhorizon_qutabire/2316_blessedhorizon_qutabire_5m_xl_layers/lane.png",
+        "bytes": 59465,
+        "size": [
+          151,
+          19787
+        ],
+        "sha256": "410ec532e61dddeb786c800586dba435093f7dd55130a56d22c4e2a6903c9320"
+      },
+      {
+        "file": "holds_normal.png",
+        "url": "https://sdvxindexasset.com/img/2316_blessedhorizon_qutabire/2316_blessedhorizon_qutabire_5m_xl_layers/holds_normal.png",
+        "bytes": 53053,
+        "size": [
+          151,
+          19787
+        ],
+        "sha256": "68c37d270e8ead621dfa02b23c5b6038cd36a5778f56c48612490b26e2ced1b5"
+      },
+      {
+        "file": "laser_left_normal.png",
+        "url": "https://sdvxindexasset.com/img/2316_blessedhorizon_qutabire/2316_blessedhorizon_qutabire_5m_xl_layers/laser_left_normal.png",
+        "bytes": 128954,
+        "size": [
+          151,
+          19787
+        ],
+        "sha256": "d87a0dcb07509726a596e57c22e42225dfeb3844fe051fa8d3602412789bbb9b"
+      },
+      {
+        "file": "laser_left_icon_normal.png",
+        "url": "https://sdvxindexasset.com/img/2316_blessedhorizon_qutabire/2316_blessedhorizon_qutabire_5m_xl_layers/laser_left_icon_normal.png",
+        "bytes": 58775,
+        "size": [
+          151,
+          19787
+        ],
+        "sha256": "a899daa8fd78733a6b3aa39ef0590321189aefac9b71c80fd28c64900fda222a"
+      },
+      {
+        "file": "laser_right_normal.png",
+        "url": "https://sdvxindexasset.com/img/2316_blessedhorizon_qutabire/2316_blessedhorizon_qutabire_5m_xl_layers/laser_right_normal.png",
+        "bytes": 136254,
+        "size": [
+          151,
+          19787
+        ],
+        "sha256": "2a61c74b20de04714a467b59a140891a392dc2896aafd0bdbc2557496e7f7330"
+      },
+      {
+        "file": "laser_right_icon_normal.png",
+        "url": "https://sdvxindexasset.com/img/2316_blessedhorizon_qutabire/2316_blessedhorizon_qutabire_5m_xl_layers/laser_right_icon_normal.png",
+        "bytes": 59467,
+        "size": [
+          151,
+          19787
+        ],
+        "sha256": "f851a317a9251842d61a5a64a5a3b63857602e8166a5135885a062977c38c273"
+      },
+      {
+        "file": "text_normal.png",
+        "url": "https://sdvxindexasset.com/img/2316_blessedhorizon_qutabire/2316_blessedhorizon_qutabire_5m_xl_layers/text_normal.png",
+        "bytes": 55270,
+        "size": [
+          151,
+          19787
+        ],
+        "sha256": "379038ff469d77ab98519022a0f57e622ab3ac444c13fb1da6d2cfb7b05883dc"
+      },
+      {
+        "file": "buttons_normal.png",
+        "url": "https://sdvxindexasset.com/img/2316_blessedhorizon_qutabire/2316_blessedhorizon_qutabire_5m_xl_layers/buttons_normal.png",
+        "bytes": 66101,
+        "size": [
+          151,
+          19787
+        ],
+        "sha256": "833cb8eaba95e850de83a8b11fa7685e1b3b02f7bfc3d82c1fdba7502a3fb3f6"
+      }
+    ],
+    "source_bytes": 659347
+  },
+  {
+    "songid": "0381",
+    "title": "HYENA",
+    "type": "exceed",
+    "difficulty": "XCD",
+    "level": 19.6,
+    "integer_level": 19,
+    "source_url": "https://sdvxindex.com/s/381/4/",
+    "key": "random-0381-xcd",
+    "status": "downloaded",
+    "download_seconds": 1.602903,
+    "files": [
+      {
+        "file": "lane.png",
+        "url": "https://sdvxindexasset.com/img/0381_hyena_hommarju/0381_hyena_hommarju_4i_xl_layers/lane.png",
+        "bytes": 52570,
+        "size": [
+          151,
+          17483
+        ],
+        "sha256": "26bcb188769aab9edf1adfc149fa05e6219192c6941f44595278f86e73b959c5"
+      },
+      {
+        "file": "holds_normal.png",
+        "url": "https://sdvxindexasset.com/img/0381_hyena_hommarju/0381_hyena_hommarju_4i_xl_layers/holds_normal.png",
+        "bytes": 47358,
+        "size": [
+          151,
+          17483
+        ],
+        "sha256": "1ede472633410383d654c6e2572260f3f9cb5a19e5705bde626c7dc0b6d225e0"
+      },
+      {
+        "file": "laser_left_normal.png",
+        "url": "https://sdvxindexasset.com/img/0381_hyena_hommarju/0381_hyena_hommarju_4i_xl_layers/laser_left_normal.png",
+        "bytes": 148998,
+        "size": [
+          151,
+          17483
+        ],
+        "sha256": "4dd58e04786a4d741f13af308e63c70f652a107590ae03d78d0d529b7f031b30"
+      },
+      {
+        "file": "laser_left_icon_normal.png",
+        "url": "https://sdvxindexasset.com/img/0381_hyena_hommarju/0381_hyena_hommarju_4i_xl_layers/laser_left_icon_normal.png",
+        "bytes": 53890,
+        "size": [
+          151,
+          17483
+        ],
+        "sha256": "4d41abf8ee6da0efbb3a9d11cd8157abd1c8bd1c678c6dc3dc8c562da3e467a4"
+      },
+      {
+        "file": "laser_right_normal.png",
+        "url": "https://sdvxindexasset.com/img/0381_hyena_hommarju/0381_hyena_hommarju_4i_xl_layers/laser_right_normal.png",
+        "bytes": 160014,
+        "size": [
+          151,
+          17483
+        ],
+        "sha256": "b2e3b9f7a976cffc9409cc89f6db10df9351e106d3bec6b57fde6a19d20cf943"
+      },
+      {
+        "file": "laser_right_icon_normal.png",
+        "url": "https://sdvxindexasset.com/img/0381_hyena_hommarju/0381_hyena_hommarju_4i_xl_layers/laser_right_icon_normal.png",
+        "bytes": 53812,
+        "size": [
+          151,
+          17483
+        ],
+        "sha256": "fd47eca230c14866c204cb3703175cb6ef66f96574b9d7ac6dcba53eeb0c7388"
+      },
+      {
+        "file": "text_normal.png",
+        "url": "https://sdvxindexasset.com/img/0381_hyena_hommarju/0381_hyena_hommarju_4i_xl_layers/text_normal.png",
+        "bytes": 48824,
+        "size": [
+          151,
+          17483
+        ],
+        "sha256": "28b74eff9919591f586045a488d75fa85ed9d800eb07219df7663174bfdb466d"
+      },
+      {
+        "file": "buttons_normal.png",
+        "url": "https://sdvxindexasset.com/img/0381_hyena_hommarju/0381_hyena_hommarju_4i_xl_layers/buttons_normal.png",
+        "bytes": 54814,
+        "size": [
+          151,
+          17483
+        ],
+        "sha256": "e54a317a75e314a3f5812b05aa45ab4c25990f55351831bffca6155b492abb2c"
+      }
+    ],
+    "source_bytes": 657186
+  },
+  {
+    "songid": "1364",
+    "title": "GODHEART",
+    "type": "maximum",
+    "difficulty": "MXM",
+    "level": 19.2,
+    "integer_level": 19,
+    "source_url": "https://sdvxindex.com/s/1364/5/",
+    "key": "random-1364-mxm",
+    "status": "downloaded",
+    "download_seconds": 2.302486,
+    "files": [
+      {
+        "file": "lane.png",
+        "url": "https://sdvxindexasset.com/img/1364_godheart_blacky/1364_godheart_blacky_5m_xl_layers/lane.png",
+        "bytes": 56018,
+        "size": [
+          151,
+          18635
+        ],
+        "sha256": "ae9ddc81bc7ea97628d216c20f4e82579b3065018ab0768d54b65dc2f78ca83a"
+      },
+      {
+        "file": "holds_normal.png",
+        "url": "https://sdvxindexasset.com/img/1364_godheart_blacky/1364_godheart_blacky_5m_xl_layers/holds_normal.png",
+        "bytes": 51775,
+        "size": [
+          151,
+          18635
+        ],
+        "sha256": "e7212bd911783f54d12da819eedc32ea58a65aa5f4bd992be8e262323abfd7d6"
+      },
+      {
+        "file": "laser_left_normal.png",
+        "url": "https://sdvxindexasset.com/img/1364_godheart_blacky/1364_godheart_blacky_5m_xl_layers/laser_left_normal.png",
+        "bytes": 185174,
+        "size": [
+          151,
+          18635
+        ],
+        "sha256": "49427cb8521594111a4fe46c1d2b3c854b015a9935a61abca2d814cc471de622"
+      },
+      {
+        "file": "laser_left_icon_normal.png",
+        "url": "https://sdvxindexasset.com/img/1364_godheart_blacky/1364_godheart_blacky_5m_xl_layers/laser_left_icon_normal.png",
+        "bytes": 55542,
+        "size": [
+          151,
+          18635
+        ],
+        "sha256": "e7ca5b81441c92d6d3b7dd7a830727a44e82c35ca31d9aa9e63d4ff75fd51388"
+      },
+      {
+        "file": "laser_right_normal.png",
+        "url": "https://sdvxindexasset.com/img/1364_godheart_blacky/1364_godheart_blacky_5m_xl_layers/laser_right_normal.png",
+        "bytes": 175537,
+        "size": [
+          151,
+          18635
+        ],
+        "sha256": "b0d5de26ac5c383357d93f91869cd842614ca0f434a9bc083443cfa92a58261d"
+      },
+      {
+        "file": "laser_right_icon_normal.png",
+        "url": "https://sdvxindexasset.com/img/1364_godheart_blacky/1364_godheart_blacky_5m_xl_layers/laser_right_icon_normal.png",
+        "bytes": 54874,
+        "size": [
+          151,
+          18635
+        ],
+        "sha256": "bbe7b9c0ba66c9115d7dc1e072940f77cf2ad8208f0b180353922d7c55447041"
+      },
+      {
+        "file": "text_normal.png",
+        "url": "https://sdvxindexasset.com/img/1364_godheart_blacky/1364_godheart_blacky_5m_xl_layers/text_normal.png",
+        "bytes": 52046,
+        "size": [
+          151,
+          18635
+        ],
+        "sha256": "ebed150a68f6937d7280e9027b1ed4b91780adbf29cfe4cf5ff6a60c490b733d"
+      },
+      {
+        "file": "buttons_normal.png",
+        "url": "https://sdvxindexasset.com/img/1364_godheart_blacky/1364_godheart_blacky_5m_xl_layers/buttons_normal.png",
+        "bytes": 56826,
+        "size": [
+          151,
+          18635
+        ],
+        "sha256": "4fe2b7c0f268110ab5f6933d81effeb3327c1183ba2b23da09694db69a581692"
+      }
+    ],
+    "source_bytes": 725543
+  },
+  {
+    "songid": "2157",
+    "title": "SAD1STIC Я04D",
+    "type": "maximum",
+    "difficulty": "MXM",
+    "level": 19.3,
+    "integer_level": 19,
+    "source_url": "https://sdvxindex.com/s/2157/5/",
+    "key": "random-2157-mxm",
+    "status": "downloaded",
+    "download_seconds": 2.001733,
+    "files": [
+      {
+        "file": "lane.png",
+        "url": "https://sdvxindexasset.com/img/2157_sadisticroad_enterskip/2157_sadisticroad_enterskip_5m_xl_layers/lane.png",
+        "bytes": 70056,
+        "size": [
+          151,
+          21791
+        ],
+        "sha256": "e975bc73ff1fa47cbec8593d03c683df81ac813c8396cb4bb08f389115df195b"
+      },
+      {
+        "file": "holds_normal.png",
+        "url": "https://sdvxindexasset.com/img/2157_sadisticroad_enterskip/2157_sadisticroad_enterskip_5m_xl_layers/holds_normal.png",
+        "bytes": 59311,
+        "size": [
+          151,
+          21791
+        ],
+        "sha256": "19724b79ba5ec4231a176de60f340d51699df6ea50702a9a57ad25512b833f8a"
+      },
+      {
+        "file": "laser_left_normal.png",
+        "url": "https://sdvxindexasset.com/img/2157_sadisticroad_enterskip/2157_sadisticroad_enterskip_5m_xl_layers/laser_left_normal.png",
+        "bytes": 141002,
+        "size": [
+          151,
+          21791
+        ],
+        "sha256": "99e19f1bbcf8b7e90256983e0829e02d0c612d3f812261b6c20c7e21bade5d39"
+      },
+      {
+        "file": "laser_left_icon_normal.png",
+        "url": "https://sdvxindexasset.com/img/2157_sadisticroad_enterskip/2157_sadisticroad_enterskip_5m_xl_layers/laser_left_icon_normal.png",
+        "bytes": 67575,
+        "size": [
+          151,
+          21791
+        ],
+        "sha256": "0d4e5d24006723fd6eb11baf4054a7a9d5e496de86f81db3337e3e12cd973c83"
+      },
+      {
+        "file": "laser_right_normal.png",
+        "url": "https://sdvxindexasset.com/img/2157_sadisticroad_enterskip/2157_sadisticroad_enterskip_5m_xl_layers/laser_right_normal.png",
+        "bytes": 165390,
+        "size": [
+          151,
+          21791
+        ],
+        "sha256": "dc6b1ba2178450b603d3d67cc14038ace9dcc03ea72fa348c4b2c821c902d69f"
+      },
+      {
+        "file": "laser_right_icon_normal.png",
+        "url": "https://sdvxindexasset.com/img/2157_sadisticroad_enterskip/2157_sadisticroad_enterskip_5m_xl_layers/laser_right_icon_normal.png",
+        "bytes": 68173,
+        "size": [
+          151,
+          21791
+        ],
+        "sha256": "6171f647781cb5032b111c7c86969d4aaa81b5bc569e7761b4be69ee0e47aec1"
+      },
+      {
+        "file": "text_normal.png",
+        "url": "https://sdvxindexasset.com/img/2157_sadisticroad_enterskip/2157_sadisticroad_enterskip_5m_xl_layers/text_normal.png",
+        "bytes": 64661,
+        "size": [
+          151,
+          21791
+        ],
+        "sha256": "a7fe490f4a24be3c0bde8f1b773f7b993167b5f55221070b93adf65fd593030f"
+      },
+      {
+        "file": "buttons_normal.png",
+        "url": "https://sdvxindexasset.com/img/2157_sadisticroad_enterskip/2157_sadisticroad_enterskip_5m_xl_layers/buttons_normal.png",
+        "bytes": 70466,
+        "size": [
+          151,
+          21791
+        ],
+        "sha256": "d006ecba1e68370a73ae13e92a5f766f652fc026f808a65f6fd41c402b682586"
+      }
+    ],
+    "source_bytes": 748149
+  }
+]

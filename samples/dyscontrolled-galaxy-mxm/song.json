@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "id": "dyscontrolled-galaxy-mxm",
+  "title": "Dyscontrolled Galaxy",
+  "artist": "かめりあ",
+  "difficulty": "MXM",
+  "difficulty_type": "maximum",
+  "level": 19.8,
+  "displayed_level": 19.8,
+  "bpm_text": "161",
+  "release_date": "2017-08-10",
+  "version": "4",
+  "effector": "クリムゾンホットテンペスト",
+  "illustrator": "「――ここから先は、『そういう』世界ッスよ。さあ、行きましょーか!」 - \"仮想現実\"赤志 魂＄ぺぬ",
+  "source_url": "https://sdvxindex.com/s/1103/5/",
+  "source_metadata_url": "https://sdvxindex.com/song-data/1103xa.json",
+  "source_layer_base": "https://sdvxindexasset.com/img/1103_dyscontrolled_galaxy_kameria/1103_dyscontrolled_galaxy_kameria_5m_xl_columns/",
+  "retrieved_date": "2026-10-24",
+  "source_counts": {
+    "chip_count": 1118,
+    "hold_count": 392,
+    "tsumami_count": 824,
+    "max_chain": 2334,
+    "max_exscore": 8022
+  },
+  "source_radar": {
+    "notes": 145,
+    "peak": 174,
+    "tsumami": 66,
+    "tricky": 46,
+    "handtrip": 84,
+    "onehand": 149
+  },
+  "count_semantics": "Source hold_count and tsumami_count are chain contributions; extracted holds/slams/paths are physical or raster objects. Do not compare these directly.",
+  "review_status": "raster_automatically_validated_pending_human_review"
+}

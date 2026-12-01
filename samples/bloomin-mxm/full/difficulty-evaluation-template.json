@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0.0",
+  "chart_source": "chart-full.json",
+  "chart_sha256": "ca12e6e518fde67cd6007df59a44a8a8949593041ea802b6a0cfd874bcbd139e",
+  "measurement_status": "not_yet_evaluated",
+  "accuracy_result": null,
+  "predictions_frozen_at": null,
+  "instructions": [
+    "Freeze machine candidate ranges/reasons before collecting evaluation labels.",
+    "Ask for difficult ranges without showing machine candidates first, to reduce anchoring.",
+    "Evaluate clear and score goals separately; record skill level and individual weaknesses.",
+    "Compare range overlap and reason agreement, not agreement on an arbitrary numeric score.",
+    "Use additional unseen charts for generalization; this single chart is a calibration example."
+  ],
+  "evaluation_dimensions": {
+    "range_localization": "measure-range overlap and hit rate within a stated tolerance",
+    "reason_agreement": "human-reviewed main gameplay classification plus secondary shape/rhythm",
+    "false_positives": "machine candidate not judged difficult for the chosen goal/player",
+    "false_negatives": "human difficult region absent from candidates",
+    "personalization": "repeat separately by player skill and weakness"
+  },
+  "human_labels": [],
+  "blind_predictions": [],
+  "new_human_label_template": {
+    "reviewer": null,
+    "date": null,
+    "clear_vs_score": null,
+    "player_skill_context": null,
+    "personal_weaknesses": [],
+    "start_measure": null,
+    "end_measure": null,
+    "difficulty_judgement": null,
+    "reason": null,
+    "reviewed_pattern": {
+      "primary": null,
+      "secondary": []
+    },
+    "fingering_observation": null,
+    "machine_candidates_seen_before_label": null
+  },
+  "new_blind_prediction_template": {
+    "created_at": null,
+    "model_or_rule_version": null,
+    "goal_clear_vs_score": null,
+    "start_measure": null,
+    "end_measure": null,
+    "reason": null,
+    "evidence_metric_paths": [],
+    "user_labels_seen": false
+  }
+}

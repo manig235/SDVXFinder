@@ -1,0 +1,42 @@
+{
+  "chips": {
+    "independent_template_runs": 697,
+    "band_scan_runs": 697,
+    "missing_from_band_scan": [],
+    "extra_in_band_scan": [],
+    "pixel_audit": {
+      "raw_runs": 697,
+      "qualified_pixels": 23295,
+      "assigned_pixels": 23295,
+      "unassigned_pixel_count": 0,
+      "unassigned_bounds": null
+    }
+  },
+  "holds": {
+    "independent_template_runs": 159,
+    "band_scan_runs": 159,
+    "missing_from_band_scan": [],
+    "extra_in_band_scan": [],
+    "pixel_audit": {
+      "raw_runs": 159,
+      "qualified_pixels": 74460,
+      "assigned_pixels": 74460,
+      "unassigned_pixel_count": 0,
+      "unassigned_bounds": null
+    }
+  },
+  "partial_chip_glyphs": [],
+  "short_hold_segments": [],
+  "status": "complete_pending_user",
+  "chips_saved": 697,
+  "holds_saved": 159,
+  "excluded_source_runs": [],
+  "excluded_source_runs_without_owned_event_match": [],
+  "endcap_chip_duplicates_removed": [],
+  "hold_source_spans_saved": 159,
+  "column_connected_holds": [],
+  "all_chip_ids_unique": true,
+  "all_hold_ids_unique": true,
+  "short_holds_preserved": [],
+  "selected_range_regression": []
+}

@@ -1,0 +1,2553 @@
+{
+  "method": "uninterrupted original same-knob alpha rows; endpoints use existing musical timestamps",
+  "connections": [
+    {
+      "knob": "left",
+      "start": {
+        "measure": 2,
+        "beat_offset": 3.5,
+        "position": 1.0,
+        "quarter_beat": 7.5,
+        "seconds_from_chart_start": 2.795031,
+        "beat_offset_fraction": [
+          7,
+          2
+        ]
+      },
+      "end": {
+        "measure": 3,
+        "beat_offset": 2.0,
+        "position": 0.0,
+        "quarter_beat": 10.0,
+        "seconds_from_chart_start": 3.726708,
+        "beat_offset_fraction": [
+          2,
+          1
+        ]
+      },
+      "path_ids": [
+        "knob-path-0002"
+      ],
+      "slam_ids": [
+        "slam-0001",
+        "slam-0002"
+      ],
+      "column_ids": [
+        1
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 1,
+          "source_y_range": [
+            672,
+            804
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0001"
+    },
+    {
+      "knob": "left",
+      "start": {
+        "measure": 4,
+        "beat_offset": 0.0,
+        "position": 0.021739,
+        "quarter_beat": 12.0,
+        "seconds_from_chart_start": 4.47205,
+        "beat_offset_fraction": [
+          0,
+          1
+        ]
+      },
+      "end": {
+        "measure": 4,
+        "beat_offset": 2.0,
+        "position": 0.021739,
+        "quarter_beat": 14.0,
+        "seconds_from_chart_start": 5.217391,
+        "beat_offset_fraction": [
+          2,
+          1
+        ]
+      },
+      "path_ids": [
+        "knob-path-0003"
+      ],
+      "slam_ids": [],
+      "column_ids": [
+        1
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 1,
+          "source_y_range": [
+            492,
+            588
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0002"
+    },
+    {
+      "knob": "left",
+      "start": {
+        "measure": 6,
+        "beat_offset": 3.5,
+        "position": 1.0,
+        "quarter_beat": 23.5,
+        "seconds_from_chart_start": 8.757764,
+        "beat_offset_fraction": [
+          7,
+          2
+        ]
+      },
+      "end": {
+        "measure": 7,
+        "beat_offset": 2.0,
+        "position": 0.0,
+        "quarter_beat": 26.0,
+        "seconds_from_chart_start": 9.689441,
+        "beat_offset_fraction": [
+          2,
+          1
+        ]
+      },
+      "path_ids": [
+        "knob-path-0005"
+      ],
+      "slam_ids": [
+        "slam-0005",
+        "slam-0006"
+      ],
+      "column_ids": [
+        2
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 2,
+          "source_y_range": [
+            672,
+            804
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0003"
+    },
+    {
+      "knob": "left",
+      "start": {
+        "measure": 8,
+        "beat_offset": 0.0,
+        "position": 0.021739,
+        "quarter_beat": 28.0,
+        "seconds_from_chart_start": 10.434783,
+        "beat_offset_fraction": [
+          0,
+          1
+        ]
+      },
+      "end": {
+        "measure": 8,
+        "beat_offset": 2.0,
+        "position": 0.021739,
+        "quarter_beat": 30.0,
+        "seconds_from_chart_start": 11.180124,
+        "beat_offset_fraction": [
+          2,
+          1
+        ]
+      },
+      "path_ids": [
+        "knob-path-0006"
+      ],
+      "slam_ids": [],
+      "column_ids": [
+        2
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 2,
+          "source_y_range": [
+            492,
+            588
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0004"
+    },
+    {
+      "knob": "left",
+      "start": {
+        "measure": 10,
+        "beat_offset": 2.0,
+        "position": 0.434783,
+        "quarter_beat": 38.0,
+        "seconds_from_chart_start": 14.161491,
+        "beat_offset_fraction": [
+          2,
+          1
+        ]
+      },
+      "end": {
+        "measure": 13,
+        "beat_offset": 1.25,
+        "position": 1.0,
+        "quarter_beat": 49.25,
+        "seconds_from_chart_start": 18.354037,
+        "beat_offset_fraction": [
+          5,
+          4
+        ]
+      },
+      "path_ids": [
+        "knob-path-0011",
+        "knob-path-0012",
+        "knob-path-0013",
+        "knob-path-0016",
+        "knob-path-0017",
+        "knob-path-0018",
+        "knob-path-0019",
+        "knob-path-0023",
+        "knob-path-0024",
+        "knob-path-0025"
+      ],
+      "slam_ids": [
+        "slam-0013",
+        "slam-0014",
+        "slam-0015",
+        "slam-0019",
+        "slam-0020",
+        "slam-0021",
+        "slam-0022",
+        "slam-0026",
+        "slam-0027",
+        "slam-0028",
+        "slam-0029"
+      ],
+      "column_ids": [
+        3
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 3,
+          "source_y_range": [
+            324,
+            876
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0005"
+    },
+    {
+      "knob": "left",
+      "start": {
+        "measure": 17,
+        "beat_offset": 0.0,
+        "position": 1.0,
+        "quarter_beat": 64.0,
+        "seconds_from_chart_start": 23.850932,
+        "beat_offset_fraction": [
+          0,
+          1
+        ]
+      },
+      "end": {
+        "measure": 19,
+        "beat_offset": 0.0,
+        "position": 0.021739,
+        "quarter_beat": 72.0,
+        "seconds_from_chart_start": 26.832298,
+        "beat_offset_fraction": [
+          0,
+          1
+        ]
+      },
+      "path_ids": [
+        "knob-path-0029"
+      ],
+      "slam_ids": [
+        "slam-0034"
+      ],
+      "column_ids": [
+        4
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 4,
+          "source_y_range": [
+            0,
+            396
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0006"
+    },
+    {
+      "knob": "left",
+      "start": {
+        "measure": 20,
+        "beat_offset": 3.0,
+        "position": 1.0,
+        "quarter_beat": 79.0,
+        "seconds_from_chart_start": 29.440994,
+        "beat_offset_fraction": [
+          3,
+          1
+        ]
+      },
+      "end": {
+        "measure": 21,
+        "beat_offset": 0.0,
+        "position": 0.0,
+        "quarter_beat": 80.0,
+        "seconds_from_chart_start": 29.813665,
+        "beat_offset_fraction": [
+          0,
+          1
+        ]
+      },
+      "path_ids": [
+        "knob-path-0030",
+        "knob-path-0031"
+      ],
+      "slam_ids": [
+        "slam-0043",
+        "slam-0044",
+        "slam-0045"
+      ],
+      "column_ids": [
+        5
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 5,
+          "source_y_range": [
+            576,
+            636
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0007"
+    },
+    {
+      "knob": "left",
+      "start": {
+        "measure": 22,
+        "beat_offset": 2.0,
+        "position": 1.0,
+        "quarter_beat": 86.0,
+        "seconds_from_chart_start": 32.049689,
+        "beat_offset_fraction": [
+          2,
+          1
+        ]
+      },
+      "end": {
+        "measure": 22,
+        "beat_offset": 2.25,
+        "position": 1.0,
+        "quarter_beat": 86.25,
+        "seconds_from_chart_start": 32.142857,
+        "beat_offset_fraction": [
+          9,
+          4
+        ]
+      },
+      "path_ids": [
+        "knob-path-0032"
+      ],
+      "slam_ids": [
+        "slam-0048",
+        "slam-0049"
+      ],
+      "column_ids": [
+        5
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 5,
+          "source_y_range": [
+            276,
+            300
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0008"
+    },
+    {
+      "knob": "left",
+      "start": {
+        "measure": 23,
+        "beat_offset": 0.0,
+        "position": 0.0,
+        "quarter_beat": 88.0,
+        "seconds_from_chart_start": 32.795031,
+        "beat_offset_fraction": [
+          0,
+          1
+        ]
+      },
+      "end": {
+        "measure": 23,
+        "beat_offset": 0.5,
+        "position": 0.5,
+        "quarter_beat": 88.5,
+        "seconds_from_chart_start": 32.981366,
+        "beat_offset_fraction": [
+          1,
+          2
+        ]
+      },
+      "path_ids": [
+        "knob-path-0034"
+      ],
+      "slam_ids": [],
+      "column_ids": [
+        6
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 6,
+          "source_y_range": [
+            948,
+            972
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0009"
+    },
+    {
+      "knob": "left",
+      "start": {
+        "measure": 24,
+        "beat_offset": 0.5,
+        "position": 0.5,
+        "quarter_beat": 92.5,
+        "seconds_from_chart_start": 34.47205,
+        "beat_offset_fraction": [
+          1,
+          2
+        ]
+      },
+      "end": {
+        "measure": 24,
+        "beat_offset": 1.0,
+        "position": 0.0,
+        "quarter_beat": 93.0,
+        "seconds_from_chart_start": 34.658385,
+        "beat_offset_fraction": [
+          1,
+          1
+        ]
+      },
+      "path_ids": [
+        "knob-path-0037"
+      ],
+      "slam_ids": [],
+      "column_ids": [
+        6
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 6,
+          "source_y_range": [
+            732,
+            756
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0010"
+    },
+    {
+      "knob": "left",
+      "start": {
+        "measure": 25,
+        "beat_offset": 0.0,
+        "position": 1.0,
+        "quarter_beat": 96.0,
+        "seconds_from_chart_start": 35.776398,
+        "beat_offset_fraction": [
+          0,
+          1
+        ]
+      },
+      "end": {
+        "measure": 25,
+        "beat_offset": 2.0,
+        "position": 0.630435,
+        "quarter_beat": 98.0,
+        "seconds_from_chart_start": 36.521739,
+        "beat_offset_fraction": [
+          2,
+          1
+        ]
+      },
+      "path_ids": [
+        "knob-path-0038",
+        "knob-path-0039"
+      ],
+      "slam_ids": [
+        "slam-0052",
+        "slam-0053"
+      ],
+      "column_ids": [
+        6
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 6,
+          "source_y_range": [
+            492,
+            588
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0011"
+    },
+    {
+      "knob": "left",
+      "start": {
+        "measure": 26,
+        "beat_offset": 3.0,
+        "position": 1.0,
+        "quarter_beat": 103.0,
+        "seconds_from_chart_start": 38.385093,
+        "beat_offset_fraction": [
+          3,
+          1
+        ]
+      },
+      "end": {
+        "measure": 26,
+        "beat_offset": 3.75,
+        "position": 1.0,
+        "quarter_beat": 103.75,
+        "seconds_from_chart_start": 38.664596,
+        "beat_offset_fraction": [
+          15,
+          4
+        ]
+      },
+      "path_ids": [
+        "knob-path-0042",
+        "knob-path-0043",
+        "knob-path-0044"
+      ],
+      "slam_ids": [
+        "slam-0058",
+        "slam-0059",
+        "slam-0060",
+        "slam-0061"
+      ],
+      "column_ids": [
+        6
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 6,
+          "source_y_range": [
+            192,
+            252
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0012"
+    },
+    {
+      "knob": "left",
+      "start": {
+        "measure": 27,
+        "beat_offset": 0.0,
+        "position": 1.0,
+        "quarter_beat": 104.0,
+        "seconds_from_chart_start": 38.757764,
+        "beat_offset_fraction": [
+          0,
+          1
+        ]
+      },
+      "end": {
+        "measure": 32,
+        "beat_offset": 3.75,
+        "position": 1.0,
+        "quarter_beat": 127.75,
+        "seconds_from_chart_start": 47.608696,
+        "beat_offset_fraction": [
+          15,
+          4
+        ]
+      },
+      "path_ids": [
+        "knob-path-0045",
+        "knob-path-0047",
+        "knob-path-0048",
+        "knob-path-0051",
+        "knob-path-0052",
+        "knob-path-0055",
+        "knob-path-0056",
+        "knob-path-0060",
+        "knob-path-0061",
+        "knob-path-0063",
+        "knob-path-0064",
+        "knob-path-0066",
+        "knob-path-0068",
+        "knob-path-0069",
+        "knob-path-0072",
+        "knob-path-0073",
+        "knob-path-0076",
+        "knob-path-0078",
+        "knob-path-0079",
+        "knob-path-0080",
+        "knob-path-0081"
+      ],
+      "slam_ids": [
+        "slam-0062",
+        "slam-0064",
+        "slam-0065",
+        "slam-0068",
+        "slam-0069",
+        "slam-0072",
+        "slam-0073",
+        "slam-0077",
+        "slam-0078",
+        "slam-0080",
+        "slam-0081",
+        "slam-0083",
+        "slam-0085",
+        "slam-0086",
+        "slam-0088",
+        "slam-0089",
+        "slam-0092",
+        "slam-0094",
+        "slam-0095",
+        "slam-0096",
+        "slam-0097"
+      ],
+      "column_ids": [
+        7,
+        8
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 7,
+          "source_y_range": [
+            192,
+            978
+          ],
+          "alpha_threshold": 80
+        },
+        {
+          "column_id": 8,
+          "source_y_range": [
+            600,
+            978
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0013"
+    },
+    {
+      "knob": "left",
+      "start": {
+        "measure": 33,
+        "beat_offset": 0.5,
+        "position": -0.5,
+        "quarter_beat": 128.5,
+        "seconds_from_chart_start": 47.888199,
+        "beat_offset_fraction": [
+          1,
+          2
+        ]
+      },
+      "end": {
+        "measure": 33,
+        "beat_offset": 1.75,
+        "position": 0.5,
+        "quarter_beat": 129.75,
+        "seconds_from_chart_start": 48.354037,
+        "beat_offset_fraction": [
+          7,
+          4
+        ]
+      },
+      "path_ids": [
+        "knob-path-0084",
+        "knob-path-0085",
+        "knob-path-0086",
+        "knob-path-0087",
+        "knob-path-0088"
+      ],
+      "slam_ids": [
+        "slam-0101",
+        "slam-0102",
+        "slam-0103",
+        "slam-0104",
+        "slam-0105",
+        "slam-0106"
+      ],
+      "column_ids": [
+        8
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 8,
+          "source_y_range": [
+            492,
+            564
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0014"
+    },
+    {
+      "knob": "left",
+      "start": {
+        "measure": 36,
+        "beat_offset": 3.0,
+        "position": 0.478261,
+        "quarter_beat": 143.0,
+        "seconds_from_chart_start": 53.291925,
+        "beat_offset_fraction": [
+          3,
+          1
+        ]
+      },
+      "end": {
+        "measure": 36,
+        "beat_offset": 3.5,
+        "position": -0.25,
+        "quarter_beat": 143.5,
+        "seconds_from_chart_start": 53.478261,
+        "beat_offset_fraction": [
+          7,
+          2
+        ]
+      },
+      "path_ids": [
+        "knob-path-0094"
+      ],
+      "slam_ids": [
+        "slam-0116"
+      ],
+      "column_ids": [
+        9
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 9,
+          "source_y_range": [
+            600,
+            636
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0015"
+    },
+    {
+      "knob": "left",
+      "start": {
+        "measure": 40,
+        "beat_offset": 2.0,
+        "position": 0.0,
+        "quarter_beat": 158.0,
+        "seconds_from_chart_start": 58.881988,
+        "beat_offset_fraction": [
+          2,
+          1
+        ]
+      },
+      "end": {
+        "measure": 42,
+        "beat_offset": 0.0,
+        "position": 0.0,
+        "quarter_beat": 164.0,
+        "seconds_from_chart_start": 61.118012,
+        "beat_offset_fraction": [
+          0,
+          1
+        ]
+      },
+      "path_ids": [
+        "knob-path-0096"
+      ],
+      "slam_ids": [],
+      "column_ids": [
+        10
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 10,
+          "source_y_range": [
+            588,
+            876
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0016"
+    },
+    {
+      "knob": "left",
+      "start": {
+        "measure": 44,
+        "beat_offset": 2.0,
+        "position": 0.0,
+        "quarter_beat": 174.0,
+        "seconds_from_chart_start": 64.84472,
+        "beat_offset_fraction": [
+          2,
+          1
+        ]
+      },
+      "end": {
+        "measure": 46,
+        "beat_offset": 0.0,
+        "position": 0.0,
+        "quarter_beat": 180.0,
+        "seconds_from_chart_start": 67.080745,
+        "beat_offset_fraction": [
+          0,
+          1
+        ]
+      },
+      "path_ids": [
+        "knob-path-0098"
+      ],
+      "slam_ids": [],
+      "column_ids": [
+        11
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 11,
+          "source_y_range": [
+            588,
+            876
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0017"
+    },
+    {
+      "knob": "left",
+      "start": {
+        "measure": 48,
+        "beat_offset": 2.0,
+        "position": 0.434783,
+        "quarter_beat": 190.0,
+        "seconds_from_chart_start": 70.807453,
+        "beat_offset_fraction": [
+          2,
+          1
+        ]
+      },
+      "end": {
+        "measure": 51,
+        "beat_offset": 2.0,
+        "position": 0.5,
+        "quarter_beat": 202.0,
+        "seconds_from_chart_start": 75.279503,
+        "beat_offset_fraction": [
+          2,
+          1
+        ]
+      },
+      "path_ids": [
+        "knob-path-0103",
+        "knob-path-0104",
+        "knob-path-0105",
+        "knob-path-0108",
+        "knob-path-0109",
+        "knob-path-0110",
+        "knob-path-0111",
+        "knob-path-0115",
+        "knob-path-0116",
+        "knob-path-0117",
+        "knob-path-0118"
+      ],
+      "slam_ids": [
+        "slam-0124",
+        "slam-0125",
+        "slam-0126",
+        "slam-0130",
+        "slam-0131",
+        "slam-0132",
+        "slam-0133",
+        "slam-0137",
+        "slam-0138",
+        "slam-0139",
+        "slam-0140"
+      ],
+      "column_ids": [
+        12
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 12,
+          "source_y_range": [
+            300,
+            876
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0018"
+    },
+    {
+      "knob": "left",
+      "start": {
+        "measure": 55,
+        "beat_offset": 0.0,
+        "position": 1.0,
+        "quarter_beat": 216.0,
+        "seconds_from_chart_start": 80.496894,
+        "beat_offset_fraction": [
+          0,
+          1
+        ]
+      },
+      "end": {
+        "measure": 55,
+        "beat_offset": 3.5,
+        "position": 0.0,
+        "quarter_beat": 219.5,
+        "seconds_from_chart_start": 81.801242,
+        "beat_offset_fraction": [
+          7,
+          2
+        ]
+      },
+      "path_ids": [
+        "knob-path-0122"
+      ],
+      "slam_ids": [
+        "slam-0145"
+      ],
+      "column_ids": [
+        13
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 13,
+          "source_y_range": [
+            228,
+            396
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0019"
+    },
+    {
+      "knob": "left",
+      "start": {
+        "measure": 63,
+        "beat_offset": 2.0,
+        "position": 0.478261,
+        "quarter_beat": 250.0,
+        "seconds_from_chart_start": 93.167702,
+        "beat_offset_fraction": [
+          2,
+          1
+        ]
+      },
+      "end": {
+        "measure": 64,
+        "beat_offset": 0.0,
+        "position": 0.5,
+        "quarter_beat": 252.0,
+        "seconds_from_chart_start": 93.913043,
+        "beat_offset_fraction": [
+          0,
+          1
+        ]
+      },
+      "path_ids": [
+        "knob-path-0123"
+      ],
+      "slam_ids": [
+        "slam-0146"
+      ],
+      "column_ids": [
+        15
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 15,
+          "source_y_range": [
+            384,
+            492
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0020"
+    },
+    {
+      "knob": "left",
+      "start": {
+        "measure": 68,
+        "beat_offset": 2.0,
+        "position": 1.5,
+        "quarter_beat": 270.0,
+        "seconds_from_chart_start": 100.621118,
+        "beat_offset_fraction": [
+          2,
+          1
+        ]
+      },
+      "end": {
+        "measure": 68,
+        "beat_offset": 2.75,
+        "position": 0.630435,
+        "quarter_beat": 270.75,
+        "seconds_from_chart_start": 100.900621,
+        "beat_offset_fraction": [
+          11,
+          4
+        ]
+      },
+      "path_ids": [
+        "knob-path-0125",
+        "knob-path-0126"
+      ],
+      "slam_ids": [
+        "slam-0163",
+        "slam-0164",
+        "slam-0165"
+      ],
+      "column_ids": [
+        16
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 16,
+          "source_y_range": [
+            252,
+            300
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0021"
+    },
+    {
+      "knob": "left",
+      "start": {
+        "measure": 73,
+        "beat_offset": 2.75,
+        "position": 1.0,
+        "quarter_beat": 290.75,
+        "seconds_from_chart_start": 108.354037,
+        "beat_offset_fraction": [
+          11,
+          4
+        ]
+      },
+      "end": {
+        "measure": 74,
+        "beat_offset": 2.0,
+        "position": 1.0,
+        "quarter_beat": 294.0,
+        "seconds_from_chart_start": 109.565217,
+        "beat_offset_fraction": [
+          2,
+          1
+        ]
+      },
+      "path_ids": [
+        "knob-path-0128",
+        "knob-path-0129"
+      ],
+      "slam_ids": [
+        "slam-0168",
+        "slam-0169",
+        "slam-0170"
+      ],
+      "column_ids": [
+        18
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 18,
+          "source_y_range": [
+            672,
+            840
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0022"
+    },
+    {
+      "knob": "left",
+      "start": {
+        "measure": 75,
+        "beat_offset": 0.0,
+        "position": 0.021739,
+        "quarter_beat": 296.0,
+        "seconds_from_chart_start": 110.310559,
+        "beat_offset_fraction": [
+          0,
+          1
+        ]
+      },
+      "end": {
+        "measure": 75,
+        "beat_offset": 2.0,
+        "position": 0.0,
+        "quarter_beat": 298.0,
+        "seconds_from_chart_start": 111.055901,
+        "beat_offset_fraction": [
+          2,
+          1
+        ]
+      },
+      "path_ids": [
+        "knob-path-0131"
+      ],
+      "slam_ids": [
+        "slam-0173"
+      ],
+      "column_ids": [
+        18
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 18,
+          "source_y_range": [
+            480,
+            588
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0023"
+    },
+    {
+      "knob": "left",
+      "start": {
+        "measure": 77,
+        "beat_offset": 2.75,
+        "position": 1.0,
+        "quarter_beat": 306.75,
+        "seconds_from_chart_start": 114.31677,
+        "beat_offset_fraction": [
+          11,
+          4
+        ]
+      },
+      "end": {
+        "measure": 78,
+        "beat_offset": 3.5,
+        "position": 0.0,
+        "quarter_beat": 311.5,
+        "seconds_from_chart_start": 116.086957,
+        "beat_offset_fraction": [
+          7,
+          2
+        ]
+      },
+      "path_ids": [
+        "knob-path-0135",
+        "knob-path-0136",
+        "knob-path-0137",
+        "knob-path-0138",
+        "knob-path-0139"
+      ],
+      "slam_ids": [
+        "slam-0180",
+        "slam-0181",
+        "slam-0182",
+        "slam-0183",
+        "slam-0184",
+        "slam-0185"
+      ],
+      "column_ids": [
+        19
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 19,
+          "source_y_range": [
+            600,
+            840
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0024"
+    },
+    {
+      "knob": "left",
+      "start": {
+        "measure": 85,
+        "beat_offset": 0.0,
+        "position": 1.0,
+        "quarter_beat": 336.0,
+        "seconds_from_chart_start": 125.217391,
+        "beat_offset_fraction": [
+          0,
+          1
+        ]
+      },
+      "end": {
+        "measure": 85,
+        "beat_offset": 0.5,
+        "position": 1.0,
+        "quarter_beat": 336.5,
+        "seconds_from_chart_start": 125.403727,
+        "beat_offset_fraction": [
+          1,
+          2
+        ]
+      },
+      "path_ids": [
+        "knob-path-0141"
+      ],
+      "slam_ids": [
+        "slam-0193"
+      ],
+      "column_ids": [
+        21
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 21,
+          "source_y_range": [
+            948,
+            972
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0025"
+    },
+    {
+      "knob": "left",
+      "start": {
+        "measure": 87,
+        "beat_offset": 1.0,
+        "position": 1.0,
+        "quarter_beat": 345.0,
+        "seconds_from_chart_start": 128.571429,
+        "beat_offset_fraction": [
+          1,
+          1
+        ]
+      },
+      "end": {
+        "measure": 87,
+        "beat_offset": 2.0,
+        "position": 1.5,
+        "quarter_beat": 346.0,
+        "seconds_from_chart_start": 128.944099,
+        "beat_offset_fraction": [
+          2,
+          1
+        ]
+      },
+      "path_ids": [
+        "knob-path-0143"
+      ],
+      "slam_ids": [],
+      "column_ids": [
+        21
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 21,
+          "source_y_range": [
+            492,
+            540
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0026"
+    },
+    {
+      "knob": "left",
+      "start": {
+        "measure": 87,
+        "beat_offset": 3.0,
+        "position": 0.0,
+        "quarter_beat": 347.0,
+        "seconds_from_chart_start": 129.31677,
+        "beat_offset_fraction": [
+          3,
+          1
+        ]
+      },
+      "end": {
+        "measure": 88,
+        "beat_offset": 0.0,
+        "position": -0.5,
+        "quarter_beat": 348.0,
+        "seconds_from_chart_start": 129.689441,
+        "beat_offset_fraction": [
+          0,
+          1
+        ]
+      },
+      "path_ids": [
+        "knob-path-0144"
+      ],
+      "slam_ids": [],
+      "column_ids": [
+        21
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 21,
+          "source_y_range": [
+            396,
+            444
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0027"
+    },
+    {
+      "knob": "right",
+      "start": {
+        "measure": 2,
+        "beat_offset": 0.0,
+        "position": 0.978261,
+        "quarter_beat": 4.0,
+        "seconds_from_chart_start": 1.490683,
+        "beat_offset_fraction": [
+          0,
+          1
+        ]
+      },
+      "end": {
+        "measure": 2,
+        "beat_offset": 2.0,
+        "position": 0.978261,
+        "quarter_beat": 6.0,
+        "seconds_from_chart_start": 2.236025,
+        "beat_offset_fraction": [
+          2,
+          1
+        ]
+      },
+      "path_ids": [
+        "knob-path-0001"
+      ],
+      "slam_ids": [],
+      "column_ids": [
+        1
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 1,
+          "source_y_range": [
+            876,
+            972
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0028"
+    },
+    {
+      "knob": "right",
+      "start": {
+        "measure": 6,
+        "beat_offset": 0.0,
+        "position": 0.978261,
+        "quarter_beat": 20.0,
+        "seconds_from_chart_start": 7.453416,
+        "beat_offset_fraction": [
+          0,
+          1
+        ]
+      },
+      "end": {
+        "measure": 6,
+        "beat_offset": 2.0,
+        "position": 0.978261,
+        "quarter_beat": 22.0,
+        "seconds_from_chart_start": 8.198758,
+        "beat_offset_fraction": [
+          2,
+          1
+        ]
+      },
+      "path_ids": [
+        "knob-path-0004"
+      ],
+      "slam_ids": [],
+      "column_ids": [
+        2
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 2,
+          "source_y_range": [
+            876,
+            972
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0029"
+    },
+    {
+      "knob": "right",
+      "start": {
+        "measure": 8,
+        "beat_offset": 3.5,
+        "position": 0.0,
+        "quarter_beat": 31.5,
+        "seconds_from_chart_start": 11.73913,
+        "beat_offset_fraction": [
+          7,
+          2
+        ]
+      },
+      "end": {
+        "measure": 9,
+        "beat_offset": 0.5,
+        "position": 1.0,
+        "quarter_beat": 32.5,
+        "seconds_from_chart_start": 12.111801,
+        "beat_offset_fraction": [
+          1,
+          2
+        ]
+      },
+      "path_ids": [
+        "knob-path-0007"
+      ],
+      "slam_ids": [
+        "slam-0008",
+        "slam-0009"
+      ],
+      "column_ids": [
+        2
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 2,
+          "source_y_range": [
+            360,
+            420
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0030"
+    },
+    {
+      "knob": "right",
+      "start": {
+        "measure": 10,
+        "beat_offset": 0.0,
+        "position": 0.565217,
+        "quarter_beat": 36.0,
+        "seconds_from_chart_start": 13.416149,
+        "beat_offset_fraction": [
+          0,
+          1
+        ]
+      },
+      "end": {
+        "measure": 11,
+        "beat_offset": 1.0,
+        "position": 0.0,
+        "quarter_beat": 41.0,
+        "seconds_from_chart_start": 15.279503,
+        "beat_offset_fraction": [
+          1,
+          1
+        ]
+      },
+      "path_ids": [
+        "knob-path-0008",
+        "knob-path-0009",
+        "knob-path-0010",
+        "knob-path-0014",
+        "knob-path-0015"
+      ],
+      "slam_ids": [
+        "slam-0010",
+        "slam-0011",
+        "slam-0012",
+        "slam-0016",
+        "slam-0017",
+        "slam-0018"
+      ],
+      "column_ids": [
+        3
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 3,
+          "source_y_range": [
+            720,
+            972
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0031"
+    },
+    {
+      "knob": "right",
+      "start": {
+        "measure": 12,
+        "beat_offset": 2.0,
+        "position": 1.0,
+        "quarter_beat": 46.0,
+        "seconds_from_chart_start": 17.142857,
+        "beat_offset_fraction": [
+          2,
+          1
+        ]
+      },
+      "end": {
+        "measure": 13,
+        "beat_offset": 2.75,
+        "position": 0.0,
+        "quarter_beat": 50.75,
+        "seconds_from_chart_start": 18.913043,
+        "beat_offset_fraction": [
+          11,
+          4
+        ]
+      },
+      "path_ids": [
+        "knob-path-0020",
+        "knob-path-0021",
+        "knob-path-0022",
+        "knob-path-0026",
+        "knob-path-0027",
+        "knob-path-0028"
+      ],
+      "slam_ids": [
+        "slam-0023",
+        "slam-0024",
+        "slam-0025",
+        "slam-0030",
+        "slam-0031",
+        "slam-0032",
+        "slam-0033"
+      ],
+      "column_ids": [
+        3
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 3,
+          "source_y_range": [
+            252,
+            492
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0032"
+    },
+    {
+      "knob": "right",
+      "start": {
+        "measure": 22,
+        "beat_offset": 2.75,
+        "position": 0.0,
+        "quarter_beat": 86.75,
+        "seconds_from_chart_start": 32.329193,
+        "beat_offset_fraction": [
+          11,
+          4
+        ]
+      },
+      "end": {
+        "measure": 22,
+        "beat_offset": 3.5,
+        "position": 0.0,
+        "quarter_beat": 87.5,
+        "seconds_from_chart_start": 32.608696,
+        "beat_offset_fraction": [
+          7,
+          2
+        ]
+      },
+      "path_ids": [
+        "knob-path-0033"
+      ],
+      "slam_ids": [
+        "slam-0050",
+        "slam-0051"
+      ],
+      "column_ids": [
+        5
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 5,
+          "source_y_range": [
+            216,
+            264
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0033"
+    },
+    {
+      "knob": "right",
+      "start": {
+        "measure": 23,
+        "beat_offset": 0.5,
+        "position": 0.5,
+        "quarter_beat": 88.5,
+        "seconds_from_chart_start": 32.981366,
+        "beat_offset_fraction": [
+          1,
+          2
+        ]
+      },
+      "end": {
+        "measure": 23,
+        "beat_offset": 1.0,
+        "position": 1.0,
+        "quarter_beat": 89.0,
+        "seconds_from_chart_start": 33.167702,
+        "beat_offset_fraction": [
+          1,
+          1
+        ]
+      },
+      "path_ids": [
+        "knob-path-0035"
+      ],
+      "slam_ids": [],
+      "column_ids": [
+        6
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 6,
+          "source_y_range": [
+            924,
+            948
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0034"
+    },
+    {
+      "knob": "right",
+      "start": {
+        "measure": 24,
+        "beat_offset": 0.0,
+        "position": 1.0,
+        "quarter_beat": 92.0,
+        "seconds_from_chart_start": 34.285714,
+        "beat_offset_fraction": [
+          0,
+          1
+        ]
+      },
+      "end": {
+        "measure": 24,
+        "beat_offset": 0.5,
+        "position": 0.5,
+        "quarter_beat": 92.5,
+        "seconds_from_chart_start": 34.47205,
+        "beat_offset_fraction": [
+          1,
+          2
+        ]
+      },
+      "path_ids": [
+        "knob-path-0036"
+      ],
+      "slam_ids": [],
+      "column_ids": [
+        6
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 6,
+          "source_y_range": [
+            756,
+            780
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0035"
+    },
+    {
+      "knob": "right",
+      "start": {
+        "measure": 25,
+        "beat_offset": 2.0,
+        "position": 0.0,
+        "quarter_beat": 98.0,
+        "seconds_from_chart_start": 36.521739,
+        "beat_offset_fraction": [
+          2,
+          1
+        ]
+      },
+      "end": {
+        "measure": 26,
+        "beat_offset": 0.0,
+        "position": 0.369565,
+        "quarter_beat": 100.0,
+        "seconds_from_chart_start": 37.267081,
+        "beat_offset_fraction": [
+          0,
+          1
+        ]
+      },
+      "path_ids": [
+        "knob-path-0040",
+        "knob-path-0041"
+      ],
+      "slam_ids": [
+        "slam-0055",
+        "slam-0057"
+      ],
+      "column_ids": [
+        6
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 6,
+          "source_y_range": [
+            396,
+            492
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0036"
+    },
+    {
+      "knob": "right",
+      "start": {
+        "measure": 27,
+        "beat_offset": 0.75,
+        "position": 0.0,
+        "quarter_beat": 104.75,
+        "seconds_from_chart_start": 39.037267,
+        "beat_offset_fraction": [
+          3,
+          4
+        ]
+      },
+      "end": {
+        "measure": 32,
+        "beat_offset": 3.75,
+        "position": -0.5,
+        "quarter_beat": 127.75,
+        "seconds_from_chart_start": 47.608696,
+        "beat_offset_fraction": [
+          15,
+          4
+        ]
+      },
+      "path_ids": [
+        "knob-path-0046",
+        "knob-path-0049",
+        "knob-path-0050",
+        "knob-path-0053",
+        "knob-path-0054",
+        "knob-path-0057",
+        "knob-path-0058",
+        "knob-path-0059",
+        "knob-path-0062",
+        "knob-path-0065",
+        "knob-path-0067",
+        "knob-path-0070",
+        "knob-path-0071",
+        "knob-path-0074",
+        "knob-path-0075",
+        "knob-path-0077",
+        "knob-path-0082",
+        "knob-path-0083"
+      ],
+      "slam_ids": [
+        "slam-0063",
+        "slam-0066",
+        "slam-0067",
+        "slam-0070",
+        "slam-0071",
+        "slam-0074",
+        "slam-0075",
+        "slam-0076",
+        "slam-0079",
+        "slam-0082",
+        "slam-0084",
+        "slam-0087",
+        "slam-0090",
+        "slam-0091",
+        "slam-0093",
+        "slam-0098",
+        "slam-0099",
+        "slam-0100"
+      ],
+      "column_ids": [
+        7,
+        8
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 7,
+          "source_y_range": [
+            192,
+            936
+          ],
+          "alpha_threshold": 80
+        },
+        {
+          "column_id": 8,
+          "source_y_range": [
+            588,
+            978
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0037"
+    },
+    {
+      "knob": "right",
+      "start": {
+        "measure": 33,
+        "beat_offset": 2.5,
+        "position": 1.5,
+        "quarter_beat": 130.5,
+        "seconds_from_chart_start": 48.63354,
+        "beat_offset_fraction": [
+          5,
+          2
+        ]
+      },
+      "end": {
+        "measure": 33,
+        "beat_offset": 3.75,
+        "position": 0.5,
+        "quarter_beat": 131.75,
+        "seconds_from_chart_start": 49.099379,
+        "beat_offset_fraction": [
+          15,
+          4
+        ]
+      },
+      "path_ids": [
+        "knob-path-0089",
+        "knob-path-0090",
+        "knob-path-0091",
+        "knob-path-0092",
+        "knob-path-0093"
+      ],
+      "slam_ids": [
+        "slam-0107",
+        "slam-0108",
+        "slam-0109",
+        "slam-0110",
+        "slam-0111",
+        "slam-0112"
+      ],
+      "column_ids": [
+        8
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 8,
+          "source_y_range": [
+            396,
+            468
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0038"
+    },
+    {
+      "knob": "right",
+      "start": {
+        "measure": 39,
+        "beat_offset": 0.0,
+        "position": 0.0,
+        "quarter_beat": 152.0,
+        "seconds_from_chart_start": 56.645963,
+        "beat_offset_fraction": [
+          0,
+          1
+        ]
+      },
+      "end": {
+        "measure": 40,
+        "beat_offset": 0.0,
+        "position": 1.0,
+        "quarter_beat": 156.0,
+        "seconds_from_chart_start": 58.136646,
+        "beat_offset_fraction": [
+          0,
+          1
+        ]
+      },
+      "path_ids": [
+        "knob-path-0095"
+      ],
+      "slam_ids": [
+        "slam-0119"
+      ],
+      "column_ids": [
+        9
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 9,
+          "source_y_range": [
+            12,
+            204
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0039"
+    },
+    {
+      "knob": "right",
+      "start": {
+        "measure": 42,
+        "beat_offset": 2.0,
+        "position": 1.0,
+        "quarter_beat": 166.0,
+        "seconds_from_chart_start": 61.863354,
+        "beat_offset_fraction": [
+          2,
+          1
+        ]
+      },
+      "end": {
+        "measure": 44,
+        "beat_offset": 0.0,
+        "position": 1.0,
+        "quarter_beat": 172.0,
+        "seconds_from_chart_start": 64.099379,
+        "beat_offset_fraction": [
+          0,
+          1
+        ]
+      },
+      "path_ids": [
+        "knob-path-0097"
+      ],
+      "slam_ids": [],
+      "column_ids": [
+        10
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 10,
+          "source_y_range": [
+            204,
+            492
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0040"
+    },
+    {
+      "knob": "right",
+      "start": {
+        "measure": 46,
+        "beat_offset": 2.0,
+        "position": 1.0,
+        "quarter_beat": 182.0,
+        "seconds_from_chart_start": 67.826087,
+        "beat_offset_fraction": [
+          2,
+          1
+        ]
+      },
+      "end": {
+        "measure": 47,
+        "beat_offset": 2.0,
+        "position": 0.0,
+        "quarter_beat": 186.0,
+        "seconds_from_chart_start": 69.31677,
+        "beat_offset_fraction": [
+          2,
+          1
+        ]
+      },
+      "path_ids": [
+        "knob-path-0099"
+      ],
+      "slam_ids": [
+        "slam-0120"
+      ],
+      "column_ids": [
+        11
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 11,
+          "source_y_range": [
+            288,
+            492
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0041"
+    },
+    {
+      "knob": "right",
+      "start": {
+        "measure": 48,
+        "beat_offset": 0.0,
+        "position": 0.565217,
+        "quarter_beat": 188.0,
+        "seconds_from_chart_start": 70.062112,
+        "beat_offset_fraction": [
+          0,
+          1
+        ]
+      },
+      "end": {
+        "measure": 49,
+        "beat_offset": 1.0,
+        "position": 0.0,
+        "quarter_beat": 193.0,
+        "seconds_from_chart_start": 71.925466,
+        "beat_offset_fraction": [
+          1,
+          1
+        ]
+      },
+      "path_ids": [
+        "knob-path-0100",
+        "knob-path-0101",
+        "knob-path-0102",
+        "knob-path-0106",
+        "knob-path-0107"
+      ],
+      "slam_ids": [
+        "slam-0121",
+        "slam-0122",
+        "slam-0123",
+        "slam-0127",
+        "slam-0128",
+        "slam-0129"
+      ],
+      "column_ids": [
+        12
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 12,
+          "source_y_range": [
+            720,
+            972
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0042"
+    },
+    {
+      "knob": "right",
+      "start": {
+        "measure": 50,
+        "beat_offset": 2.0,
+        "position": 1.0,
+        "quarter_beat": 198.0,
+        "seconds_from_chart_start": 73.78882,
+        "beat_offset_fraction": [
+          2,
+          1
+        ]
+      },
+      "end": {
+        "measure": 51,
+        "beat_offset": 1.25,
+        "position": 0.5,
+        "quarter_beat": 201.25,
+        "seconds_from_chart_start": 75.0,
+        "beat_offset_fraction": [
+          5,
+          4
+        ]
+      },
+      "path_ids": [
+        "knob-path-0112",
+        "knob-path-0113",
+        "knob-path-0114"
+      ],
+      "slam_ids": [
+        "slam-0134",
+        "slam-0135",
+        "slam-0136"
+      ],
+      "column_ids": [
+        12
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 12,
+          "source_y_range": [
+            336,
+            492
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0043"
+    },
+    {
+      "knob": "right",
+      "start": {
+        "measure": 51,
+        "beat_offset": 2.0,
+        "position": 0.0,
+        "quarter_beat": 202.0,
+        "seconds_from_chart_start": 75.279503,
+        "beat_offset_fraction": [
+          2,
+          1
+        ]
+      },
+      "end": {
+        "measure": 51,
+        "beat_offset": 2.75,
+        "position": 0.0,
+        "quarter_beat": 202.75,
+        "seconds_from_chart_start": 75.559006,
+        "beat_offset_fraction": [
+          11,
+          4
+        ]
+      },
+      "path_ids": [
+        "knob-path-0119",
+        "knob-path-0120",
+        "knob-path-0121"
+      ],
+      "slam_ids": [
+        "slam-0141",
+        "slam-0142",
+        "slam-0143",
+        "slam-0144"
+      ],
+      "column_ids": [
+        12
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 12,
+          "source_y_range": [
+            252,
+            300
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0044"
+    },
+    {
+      "knob": "right",
+      "start": {
+        "measure": 63,
+        "beat_offset": 2.0,
+        "position": 0.521739,
+        "quarter_beat": 250.0,
+        "seconds_from_chart_start": 93.167702,
+        "beat_offset_fraction": [
+          2,
+          1
+        ]
+      },
+      "end": {
+        "measure": 64,
+        "beat_offset": 0.0,
+        "position": 0.5,
+        "quarter_beat": 252.0,
+        "seconds_from_chart_start": 93.913043,
+        "beat_offset_fraction": [
+          0,
+          1
+        ]
+      },
+      "path_ids": [
+        "knob-path-0124"
+      ],
+      "slam_ids": [
+        "slam-0147"
+      ],
+      "column_ids": [
+        15
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 15,
+          "source_y_range": [
+            384,
+            492
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0045"
+    },
+    {
+      "knob": "right",
+      "start": {
+        "measure": 73,
+        "beat_offset": 0.0,
+        "position": 0.978261,
+        "quarter_beat": 288.0,
+        "seconds_from_chart_start": 107.329193,
+        "beat_offset_fraction": [
+          0,
+          1
+        ]
+      },
+      "end": {
+        "measure": 73,
+        "beat_offset": 2.0,
+        "position": 1.0,
+        "quarter_beat": 290.0,
+        "seconds_from_chart_start": 108.074534,
+        "beat_offset_fraction": [
+          2,
+          1
+        ]
+      },
+      "path_ids": [
+        "knob-path-0127"
+      ],
+      "slam_ids": [
+        "slam-0167"
+      ],
+      "column_ids": [
+        18
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 18,
+          "source_y_range": [
+            864,
+            972
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0046"
+    },
+    {
+      "knob": "right",
+      "start": {
+        "measure": 74,
+        "beat_offset": 2.75,
+        "position": 0.0,
+        "quarter_beat": 294.75,
+        "seconds_from_chart_start": 109.84472,
+        "beat_offset_fraction": [
+          11,
+          4
+        ]
+      },
+      "end": {
+        "measure": 74,
+        "beat_offset": 3.5,
+        "position": 0.0,
+        "quarter_beat": 295.5,
+        "seconds_from_chart_start": 110.124224,
+        "beat_offset_fraction": [
+          7,
+          2
+        ]
+      },
+      "path_ids": [
+        "knob-path-0130"
+      ],
+      "slam_ids": [
+        "slam-0171",
+        "slam-0172"
+      ],
+      "column_ids": [
+        18
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 18,
+          "source_y_range": [
+            600,
+            648
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0047"
+    },
+    {
+      "knob": "right",
+      "start": {
+        "measure": 75,
+        "beat_offset": 2.75,
+        "position": 0.0,
+        "quarter_beat": 298.75,
+        "seconds_from_chart_start": 111.335404,
+        "beat_offset_fraction": [
+          11,
+          4
+        ]
+      },
+      "end": {
+        "measure": 76,
+        "beat_offset": 3.0,
+        "position": 0.630435,
+        "quarter_beat": 303.0,
+        "seconds_from_chart_start": 112.919255,
+        "beat_offset_fraction": [
+          3,
+          1
+        ]
+      },
+      "path_ids": [
+        "knob-path-0132",
+        "knob-path-0133",
+        "knob-path-0134"
+      ],
+      "slam_ids": [
+        "slam-0174",
+        "slam-0175",
+        "slam-0176"
+      ],
+      "column_ids": [
+        18
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 18,
+          "source_y_range": [
+            252,
+            456
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0048"
+    },
+    {
+      "knob": "right",
+      "start": {
+        "measure": 82,
+        "beat_offset": 3.0,
+        "position": 0.521739,
+        "quarter_beat": 327.0,
+        "seconds_from_chart_start": 121.863354,
+        "beat_offset_fraction": [
+          3,
+          1
+        ]
+      },
+      "end": {
+        "measure": 82,
+        "beat_offset": 3.5,
+        "position": 1.5,
+        "quarter_beat": 327.5,
+        "seconds_from_chart_start": 122.049689,
+        "beat_offset_fraction": [
+          7,
+          2
+        ]
+      },
+      "path_ids": [
+        "knob-path-0140"
+      ],
+      "slam_ids": [
+        "slam-0190"
+      ],
+      "column_ids": [
+        20
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 20,
+          "source_y_range": [
+            600,
+            636
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0049"
+    },
+    {
+      "knob": "right",
+      "start": {
+        "measure": 85,
+        "beat_offset": 0.5,
+        "position": 0.0,
+        "quarter_beat": 336.5,
+        "seconds_from_chart_start": 125.403727,
+        "beat_offset_fraction": [
+          1,
+          2
+        ]
+      },
+      "end": {
+        "measure": 88,
+        "beat_offset": 0.0,
+        "position": 0.5,
+        "quarter_beat": 348.0,
+        "seconds_from_chart_start": 129.689441,
+        "beat_offset_fraction": [
+          0,
+          1
+        ]
+      },
+      "path_ids": [
+        "knob-path-0142"
+      ],
+      "slam_ids": [
+        "slam-0194"
+      ],
+      "column_ids": [
+        21
+      ],
+      "source_alpha_runs": [
+        {
+          "column_id": 21,
+          "source_y_range": [
+            396,
+            948
+          ],
+          "alpha_threshold": 80
+        }
+      ],
+      "review_status": "pending_user",
+      "quality": "uninterrupted_original_same_knob_alpha_rows; musical endpoints from existing events",
+      "id": "knob-connection-0050"
+    }
+  ]
+}

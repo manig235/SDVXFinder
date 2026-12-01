@@ -1,0 +1,77 @@
+{
+  "retrieved_date": "2026-10-24",
+  "sources": [
+    {
+      "path": "source/buttons_normal.png",
+      "url": "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/buttons_normal.png",
+      "bytes": 25598,
+      "sha256": "29fae1170b29119c6a1ade661b7738a959139e6d0cdd0655020e14e9698b1360"
+    },
+    {
+      "path": "source/chain_events_holds_normal.png",
+      "url": "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/chain_events_holds_normal.png",
+      "bytes": 16712,
+      "sha256": "1298168fa1e69e1edfdcea076339712fbad36eda7bd4a18400c8cb4792f357b6"
+    },
+    {
+      "path": "source/chain_events_track1_normal.png",
+      "url": "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/chain_events_track1_normal.png",
+      "bytes": 28067,
+      "sha256": "f4da15fcf9a5ccb2851cb9a3c0acc9366eb59d6b31a857c40c7cd90e112ac585"
+    },
+    {
+      "path": "source/chain_events_track8_normal.png",
+      "url": "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/chain_events_track8_normal.png",
+      "bytes": 28814,
+      "sha256": "faab353125f74210983ce3d96482f5b491199fa47382cb30f9f96431759163de"
+    },
+    {
+      "path": "source/holds_normal.png",
+      "url": "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/holds_normal.png",
+      "bytes": 17644,
+      "sha256": "4834a31d8da2aac657ab595df5e67b2cfdca772f5f6aeadfde8f53486e61be80"
+    },
+    {
+      "path": "source/lane.png",
+      "url": "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/lane.png",
+      "bytes": 18912,
+      "sha256": "155441ee391808be2f9a812c43cba875ef1f7f777b25274d8c0dce804a4c740e"
+    },
+    {
+      "path": "source/laser_left_icon_normal.png",
+      "url": "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/laser_left_icon_normal.png",
+      "bytes": 27025,
+      "sha256": "329fa3c8c81aed7607349f0bc76727e8f3390035594010184e7eaf8ad80b9c91"
+    },
+    {
+      "path": "source/laser_left_normal.png",
+      "url": "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/laser_left_normal.png",
+      "bytes": 83064,
+      "sha256": "c96673e03660734236fc75db52c52c9c672acff9a45d5756f652541b34467aa3"
+    },
+    {
+      "path": "source/laser_right_icon_normal.png",
+      "url": "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/laser_right_icon_normal.png",
+      "bytes": 28403,
+      "sha256": "8a5ce3fe1f4d3a8b9c749da64e390b0fa6061b0f07b1bd535173280ca89c5044"
+    },
+    {
+      "path": "source/laser_right_normal.png",
+      "url": "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/laser_right_normal.png",
+      "bytes": 106914,
+      "sha256": "2430aa7170e6fd0710c160bbf8f5b227fb4b81d75edf9f5863aebdd19fc81d19"
+    },
+    {
+      "path": "source/text_normal.png",
+      "url": "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/text_normal.png",
+      "bytes": 18770,
+      "sha256": "4b5a4a04e043169871e38d3e0f9205aba4c89514b76f08196ed4439237d82610"
+    },
+    {
+      "path": "source/song-detail.json",
+      "url": "https://sdvxindex.com/song-data/1389xa.json",
+      "bytes": 34068,
+      "sha256": "24b3b84916ac2a11354d04b25c4c44fb5b3fe0bacbf823e5428af45e16b60adf"
+    }
+  ]
+}

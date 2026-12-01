@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0.0",
+  "recorded_date": "2026-10-24",
+  "source": "explicit_user_feedback_with_attached_images",
+  "user_statement": "롱잡에 계단패턴이 나오거나 Mixxion트릴처럼 (276 16비트) 나오면 어렵긴한데, 저긴 간격도 커서 단순히 처런 복합처리 자체가 어려워 지는 것으 ㄴ아닐거같아. 그리고 난 이런 구간도 잘 못 치는데, 이건 개인차가 있을 수 있을 것 같네",
+  "interpretation": {
+    "general_difficulty_feedback": "롱잡의 다른 입력 속도와 배열을 평가해야 하며, 단순한 동시 처리 여부만으로 난도를 높이지 않는다.",
+    "personal_difficulty_feedback": "사용자는 첨부한 두 구간도 잘 치지 못한다고 보고했다.",
+    "personal_failure_cause": null,
+    "severity": null,
+    "clear_vs_score": null,
+    "expert_consensus_received": false
+  },
+  "examples": [
+    {
+      "id": "user-pattern-example-01",
+      "image": "user-pattern-example-01.png",
+      "original_attachment": "C:/Users/Manig/AppData/Local/Temp/codex-clipboard-c9a8a67a-2ae1-42a4-ae6f-dcae01cc30d9.png",
+      "song": null,
+      "difficulty": null,
+      "visible_measure_labels": [128, 129, 130],
+      "identity_status": "unconfirmed_do_not_assign_to_bloomin_or_mixxion",
+      "visual_description": {
+        "source": "assistant_visual_inspection_of_attachment",
+        "primary_label": "롱잡",
+        "secondary_labels": ["BT 롱노트 유지", "BT·FX 트릴"],
+        "description": "BT 롱노트를 유지하는 동안 BT와 FX 입력이 번갈아 반복되며, 다음 구절에서 좌우 배치가 바뀐다.",
+        "bpm": null,
+        "note_subdivision": null,
+        "full_transcription_verified": false,
+        "exact_fingering": null
+      },
+      "personal_report": {
+        "source": "explicit_user_feedback",
+        "status": "user_reports_difficulty",
+        "cause": null
+      },
+      "analysis_hypotheses": [
+        {"factor": "hold_constraints_during_bt_fx_trill", "status": "unconfirmed_failure_cause"},
+        {"factor": "input_speed", "status": "unconfirmed_failure_cause"}
+      ],
+      "general_difficulty_label": null
+    },
+    {
+      "id": "user-pattern-example-02",
+      "image": "user-pattern-example-02.png",
+      "original_attachment": "C:/Users/Manig/AppData/Local/Temp/codex-clipboard-31ebedec-d3ec-4100-b2e2-c8937a220683.png",
+      "song": null,
+      "difficulty": null,
+      "visible_measure_labels": [110, 111],
+      "identity_status": "matches_existing_bloomin_sequence_not_user_confirmed",
+      "source_match_candidate": {
+        "song": "Bl∞min'",
+        "difficulty": "MXM",
+        "measures": [110, 111],
+        "chart_file": "../../bloomin-mxm/full/chart-full.json",
+        "basis": "Visible measure labels and BT/FX chord sequence match the existing chart; the crop includes only part of measure 111."
+      },
+      "visual_description": {
+        "source": "assistant_visual_inspection_of_attachment",
+        "primary_label": "BT·FX 복합",
+        "secondary_labels": ["AC↔BD 동시치기 트릴", "짧은 반복 구절", "구절 사이 FX 동시치기"],
+        "description": "AC→BD→AC의 짧은 BT 동시치기 반복 사이에 양쪽 FX 동시치기가 들어온다. 111마디에서는 BT 조합이 이어서 달라진다.",
+        "full_transcription_verified": false,
+        "exact_fingering": null
+      },
+      "personal_report": {
+        "source": "explicit_user_feedback",
+        "status": "user_reports_difficulty",
+        "cause": null
+      },
+      "analysis_hypotheses": [
+        {"factor": "short_chord_bursts", "status": "unconfirmed_failure_cause"},
+        {"factor": "bt_fx_transition", "status": "unconfirmed_failure_cause"},
+        {"factor": "rhythmic_timing", "status": "unconfirmed_failure_cause"}
+      ],
+      "general_difficulty_label": null
+    }
+  ],
+  "usage_boundary": "Use the examples as personal practice references. Do not turn hypothesized failure causes into confirmed labels or infer a universal difficulty rank. The first crop is not identified; the second has a candidate match only."
+}

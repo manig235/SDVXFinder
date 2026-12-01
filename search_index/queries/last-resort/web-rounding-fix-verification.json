@@ -1,0 +1,618 @@
+[
+  {
+    "request": {
+      "chart_key": "1177-mxm",
+      "start": "5:0",
+      "end": "5:2",
+      "slower": true,
+      "limit": 50
+    },
+    "matches": 8,
+    "pure_ruby": [
+      {
+        "song": "Pure Ruby",
+        "start": {
+          "measure": 48,
+          "beat_offset": 1.5,
+          "quarter_beat": 189.5,
+          "seconds_from_chart_start": 63.87640449438202
+        },
+        "speed": {
+          "definition": "query_interval_seconds / candidate_interval_seconds; <1 is slower",
+          "precision_note": "ratios use stored source seconds; near-unity differences can reflect source rounding",
+          "relation": "all_input_intervals_slower",
+          "per_interval_rate_ratios": [
+            0.9417979208889232,
+            0.9418008806491329,
+            0.941798032648951,
+            0.9417979208890026,
+            0.9418008806490588
+          ],
+          "min_rate_ratio": 0.9417979208889232,
+          "max_rate_ratio": 0.9418008806491329,
+          "median_rate_ratio": 0.941798032648951,
+          "query": {
+            "new_input_intervals": [
+              {
+                "from_beat": 16.0,
+                "to_beat": 16.333333,
+                "beats": 0.33333299999999966,
+                "seconds": 0.07936500000000013
+              },
+              {
+                "from_beat": 16.333333,
+                "to_beat": 16.666667,
+                "beats": 0.3333340000000007,
+                "seconds": 0.07936524
+              },
+              {
+                "from_beat": 16.666667,
+                "to_beat": 17.0,
+                "beats": 0.33333299999999966,
+                "seconds": 0.07936499999999969
+              },
+              {
+                "from_beat": 17.0,
+                "to_beat": 17.333333,
+                "beats": 0.33333299999999966,
+                "seconds": 0.07936500000000013
+              },
+              {
+                "from_beat": 17.333333,
+                "to_beat": 17.666667,
+                "beats": 0.3333340000000007,
+                "seconds": 0.07936524000000045
+              }
+            ],
+            "same_lane_reinput_intervals": {
+              "FX-R": [
+                {
+                  "from_beat": 16.0,
+                  "to_beat": 17.0,
+                  "seconds": 0.23809523999999982,
+                  "beats": 1.0
+                }
+              ],
+              "BT-D": [
+                {
+                  "from_beat": 16.333333,
+                  "to_beat": 17.333333,
+                  "seconds": 0.23809523999999982,
+                  "beats": 1.0
+                }
+              ],
+              "BT-C": [
+                {
+                  "from_beat": 16.666667,
+                  "to_beat": 17.666667,
+                  "seconds": 0.23809524000000026,
+                  "beats": 1.0
+                }
+              ]
+            },
+            "button_transition_intervals": [
+              {
+                "from_beat": 16.0,
+                "to_beat": 16.333333,
+                "beats": 0.33333299999999966,
+                "seconds": 0.07936500000000013
+              },
+              {
+                "from_beat": 16.333333,
+                "to_beat": 16.666667,
+                "beats": 0.3333340000000007,
+                "seconds": 0.07936524
+              },
+              {
+                "from_beat": 16.666667,
+                "to_beat": 17.0,
+                "beats": 0.33333299999999966,
+                "seconds": 0.07936499999999969
+              },
+              {
+                "from_beat": 17.0,
+                "to_beat": 17.333333,
+                "beats": 0.33333299999999966,
+                "seconds": 0.07936500000000013
+              },
+              {
+                "from_beat": 17.333333,
+                "to_beat": 17.666667,
+                "beats": 0.3333340000000007,
+                "seconds": 0.07936524000000045
+              }
+            ]
+          },
+          "candidate": {
+            "new_input_intervals": [
+              {
+                "from_beat": 189.5,
+                "to_beat": 189.75,
+                "beats": 0.25,
+                "seconds": 0.08426967000000474
+              },
+              {
+                "from_beat": 189.75,
+                "to_beat": 190.0,
+                "beats": 0.25,
+                "seconds": 0.0842696599999968
+              },
+              {
+                "from_beat": 190.0,
+                "to_beat": 190.25,
+                "beats": 0.25,
+                "seconds": 0.08426966000000391
+              },
+              {
+                "from_beat": 190.25,
+                "to_beat": 190.5,
+                "beats": 0.25,
+                "seconds": 0.08426966999999763
+              },
+              {
+                "from_beat": 190.5,
+                "to_beat": 190.75,
+                "beats": 0.25,
+                "seconds": 0.08426966000000391
+              }
+            ],
+            "same_lane_reinput_intervals": {
+              "FX-R": [
+                {
+                  "from_beat": 189.5,
+                  "to_beat": 190.25,
+                  "seconds": 0.25280899000000545,
+                  "beats": 0.75
+                }
+              ],
+              "BT-D": [
+                {
+                  "from_beat": 189.75,
+                  "to_beat": 190.5,
+                  "seconds": 0.25280898999999835,
+                  "beats": 0.75
+                }
+              ],
+              "BT-C": [
+                {
+                  "from_beat": 190.0,
+                  "to_beat": 190.75,
+                  "seconds": 0.25280899000000545,
+                  "beats": 0.75
+                }
+              ]
+            },
+            "button_transition_intervals": [
+              {
+                "from_beat": 189.5,
+                "to_beat": 189.75,
+                "beats": 0.25,
+                "seconds": 0.08426967000000474
+              },
+              {
+                "from_beat": 189.75,
+                "to_beat": 190.0,
+                "beats": 0.25,
+                "seconds": 0.0842696599999968
+              },
+              {
+                "from_beat": 190.0,
+                "to_beat": 190.25,
+                "beats": 0.25,
+                "seconds": 0.08426966000000391
+              },
+              {
+                "from_beat": 190.25,
+                "to_beat": 190.5,
+                "beats": 0.25,
+                "seconds": 0.08426966999999763
+              },
+              {
+                "from_beat": 190.5,
+                "to_beat": 190.75,
+                "beats": 0.25,
+                "seconds": 0.08426966000000391
+              }
+            ]
+          }
+        },
+        "structure": {
+          "input_sequence_match": true,
+          "hold_conditions_match": true,
+          "match_kind": "within_algorithm_tolerance",
+          "beat_scale_candidate_over_query": 0.7500007500007507,
+          "max_alignment_residual_query_beats": 2.0000000020559128e-06,
+          "onset_residual_query_beats": [
+            0.0,
+            0.0,
+            -1.0000000010279564e-06,
+            -1.000000000916934e-06,
+            -1.0000000010279564e-06,
+            -2.0000000020559128e-06
+          ],
+          "transition_residual_query_beats": [
+            0.0,
+            0.0,
+            -1.0000000010279564e-06,
+            -1.000000000916934e-06,
+            -1.0000000010279564e-06,
+            -2.0000000020559128e-06
+          ],
+          "differences": []
+        }
+      }
+    ]
+  },
+  {
+    "request": {
+      "chart_key": "1177-mxm",
+      "start": "5:0",
+      "end": "5:3",
+      "slower": true,
+      "limit": 50
+    },
+    "matches": 2,
+    "pure_ruby": [
+      {
+        "song": "Pure Ruby",
+        "start": {
+          "measure": 48,
+          "beat_offset": 0.75,
+          "quarter_beat": 188.75,
+          "seconds_from_chart_start": 63.62359550561798
+        },
+        "speed": {
+          "definition": "query_interval_seconds / candidate_interval_seconds; <1 is slower",
+          "precision_note": "ratios use stored source seconds; near-unity differences can reflect source rounding",
+          "relation": "all_input_intervals_slower",
+          "per_interval_rate_ratios": [
+            0.9417980326490357,
+            0.9418008806490535,
+            0.9417980326490305,
+            0.9417979208889232,
+            0.9418008806491383,
+            0.9417980326489458,
+            0.9417979208890026,
+            0.9418007619823887
+          ],
+          "min_rate_ratio": 0.9417979208889232,
+          "max_rate_ratio": 0.9418008806491383,
+          "median_rate_ratio": 0.9417980326490332,
+          "query": {
+            "new_input_intervals": [
+              {
+                "from_beat": 16.0,
+                "to_beat": 16.333333,
+                "beats": 0.33333299999999966,
+                "seconds": 0.07936500000000013
+              },
+              {
+                "from_beat": 16.333333,
+                "to_beat": 16.666667,
+                "beats": 0.3333340000000007,
+                "seconds": 0.07936524
+              },
+              {
+                "from_beat": 16.666667,
+                "to_beat": 17.0,
+                "beats": 0.33333299999999966,
+                "seconds": 0.07936499999999969
+              },
+              {
+                "from_beat": 17.0,
+                "to_beat": 17.333333,
+                "beats": 0.33333299999999966,
+                "seconds": 0.07936500000000013
+              },
+              {
+                "from_beat": 17.333333,
+                "to_beat": 17.666667,
+                "beats": 0.3333340000000007,
+                "seconds": 0.07936524000000045
+              },
+              {
+                "from_beat": 17.666667,
+                "to_beat": 18.0,
+                "beats": 0.33333299999999966,
+                "seconds": 0.07936499999999924
+              },
+              {
+                "from_beat": 18.0,
+                "to_beat": 18.333333,
+                "beats": 0.33333299999999966,
+                "seconds": 0.07936500000000013
+              },
+              {
+                "from_beat": 18.333333,
+                "to_beat": 18.666667,
+                "beats": 0.3333340000000007,
+                "seconds": 0.07936523000000051
+              }
+            ],
+            "same_lane_reinput_intervals": {
+              "FX-R": [
+                {
+                  "from_beat": 16.0,
+                  "to_beat": 17.0,
+                  "seconds": 0.23809523999999982,
+                  "beats": 1.0
+                },
+                {
+                  "from_beat": 17.0,
+                  "to_beat": 18.0,
+                  "seconds": 0.23809523999999982,
+                  "beats": 1.0
+                }
+              ],
+              "BT-D": [
+                {
+                  "from_beat": 16.333333,
+                  "to_beat": 17.333333,
+                  "seconds": 0.23809523999999982,
+                  "beats": 1.0
+                },
+                {
+                  "from_beat": 17.333333,
+                  "to_beat": 18.333333,
+                  "seconds": 0.23809523999999982,
+                  "beats": 1.0
+                }
+              ],
+              "BT-C": [
+                {
+                  "from_beat": 16.666667,
+                  "to_beat": 17.666667,
+                  "seconds": 0.23809524000000026,
+                  "beats": 1.0
+                },
+                {
+                  "from_beat": 17.666667,
+                  "to_beat": 18.666667,
+                  "seconds": 0.23809522999999988,
+                  "beats": 1.0
+                }
+              ]
+            },
+            "button_transition_intervals": [
+              {
+                "from_beat": 16.0,
+                "to_beat": 16.333333,
+                "beats": 0.33333299999999966,
+                "seconds": 0.07936500000000013
+              },
+              {
+                "from_beat": 16.333333,
+                "to_beat": 16.666667,
+                "beats": 0.3333340000000007,
+                "seconds": 0.07936524
+              },
+              {
+                "from_beat": 16.666667,
+                "to_beat": 17.0,
+                "beats": 0.33333299999999966,
+                "seconds": 0.07936499999999969
+              },
+              {
+                "from_beat": 17.0,
+                "to_beat": 17.333333,
+                "beats": 0.33333299999999966,
+                "seconds": 0.07936500000000013
+              },
+              {
+                "from_beat": 17.333333,
+                "to_beat": 17.666667,
+                "beats": 0.3333340000000007,
+                "seconds": 0.07936524000000045
+              },
+              {
+                "from_beat": 17.666667,
+                "to_beat": 18.0,
+                "beats": 0.33333299999999966,
+                "seconds": 0.07936499999999924
+              },
+              {
+                "from_beat": 18.0,
+                "to_beat": 18.333333,
+                "beats": 0.33333299999999966,
+                "seconds": 0.07936500000000013
+              },
+              {
+                "from_beat": 18.333333,
+                "to_beat": 18.666667,
+                "beats": 0.3333340000000007,
+                "seconds": 0.07936523000000051
+              }
+            ]
+          },
+          "candidate": {
+            "new_input_intervals": [
+              {
+                "from_beat": 188.75,
+                "to_beat": 189.0,
+                "beats": 0.25,
+                "seconds": 0.0842696599999968
+              },
+              {
+                "from_beat": 189.0,
+                "to_beat": 189.25,
+                "beats": 0.25,
+                "seconds": 0.08426966000000391
+              },
+              {
+                "from_beat": 189.25,
+                "to_beat": 189.5,
+                "beats": 0.25,
+                "seconds": 0.0842696599999968
+              },
+              {
+                "from_beat": 189.5,
+                "to_beat": 189.75,
+                "beats": 0.25,
+                "seconds": 0.08426967000000474
+              },
+              {
+                "from_beat": 189.75,
+                "to_beat": 190.0,
+                "beats": 0.25,
+                "seconds": 0.0842696599999968
+              },
+              {
+                "from_beat": 190.0,
+                "to_beat": 190.25,
+                "beats": 0.25,
+                "seconds": 0.08426966000000391
+              },
+              {
+                "from_beat": 190.25,
+                "to_beat": 190.5,
+                "beats": 0.25,
+                "seconds": 0.08426966999999763
+              },
+              {
+                "from_beat": 190.5,
+                "to_beat": 190.75,
+                "beats": 0.25,
+                "seconds": 0.08426966000000391
+              }
+            ],
+            "same_lane_reinput_intervals": {
+              "FX-R": [
+                {
+                  "from_beat": 188.75,
+                  "to_beat": 189.5,
+                  "seconds": 0.2528089799999975,
+                  "beats": 0.75
+                },
+                {
+                  "from_beat": 189.5,
+                  "to_beat": 190.25,
+                  "seconds": 0.25280899000000545,
+                  "beats": 0.75
+                }
+              ],
+              "BT-D": [
+                {
+                  "from_beat": 189.0,
+                  "to_beat": 189.75,
+                  "seconds": 0.25280899000000545,
+                  "beats": 0.75
+                },
+                {
+                  "from_beat": 189.75,
+                  "to_beat": 190.5,
+                  "seconds": 0.25280898999999835,
+                  "beats": 0.75
+                }
+              ],
+              "BT-C": [
+                {
+                  "from_beat": 189.25,
+                  "to_beat": 190.0,
+                  "seconds": 0.25280898999999835,
+                  "beats": 0.75
+                },
+                {
+                  "from_beat": 190.0,
+                  "to_beat": 190.75,
+                  "seconds": 0.25280899000000545,
+                  "beats": 0.75
+                }
+              ]
+            },
+            "button_transition_intervals": [
+              {
+                "from_beat": 188.75,
+                "to_beat": 189.0,
+                "beats": 0.25,
+                "seconds": 0.0842696599999968
+              },
+              {
+                "from_beat": 189.0,
+                "to_beat": 189.25,
+                "beats": 0.25,
+                "seconds": 0.08426966000000391
+              },
+              {
+                "from_beat": 189.25,
+                "to_beat": 189.5,
+                "beats": 0.25,
+                "seconds": 0.0842696599999968
+              },
+              {
+                "from_beat": 189.5,
+                "to_beat": 189.75,
+                "beats": 0.25,
+                "seconds": 0.08426967000000474
+              },
+              {
+                "from_beat": 189.75,
+                "to_beat": 190.0,
+                "beats": 0.25,
+                "seconds": 0.0842696599999968
+              },
+              {
+                "from_beat": 190.0,
+                "to_beat": 190.25,
+                "beats": 0.25,
+                "seconds": 0.08426966000000391
+              },
+              {
+                "from_beat": 190.25,
+                "to_beat": 190.5,
+                "beats": 0.25,
+                "seconds": 0.08426966999999763
+              },
+              {
+                "from_beat": 190.5,
+                "to_beat": 190.75,
+                "beats": 0.25,
+                "seconds": 0.08426966000000391
+              }
+            ]
+          }
+        },
+        "structure": {
+          "input_sequence_match": true,
+          "hold_conditions_match": true,
+          "match_kind": "within_algorithm_tolerance",
+          "beat_scale_candidate_over_query": 0.7500007500007507,
+          "max_alignment_residual_query_beats": 3.000000003083869e-06,
+          "onset_residual_query_beats": [
+            0.0,
+            0.0,
+            -1.0000000010279564e-06,
+            -1.000000000916934e-06,
+            -1.0000000010279564e-06,
+            -2.0000000020559128e-06,
+            -2.000000001833868e-06,
+            -2.0000000020559128e-06,
+            -3.000000003083869e-06
+          ],
+          "transition_residual_query_beats": [
+            0.0,
+            0.0,
+            -1.0000000010279564e-06,
+            -1.000000000916934e-06,
+            -1.0000000010279564e-06,
+            -2.0000000020559128e-06,
+            -2.000000001833868e-06,
+            -2.0000000020559128e-06,
+            -3.000000003083869e-06
+          ],
+          "differences": []
+        }
+      }
+    ]
+  },
+  {
+    "request": {
+      "chart_key": "1177-mxm",
+      "start": "5:0",
+      "end": "6:0",
+      "slower": true,
+      "limit": 50
+    },
+    "matches": 0,
+    "pure_ruby": []
+  }
+]

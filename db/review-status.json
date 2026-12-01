@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0.0",
+  "recorded_date": "2026-10-24",
+  "workflow": "Three song transcription subagents, root Chrono transcription/integration, and four independent audit subagents.",
+  "findings": [
+    {
+      "source_audit": "../samples/chrono-diver-pendulums-mxm/audit-independent.json",
+      "finding": "The ending interval expansion is an overall trend, not strict monotonic growth.",
+      "resolution": "Chrono analysis generator now says 대체로 확대 and explicitly records that some successive intervals shrink.",
+      "status": "resolved"
+    },
+    {
+      "source_audit": "audit-patterns.json",
+      "finding": "び m46 and m84 have FX integrated into ascending BT staircase phrases; m50 is a compound trill.",
+      "resolution": "Added primary BT·FX 복합 observations for m46/m84 and a 16분 복합 트릴 observation for m50, with local beat offsets and concrete event IDs. Updated annotations and analysis together.",
+      "status": "resolved"
+    },
+    {
+      "source_audit": "audit-patterns.json",
+      "finding": "A generated validation file must not claim visual review solely because a pipeline was rebuilt.",
+      "resolution": "び visual review now references a separate dated reviewer/image hash manifest. Changed hashes invalidate the recorded review status; automatic rendering is not counted as inspection.",
+      "status": "resolved"
+    }
+    ,{
+      "source_audit": "audit-connectivity.json",
+      "finding": "び right-knob continuity at the m34→m35 display-column seam was split by a short post-slam decoration.",
+      "resolution": "Merged only the source-proven pair of connection components (84→83) using matching seam pixels and raw alpha evidence. The shared helper is called from the extraction pipeline; all source note/slam/path geometry and simplification decisions are unchanged.",
+      "status": "resolved"
+    }
+  ],
+  "audit_scope_note": "Independent audits are dated snapshots. Their recorded hashes identify the exact reviewed content. Subsequent corrections and final DB/browser rechecks are separate records, not retroactive claims that changed files were visually reviewed.",
+  "remaining_interpretation_limits": [
+    "Raster transcription remains pending user review; no native playable chart or audio synchronization was verified.",
+    "Post-slam motion-onset ambiguity remains in raw quality flags, including 41 Daisycutter cases and 2 each in the other three charts.",
+    "Final empty rendered tails do not establish full final-measure meter.",
+    "No exact fingering or universal/numeric difficulty ranking was inferred."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "updated": 1904,
+  "unchanged": 0,
+  "skipped_changed": [],
+  "onsets_written": 1307715,
+  "feature_version": "1.0.0",
+  "source": "verified_indexed_source_snapshot",
+  "db_bytes_before": 476860416,
+  "status": {
+    "version": "1.0.0",
+    "ready_charts": 1904,
+    "total_charts": 1904,
+    "complete": true
+  },
+  "source_generation": 2291,
+  "db_bytes_after": 533020672,
+  "elapsed_seconds": 36.9857966
+}

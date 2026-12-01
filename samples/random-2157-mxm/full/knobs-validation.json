@@ -1,0 +1,32 @@
+{
+  "columns": 1,
+  "counts": {
+    "slams": 223,
+    "paths": 159,
+    "moves": 76,
+    "connections": 71
+  },
+  "issues_by_kind": {
+    "post_slam_motion_onset_ambiguous": 15,
+    "unexplained_adjacent_path_discontinuity": 1
+  },
+  "unresolved_slam_directions": 0,
+  "maximum_simplification_residual_px": 1.176471,
+  "maximum_raw_rendered_center_residual_px": 1.176471,
+  "extrapolated_post_slam_paths": 0,
+  "ambiguous_post_slam_motion_onsets": 15,
+  "unrepresented_source_rows": 0,
+  "source_nonempty_rows": 15177,
+  "range_slam_counts": {
+    "35-40": 5,
+    "55-60": 3,
+    "91-100": 18,
+    "116-120": 8
+  },
+  "independent_icon_coverage": {
+    "owned_icons": 87,
+    "matched_slam": 76,
+    "matched_path_start": 11
+  },
+  "all_pending_user_review": true
+}

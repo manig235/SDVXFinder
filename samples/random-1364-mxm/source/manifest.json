@@ -1,0 +1,87 @@
+{
+  "retrieved_at_kst": "2026-10-24T02:45:34.066207+09:00",
+  "metadata_url": "https://sdvxindex.com/song-data/1364xa.json",
+  "chart_url": "https://sdvxindex.com/s/1364/5/",
+  "files": [
+    {
+      "file": "lane.png",
+      "url": "https://sdvxindexasset.com/img/1364_godheart_blacky/1364_godheart_blacky_5m_xl_layers/lane.png",
+      "bytes": 56018,
+      "size": [
+        151,
+        18635
+      ],
+      "sha256": "ae9ddc81bc7ea97628d216c20f4e82579b3065018ab0768d54b65dc2f78ca83a"
+    },
+    {
+      "file": "holds_normal.png",
+      "url": "https://sdvxindexasset.com/img/1364_godheart_blacky/1364_godheart_blacky_5m_xl_layers/holds_normal.png",
+      "bytes": 51775,
+      "size": [
+        151,
+        18635
+      ],
+      "sha256": "e7212bd911783f54d12da819eedc32ea58a65aa5f4bd992be8e262323abfd7d6"
+    },
+    {
+      "file": "laser_left_normal.png",
+      "url": "https://sdvxindexasset.com/img/1364_godheart_blacky/1364_godheart_blacky_5m_xl_layers/laser_left_normal.png",
+      "bytes": 185174,
+      "size": [
+        151,
+        18635
+      ],
+      "sha256": "49427cb8521594111a4fe46c1d2b3c854b015a9935a61abca2d814cc471de622"
+    },
+    {
+      "file": "laser_left_icon_normal.png",
+      "url": "https://sdvxindexasset.com/img/1364_godheart_blacky/1364_godheart_blacky_5m_xl_layers/laser_left_icon_normal.png",
+      "bytes": 55542,
+      "size": [
+        151,
+        18635
+      ],
+      "sha256": "e7ca5b81441c92d6d3b7dd7a830727a44e82c35ca31d9aa9e63d4ff75fd51388"
+    },
+    {
+      "file": "laser_right_normal.png",
+      "url": "https://sdvxindexasset.com/img/1364_godheart_blacky/1364_godheart_blacky_5m_xl_layers/laser_right_normal.png",
+      "bytes": 175537,
+      "size": [
+        151,
+        18635
+      ],
+      "sha256": "b0d5de26ac5c383357d93f91869cd842614ca0f434a9bc083443cfa92a58261d"
+    },
+    {
+      "file": "laser_right_icon_normal.png",
+      "url": "https://sdvxindexasset.com/img/1364_godheart_blacky/1364_godheart_blacky_5m_xl_layers/laser_right_icon_normal.png",
+      "bytes": 54874,
+      "size": [
+        151,
+        18635
+      ],
+      "sha256": "bbe7b9c0ba66c9115d7dc1e072940f77cf2ad8208f0b180353922d7c55447041"
+    },
+    {
+      "file": "text_normal.png",
+      "url": "https://sdvxindexasset.com/img/1364_godheart_blacky/1364_godheart_blacky_5m_xl_layers/text_normal.png",
+      "bytes": 52046,
+      "size": [
+        151,
+        18635
+      ],
+      "sha256": "ebed150a68f6937d7280e9027b1ed4b91780adbf29cfe4cf5ff6a60c490b733d"
+    },
+    {
+      "file": "buttons_normal.png",
+      "url": "https://sdvxindexasset.com/img/1364_godheart_blacky/1364_godheart_blacky_5m_xl_layers/buttons_normal.png",
+      "bytes": 56826,
+      "size": [
+        151,
+        18635
+      ],
+      "sha256": "4fe2b7c0f268110ab5f6933d81effeb3327c1183ba2b23da09694db69a581692"
+    }
+  ]
+}

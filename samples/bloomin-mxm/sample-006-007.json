@@ -1,0 +1,643 @@
+{
+  "schema_version": "0.1",
+  "song": "Bl∞min'",
+  "artist": "MisoilePunch♪ -Forever-",
+  "difficulty": "MXM",
+  "requested_level": 20,
+  "source_url": "https://sdvxindex.com/s/1889/5/",
+  "source_layer_base": "https://sdvxindexasset.com/img/1889_bloomin_misoilepunch/1889_bloomin_misoilepunch_5m_xl_columns/",
+  "sample": {
+    "measures": [
+      6,
+      7
+    ],
+    "beat_unit": "quarter_note",
+    "beats_per_measure": 4,
+    "meter_status": "image_inference_pending_user",
+    "tempo_bpm": 234,
+    "tempo_basis": "234 label at measure 1; no visible tempo change before sample",
+    "duration_beats": 8,
+    "audio_offset_seconds": null
+  },
+  "review_status": "pending_user",
+  "patterns": null,
+  "fingering": null,
+  "calibration": {
+    "method": "manual_image_geometry",
+    "measure6_start_y": 780,
+    "pixels_per_quarter": 48,
+    "chip_event_anchor": "bottom_plus_one",
+    "crop": [
+      308,
+      396,
+      382,
+      784
+    ]
+  },
+  "chips": [
+    {
+      "id": "chip-01",
+      "kind": "chip",
+      "lane": "BT-C",
+      "measure": 6,
+      "beat_offset": 0.0,
+      "relative_beat": 0.0,
+      "step": 0,
+      "source_bbox": [
+        348,
+        777,
+        357,
+        780
+      ],
+      "source_event_y": 780,
+      "extraction": "alpha_component_with_manual_calibration",
+      "review_status": "pending_user"
+    },
+    {
+      "id": "chip-02",
+      "kind": "chip",
+      "lane": "BT-D",
+      "measure": 6,
+      "beat_offset": 0.25,
+      "relative_beat": 0.25,
+      "step": 1,
+      "source_bbox": [
+        358,
+        765,
+        367,
+        768
+      ],
+      "source_event_y": 768,
+      "extraction": "alpha_component_with_manual_calibration",
+      "review_status": "pending_user"
+    },
+    {
+      "id": "chip-03",
+      "kind": "chip",
+      "lane": "BT-B",
+      "measure": 6,
+      "beat_offset": 0.5,
+      "relative_beat": 0.5,
+      "step": 2,
+      "source_bbox": [
+        338,
+        753,
+        347,
+        756
+      ],
+      "source_event_y": 756,
+      "extraction": "alpha_component_with_manual_calibration",
+      "review_status": "pending_user"
+    },
+    {
+      "id": "chip-04",
+      "kind": "chip",
+      "lane": "BT-C",
+      "measure": 6,
+      "beat_offset": 0.75,
+      "relative_beat": 0.75,
+      "step": 3,
+      "source_bbox": [
+        348,
+        741,
+        357,
+        744
+      ],
+      "source_event_y": 744,
+      "extraction": "alpha_component_with_manual_calibration",
+      "review_status": "pending_user"
+    },
+    {
+      "id": "chip-05",
+      "kind": "chip",
+      "lane": "BT-A",
+      "measure": 6,
+      "beat_offset": 1.0,
+      "relative_beat": 1.0,
+      "step": 4,
+      "source_bbox": [
+        328,
+        729,
+        337,
+        732
+      ],
+      "source_event_y": 732,
+      "extraction": "alpha_component_with_manual_calibration",
+      "review_status": "pending_user"
+    },
+    {
+      "id": "chip-06",
+      "kind": "chip",
+      "lane": "BT-B",
+      "measure": 6,
+      "beat_offset": 1.25,
+      "relative_beat": 1.25,
+      "step": 5,
+      "source_bbox": [
+        338,
+        717,
+        347,
+        720
+      ],
+      "source_event_y": 720,
+      "extraction": "alpha_component_with_manual_calibration",
+      "review_status": "pending_user"
+    },
+    {
+      "id": "chip-07",
+      "kind": "chip",
+      "lane": "BT-C",
+      "measure": 6,
+      "beat_offset": 1.5,
+      "relative_beat": 1.5,
+      "step": 6,
+      "source_bbox": [
+        348,
+        705,
+        357,
+        708
+      ],
+      "source_event_y": 708,
+      "extraction": "alpha_component_with_manual_calibration",
+      "review_status": "pending_user"
+    },
+    {
+      "id": "chip-08",
+      "kind": "chip",
+      "lane": "BT-D",
+      "measure": 6,
+      "beat_offset": 1.75,
+      "relative_beat": 1.75,
+      "step": 7,
+      "source_bbox": [
+        358,
+        693,
+        367,
+        696
+      ],
+      "source_event_y": 696,
+      "extraction": "alpha_component_with_manual_calibration",
+      "review_status": "pending_user"
+    },
+    {
+      "id": "chip-09",
+      "kind": "chip",
+      "lane": "BT-C",
+      "measure": 6,
+      "beat_offset": 2.0,
+      "relative_beat": 2.0,
+      "step": 8,
+      "source_bbox": [
+        348,
+        681,
+        357,
+        684
+      ],
+      "source_event_y": 684,
+      "extraction": "alpha_component_with_manual_calibration",
+      "review_status": "pending_user"
+    },
+    {
+      "id": "chip-10",
+      "kind": "chip",
+      "lane": "BT-B",
+      "measure": 6,
+      "beat_offset": 2.25,
+      "relative_beat": 2.25,
+      "step": 9,
+      "source_bbox": [
+        338,
+        669,
+        347,
+        672
+      ],
+      "source_event_y": 672,
+      "extraction": "alpha_component_with_manual_calibration",
+      "review_status": "pending_user"
+    },
+    {
+      "id": "chip-11",
+      "kind": "chip",
+      "lane": "BT-A",
+      "measure": 6,
+      "beat_offset": 2.5,
+      "relative_beat": 2.5,
+      "step": 10,
+      "source_bbox": [
+        328,
+        657,
+        337,
+        660
+      ],
+      "source_event_y": 660,
+      "extraction": "alpha_component_with_manual_calibration",
+      "review_status": "pending_user"
+    },
+    {
+      "id": "chip-12",
+      "kind": "chip",
+      "lane": "BT-B",
+      "measure": 6,
+      "beat_offset": 2.75,
+      "relative_beat": 2.75,
+      "step": 11,
+      "source_bbox": [
+        338,
+        645,
+        347,
+        648
+      ],
+      "source_event_y": 648,
+      "extraction": "alpha_component_with_manual_calibration",
+      "review_status": "pending_user"
+    },
+    {
+      "id": "chip-13",
+      "kind": "chip",
+      "lane": "BT-C",
+      "measure": 6,
+      "beat_offset": 3.0,
+      "relative_beat": 3.0,
+      "step": 12,
+      "source_bbox": [
+        348,
+        633,
+        357,
+        636
+      ],
+      "source_event_y": 636,
+      "extraction": "alpha_component_with_manual_calibration",
+      "review_status": "pending_user"
+    },
+    {
+      "id": "chip-14",
+      "kind": "chip",
+      "lane": "BT-B",
+      "measure": 6,
+      "beat_offset": 3.25,
+      "relative_beat": 3.25,
+      "step": 13,
+      "source_bbox": [
+        338,
+        621,
+        347,
+        624
+      ],
+      "source_event_y": 624,
+      "extraction": "alpha_component_with_manual_calibration",
+      "review_status": "pending_user"
+    },
+    {
+      "id": "chip-15",
+      "kind": "chip",
+      "lane": "BT-C",
+      "measure": 6,
+      "beat_offset": 3.5,
+      "relative_beat": 3.5,
+      "step": 14,
+      "source_bbox": [
+        348,
+        609,
+        357,
+        612
+      ],
+      "source_event_y": 612,
+      "extraction": "alpha_component_with_manual_calibration",
+      "review_status": "pending_user"
+    },
+    {
+      "id": "chip-16",
+      "kind": "chip",
+      "lane": "BT-D",
+      "measure": 6,
+      "beat_offset": 3.75,
+      "relative_beat": 3.75,
+      "step": 15,
+      "source_bbox": [
+        358,
+        597,
+        367,
+        600
+      ],
+      "source_event_y": 600,
+      "extraction": "alpha_component_with_manual_calibration",
+      "review_status": "pending_user"
+    },
+    {
+      "id": "chip-17",
+      "kind": "chip",
+      "lane": "FX-R",
+      "measure": 7,
+      "beat_offset": 0.0,
+      "relative_beat": 4.0,
+      "step": 16,
+      "source_bbox": [
+        348,
+        585,
+        367,
+        588
+      ],
+      "source_event_y": 588,
+      "extraction": "alpha_component_with_manual_calibration",
+      "review_status": "pending_user"
+    },
+    {
+      "id": "chip-18",
+      "kind": "chip",
+      "lane": "BT-C",
+      "measure": 7,
+      "beat_offset": 0.25,
+      "relative_beat": 4.25,
+      "step": 17,
+      "source_bbox": [
+        348,
+        573,
+        357,
+        576
+      ],
+      "source_event_y": 576,
+      "extraction": "alpha_component_with_manual_calibration",
+      "review_status": "pending_user"
+    },
+    {
+      "id": "chip-19",
+      "kind": "chip",
+      "lane": "BT-D",
+      "measure": 7,
+      "beat_offset": 0.5,
+      "relative_beat": 4.5,
+      "step": 18,
+      "source_bbox": [
+        358,
+        561,
+        367,
+        564
+      ],
+      "source_event_y": 564,
+      "extraction": "alpha_component_with_manual_calibration",
+      "review_status": "pending_user"
+    },
+    {
+      "id": "chip-20",
+      "kind": "chip",
+      "lane": "BT-B",
+      "measure": 7,
+      "beat_offset": 0.75,
+      "relative_beat": 4.75,
+      "step": 19,
+      "source_bbox": [
+        338,
+        549,
+        347,
+        552
+      ],
+      "source_event_y": 552,
+      "extraction": "alpha_component_with_manual_calibration",
+      "review_status": "pending_user"
+    },
+    {
+      "id": "chip-21",
+      "kind": "chip",
+      "lane": "BT-C",
+      "measure": 7,
+      "beat_offset": 1.0,
+      "relative_beat": 5.0,
+      "step": 20,
+      "source_bbox": [
+        348,
+        537,
+        357,
+        540
+      ],
+      "source_event_y": 540,
+      "extraction": "alpha_component_with_manual_calibration",
+      "review_status": "pending_user"
+    },
+    {
+      "id": "chip-22",
+      "kind": "chip",
+      "lane": "BT-A",
+      "measure": 7,
+      "beat_offset": 1.25,
+      "relative_beat": 5.25,
+      "step": 21,
+      "source_bbox": [
+        328,
+        525,
+        337,
+        528
+      ],
+      "source_event_y": 528,
+      "extraction": "alpha_component_with_manual_calibration",
+      "review_status": "pending_user"
+    },
+    {
+      "id": "chip-23",
+      "kind": "chip",
+      "lane": "BT-B",
+      "measure": 7,
+      "beat_offset": 1.5,
+      "relative_beat": 5.5,
+      "step": 22,
+      "source_bbox": [
+        338,
+        513,
+        347,
+        516
+      ],
+      "source_event_y": 516,
+      "extraction": "alpha_component_with_manual_calibration",
+      "review_status": "pending_user"
+    },
+    {
+      "id": "chip-24",
+      "kind": "chip",
+      "lane": "BT-A",
+      "measure": 7,
+      "beat_offset": 1.75,
+      "relative_beat": 5.75,
+      "step": 23,
+      "source_bbox": [
+        328,
+        501,
+        337,
+        504
+      ],
+      "source_event_y": 504,
+      "extraction": "alpha_component_with_manual_calibration",
+      "review_status": "pending_user"
+    },
+    {
+      "id": "chip-25",
+      "kind": "chip",
+      "lane": "BT-C",
+      "measure": 7,
+      "beat_offset": 2.0,
+      "relative_beat": 6.0,
+      "step": 24,
+      "source_bbox": [
+        348,
+        489,
+        357,
+        492
+      ],
+      "source_event_y": 492,
+      "extraction": "alpha_component_with_manual_calibration",
+      "review_status": "pending_user"
+    },
+    {
+      "id": "chip-26",
+      "kind": "chip",
+      "lane": "BT-A",
+      "measure": 7,
+      "beat_offset": 2.25,
+      "relative_beat": 6.25,
+      "step": 25,
+      "source_bbox": [
+        328,
+        477,
+        337,
+        480
+      ],
+      "source_event_y": 480,
+      "extraction": "alpha_component_with_manual_calibration",
+      "review_status": "pending_user"
+    },
+    {
+      "id": "chip-27",
+      "kind": "chip",
+      "lane": "BT-B",
+      "measure": 7,
+      "beat_offset": 2.5,
+      "relative_beat": 6.5,
+      "step": 26,
+      "source_bbox": [
+        338,
+        465,
+        347,
+        468
+      ],
+      "source_event_y": 468,
+      "extraction": "alpha_component_with_manual_calibration",
+      "review_status": "pending_user"
+    },
+    {
+      "id": "chip-28",
+      "kind": "chip",
+      "lane": "BT-C",
+      "measure": 7,
+      "beat_offset": 2.75,
+      "relative_beat": 6.75,
+      "step": 27,
+      "source_bbox": [
+        348,
+        453,
+        357,
+        456
+      ],
+      "source_event_y": 456,
+      "extraction": "alpha_component_with_manual_calibration",
+      "review_status": "pending_user"
+    },
+    {
+      "id": "chip-29",
+      "kind": "chip",
+      "lane": "BT-D",
+      "measure": 7,
+      "beat_offset": 3.0,
+      "relative_beat": 7.0,
+      "step": 28,
+      "source_bbox": [
+        358,
+        441,
+        367,
+        444
+      ],
+      "source_event_y": 444,
+      "extraction": "alpha_component_with_manual_calibration",
+      "review_status": "pending_user"
+    },
+    {
+      "id": "chip-30",
+      "kind": "chip",
+      "lane": "BT-B",
+      "measure": 7,
+      "beat_offset": 3.25,
+      "relative_beat": 7.25,
+      "step": 29,
+      "source_bbox": [
+        338,
+        429,
+        347,
+        432
+      ],
+      "source_event_y": 432,
+      "extraction": "alpha_component_with_manual_calibration",
+      "review_status": "pending_user"
+    },
+    {
+      "id": "chip-31",
+      "kind": "chip",
+      "lane": "BT-C",
+      "measure": 7,
+      "beat_offset": 3.5,
+      "relative_beat": 7.5,
+      "step": 30,
+      "source_bbox": [
+        348,
+        417,
+        357,
+        420
+      ],
+      "source_event_y": 420,
+      "extraction": "alpha_component_with_manual_calibration",
+      "review_status": "pending_user"
+    },
+    {
+      "id": "chip-32",
+      "kind": "chip",
+      "lane": "BT-A",
+      "measure": 7,
+      "beat_offset": 3.75,
+      "relative_beat": 7.75,
+      "step": 31,
+      "source_bbox": [
+        328,
+        405,
+        337,
+        408
+      ],
+      "source_event_y": 408,
+      "extraction": "alpha_component_with_manual_calibration",
+      "review_status": "pending_user"
+    }
+  ],
+  "holds": [],
+  "knob_events": [
+    {
+      "id": "knob-01",
+      "kind": "slam",
+      "knob": "left",
+      "direction": "right",
+      "measure": 7,
+      "beat_offset": 0,
+      "relative_beat": 4,
+      "source_bbox": [
+        317,
+        573,
+        378,
+        591
+      ],
+      "extraction": "manual_visual_transcription",
+      "review_status": "pending_user",
+      "connection": "isolated_slam_as_visible; no sustained motion inferred from decorative tail"
+    }
+  ],
+  "knob_moves": [],
+  "notes": [
+    "No pattern or fingering classification has been performed.",
+    "A decorative tail on a slam is not interpreted as a timed move.",
+    "Source bar 8 event is outside this sample.",
+    "Only this fixed layout and sample have been calibrated."
+  ]
+}

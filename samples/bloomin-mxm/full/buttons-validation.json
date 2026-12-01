@@ -1,0 +1,701 @@
+{
+  "chips": {
+    "independent_template_runs": 1259,
+    "band_scan_runs": 1259,
+    "missing_from_band_scan": [],
+    "extra_in_band_scan": [],
+    "pixel_audit": {
+      "raw_runs": 1259,
+      "qualified_pixels": 40995,
+      "assigned_pixels": 40995,
+      "unassigned_pixel_count": 0,
+      "unassigned_bounds": null
+    }
+  },
+  "holds": {
+    "independent_template_runs": 107,
+    "band_scan_runs": 107,
+    "missing_from_band_scan": [],
+    "extra_in_band_scan": [],
+    "pixel_audit": {
+      "raw_runs": 107,
+      "qualified_pixels": 70288,
+      "assigned_pixels": 70288,
+      "unassigned_pixel_count": 0,
+      "unassigned_bounds": null
+    }
+  },
+  "partial_chip_glyphs": [
+    {
+      "raw_id": "raw-chips-32-BT-B-0978",
+      "lane": "BT-B",
+      "kind": "chip",
+      "column_id": 32,
+      "xcol": 4070,
+      "bbox": [
+        4088,
+        977,
+        4097,
+        978
+      ],
+      "source_event_y": 978,
+      "row_count": 1,
+      "colored_pixel_count": 9,
+      "min_row_width": 9,
+      "max_row_width": 9
+    }
+  ],
+  "short_hold_segments": [
+    {
+      "raw_id": "raw-holds-09-BT-C-0978",
+      "lane": "BT-C",
+      "kind": "hold",
+      "column_id": 9,
+      "xcol": 1195,
+      "bbox": [
+        1224,
+        972,
+        1231,
+        978
+      ],
+      "source_event_y": 978,
+      "row_count": 6,
+      "colored_pixel_count": 42,
+      "min_row_width": 7,
+      "max_row_width": 7
+    },
+    {
+      "raw_id": "raw-holds-17-BT-A-0978",
+      "lane": "BT-A",
+      "kind": "hold",
+      "column_id": 17,
+      "xcol": 2195,
+      "bbox": [
+        2204,
+        972,
+        2211,
+        978
+      ],
+      "source_event_y": 978,
+      "row_count": 6,
+      "colored_pixel_count": 42,
+      "min_row_width": 7,
+      "max_row_width": 7
+    },
+    {
+      "raw_id": "raw-holds-17-BT-B-0978",
+      "lane": "BT-B",
+      "kind": "hold",
+      "column_id": 17,
+      "xcol": 2195,
+      "bbox": [
+        2214,
+        972,
+        2221,
+        978
+      ],
+      "source_event_y": 978,
+      "row_count": 6,
+      "colored_pixel_count": 42,
+      "min_row_width": 7,
+      "max_row_width": 7
+    },
+    {
+      "raw_id": "raw-holds-17-BT-C-0978",
+      "lane": "BT-C",
+      "kind": "hold",
+      "column_id": 17,
+      "xcol": 2195,
+      "bbox": [
+        2224,
+        972,
+        2231,
+        978
+      ],
+      "source_event_y": 978,
+      "row_count": 6,
+      "colored_pixel_count": 42,
+      "min_row_width": 7,
+      "max_row_width": 7
+    },
+    {
+      "raw_id": "raw-holds-17-BT-D-0978",
+      "lane": "BT-D",
+      "kind": "hold",
+      "column_id": 17,
+      "xcol": 2195,
+      "bbox": [
+        2234,
+        972,
+        2241,
+        978
+      ],
+      "source_event_y": 978,
+      "row_count": 6,
+      "colored_pixel_count": 42,
+      "min_row_width": 7,
+      "max_row_width": 7
+    },
+    {
+      "raw_id": "raw-holds-24-BT-A-0978",
+      "lane": "BT-A",
+      "kind": "hold",
+      "column_id": 24,
+      "xcol": 3070,
+      "bbox": [
+        3079,
+        972,
+        3086,
+        978
+      ],
+      "source_event_y": 978,
+      "row_count": 6,
+      "colored_pixel_count": 42,
+      "min_row_width": 7,
+      "max_row_width": 7
+    },
+    {
+      "raw_id": "raw-holds-27-FX-R-0978",
+      "lane": "FX-R",
+      "kind": "hold",
+      "column_id": 27,
+      "xcol": 3445,
+      "bbox": [
+        3473,
+        972,
+        3492,
+        978
+      ],
+      "source_event_y": 978,
+      "row_count": 6,
+      "colored_pixel_count": 66,
+      "min_row_width": 11,
+      "max_row_width": 11
+    },
+    {
+      "raw_id": "raw-holds-31-BT-A-0978",
+      "lane": "BT-A",
+      "kind": "hold",
+      "column_id": 31,
+      "xcol": 3945,
+      "bbox": [
+        3954,
+        972,
+        3961,
+        978
+      ],
+      "source_event_y": 978,
+      "row_count": 6,
+      "colored_pixel_count": 42,
+      "min_row_width": 7,
+      "max_row_width": 7
+    },
+    {
+      "raw_id": "raw-holds-31-BT-D-0978",
+      "lane": "BT-D",
+      "kind": "hold",
+      "column_id": 31,
+      "xcol": 3945,
+      "bbox": [
+        3984,
+        972,
+        3991,
+        978
+      ],
+      "source_event_y": 978,
+      "row_count": 6,
+      "colored_pixel_count": 42,
+      "min_row_width": 7,
+      "max_row_width": 7
+    },
+    {
+      "raw_id": "raw-holds-31-FX-L-0978",
+      "lane": "FX-L",
+      "kind": "hold",
+      "column_id": 31,
+      "xcol": 3945,
+      "bbox": [
+        3953,
+        972,
+        3972,
+        978
+      ],
+      "source_event_y": 978,
+      "row_count": 6,
+      "colored_pixel_count": 36,
+      "min_row_width": 6,
+      "max_row_width": 6
+    },
+    {
+      "raw_id": "raw-holds-31-FX-R-0978",
+      "lane": "FX-R",
+      "kind": "hold",
+      "column_id": 31,
+      "xcol": 3945,
+      "bbox": [
+        3973,
+        972,
+        3992,
+        978
+      ],
+      "source_event_y": 978,
+      "row_count": 6,
+      "colored_pixel_count": 42,
+      "min_row_width": 7,
+      "max_row_width": 7
+    }
+  ],
+  "status": "complete_pending_user",
+  "chips_saved": 1226,
+  "holds_saved": 90,
+  "excluded_source_runs": [
+    {
+      "raw_id": "raw-chips-01-FX-L-0396",
+      "reason": "column_overdraw",
+      "source_event_y": 396,
+      "owned_event_ids": [
+        "chip-full-0001"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-02-FX-L-0204",
+      "reason": "column_overdraw",
+      "source_event_y": 204,
+      "owned_event_ids": [
+        "chip-full-0065"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-03-FX-L-0204",
+      "reason": "column_overdraw",
+      "source_event_y": 204,
+      "owned_event_ids": [
+        "chip-full-0132"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-06-BT-D-0540",
+      "reason": "column_overdraw",
+      "source_event_y": 540,
+      "owned_event_ids": [
+        "chip-full-0280"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-06-FX-L-0540",
+      "reason": "column_overdraw",
+      "source_event_y": 540,
+      "owned_event_ids": [
+        "chip-full-0281"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-07-BT-C-0204",
+      "reason": "column_overdraw",
+      "source_event_y": 204,
+      "owned_event_ids": [
+        "chip-full-0296"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-07-FX-L-0204",
+      "reason": "column_overdraw",
+      "source_event_y": 204,
+      "owned_event_ids": [
+        "chip-full-0297"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-08-FX-L-0204",
+      "reason": "column_overdraw",
+      "source_event_y": 204,
+      "owned_event_ids": [
+        "chip-full-0311"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-08-FX-R-0204",
+      "reason": "column_overdraw",
+      "source_event_y": 204,
+      "owned_event_ids": [
+        "chip-full-0312"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-11-FX-R-0204",
+      "reason": "column_overdraw",
+      "source_event_y": 204,
+      "owned_event_ids": [
+        "chip-full-0425"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-12-BT-C-0204",
+      "reason": "column_overdraw",
+      "source_event_y": 204,
+      "owned_event_ids": [
+        "chip-full-0459"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-12-BT-D-0204",
+      "reason": "column_overdraw",
+      "source_event_y": 204,
+      "owned_event_ids": [
+        "chip-full-0460"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-13-BT-A-0204",
+      "reason": "column_overdraw",
+      "source_event_y": 204,
+      "owned_event_ids": [
+        "chip-full-0485"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-13-BT-B-0196",
+      "reason": "column_overdraw",
+      "source_event_y": 196,
+      "owned_event_ids": [
+        "chip-full-0486"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-14-FX-L-0204",
+      "reason": "column_overdraw",
+      "source_event_y": 204,
+      "owned_event_ids": [
+        "chip-full-0499"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-17-BT-B-0396",
+      "reason": "column_overdraw",
+      "source_event_y": 396,
+      "owned_event_ids": [
+        "chip-full-0589"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-17-BT-D-0396",
+      "reason": "column_overdraw",
+      "source_event_y": 396,
+      "owned_event_ids": [
+        "chip-full-0590"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-18-BT-B-0204",
+      "reason": "column_overdraw",
+      "source_event_y": 204,
+      "owned_event_ids": [
+        "chip-full-0601"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-18-BT-C-0204",
+      "reason": "column_overdraw",
+      "source_event_y": 204,
+      "owned_event_ids": [
+        "chip-full-0602"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-19-BT-C-0204",
+      "reason": "column_overdraw",
+      "source_event_y": 204,
+      "owned_event_ids": [
+        "chip-full-0615"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-19-BT-D-0204",
+      "reason": "column_overdraw",
+      "source_event_y": 204,
+      "owned_event_ids": [
+        "chip-full-0616"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-21-FX-R-0180",
+      "reason": "column_overdraw",
+      "source_event_y": 180,
+      "owned_event_ids": [
+        "chip-full-0675"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-24-BT-C-0204",
+      "reason": "column_overdraw",
+      "source_event_y": 204,
+      "owned_event_ids": [
+        "chip-full-0791"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-25-BT-B-0204",
+      "reason": "column_overdraw",
+      "source_event_y": 204,
+      "owned_event_ids": [
+        "chip-full-0823"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-25-BT-C-0204",
+      "reason": "column_overdraw",
+      "source_event_y": 204,
+      "owned_event_ids": [
+        "chip-full-0824"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-27-FX-R-0012",
+      "reason": "column_overdraw",
+      "source_event_y": 12,
+      "owned_event_ids": [
+        "chip-full-0904"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-28-FX-L-0204",
+      "reason": "column_overdraw",
+      "source_event_y": 204,
+      "owned_event_ids": [
+        "chip-full-0938"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-28-FX-R-0204",
+      "reason": "column_overdraw",
+      "source_event_y": 204,
+      "owned_event_ids": [
+        "chip-full-0939"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-29-FX-L-0204",
+      "reason": "column_overdraw",
+      "source_event_y": 204,
+      "owned_event_ids": [
+        "chip-full-1010"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-30-BT-B-0204",
+      "reason": "column_overdraw",
+      "source_event_y": 204,
+      "owned_event_ids": [
+        "chip-full-1037"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-30-BT-C-0204",
+      "reason": "column_overdraw",
+      "source_event_y": 204,
+      "owned_event_ids": [
+        "chip-full-1038"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-32-BT-B-0978",
+      "reason": "column_overdraw",
+      "source_event_y": 978,
+      "owned_event_ids": [
+        "chip-full-1085"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-32-FX-L-0204",
+      "reason": "column_overdraw",
+      "source_event_y": 204,
+      "owned_event_ids": [
+        "chip-full-1132"
+      ]
+    },
+    {
+      "raw_id": "raw-holds-08-BT-D-0204",
+      "reason": "column_overdraw",
+      "owned_event_ids": [
+        "hold-full-0012"
+      ]
+    },
+    {
+      "raw_id": "raw-holds-09-BT-C-0978",
+      "reason": "column_overdraw",
+      "owned_event_ids": [
+        "hold-full-0011"
+      ]
+    },
+    {
+      "raw_id": "raw-holds-09-BT-D-0204",
+      "reason": "column_overdraw",
+      "owned_event_ids": [
+        "hold-full-0020"
+      ]
+    },
+    {
+      "raw_id": "raw-holds-17-BT-A-0978",
+      "reason": "column_overdraw",
+      "owned_event_ids": [
+        "hold-full-0029"
+      ]
+    },
+    {
+      "raw_id": "raw-holds-17-BT-B-0978",
+      "reason": "column_overdraw",
+      "owned_event_ids": [
+        "hold-full-0030"
+      ]
+    },
+    {
+      "raw_id": "raw-holds-17-BT-C-0978",
+      "reason": "column_overdraw",
+      "owned_event_ids": [
+        "hold-full-0031"
+      ]
+    },
+    {
+      "raw_id": "raw-holds-17-BT-D-0978",
+      "reason": "column_overdraw",
+      "owned_event_ids": [
+        "hold-full-0032"
+      ]
+    },
+    {
+      "raw_id": "raw-holds-22-BT-B-0204",
+      "reason": "column_overdraw",
+      "owned_event_ids": [
+        "hold-full-0038"
+      ]
+    },
+    {
+      "raw_id": "raw-holds-22-BT-D-0204",
+      "reason": "column_overdraw",
+      "owned_event_ids": [
+        "hold-full-0039"
+      ]
+    },
+    {
+      "raw_id": "raw-holds-23-FX-L-0204",
+      "reason": "column_overdraw",
+      "owned_event_ids": [
+        "hold-full-0042"
+      ]
+    },
+    {
+      "raw_id": "raw-holds-24-BT-A-0978",
+      "reason": "column_overdraw",
+      "owned_event_ids": [
+        "hold-full-0041"
+      ]
+    },
+    {
+      "raw_id": "raw-holds-26-BT-D-0204",
+      "reason": "column_overdraw",
+      "owned_event_ids": [
+        "hold-full-0065"
+      ]
+    },
+    {
+      "raw_id": "raw-holds-27-FX-R-0978",
+      "reason": "column_overdraw",
+      "owned_event_ids": [
+        "hold-full-0064"
+      ]
+    },
+    {
+      "raw_id": "raw-holds-31-BT-A-0978",
+      "reason": "column_overdraw",
+      "owned_event_ids": [
+        "hold-full-0085"
+      ]
+    },
+    {
+      "raw_id": "raw-holds-31-BT-D-0978",
+      "reason": "column_overdraw",
+      "owned_event_ids": [
+        "hold-full-0086"
+      ]
+    },
+    {
+      "raw_id": "raw-holds-31-FX-L-0978",
+      "reason": "column_overdraw",
+      "owned_event_ids": [
+        "hold-full-0087"
+      ]
+    },
+    {
+      "raw_id": "raw-holds-31-FX-R-0978",
+      "reason": "column_overdraw",
+      "owned_event_ids": [
+        "hold-full-0088"
+      ]
+    }
+  ],
+  "excluded_source_runs_without_owned_event_match": [],
+  "endcap_chip_duplicates_removed": [],
+  "hold_source_spans_saved": 90,
+  "column_connected_holds": [],
+  "all_chip_ids_unique": true,
+  "all_hold_ids_unique": true,
+  "short_holds_preserved": [],
+  "selected_range_regression": [
+    {
+      "range": [
+        35,
+        40
+      ],
+      "baseline_chips": 42,
+      "full_chips": 42,
+      "baseline_holds": 2,
+      "full_holds_starting_in_range": 2,
+      "chips_added": [],
+      "chips_removed": [],
+      "holds_added": [],
+      "holds_removed": []
+    },
+    {
+      "range": [
+        55,
+        60
+      ],
+      "baseline_chips": 88,
+      "full_chips": 88,
+      "baseline_holds": 2,
+      "full_holds_starting_in_range": 2,
+      "chips_added": [],
+      "chips_removed": [],
+      "holds_added": [],
+      "holds_removed": []
+    },
+    {
+      "range": [
+        91,
+        100
+      ],
+      "baseline_chips": 103,
+      "full_chips": 103,
+      "baseline_holds": 15,
+      "full_holds_starting_in_range": 15,
+      "chips_added": [],
+      "chips_removed": [],
+      "holds_added": [],
+      "holds_removed": []
+    },
+    {
+      "range": [
+        116,
+        120
+      ],
+      "baseline_chips": 59,
+      "full_chips": 59,
+      "baseline_holds": 0,
+      "full_holds_starting_in_range": 0,
+      "chips_added": [],
+      "chips_removed": [],
+      "holds_added": [],
+      "holds_removed": []
+    }
+  ]
+}

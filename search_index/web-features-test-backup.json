@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "chart_key": "1103-mxm",
+      "song": "Dyscontrolled Galaxy",
+      "difficulty": "MXM",
+      "start": "16:0.5",
+      "end": "16:1.5",
+      "favorite": true,
+      "practice": true,
+      "done": true,
+      "note": "홀드와 FX 타이밍 연습",
+      "sha": "417d8022df575e6f9adc0d54e5fa26baeca24874c4c2530fcafccc109a956acf",
+      "created_at": "2026-10-24T12:38:41.050Z"
+    }
+  ]
+}

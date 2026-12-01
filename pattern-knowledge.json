@@ -1,0 +1,428 @@
+{
+  "schema_version": "1.0",
+  "terminology": {
+    "fx_compound_chord": {
+      "preferred_label": "FX 복합 동타",
+      "meaning": "FX와 BT를 함께 치는 타점 사이에 BT 단타·동시치기가 들어오며 BT 조합이 변하는 구조",
+      "source": "2026-10-25 explicit_user_naming_after_9TH5IN_comparison",
+      "primary": "BT·FX 복합",
+      "scope": "9TH5IN 약 100마디와 비교한 양 FX 복합 구조가 기준이다. 자동 검출의 최소 길이·균등 간격 조건은 명칭 자체의 정의나 난도 기준이 아니다."
+    },
+    "trill": {
+      "preferred_label": "트릴",
+      "legacy_label": "교대",
+      "meaning": "서로 다른 두 버튼 또는 레인을 번갈아 반복하는 패턴",
+      "scope": "패턴 이름과 설명에 적용한다. 손 교대 등 별개의 동작을 뜻하는 표현까지 일괄 치환하지 않는다."
+    }
+  },
+  "lessons": [
+    {
+      "id": "name-fx-compound-chord",
+      "recorded_date": "2026-10-25",
+      "source": "explicit_user_naming_and_request_to_add_search_classification",
+      "observation": "사용자는 9TH5IN 약 100마디와 비교 후보의 구조를 FX 복합 동타라고 명명하고 추가해 달라고 요청했다.",
+      "reusable_rule": "FX와 BT의 동시입력 및 그 사이 BT 조합 변화를 FX 복합 동타로 표시한다. 주분류 BT·FX 복합과 세부 형태 FX 복합 동타를 분리하고 실제 FX 레인·개수·단타/홀드 시작·유지·종료·입력 간격을 보존한다.",
+      "application_boundary": "고정된 두 입력 조합만 반복하는 트릴, BT/FX 전용 타점의 순차 혼합, FX 유지 중 BT 입력과 구분한다. 이 명칭은 사용자 명명이며 보편적 난도 순위나 특정 운지를 확정하지 않는다. 한 FX 변형의 포함은 assistant의 검출 범위 확장이고 구조 검색에서 양 FX와 구별한다.",
+      "classification": {"primary": "BT·FX 복합", "secondary": ["FX 복합 동타"]},
+      "reference_cases": [{"song": "9TH5IN", "difficulty": "MXM", "selection": "101:3–102:1 (끝 제외)", "location_source": "assistant_matched_user_image"}],
+      "comparison_candidates": [{"song": "ULTRACHARGE", "difficulty": "MXM", "measure": 36}, {"song": "Any％", "difficulty": "MXM", "measure": 49}, {"song": "Halloween Is Chaos", "difficulty": "MXM", "measure": 73}, {"song": "Barbless Ego", "difficulty": "GRV", "measures": [4, 8]}],
+      "implementation": ["pattern_taxonomy/build.py", "pattern_taxonomy/taxonomy.json", "search_index/similar.py", "search_index/web_assets/explorer.js"]
+    },
+    {
+      "id": "hide-boundary-offset-from-pattern-search",
+      "recorded_date": "2026-10-25",
+      "source": "explicit_user_feedback_on_pattern_search_ui",
+      "observation": "사용자는 네 개 빠른 선택 버튼만 보고 분류가 부족해 보인다고 지적했고, 롱노트 입력 지연 항목은 빼도 좋겠다고 요청했다.",
+      "reusable_rule": "검색 UI에서 지원하는 전체 분류를 드러낸다. boundary_offset(홀드 경계와 다른 입력의 시차)은 패턴 탐색 분류와 결과에서 제외한다.",
+      "application_boundary": "검색 노출에 대한 수정이다. 작은 시점 차이가 판독 부담을 줄 수 있다는 기존 피드백의 철회나 측정 자료 삭제로 해석하지 않는다. 홀드 유지·전환 분류는 유지한다.",
+      "implementation": ["search_index/pattern_browser.py", "search_index/web_assets/explorer.js"]
+    },
+    {
+      "id": "show-slam-entry-in-json-renderer",
+      "recorded_date": "2026-10-25",
+      "source": "explicit_user_feedback_on_json_chart_reproduction",
+      "observation": "사용자는 JSON으로 복원된 직각 노브의 방향을 읽기 어렵다고 지적하고, 기존처럼 진입 지점을 표현해 달라고 요청했다. 첨부 화면의 결과는 Pure Ruby MXM 48마디였다.",
+      "reusable_rule": "직각을 가로 막대로만 그리지 않고 저장된 from_position에 진입 표시를 붙여 출발 쪽과 이동 방향을 구별할 수 있게 한다.",
+      "application_boundary": "표시용 보완이다. 노브 색상이나 주변 경로로 방향을 추정하지 않으며 저장된 출발·도착 위치와 시점을 유지한다. 간략화 규칙을 바꾸거나 독립 직각을 짧은 사선으로 바꾸지 않는다. 픽셀 단위 원본 복제는 사용자가 요구하지 않았다.",
+      "implementation": "tools/json-chart-renderer.js",
+      "reference_cases": [{"song": "Pure Ruby", "difficulty": "MXM", "measure": 48}],
+      "evidence_file": "samples/user-feedback/2026-10-25/slam-entry-feedback.json",
+      "follow_up": {
+        "recorded_date": "2026-10-25",
+        "source": "explicit_user_request_to_try_and_compare",
+        "observation": "사용자는 직각 진행 방향에 작은 화살표를 넣은 안도 만들어 비교해 달라고 요청했다.",
+        "scope": "직각 막대 안의 화살촉 시험이다. 기존 사선 표현 선호나 노브 간략화 규칙 전체를 바꾸는 요청으로 일반화하지 않는다.",
+        "status": "comparison_requested_final_preference_pending",
+        "preview": "benchmarks/slam-arrow-preview-2026-10-25/comparison.html"
+      }
+    },
+    {
+      "id": "prefer-site-provided-simplified-knob-layers",
+      "recorded_date": "2026-10-24",
+      "source": "explicit_user_suggestion_verified_against_saved_site_metadata_and_downloaded_assets",
+      "observation": "사용자는 SDVX INDEX 사이트가 이미 제공하는 간략화 노브를 가져오자고 제안했다. DaisyCutter MXM 메타데이터에는 일반·간략화 레이어 선택이 따로 있고 실제 간략화 PNG도 확인했다.",
+      "reusable_rule": "사이트 간략화 레이어가 있으면 선언된 simplified.normal 인덱스로 직접 수집하고, 원본 추출과 분리된 파이프라인에서 보관·비교한다.",
+      "application_boundary": "사이트 간략화 알고리즘이 사용자의 직각 흡수 규칙과 완전히 같다고 가정하지 않는다. 원본 레이어와 전사 결과를 보존하고, 이벤트 재전사나 난도 평가에 쓰려면 별도 검증한다.",
+      "implementation": "pipelines/sdvxindex_simplified.py",
+      "evidence_file": "samples/daisycutter-mxm/site-simplified/manifest.json"
+    },
+    {
+      "id": "fx-integrated-staircase-is-compound",
+      "recorded_date": "2026-10-24",
+      "source": "explicit_user_feedback",
+      "observation": "계단 흐름에 FX 입력이 들어가면 난이도가 더 올라간다. Bl∞min' MXM 55마디는 왕복계단보다 복합 패턴을 주분류로 보는 것이 좋다.",
+      "reusable_rule": "같은 계단 구절에 FX가 통합되어 있으면 BT·FX 복합을 주분류로, 계단의 방향·리듬을 보조 특징으로 기록한다.",
+      "application_boundary": "다른 구절에 FX가 존재한다는 이유만으로 적용하지 않는다. 새로운 배열은 FX가 계단 흐름에 실제로 섞이는지 확인한다. 수치 난이도 가중치와 특정 운지는 이 피드백에서 추정하지 않는다.",
+      "classification": {
+        "primary": "BT·FX 복합",
+        "secondary": [
+          "16분 왕복계단"
+        ]
+      },
+      "examples": [
+        {
+          "sample_dir": "bloomin-mxm",
+          "song": "Bl∞min'",
+          "difficulty": "MXM",
+          "measure": 55,
+          "propagate_to_identical_button_sequences": true
+        }
+      ]
+    },
+    {
+      "id": "prefer-trill-over-alternation",
+      "recorded_date": "2026-10-24",
+      "source": "explicit_user_feedback",
+      "observation": "사용자는 교대 패턴을 트릴이라고 표현하기를 원한다.",
+      "reusable_rule": "두 버튼 또는 레인을 번갈아 반복하는 패턴은 트릴로 표기하고, 리듬과 레인 이름을 함께 적는다.",
+      "application_boundary": "기존 검출기의 6개 이상 조건은 자동 검출의 최소 길이 기준이며 트릴 용어 자체의 정의로 일반화하지 않는다. 손 교대 같은 별개의 동작 표현과 구분한다.",
+      "reference_cases": [
+        {
+          "song": "Bl∞min'",
+          "difficulty": "MXM",
+          "measure": 117,
+          "label": "12분 B–D 트릴"
+        },
+        {
+          "song": "Bl∞min'",
+          "difficulty": "MXM",
+          "measure": 119,
+          "section": "후반",
+          "label": "24분 C–B 트릴"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": "absorb-direction-compatible-knob-slams",
+      "recorded_date": "2026-10-24",
+      "source": "explicit_user_feedback",
+      "observation": "직각 방향이 앞뒤 사선 중 하나의 방향과 같으면 사선으로 흡수한다. 같은 방향 사선 사이에 반대 방향 직각이 끼는 경우만 별도 문제로 남긴다. 표시는 화살표보다 사선 형태의 선을 사용한다.",
+      "reusable_rule": "앞뒤 사선 중 하나와 방향이 맞는 직각은 사선 흐름에 흡수한다. 같은 방향 사선 사이의 반대 직각은 별도 유지하고, 독립 직각과 흡수할 사선이 없는 직각도 원래 직각으로 남긴다.",
+      "processing_rule": {
+        "neighbor_scope": "same_knob_same_connection_without_intervening_slam",
+        "keep_horizontal_slam_if": "before_direction == after_direction != slam_direction",
+        "direction_matches_either_neighbor": "absorb_into_diagonal_flow",
+        "isolated_or_terminal_slam_display": "horizontal_slam",
+        "display": "sloping_line_diagram"
+      },
+      "application_boundary": "표시 범위 밖의 인접 사선도 전체 채보에서 확인한다. 다른 노브의 방향과 비교하거나 연결이 끊긴 구간을 넘어 비교하지 않는다. 독립 직각을 짧은 사선으로 바꾸지 않는다. 원본 직각의 시점·방향·기하 데이터는 보존한다.",
+      "correction": "2026-10-24: 사용자가 독립 직각의 짧은 사선 표현을 명시적으로 철회했다. 이전 short_diagonal 결과는 현행 기준이 아니다.",
+      "examples": []
+    },
+    {
+      "id": "simple-trill-density-is-not-difficulty",
+      "recorded_date": "2026-10-24",
+      "source": "explicit_user_feedback",
+      "observation": "Bl∞min' MXM 126~127마디는 밀도가 높지만 단순 트릴이라 난이도가 그리 높지 않다고 사용자가 확인했다.",
+      "reusable_rule": "입력 밀도를 바로 난도로 환산하지 않는다. 반복 구조의 단순성과 안정적으로 나눠 처리할 수 있는지를 함께 평가한다.",
+      "application_boundary": "모든 트릴이 쉽다는 규칙이 아니다. 속도·지속 시간·배치 폭·원핸드 여부·노브 동시 처리 조건이 달라지면 별도로 판단한다. 특정 운지나 수치 가중치는 이 피드백으로 확정하지 않는다.",
+      "classification": {
+        "primary": "단순 트릴",
+        "secondary": [
+          "BT·FX 동시입력"
+        ]
+      },
+      "reference_cases": [
+        {
+          "song": "Bl∞min'",
+          "difficulty": "MXM",
+          "measures": [
+            126,
+            127
+          ],
+          "qualitative_difficulty": "high_density_but_not_correspondingly_high_difficulty",
+          "status": "user_confirmed_reference_case"
+        }
+      ]
+    },
+    {
+      "id": "bloomin-96-99-difficulty-needs-reassessment",
+      "recorded_date": "2026-10-24",
+      "source": "explicit_user_feedback",
+      "observation": "사용자는 Bl∞min' MXM 96~99마디가 예상보다 어렵지는 않을 것 같다고 말했으며, 더 숙련된 플레이어에게 확인한 후 알려주기로 했다.",
+      "reusable_rule": "96~99마디의 롱잡 난점 예측은 과대평가 가능성을 표시하고 추가 의견이 오기 전까지 잠정 판단으로 둔다.",
+      "application_boundary": "아직 전문가 합의나 확정 난도 정답이 아니다. 클리어·스코어 중 어느 관점인지도 미지정이다. 롱노트 중 다른 입력 횟수만으로 어려움을 확정하거나 모든 롱잡에 일반화하지 않는다.",
+      "reference_cases": [
+        {
+          "song": "Bl∞min'",
+          "difficulty": "MXM",
+          "measures": [
+            96,
+            99
+          ],
+          "status": "tentative_user_assessment_expert_feedback_pending",
+          "clear_vs_score": null,
+          "follow_up_owner": "user"
+        }
+      ]
+    },
+    {
+      "id": "hold-overlap-needs-speed-and-sequence-context",
+      "recorded_date": "2026-10-24",
+      "source": "explicit_user_feedback",
+      "observation": "사용자는 롱잡에 계단이 나오거나 Mixxion 트릴처럼 빠른 입력이 나오면 어렵지만, 앞서 논의한 96~99마디는 입력 간격이 넓어 복합 처리라는 이유만으로 어렵다고 보기는 힘들다고 설명했다.",
+      "reusable_rule": "롱잡은 유지 중 다른 입력이 있다는 사실뿐 아니라 실제 입력 간격, 움직이는 버튼의 순서, 유지 버튼으로 인한 처리 제약을 함께 평가한다.",
+      "application_boundary": "계단 또는 트릴이라는 이름만으로 난도를 확정하지 않는다. Mixxion BPM 276의 16분 트릴은 사용자가 제시한 비교 기준이며 이 대화에서 별도 검증한 전사 자료가 아니다. 수치 가중치, 정확한 운지, 전문가 합의는 미확정이다.",
+      "reference_cases": [
+        {
+          "song": "Bl∞min'",
+          "difficulty": "MXM",
+          "measures": [
+            96,
+            99
+          ],
+          "status": "user_explanation_for_tentative_lower_difficulty_assessment",
+          "expert_consensus_received": false
+        }
+      ]
+    },
+    {
+      "id": "separate-personal-weakness-from-general-difficulty",
+      "recorded_date": "2026-10-24",
+      "source": "explicit_user_feedback",
+      "observation": "사용자는 첨부한 두 구간도 잘 치지 못하며 개인차가 있을 수 있다고 말했다.",
+      "reusable_rule": "채보의 공통 난도 판단과 사용자 개인의 약점 사례를 분리해 저장한다. 개인이 어려워한다는 보고는 그 사용자에게 필요한 연습 후보를 찾는 근거로 사용한다.",
+      "application_boundary": "한 사람의 어려움 보고를 전체 플레이어의 고난도 정답으로 치환하지 않는다. 실제 실패 원인, 심각도, 클리어·스코어 목표, 특정 운지는 확인되지 않았다. 이미지의 배열 설명과 실패 원인 가설을 구분한다.",
+      "examples_file": "samples/user-feedback/2026-10-24/pattern-feedback.json"
+    },
+    {
+      "id": "compound-trill-label-alone-is-not-difficulty",
+      "recorded_date": "2026-10-24",
+      "source": "explicit_user_feedback",
+      "observation": "사용자는 보통 앞서 본 종류의 복합 트릴 자체는 어렵지 않지만 神威 113마디 이후나 Everlasting Message ULT 초반의 복합 트릴은 어렵다고 들었다고 말했다.",
+      "reusable_rule": "BT·FX 복합 트릴이라는 분류 자체를 고난도 근거로 삼지 않는다. 쉽게 반복할 수 있는 고정 조합인지와 추가 유지·전환 조건을 구분해 살펴본다.",
+      "application_boundary": "두 곡의 어려운 위치는 사용자에게서 받은 단서이며 독립적인 난점 예측 성공으로 채점하지 않는다. 전달받은 의견을 전문가 합의로 표현하지 않는다. 사용자가 앞서 첨부 구간을 개인적으로 어려워한다고 한 기록은 유지한다.",
+      "comparison_file": "samples/compound-trill-comparison.json"
+    },
+    {
+      "id": "same-lane-reinput-and-changing-hold-state-hypotheses",
+      "recorded_date": "2026-10-24",
+      "source": "assistant_raster_analysis_with_user_supplied_locations",
+      "status": "hypotheses_pending_user_review",
+      "observation": "神威 113~120마디는 주로 8분 입력이지만 BT·FX 유지 대상과 롱노트 종료가 바뀐다. 125~128마디는 유지 대상 교체 중 16분 계단·트릴이 이어진다. Everlasting Message ULT 25~32마디는 양 FX 장시간 유지 위 BT 롱잡, 33·35마디는 각각 C·B의 12분 11연타가 관측된다.",
+      "reusable_rule": "새 입력 레인 집합과 유지 중인 레인 집합을 함께 보존한다. 전체 타점 간격과 동일 레인 재입력 간격을 분리하며, 이 특징들의 난도 효과는 사람 확인 전까지 가설로 둔다.",
+      "application_boundary": "같은 버튼을 누르는 간격은 특정 손의 반복 속도가 아니다. 변칙 운지나 손 교대 가능성을 배제하지 않는다. 롱노트 끝은 래스터 경계이며 실제 손가락 해제 동작의 관측값이 아니다. 수치 가중치와 범용 난도 순위는 확정하지 않았다.",
+      "evidence_file": "samples/compound-trill-comparison.json"
+    },
+    {
+      "id": "separate-low-scroll-reading-from-compound-input-load",
+      "recorded_date": "2026-10-24",
+      "source": "explicit_user_clarification_and_relayed_feedback",
+      "observation": "사용자는 Λkasha 86~88마디는 복합 처리 사례이며, 저속으로 인식하기 어렵다는 설명은 Feels Seasickness MXM 42마디에 해당한다고 명확히 구분했다.",
+      "reusable_rule": "처리 배열의 난도와 저속 판독 부담을 분리한다. 음악적 BPM, 실제 입력 간격, 게임 스크롤·배속 설정, 분석용 이미지의 픽셀 간격을 서로 다른 정보로 보존한다.",
+      "application_boundary": "Λkasha 86~88을 저속 사례로 기록하지 않는다. 전달받은 의견을 전문가 합의나 사용자 본인의 실패 원인으로 바꾸지 않는다. 게임의 화면상 밀도는 실제 스크롤·배속 정보 없이 확정하지 않는다. SDVX INDEX의 확대 비율은 게임 스크롤 속도가 아니다.",
+      "evidence_file": "samples/low-speed-and-compound-examples.json"
+    },
+    {
+      "id": "small-timing-differences-drive-discrimination-burden",
+      "recorded_date": "2026-10-24",
+      "source": "explicit_user_feedback_and_clarification",
+      "status": "user_confirmed_qualitative_difficulty_factor",
+      "observation": "롱노트 시작·끝이나 다른 노트의 시점이 조금씩 어긋나, 동시인지 순서가 있는지 구분하기 어렵다는 뜻",
+      "reusable_rule": "시점이 서로 다르다는 사실보다, 차이가 작아 동시와 순차를 구분하기 어렵다는 점이 핵심이다. 단순한 시점 불일치 여부 대신 실제 시간 차이와 주변 리듬 대비 차이를 기록한다.",
+      "application_boundary": "작은 차이의 수치 임계값·가중치나 특정 사건 쌍의 실패 원인은 미확정이다. 원본의 시간 분해능과 전사 불확실성을 함께 확인한다.",
+      "evidence_file": "samples/user-feedback/2026-10-24/near-timing-feedback.json"
+    },
+    {
+      "id": "prefer-bpm-sixteenth-equivalent-speed-display",
+      "recorded_date": "2026-10-24",
+      "source": "explicit_user_feedback",
+      "observation": "사용자는 ms 단위보다 '몇 BPM의 16비트 간격'이라는 표현이 유저들에게 익숙할 것 같다고 제안했다.",
+      "reusable_rule": "사용자용 속도 비교는 'BPM ○○의 16분 간격으로 환산'을 우선 표시하고 원래 BPM·리듬을 함께 적는다. ms와 원본 박·초 간격은 보조 근거로 보존한다.",
+      "application_boundary": "환산 BPM은 실제 곡 BPM이나 원래 리듬을 바꾸는 값이 아니다. 균일한 N분음표는 원래 BPM × N / 16으로 환산한다. 불균등 간격·쉼표·변속은 하나의 평균값으로 감추지 않고 각 간격 또는 범위를 표시한다. 입력 간격 환산을 특정 손의 속도나 난도로 해석하지 않는다.",
+      "reference_cases": [
+        {
+          "song": "Circumzenith Arc",
+          "difficulty": "MXM",
+          "original_bpm": 191,
+          "original_note_denominator": 24,
+          "sixteenth_equivalent_bpm": 286.5
+        },
+        {
+          "song": "アンチグラビティ・ガール",
+          "difficulty": "MXM",
+          "original_bpm": 178,
+          "original_note_denominator": 24,
+          "sixteenth_equivalent_bpm": 267
+        }
+      ]
+    },
+    {
+      "id": "refine-stairs-by-fx-integration-count",
+      "recorded_date": "2026-10-24",
+      "source": "explicit_user_feedback",
+      "observation": "사용자는 반복계단에 FX가 몇 개 섞이는지에 따라 구분이 필요하다고 말했다.",
+      "reusable_rule": "같은 국소 구절에서 BT 타점 수와 FX 입력 개수·타점 수·동시/사이 입력·유지 상태를 따로 기록하고 반복단위별 FX 입력 수를 보존한다.",
+      "application_boundary": "서로 다른 구절의 FX를 합치지 않는다. FX 개수만으로 난도 가중치나 순위를 확정하지 않는다."
+    },
+    {
+      "id": "name-overlapping-chord-trills-and-stairs",
+      "recorded_date": "2026-10-24",
+      "source": "explicit_user_feedback_with_named_examples",
+      "observation": "사용자는 인생리셋버튼 VVD의 12·23 반복을 겹트릴, 666 MXM의 12→23→34를 겹계단이라고 명명했다.",
+      "reusable_rule": "겹트릴과 겹계단을 일반 공통 버튼 동시치기에서 세분화하고 공통 버튼이 매 타점 재입력되는 구조를 기록한다.",
+      "application_boundary": "겹트릴·겹계단이라는 이름만으로 난도를 확정하지 않는다. 666과 인생리셋버튼은 사용자 제공 기준곡이며 독립 난점 예측 검증 사례가 아니다.",
+      "reference_cases": [
+        {
+          "song": "人生リセットボタン",
+          "difficulty": "VVD",
+          "shape": "12↔23 및 좌우대칭 겹트릴"
+        },
+        {
+          "song": "666",
+          "difficulty": "MXM",
+          "shape": "12→23→34 겹계단"
+        }
+      ]
+    },
+    {
+      "id": "default-layout-trill-hand-context",
+      "recorded_date": "2026-10-24",
+      "source": "explicit_user_approval_of_assistant_question",
+      "observation": "사용자는 A·B는 왼손, C·D는 오른손이라는 기본 배치를 기준으로 한손형·양손형 트릴을 표시하는 데 동의했다.",
+      "reusable_rule": "기본 배치 기준임을 표시하고 A–B/C–D 한손형과 B–C/A–D 등의 양손형을 구별한다.",
+      "application_boundary": "실제 운지나 강제 손 배치를 확정하지 않는다. FX-L/FX-R의 같은 쪽 기본 손 배치 확장은 가정으로 명시하고 노브 병행 조건을 함께 보존한다."
+    },
+    {
+      "id": "separate-vertical-fx-bt-trill",
+      "recorded_date": "2026-10-24",
+      "source": "explicit_user_feedback",
+      "observation": "사용자는 FX-R–4(BT-D) 반복을 상하트릴이라고 부르며 인체구조상 3–4(BT-C–D) 트릴보다 어려워 구분해야 한다고 설명했다.",
+      "reusable_rule": "FX-R–D 반복은 상하트릴로 구별하고 같은 속도의 C–D 트릴과 자동으로 같은 연습 scope에 묶지 않는다.",
+      "application_boundary": "어려움의 인체구조 설명은 사용자 제공 질적 보정이다. 수치 가중치·정확한 운지·모든 속도에서의 보편적 난도 순위를 확정하지 않는다. FX-L–A는 좌우대칭 확장이라는 출처를 별도 표시한다.",
+      "classification": {
+        "primary": "BT·FX 복합",
+        "secondary": [
+          "상하트릴"
+        ]
+      }
+    },
+    {
+      "id": "name-hand-moving-trill-and-preserve-reference-scope",
+      "recorded_date": "2026-10-24",
+      "source": "explicit_user_feedback",
+      "observation": "사용자는 Xepher Light and Darkness Dragon REMIX GRV 58마디의 CD–A–BC…를 손이동 트릴이라고 명명하고 EGO·Embryo에도 있다고 말했다.",
+      "reusable_rule": "Xepher GRV 58마디는 손이동 트릴로 표시한다. 고정 입력과 이동 조합의 관계를 보존하되 사용자 후반·FX 단서에 따라 FX가 섞인 변형도 별도로 탐색한다. 정확히 같은 버튼열만 해당한다고 한정하지 않는다.",
+      "application_boundary": "사용자가 명명한 기준형과 assistant가 후반·FX 단서로 찾은 변형 후보를 구별한다. 정확한 손 이동·운지·후보 마디의 사용자 확인을 자동 확정하지 않는다.",
+      "reference_cases": [
+        {
+          "song": "Xepher Light and Darkness Dragon REMIX",
+          "difficulty": "GRV",
+          "measure": 58,
+          "shape": "CD–A–BC–A 반복"
+        },
+        {
+          "song": "ΣgØ",
+          "measure": null,
+          "status": "user_named_reference_location_pending"
+        },
+        {
+          "song": "ΣmbryØ",
+          "measure": null,
+          "status": "user_named_reference_location_pending"
+        }
+      ],
+      "clarification": "사용자는 EGO·Embryo의 예시가 후반부에 있고, Xepher와 동일 배치가 아니라 FX가 섞인 형태라고 추가 설명했다.",
+      "assistant_candidate_locations": [
+        {
+          "song": "ΣmbryØ",
+          "difficulty": "MXM",
+          "measures": [
+            92,
+            95
+          ],
+          "status": "candidate_exact_user_location_pending"
+        },
+        {
+          "song": "ΣgØ",
+          "difficulty": "MXM",
+          "measures": [
+            88,
+            89
+          ],
+          "status": "candidate_exact_user_location_pending"
+        }
+      ]
+    },
+    {
+      "id": "show-hold-bodies-and-boundary-context",
+      "recorded_date": "2026-10-24",
+      "source": "explicit_user_feedback_on_report_readability",
+      "observation": "사용자는 홀드 경계 그림에서 어떤 것이 롱노트인지 구별하기 어렵다고 말했다.",
+      "reusable_rule": "롱노트 몸통과 시작·끝을 명확한 도형·문자로 표시하고 경계 전후 구간 및 해당 롱노트의 시작·종료 위치를 함께 보여준다.",
+      "application_boundary": "표시용 확대 범위와 원본 시간·기하를 구별하고 실제 게임 스크롤 속도처럼 표현하지 않는다."
+    },
+    {
+      "id": "freaky-freak-return-stairs-with-fx-increase-processing-load",
+      "recorded_date": "2026-10-24",
+      "source": "explicit_user_feedback",
+      "observation": "사용자는 freaky freak의 버튼 왕복계단에 FX가 섞여 나오므로 더 어렵다고 설명했다.",
+      "reusable_rule": "이 사례는 BT 왕복계단의 반복 구조뿐 아니라 같은 구절의 FX 입력 통합을 난도 관련 질적 특징으로 기록한다. 주분류는 BT·FX 복합, 왕복계단과 FX 동시입력은 보조 특징으로 보존한다.",
+      "application_boundary": "해당 구절에 대한 사용자 보정이다. 모든 FX 혼합 패턴의 보편적 난도 순위·정확한 운지·수치 가중치로 확장하지 않는다. 16마디의 동시입력 조합 트릴에 자동 적용하거나 전사 전체를 사람 검토 완료로 바꾸지 않는다.",
+      "classification": {
+        "primary": "BT·FX 복합",
+        "secondary": [
+          "16분 왕복계단",
+          "FX-L 동시입력"
+        ]
+      },
+      "reference_cases": [
+        {
+          "song": "freaky freak",
+          "difficulty": "GRV",
+          "chart_key": "0071-grv",
+          "pattern_id": "31b1c1a08ab0c4d459d4",
+          "start": {
+            "measure": 53,
+            "beat_offset": 3.25
+          },
+          "last_event": {
+            "measure": 54,
+            "beat_offset": 3
+          },
+          "location_resolution": "assistant_matched_to_current_report_staircase_example; user did not independently specify measure numbers",
+          "measured_BT_onsets": 16,
+          "measured_FX_inputs": 4,
+          "measured_FX_with_BT_onsets": 4,
+          "measurement_provenance": "saved_source_transcription_not_user_supplied_counts"
+        }
+      ],
+      "related_lessons": [
+        "fx-integrated-staircase-is-compound",
+        "refine-stairs-by-fx-integration-count"
+      ],
+      "evidence_file": "samples/user-feedback/2026-10-24/freaky-freak-fx-staircase-feedback.json"
+    },
+    {
+      "id": "9th5in-changing-bt-over-double-fx-user-difficulty",
+      "recorded_date": "2026-10-25",
+      "source": "explicit_user_feedback_with_attached_chart_selection",
+      "observation": "사용자는 9TH5IN 약 100마디 부근이 FX 복합이라 매우 어렵다고 말하며 비슷한 채보를 요청했다.",
+      "reusable_rule": "이 사례를 사용자가 어려움을 보고한 BT·FX 복합 참고 구절로 보존한다. 양 FX와 BT가 함께 입력되는 타점 및 그 사이 BT 단타·동시치기 조합의 변화를 유사 구절 탐색에서 함께 확인한다.",
+      "application_boundary": "개인 어려움 보고이며 일반 난도 순위·특정 운지·수치 가중치·연습 효과를 확정하지 않는다. 구체적인 마디 및 버튼열은 첨부와 저장 전사 대조에 따른 assistant 측 위치 확인이다. 후보는 완전 일치가 아닌 일부 구조 유사 후보다.",
+      "reference_cases": [{"song": "9TH5IN", "difficulty": "MXM", "chart_key": "1583-mxm", "context_measures": [99, 100, 101, 102], "attached_selection": {"start": "101:3", "end_exclusive": "102:1", "location_resolution": "assistant_matched_screenshot_to_saved_raster_and_transcription"}}],
+      "evidence_file": "samples/user-feedback/2026-10-25/9th5in-compound-feedback.json"
+    }
+  ]
+}

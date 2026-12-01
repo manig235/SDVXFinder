@@ -1,0 +1,40 @@
+{
+  "created_at_kst": "2026-10-24T09:35:34.207240+09:00",
+  "scope": "Read-only deployment size experiment; active source index was not changed.",
+  "source_index": "search_index\\index.sqlite",
+  "snapshot_stats": {
+    "generation": 2291,
+    "charts": 1904,
+    "onsets": 1307715,
+    "postings": 3917433
+  },
+  "total_corpus_charts": 1922,
+  "coverage_note": "Snapshot may lag current corpus; this is not a complete release package.",
+  "original_snapshot_bytes": 476860416,
+  "query_only_bytes": 279891968,
+  "query_only_gzip_level6_bytes": 139836086,
+  "removed": [
+    "postings_chart maintenance index",
+    "import_log rows"
+  ],
+  "preserved": [
+    "all charts and compressed source JSON",
+    "all positional postings",
+    "source hashes and metadata",
+    "index/tokenizer versions"
+  ],
+  "validation": {
+    "sqlite_integrity": "ok",
+    "foreign_key_errors": 0,
+    "dyscontrolled_galaxy_16_query_outputs_identical": true,
+    "regression_match_count": 1
+  },
+  "query_only_limit": "For queries only; recreate maintenance index before running updates.",
+  "additional_release_work": [
+    "Refresh snapshot to complete corpus",
+    "Sanitize developer absolute paths/maintenance metadata",
+    "Bundle runtime/application separately and measure it",
+    "Add release manifest, data/source versions and checksums"
+  ],
+  "elapsed_seconds": 15.911
+}

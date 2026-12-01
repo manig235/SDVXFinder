@@ -1,0 +1,7537 @@
+{
+  "schema_version": "1.0",
+  "chart": "Bl∞min' MXM20",
+  "source_image_size": [
+    4570,
+    978
+  ],
+  "columns": [
+    {
+      "id": 0,
+      "column_id": 0,
+      "column_index": 0,
+      "xcol": 70,
+      "lane_x": 70,
+      "lane_right": 125,
+      "start_measure": 1,
+      "printed_last_measure": 2,
+      "anchors": [
+        {
+          "measure": 1,
+          "y": 972,
+          "source_label_bbox": [
+            40,
+            965,
+            69,
+            972
+          ]
+        },
+        {
+          "measure": 2,
+          "y": 780,
+          "source_label_bbox": [
+            40,
+            773,
+            69,
+            780
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780
+      ],
+      "lane_image_top": 768,
+      "y_bottom": 972,
+      "end_measure_exclusive": 2,
+      "owned_start": {
+        "measure": 1,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 2,
+        "beat_offset": 0.0
+      },
+      "y_top": 780.0
+    },
+    {
+      "id": 1,
+      "column_id": 1,
+      "column_index": 1,
+      "xcol": 195,
+      "lane_x": 195,
+      "lane_right": 250,
+      "start_measure": 2,
+      "printed_last_measure": 5,
+      "anchors": [
+        {
+          "measure": 2,
+          "y": 972,
+          "source_label_bbox": [
+            165,
+            965,
+            194,
+            972
+          ]
+        },
+        {
+          "measure": 3,
+          "y": 780,
+          "source_label_bbox": [
+            165,
+            773,
+            194,
+            780
+          ]
+        },
+        {
+          "measure": 4,
+          "y": 588,
+          "source_label_bbox": [
+            165,
+            581,
+            194,
+            588
+          ]
+        },
+        {
+          "measure": 5,
+          "y": 396,
+          "source_label_bbox": [
+            165,
+            389,
+            194,
+            396
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780,
+        732,
+        684,
+        636,
+        588,
+        540,
+        492,
+        444,
+        396
+      ],
+      "lane_image_top": 384,
+      "y_bottom": 972,
+      "end_measure_exclusive": 5,
+      "owned_start": {
+        "measure": 2,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 5,
+        "beat_offset": 0.0
+      },
+      "y_top": 396.0
+    },
+    {
+      "id": 2,
+      "column_id": 2,
+      "column_index": 2,
+      "xcol": 320,
+      "lane_x": 320,
+      "lane_right": 375,
+      "start_measure": 5,
+      "printed_last_measure": 9,
+      "anchors": [
+        {
+          "measure": 5,
+          "y": 972,
+          "source_label_bbox": [
+            290,
+            965,
+            319,
+            972
+          ]
+        },
+        {
+          "measure": 6,
+          "y": 780,
+          "source_label_bbox": [
+            290,
+            773,
+            319,
+            780
+          ]
+        },
+        {
+          "measure": 7,
+          "y": 588,
+          "source_label_bbox": [
+            290,
+            581,
+            319,
+            588
+          ]
+        },
+        {
+          "measure": 8,
+          "y": 396,
+          "source_label_bbox": [
+            290,
+            389,
+            319,
+            396
+          ]
+        },
+        {
+          "measure": 9,
+          "y": 204,
+          "source_label_bbox": [
+            290,
+            197,
+            319,
+            204
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780,
+        732,
+        684,
+        636,
+        588,
+        540,
+        492,
+        444,
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "lane_image_top": 192,
+      "y_bottom": 972,
+      "end_measure_exclusive": 9,
+      "owned_start": {
+        "measure": 5,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 9,
+        "beat_offset": 0.0
+      },
+      "y_top": 204.0
+    },
+    {
+      "id": 3,
+      "column_id": 3,
+      "column_index": 3,
+      "xcol": 445,
+      "lane_x": 445,
+      "lane_right": 500,
+      "start_measure": 9,
+      "printed_last_measure": 13,
+      "anchors": [
+        {
+          "measure": 9,
+          "y": 972,
+          "source_label_bbox": [
+            415,
+            965,
+            444,
+            972
+          ]
+        },
+        {
+          "measure": 10,
+          "y": 780,
+          "source_label_bbox": [
+            415,
+            773,
+            444,
+            780
+          ]
+        },
+        {
+          "measure": 11,
+          "y": 588,
+          "source_label_bbox": [
+            415,
+            581,
+            444,
+            588
+          ]
+        },
+        {
+          "measure": 12,
+          "y": 396,
+          "source_label_bbox": [
+            415,
+            389,
+            444,
+            396
+          ]
+        },
+        {
+          "measure": 13,
+          "y": 204,
+          "source_label_bbox": [
+            415,
+            197,
+            444,
+            204
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780,
+        732,
+        684,
+        636,
+        588,
+        540,
+        492,
+        444,
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "lane_image_top": 192,
+      "y_bottom": 972,
+      "end_measure_exclusive": 13,
+      "owned_start": {
+        "measure": 9,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 13,
+        "beat_offset": 0.0
+      },
+      "y_top": 204.0
+    },
+    {
+      "id": 4,
+      "column_id": 4,
+      "column_index": 4,
+      "xcol": 570,
+      "lane_x": 570,
+      "lane_right": 625,
+      "start_measure": 13,
+      "printed_last_measure": 17,
+      "anchors": [
+        {
+          "measure": 13,
+          "y": 972,
+          "source_label_bbox": [
+            540,
+            965,
+            569,
+            972
+          ]
+        },
+        {
+          "measure": 14,
+          "y": 780,
+          "source_label_bbox": [
+            540,
+            773,
+            569,
+            780
+          ]
+        },
+        {
+          "measure": 15,
+          "y": 588,
+          "source_label_bbox": [
+            540,
+            581,
+            569,
+            588
+          ]
+        },
+        {
+          "measure": 16,
+          "y": 396,
+          "source_label_bbox": [
+            540,
+            389,
+            569,
+            396
+          ]
+        },
+        {
+          "measure": 17,
+          "y": 204,
+          "source_label_bbox": [
+            540,
+            197,
+            569,
+            204
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780,
+        732,
+        684,
+        636,
+        588,
+        540,
+        492,
+        444,
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "lane_image_top": 192,
+      "y_bottom": 972,
+      "end_measure_exclusive": 17,
+      "owned_start": {
+        "measure": 13,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 17,
+        "beat_offset": 0.0
+      },
+      "y_top": 204.0
+    },
+    {
+      "id": 5,
+      "column_id": 5,
+      "column_index": 5,
+      "xcol": 695,
+      "lane_x": 695,
+      "lane_right": 750,
+      "start_measure": 17,
+      "printed_last_measure": 21,
+      "anchors": [
+        {
+          "measure": 17,
+          "y": 972,
+          "source_label_bbox": [
+            665,
+            965,
+            694,
+            972
+          ]
+        },
+        {
+          "measure": 18,
+          "y": 780,
+          "source_label_bbox": [
+            665,
+            773,
+            694,
+            780
+          ]
+        },
+        {
+          "measure": 19,
+          "y": 588,
+          "source_label_bbox": [
+            665,
+            581,
+            694,
+            588
+          ]
+        },
+        {
+          "measure": 20,
+          "y": 396,
+          "source_label_bbox": [
+            665,
+            389,
+            694,
+            396
+          ]
+        },
+        {
+          "measure": 21,
+          "y": 204,
+          "source_label_bbox": [
+            665,
+            197,
+            694,
+            204
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780,
+        732,
+        684,
+        636,
+        588,
+        540,
+        492,
+        444,
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "lane_image_top": 192,
+      "y_bottom": 972,
+      "end_measure_exclusive": 21,
+      "owned_start": {
+        "measure": 17,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 21,
+        "beat_offset": 0.0
+      },
+      "y_top": 204.0
+    },
+    {
+      "id": 6,
+      "column_id": 6,
+      "column_index": 6,
+      "xcol": 820,
+      "lane_x": 820,
+      "lane_right": 875,
+      "start_measure": 21,
+      "printed_last_measure": 23,
+      "anchors": [
+        {
+          "measure": 21,
+          "y": 972,
+          "source_label_bbox": [
+            790,
+            965,
+            819,
+            972
+          ]
+        },
+        {
+          "measure": 22,
+          "y": 732,
+          "source_label_bbox": [
+            790,
+            725,
+            819,
+            732
+          ]
+        },
+        {
+          "measure": 23,
+          "y": 540,
+          "source_label_bbox": [
+            790,
+            533,
+            819,
+            540
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780,
+        732,
+        684,
+        636,
+        588,
+        540
+      ],
+      "lane_image_top": 528,
+      "y_bottom": 972,
+      "end_measure_exclusive": 23,
+      "owned_start": {
+        "measure": 21,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 23,
+        "beat_offset": 0.0
+      },
+      "y_top": 540.0
+    },
+    {
+      "id": 7,
+      "column_id": 7,
+      "column_index": 7,
+      "xcol": 945,
+      "lane_x": 945,
+      "lane_right": 1000,
+      "start_measure": 23,
+      "printed_last_measure": 27,
+      "anchors": [
+        {
+          "measure": 23,
+          "y": 972,
+          "source_label_bbox": [
+            915,
+            965,
+            944,
+            972
+          ]
+        },
+        {
+          "measure": 24,
+          "y": 780,
+          "source_label_bbox": [
+            915,
+            773,
+            944,
+            780
+          ]
+        },
+        {
+          "measure": 25,
+          "y": 588,
+          "source_label_bbox": [
+            915,
+            581,
+            944,
+            588
+          ]
+        },
+        {
+          "measure": 26,
+          "y": 396,
+          "source_label_bbox": [
+            915,
+            389,
+            944,
+            396
+          ]
+        },
+        {
+          "measure": 27,
+          "y": 204,
+          "source_label_bbox": [
+            915,
+            197,
+            944,
+            204
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780,
+        732,
+        684,
+        636,
+        588,
+        540,
+        492,
+        444,
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "lane_image_top": 192,
+      "y_bottom": 972,
+      "end_measure_exclusive": 27,
+      "owned_start": {
+        "measure": 23,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 27,
+        "beat_offset": 0.0
+      },
+      "y_top": 204.0
+    },
+    {
+      "id": 8,
+      "column_id": 8,
+      "column_index": 8,
+      "xcol": 1070,
+      "lane_x": 1070,
+      "lane_right": 1125,
+      "start_measure": 27,
+      "printed_last_measure": 31,
+      "anchors": [
+        {
+          "measure": 27,
+          "y": 972,
+          "source_label_bbox": [
+            1040,
+            965,
+            1069,
+            972
+          ]
+        },
+        {
+          "measure": 28,
+          "y": 780,
+          "source_label_bbox": [
+            1040,
+            773,
+            1069,
+            780
+          ]
+        },
+        {
+          "measure": 29,
+          "y": 588,
+          "source_label_bbox": [
+            1040,
+            581,
+            1069,
+            588
+          ]
+        },
+        {
+          "measure": 30,
+          "y": 396,
+          "source_label_bbox": [
+            1040,
+            389,
+            1069,
+            396
+          ]
+        },
+        {
+          "measure": 31,
+          "y": 204,
+          "source_label_bbox": [
+            1040,
+            197,
+            1069,
+            204
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780,
+        732,
+        684,
+        636,
+        588,
+        540,
+        492,
+        444,
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "lane_image_top": 192,
+      "y_bottom": 972,
+      "end_measure_exclusive": 31,
+      "owned_start": {
+        "measure": 27,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 31,
+        "beat_offset": 0.0
+      },
+      "y_top": 204.0
+    },
+    {
+      "id": 9,
+      "column_id": 9,
+      "column_index": 9,
+      "xcol": 1195,
+      "lane_x": 1195,
+      "lane_right": 1250,
+      "start_measure": 31,
+      "printed_last_measure": 35,
+      "anchors": [
+        {
+          "measure": 31,
+          "y": 972,
+          "source_label_bbox": [
+            1165,
+            965,
+            1194,
+            972
+          ]
+        },
+        {
+          "measure": 32,
+          "y": 780,
+          "source_label_bbox": [
+            1165,
+            773,
+            1194,
+            780
+          ]
+        },
+        {
+          "measure": 33,
+          "y": 588,
+          "source_label_bbox": [
+            1165,
+            581,
+            1194,
+            588
+          ]
+        },
+        {
+          "measure": 34,
+          "y": 396,
+          "source_label_bbox": [
+            1165,
+            389,
+            1194,
+            396
+          ]
+        },
+        {
+          "measure": 35,
+          "y": 204,
+          "source_label_bbox": [
+            1165,
+            197,
+            1194,
+            204
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780,
+        732,
+        684,
+        636,
+        588,
+        540,
+        492,
+        444,
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "lane_image_top": 192,
+      "y_bottom": 972,
+      "end_measure_exclusive": 35,
+      "owned_start": {
+        "measure": 31,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 35,
+        "beat_offset": 0.0
+      },
+      "y_top": 204.0
+    },
+    {
+      "id": 10,
+      "column_id": 10,
+      "column_index": 10,
+      "xcol": 1320,
+      "lane_x": 1320,
+      "lane_right": 1375,
+      "start_measure": 35,
+      "printed_last_measure": 39,
+      "anchors": [
+        {
+          "measure": 35,
+          "y": 972,
+          "source_label_bbox": [
+            1290,
+            965,
+            1319,
+            972
+          ]
+        },
+        {
+          "measure": 36,
+          "y": 780,
+          "source_label_bbox": [
+            1290,
+            773,
+            1319,
+            780
+          ]
+        },
+        {
+          "measure": 37,
+          "y": 588,
+          "source_label_bbox": [
+            1290,
+            581,
+            1319,
+            588
+          ]
+        },
+        {
+          "measure": 38,
+          "y": 396,
+          "source_label_bbox": [
+            1290,
+            389,
+            1319,
+            396
+          ]
+        },
+        {
+          "measure": 39,
+          "y": 204,
+          "source_label_bbox": [
+            1290,
+            197,
+            1319,
+            204
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780,
+        732,
+        684,
+        636,
+        588,
+        540,
+        492,
+        444,
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "lane_image_top": 192,
+      "y_bottom": 972,
+      "end_measure_exclusive": 39,
+      "owned_start": {
+        "measure": 35,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 39,
+        "beat_offset": 0.0
+      },
+      "y_top": 204.0
+    },
+    {
+      "id": 11,
+      "column_id": 11,
+      "column_index": 11,
+      "xcol": 1445,
+      "lane_x": 1445,
+      "lane_right": 1500,
+      "start_measure": 39,
+      "printed_last_measure": 43,
+      "anchors": [
+        {
+          "measure": 39,
+          "y": 972,
+          "source_label_bbox": [
+            1415,
+            965,
+            1444,
+            972
+          ]
+        },
+        {
+          "measure": 40,
+          "y": 780,
+          "source_label_bbox": [
+            1415,
+            773,
+            1444,
+            780
+          ]
+        },
+        {
+          "measure": 41,
+          "y": 588,
+          "source_label_bbox": [
+            1415,
+            581,
+            1444,
+            588
+          ]
+        },
+        {
+          "measure": 42,
+          "y": 396,
+          "source_label_bbox": [
+            1415,
+            389,
+            1444,
+            396
+          ]
+        },
+        {
+          "measure": 43,
+          "y": 204,
+          "source_label_bbox": [
+            1415,
+            197,
+            1444,
+            204
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780,
+        732,
+        684,
+        636,
+        588,
+        540,
+        492,
+        444,
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "lane_image_top": 192,
+      "y_bottom": 972,
+      "end_measure_exclusive": 43,
+      "owned_start": {
+        "measure": 39,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 43,
+        "beat_offset": 0.0
+      },
+      "y_top": 204.0
+    },
+    {
+      "id": 12,
+      "column_id": 12,
+      "column_index": 12,
+      "xcol": 1570,
+      "lane_x": 1570,
+      "lane_right": 1625,
+      "start_measure": 43,
+      "printed_last_measure": 47,
+      "anchors": [
+        {
+          "measure": 43,
+          "y": 972,
+          "source_label_bbox": [
+            1540,
+            965,
+            1569,
+            972
+          ]
+        },
+        {
+          "measure": 44,
+          "y": 780,
+          "source_label_bbox": [
+            1540,
+            773,
+            1569,
+            780
+          ]
+        },
+        {
+          "measure": 45,
+          "y": 588,
+          "source_label_bbox": [
+            1540,
+            581,
+            1569,
+            588
+          ]
+        },
+        {
+          "measure": 46,
+          "y": 396,
+          "source_label_bbox": [
+            1540,
+            389,
+            1569,
+            396
+          ]
+        },
+        {
+          "measure": 47,
+          "y": 204,
+          "source_label_bbox": [
+            1540,
+            197,
+            1569,
+            204
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780,
+        732,
+        684,
+        636,
+        588,
+        540,
+        492,
+        444,
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "lane_image_top": 192,
+      "y_bottom": 972,
+      "end_measure_exclusive": 47,
+      "owned_start": {
+        "measure": 43,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 47,
+        "beat_offset": 0.0
+      },
+      "y_top": 204.0
+    },
+    {
+      "id": 13,
+      "column_id": 13,
+      "column_index": 13,
+      "xcol": 1695,
+      "lane_x": 1695,
+      "lane_right": 1750,
+      "start_measure": 47,
+      "printed_last_measure": 51,
+      "anchors": [
+        {
+          "measure": 47,
+          "y": 972,
+          "source_label_bbox": [
+            1665,
+            965,
+            1694,
+            972
+          ]
+        },
+        {
+          "measure": 48,
+          "y": 780,
+          "source_label_bbox": [
+            1665,
+            773,
+            1694,
+            780
+          ]
+        },
+        {
+          "measure": 49,
+          "y": 588,
+          "source_label_bbox": [
+            1665,
+            581,
+            1694,
+            588
+          ]
+        },
+        {
+          "measure": 50,
+          "y": 396,
+          "source_label_bbox": [
+            1665,
+            389,
+            1694,
+            396
+          ]
+        },
+        {
+          "measure": 51,
+          "y": 204,
+          "source_label_bbox": [
+            1665,
+            197,
+            1694,
+            204
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780,
+        732,
+        684,
+        636,
+        588,
+        540,
+        492,
+        444,
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "lane_image_top": 192,
+      "y_bottom": 972,
+      "end_measure_exclusive": 51,
+      "owned_start": {
+        "measure": 47,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 51,
+        "beat_offset": 0.0
+      },
+      "y_top": 204.0
+    },
+    {
+      "id": 14,
+      "column_id": 14,
+      "column_index": 14,
+      "xcol": 1820,
+      "lane_x": 1820,
+      "lane_right": 1875,
+      "start_measure": 51,
+      "printed_last_measure": 55,
+      "anchors": [
+        {
+          "measure": 51,
+          "y": 972,
+          "source_label_bbox": [
+            1790,
+            965,
+            1819,
+            972
+          ]
+        },
+        {
+          "measure": 52,
+          "y": 780,
+          "source_label_bbox": [
+            1790,
+            773,
+            1819,
+            780
+          ]
+        },
+        {
+          "measure": 53,
+          "y": 588,
+          "source_label_bbox": [
+            1790,
+            581,
+            1819,
+            588
+          ]
+        },
+        {
+          "measure": 54,
+          "y": 396,
+          "source_label_bbox": [
+            1790,
+            389,
+            1819,
+            396
+          ]
+        },
+        {
+          "measure": 55,
+          "y": 204,
+          "source_label_bbox": [
+            1790,
+            197,
+            1819,
+            204
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780,
+        732,
+        684,
+        636,
+        588,
+        540,
+        492,
+        444,
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "lane_image_top": 192,
+      "y_bottom": 972,
+      "end_measure_exclusive": 55,
+      "owned_start": {
+        "measure": 51,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 55,
+        "beat_offset": 0.0
+      },
+      "y_top": 204.0
+    },
+    {
+      "id": 15,
+      "column_id": 15,
+      "column_index": 15,
+      "xcol": 1945,
+      "lane_x": 1945,
+      "lane_right": 2000,
+      "start_measure": 55,
+      "printed_last_measure": 59,
+      "anchors": [
+        {
+          "measure": 55,
+          "y": 972,
+          "source_label_bbox": [
+            1915,
+            965,
+            1944,
+            972
+          ]
+        },
+        {
+          "measure": 56,
+          "y": 780,
+          "source_label_bbox": [
+            1915,
+            773,
+            1944,
+            780
+          ]
+        },
+        {
+          "measure": 57,
+          "y": 588,
+          "source_label_bbox": [
+            1915,
+            581,
+            1944,
+            588
+          ]
+        },
+        {
+          "measure": 58,
+          "y": 396,
+          "source_label_bbox": [
+            1915,
+            389,
+            1944,
+            396
+          ]
+        },
+        {
+          "measure": 59,
+          "y": 204,
+          "source_label_bbox": [
+            1915,
+            197,
+            1944,
+            204
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780,
+        732,
+        684,
+        636,
+        588,
+        540,
+        492,
+        444,
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "lane_image_top": 192,
+      "y_bottom": 972,
+      "end_measure_exclusive": 59,
+      "owned_start": {
+        "measure": 55,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 59,
+        "beat_offset": 0.0
+      },
+      "y_top": 204.0
+    },
+    {
+      "id": 16,
+      "column_id": 16,
+      "column_index": 16,
+      "xcol": 2070,
+      "lane_x": 2070,
+      "lane_right": 2125,
+      "start_measure": 59,
+      "printed_last_measure": 62,
+      "anchors": [
+        {
+          "measure": 59,
+          "y": 972,
+          "source_label_bbox": [
+            2040,
+            965,
+            2069,
+            972
+          ]
+        },
+        {
+          "measure": 60,
+          "y": 780,
+          "source_label_bbox": [
+            2040,
+            773,
+            2069,
+            780
+          ]
+        },
+        {
+          "measure": 61,
+          "y": 588,
+          "source_label_bbox": [
+            2040,
+            581,
+            2069,
+            588
+          ]
+        },
+        {
+          "measure": 62,
+          "y": 204,
+          "source_label_bbox": [
+            2040,
+            197,
+            2069,
+            204
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780,
+        732,
+        684,
+        636,
+        588,
+        492,
+        396,
+        300,
+        204
+      ],
+      "lane_image_top": 192,
+      "y_bottom": 972,
+      "end_measure_exclusive": 62,
+      "owned_start": {
+        "measure": 59,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 62,
+        "beat_offset": 0.0
+      },
+      "y_top": 204.0
+    },
+    {
+      "id": 17,
+      "column_id": 17,
+      "column_index": 17,
+      "xcol": 2195,
+      "lane_x": 2195,
+      "lane_right": 2250,
+      "start_measure": 62,
+      "printed_last_measure": 64,
+      "anchors": [
+        {
+          "measure": 62,
+          "y": 972,
+          "source_label_bbox": [
+            2165,
+            965,
+            2194,
+            972
+          ]
+        },
+        {
+          "measure": 63,
+          "y": 684,
+          "source_label_bbox": [
+            2165,
+            677,
+            2194,
+            684
+          ]
+        },
+        {
+          "measure": 64,
+          "y": 396,
+          "source_label_bbox": [
+            2165,
+            389,
+            2194,
+            396
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        876,
+        780,
+        684,
+        588,
+        492,
+        396
+      ],
+      "lane_image_top": 384,
+      "y_bottom": 972,
+      "end_measure_exclusive": 64,
+      "owned_start": {
+        "measure": 62,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 64,
+        "beat_offset": 0.0
+      },
+      "y_top": 396.0
+    },
+    {
+      "id": 18,
+      "column_id": 18,
+      "column_index": 18,
+      "xcol": 2320,
+      "lane_x": 2320,
+      "lane_right": 2375,
+      "start_measure": 64,
+      "printed_last_measure": 68,
+      "anchors": [
+        {
+          "measure": 64,
+          "y": 972,
+          "source_label_bbox": [
+            2290,
+            965,
+            2319,
+            972
+          ]
+        },
+        {
+          "measure": 65,
+          "y": 780,
+          "source_label_bbox": [
+            2290,
+            773,
+            2319,
+            780
+          ]
+        },
+        {
+          "measure": 66,
+          "y": 588,
+          "source_label_bbox": [
+            2290,
+            581,
+            2319,
+            588
+          ]
+        },
+        {
+          "measure": 67,
+          "y": 396,
+          "source_label_bbox": [
+            2290,
+            389,
+            2319,
+            396
+          ]
+        },
+        {
+          "measure": 68,
+          "y": 204,
+          "source_label_bbox": [
+            2290,
+            197,
+            2319,
+            204
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        876,
+        780,
+        684,
+        588,
+        492,
+        396,
+        300,
+        204
+      ],
+      "lane_image_top": 192,
+      "y_bottom": 972,
+      "end_measure_exclusive": 68,
+      "owned_start": {
+        "measure": 64,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 68,
+        "beat_offset": 0.0
+      },
+      "y_top": 204.0
+    },
+    {
+      "id": 19,
+      "column_id": 19,
+      "column_index": 19,
+      "xcol": 2445,
+      "lane_x": 2445,
+      "lane_right": 2500,
+      "start_measure": 68,
+      "printed_last_measure": 72,
+      "anchors": [
+        {
+          "measure": 68,
+          "y": 972,
+          "source_label_bbox": [
+            2415,
+            965,
+            2444,
+            972
+          ]
+        },
+        {
+          "measure": 69,
+          "y": 780,
+          "source_label_bbox": [
+            2415,
+            773,
+            2444,
+            780
+          ]
+        },
+        {
+          "measure": 70,
+          "y": 588,
+          "source_label_bbox": [
+            2415,
+            581,
+            2444,
+            588
+          ]
+        },
+        {
+          "measure": 71,
+          "y": 396,
+          "source_label_bbox": [
+            2415,
+            389,
+            2444,
+            396
+          ]
+        },
+        {
+          "measure": 72,
+          "y": 204,
+          "source_label_bbox": [
+            2415,
+            197,
+            2444,
+            204
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        876,
+        780,
+        684,
+        588,
+        492,
+        396,
+        300,
+        204
+      ],
+      "lane_image_top": 192,
+      "y_bottom": 972,
+      "end_measure_exclusive": 72,
+      "owned_start": {
+        "measure": 68,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 72,
+        "beat_offset": 0.0
+      },
+      "y_top": 204.0
+    },
+    {
+      "id": 20,
+      "column_id": 20,
+      "column_index": 20,
+      "xcol": 2570,
+      "lane_x": 2570,
+      "lane_right": 2625,
+      "start_measure": 72,
+      "printed_last_measure": 76,
+      "anchors": [
+        {
+          "measure": 72,
+          "y": 972,
+          "source_label_bbox": [
+            2540,
+            965,
+            2569,
+            972
+          ]
+        },
+        {
+          "measure": 73,
+          "y": 780,
+          "source_label_bbox": [
+            2540,
+            773,
+            2569,
+            780
+          ]
+        },
+        {
+          "measure": 74,
+          "y": 588,
+          "source_label_bbox": [
+            2540,
+            581,
+            2569,
+            588
+          ]
+        },
+        {
+          "measure": 75,
+          "y": 396,
+          "source_label_bbox": [
+            2540,
+            389,
+            2569,
+            396
+          ]
+        },
+        {
+          "measure": 76,
+          "y": 204,
+          "source_label_bbox": [
+            2540,
+            197,
+            2569,
+            204
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        876,
+        780,
+        684,
+        588,
+        492,
+        396,
+        300,
+        204
+      ],
+      "lane_image_top": 192,
+      "y_bottom": 972,
+      "end_measure_exclusive": 76,
+      "owned_start": {
+        "measure": 72,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 76,
+        "beat_offset": 0.0
+      },
+      "y_top": 204.0
+    },
+    {
+      "id": 21,
+      "column_id": 21,
+      "column_index": 21,
+      "xcol": 2695,
+      "lane_x": 2695,
+      "lane_right": 2750,
+      "start_measure": 76,
+      "printed_last_measure": 79,
+      "anchors": [
+        {
+          "measure": 76,
+          "y": 972,
+          "source_label_bbox": [
+            2665,
+            965,
+            2694,
+            972
+          ]
+        },
+        {
+          "measure": 77,
+          "y": 588,
+          "source_label_bbox": [
+            2665,
+            581,
+            2694,
+            588
+          ]
+        },
+        {
+          "measure": 78,
+          "y": 372,
+          "source_label_bbox": [
+            2665,
+            365,
+            2694,
+            372
+          ]
+        },
+        {
+          "measure": 79,
+          "y": 180,
+          "source_label_bbox": [
+            2665,
+            173,
+            2694,
+            180
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        876,
+        780,
+        684,
+        588,
+        516,
+        444,
+        372,
+        324,
+        276,
+        228,
+        180
+      ],
+      "lane_image_top": 168,
+      "y_bottom": 972,
+      "end_measure_exclusive": 79,
+      "owned_start": {
+        "measure": 76,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 79,
+        "beat_offset": 0.0
+      },
+      "y_top": 180.0
+    },
+    {
+      "id": 22,
+      "column_id": 22,
+      "column_index": 22,
+      "xcol": 2820,
+      "lane_x": 2820,
+      "lane_right": 2875,
+      "start_measure": 79,
+      "printed_last_measure": 83,
+      "anchors": [
+        {
+          "measure": 79,
+          "y": 972,
+          "source_label_bbox": [
+            2790,
+            965,
+            2819,
+            972
+          ]
+        },
+        {
+          "measure": 80,
+          "y": 780,
+          "source_label_bbox": [
+            2790,
+            773,
+            2819,
+            780
+          ]
+        },
+        {
+          "measure": 81,
+          "y": 588,
+          "source_label_bbox": [
+            2790,
+            581,
+            2819,
+            588
+          ]
+        },
+        {
+          "measure": 82,
+          "y": 396,
+          "source_label_bbox": [
+            2790,
+            389,
+            2819,
+            396
+          ]
+        },
+        {
+          "measure": 83,
+          "y": 204,
+          "source_label_bbox": [
+            2790,
+            197,
+            2819,
+            204
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780,
+        732,
+        684,
+        636,
+        588,
+        540,
+        492,
+        444,
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "lane_image_top": 192,
+      "y_bottom": 972,
+      "end_measure_exclusive": 83,
+      "owned_start": {
+        "measure": 79,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 83,
+        "beat_offset": 0.0
+      },
+      "y_top": 204.0
+    },
+    {
+      "id": 23,
+      "column_id": 23,
+      "column_index": 23,
+      "xcol": 2945,
+      "lane_x": 2945,
+      "lane_right": 3000,
+      "start_measure": 83,
+      "printed_last_measure": 87,
+      "anchors": [
+        {
+          "measure": 83,
+          "y": 972,
+          "source_label_bbox": [
+            2915,
+            965,
+            2944,
+            972
+          ]
+        },
+        {
+          "measure": 84,
+          "y": 780,
+          "source_label_bbox": [
+            2915,
+            773,
+            2944,
+            780
+          ]
+        },
+        {
+          "measure": 85,
+          "y": 588,
+          "source_label_bbox": [
+            2915,
+            581,
+            2944,
+            588
+          ]
+        },
+        {
+          "measure": 86,
+          "y": 396,
+          "source_label_bbox": [
+            2915,
+            389,
+            2944,
+            396
+          ]
+        },
+        {
+          "measure": 87,
+          "y": 204,
+          "source_label_bbox": [
+            2915,
+            197,
+            2944,
+            204
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780,
+        732,
+        684,
+        636,
+        588,
+        540,
+        492,
+        444,
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "lane_image_top": 192,
+      "y_bottom": 972,
+      "end_measure_exclusive": 87,
+      "owned_start": {
+        "measure": 83,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 87,
+        "beat_offset": 0.0
+      },
+      "y_top": 204.0
+    },
+    {
+      "id": 24,
+      "column_id": 24,
+      "column_index": 24,
+      "xcol": 3070,
+      "lane_x": 3070,
+      "lane_right": 3125,
+      "start_measure": 87,
+      "printed_last_measure": 91,
+      "anchors": [
+        {
+          "measure": 87,
+          "y": 972,
+          "source_label_bbox": [
+            3040,
+            965,
+            3069,
+            972
+          ]
+        },
+        {
+          "measure": 88,
+          "y": 780,
+          "source_label_bbox": [
+            3040,
+            773,
+            3069,
+            780
+          ]
+        },
+        {
+          "measure": 89,
+          "y": 588,
+          "source_label_bbox": [
+            3040,
+            581,
+            3069,
+            588
+          ]
+        },
+        {
+          "measure": 90,
+          "y": 396,
+          "source_label_bbox": [
+            3040,
+            389,
+            3069,
+            396
+          ]
+        },
+        {
+          "measure": 91,
+          "y": 204,
+          "source_label_bbox": [
+            3040,
+            197,
+            3069,
+            204
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780,
+        732,
+        684,
+        636,
+        588,
+        540,
+        492,
+        444,
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "lane_image_top": 192,
+      "y_bottom": 972,
+      "end_measure_exclusive": 91,
+      "owned_start": {
+        "measure": 87,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 91,
+        "beat_offset": 0.0
+      },
+      "y_top": 204.0
+    },
+    {
+      "id": 25,
+      "column_id": 25,
+      "column_index": 25,
+      "xcol": 3195,
+      "lane_x": 3195,
+      "lane_right": 3250,
+      "start_measure": 91,
+      "printed_last_measure": 95,
+      "anchors": [
+        {
+          "measure": 91,
+          "y": 972,
+          "source_label_bbox": [
+            3165,
+            965,
+            3194,
+            972
+          ]
+        },
+        {
+          "measure": 92,
+          "y": 780,
+          "source_label_bbox": [
+            3165,
+            773,
+            3194,
+            780
+          ]
+        },
+        {
+          "measure": 93,
+          "y": 588,
+          "source_label_bbox": [
+            3165,
+            581,
+            3194,
+            588
+          ]
+        },
+        {
+          "measure": 94,
+          "y": 396,
+          "source_label_bbox": [
+            3165,
+            389,
+            3194,
+            396
+          ]
+        },
+        {
+          "measure": 95,
+          "y": 204,
+          "source_label_bbox": [
+            3165,
+            197,
+            3194,
+            204
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780,
+        732,
+        684,
+        636,
+        588,
+        540,
+        492,
+        444,
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "lane_image_top": 192,
+      "y_bottom": 972,
+      "end_measure_exclusive": 95,
+      "owned_start": {
+        "measure": 91,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 95,
+        "beat_offset": 0.0
+      },
+      "y_top": 204.0
+    },
+    {
+      "id": 26,
+      "column_id": 26,
+      "column_index": 26,
+      "xcol": 3320,
+      "lane_x": 3320,
+      "lane_right": 3375,
+      "start_measure": 95,
+      "printed_last_measure": 99,
+      "anchors": [
+        {
+          "measure": 95,
+          "y": 972,
+          "source_label_bbox": [
+            3290,
+            965,
+            3319,
+            972
+          ]
+        },
+        {
+          "measure": 96,
+          "y": 780,
+          "source_label_bbox": [
+            3290,
+            773,
+            3319,
+            780
+          ]
+        },
+        {
+          "measure": 97,
+          "y": 588,
+          "source_label_bbox": [
+            3290,
+            581,
+            3319,
+            588
+          ]
+        },
+        {
+          "measure": 98,
+          "y": 396,
+          "source_label_bbox": [
+            3290,
+            389,
+            3319,
+            396
+          ]
+        },
+        {
+          "measure": 99,
+          "y": 204,
+          "source_label_bbox": [
+            3290,
+            197,
+            3319,
+            204
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780,
+        732,
+        684,
+        636,
+        588,
+        540,
+        492,
+        444,
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "lane_image_top": 192,
+      "y_bottom": 972,
+      "end_measure_exclusive": 99,
+      "owned_start": {
+        "measure": 95,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 99,
+        "beat_offset": 0.0
+      },
+      "y_top": 204.0
+    },
+    {
+      "id": 27,
+      "column_id": 27,
+      "column_index": 27,
+      "xcol": 3445,
+      "lane_x": 3445,
+      "lane_right": 3500,
+      "start_measure": 99,
+      "printed_last_measure": 104,
+      "anchors": [
+        {
+          "measure": 99,
+          "y": 972,
+          "source_label_bbox": [
+            3415,
+            965,
+            3444,
+            972
+          ]
+        },
+        {
+          "measure": 100,
+          "y": 780,
+          "source_label_bbox": [
+            3415,
+            773,
+            3444,
+            780
+          ]
+        },
+        {
+          "measure": 101,
+          "y": 588,
+          "source_label_bbox": [
+            3415,
+            581,
+            3444,
+            588
+          ]
+        },
+        {
+          "measure": 102,
+          "y": 396,
+          "source_label_bbox": [
+            3415,
+            389,
+            3444,
+            396
+          ]
+        },
+        {
+          "measure": 103,
+          "y": 204,
+          "source_label_bbox": [
+            3415,
+            197,
+            3444,
+            204
+          ]
+        },
+        {
+          "measure": 104,
+          "y": 12,
+          "source_label_bbox": [
+            3415,
+            5,
+            3444,
+            12
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780,
+        732,
+        684,
+        636,
+        588,
+        540,
+        492,
+        444,
+        396,
+        348,
+        300,
+        252,
+        204,
+        156,
+        108,
+        60,
+        12
+      ],
+      "lane_image_top": 0,
+      "y_bottom": 972,
+      "end_measure_exclusive": 104,
+      "owned_start": {
+        "measure": 99,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 104,
+        "beat_offset": 0.0
+      },
+      "y_top": 12.0
+    },
+    {
+      "id": 28,
+      "column_id": 28,
+      "column_index": 28,
+      "xcol": 3570,
+      "lane_x": 3570,
+      "lane_right": 3625,
+      "start_measure": 104,
+      "printed_last_measure": 108,
+      "anchors": [
+        {
+          "measure": 104,
+          "y": 972,
+          "source_label_bbox": [
+            3540,
+            965,
+            3569,
+            972
+          ]
+        },
+        {
+          "measure": 105,
+          "y": 780,
+          "source_label_bbox": [
+            3540,
+            773,
+            3569,
+            780
+          ]
+        },
+        {
+          "measure": 106,
+          "y": 588,
+          "source_label_bbox": [
+            3540,
+            581,
+            3569,
+            588
+          ]
+        },
+        {
+          "measure": 107,
+          "y": 396,
+          "source_label_bbox": [
+            3540,
+            389,
+            3569,
+            396
+          ]
+        },
+        {
+          "measure": 108,
+          "y": 204,
+          "source_label_bbox": [
+            3540,
+            197,
+            3569,
+            204
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780,
+        732,
+        684,
+        636,
+        588,
+        540,
+        492,
+        444,
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "lane_image_top": 192,
+      "y_bottom": 972,
+      "end_measure_exclusive": 108,
+      "owned_start": {
+        "measure": 104,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 108,
+        "beat_offset": 0.0
+      },
+      "y_top": 204.0
+    },
+    {
+      "id": 29,
+      "column_id": 29,
+      "column_index": 29,
+      "xcol": 3695,
+      "lane_x": 3695,
+      "lane_right": 3750,
+      "start_measure": 108,
+      "printed_last_measure": 112,
+      "anchors": [
+        {
+          "measure": 108,
+          "y": 972,
+          "source_label_bbox": [
+            3665,
+            965,
+            3694,
+            972
+          ]
+        },
+        {
+          "measure": 109,
+          "y": 780,
+          "source_label_bbox": [
+            3665,
+            773,
+            3694,
+            780
+          ]
+        },
+        {
+          "measure": 110,
+          "y": 588,
+          "source_label_bbox": [
+            3665,
+            581,
+            3694,
+            588
+          ]
+        },
+        {
+          "measure": 111,
+          "y": 396,
+          "source_label_bbox": [
+            3665,
+            389,
+            3694,
+            396
+          ]
+        },
+        {
+          "measure": 112,
+          "y": 204,
+          "source_label_bbox": [
+            3665,
+            197,
+            3694,
+            204
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780,
+        732,
+        684,
+        636,
+        588,
+        540,
+        492,
+        444,
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "lane_image_top": 192,
+      "y_bottom": 972,
+      "end_measure_exclusive": 112,
+      "owned_start": {
+        "measure": 108,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 112,
+        "beat_offset": 0.0
+      },
+      "y_top": 204.0
+    },
+    {
+      "id": 30,
+      "column_id": 30,
+      "column_index": 30,
+      "xcol": 3820,
+      "lane_x": 3820,
+      "lane_right": 3875,
+      "start_measure": 112,
+      "printed_last_measure": 116,
+      "anchors": [
+        {
+          "measure": 112,
+          "y": 972,
+          "source_label_bbox": [
+            3790,
+            965,
+            3819,
+            972
+          ]
+        },
+        {
+          "measure": 113,
+          "y": 780,
+          "source_label_bbox": [
+            3790,
+            773,
+            3819,
+            780
+          ]
+        },
+        {
+          "measure": 114,
+          "y": 588,
+          "source_label_bbox": [
+            3790,
+            581,
+            3819,
+            588
+          ]
+        },
+        {
+          "measure": 115,
+          "y": 396,
+          "source_label_bbox": [
+            3790,
+            389,
+            3819,
+            396
+          ]
+        },
+        {
+          "measure": 116,
+          "y": 204,
+          "source_label_bbox": [
+            3790,
+            197,
+            3819,
+            204
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780,
+        732,
+        684,
+        636,
+        588,
+        540,
+        492,
+        444,
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "lane_image_top": 192,
+      "y_bottom": 972,
+      "end_measure_exclusive": 116,
+      "owned_start": {
+        "measure": 112,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 116,
+        "beat_offset": 0.0
+      },
+      "y_top": 204.0
+    },
+    {
+      "id": 31,
+      "column_id": 31,
+      "column_index": 31,
+      "xcol": 3945,
+      "lane_x": 3945,
+      "lane_right": 4000,
+      "start_measure": 116,
+      "printed_last_measure": 120,
+      "anchors": [
+        {
+          "measure": 116,
+          "y": 972,
+          "source_label_bbox": [
+            3915,
+            965,
+            3944,
+            972
+          ]
+        },
+        {
+          "measure": 117,
+          "y": 780,
+          "source_label_bbox": [
+            3915,
+            773,
+            3944,
+            780
+          ]
+        },
+        {
+          "measure": 118,
+          "y": 588,
+          "source_label_bbox": [
+            3915,
+            581,
+            3944,
+            588
+          ]
+        },
+        {
+          "measure": 119,
+          "y": 396,
+          "source_label_bbox": [
+            3915,
+            389,
+            3944,
+            396
+          ]
+        },
+        {
+          "measure": 120,
+          "y": 204,
+          "source_label_bbox": [
+            3915,
+            197,
+            3944,
+            204
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780,
+        732,
+        684,
+        636,
+        588,
+        540,
+        492,
+        444,
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "lane_image_top": 192,
+      "y_bottom": 972,
+      "end_measure_exclusive": 120,
+      "owned_start": {
+        "measure": 116,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 120,
+        "beat_offset": 0.0
+      },
+      "y_top": 204.0
+    },
+    {
+      "id": 32,
+      "column_id": 32,
+      "column_index": 32,
+      "xcol": 4070,
+      "lane_x": 4070,
+      "lane_right": 4125,
+      "start_measure": 120,
+      "printed_last_measure": 124,
+      "anchors": [
+        {
+          "measure": 120,
+          "y": 972,
+          "source_label_bbox": [
+            4040,
+            965,
+            4069,
+            972
+          ]
+        },
+        {
+          "measure": 121,
+          "y": 780,
+          "source_label_bbox": [
+            4040,
+            773,
+            4069,
+            780
+          ]
+        },
+        {
+          "measure": 122,
+          "y": 588,
+          "source_label_bbox": [
+            4040,
+            581,
+            4069,
+            588
+          ]
+        },
+        {
+          "measure": 123,
+          "y": 396,
+          "source_label_bbox": [
+            4040,
+            389,
+            4069,
+            396
+          ]
+        },
+        {
+          "measure": 124,
+          "y": 204,
+          "source_label_bbox": [
+            4040,
+            197,
+            4069,
+            204
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780,
+        732,
+        684,
+        636,
+        588,
+        540,
+        492,
+        444,
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "lane_image_top": 192,
+      "y_bottom": 972,
+      "end_measure_exclusive": 124,
+      "owned_start": {
+        "measure": 120,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 124,
+        "beat_offset": 0.0
+      },
+      "y_top": 204.0
+    },
+    {
+      "id": 33,
+      "column_id": 33,
+      "column_index": 33,
+      "xcol": 4195,
+      "lane_x": 4195,
+      "lane_right": 4250,
+      "start_measure": 124,
+      "printed_last_measure": 128,
+      "anchors": [
+        {
+          "measure": 124,
+          "y": 972,
+          "source_label_bbox": [
+            4165,
+            965,
+            4194,
+            972
+          ]
+        },
+        {
+          "measure": 125,
+          "y": 780,
+          "source_label_bbox": [
+            4165,
+            773,
+            4194,
+            780
+          ]
+        },
+        {
+          "measure": 126,
+          "y": 588,
+          "source_label_bbox": [
+            4165,
+            581,
+            4194,
+            588
+          ]
+        },
+        {
+          "measure": 127,
+          "y": 396,
+          "source_label_bbox": [
+            4165,
+            389,
+            4194,
+            396
+          ]
+        },
+        {
+          "measure": 128,
+          "y": 204,
+          "source_label_bbox": [
+            4165,
+            197,
+            4194,
+            204
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780,
+        732,
+        684,
+        636,
+        588,
+        540,
+        492,
+        444,
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "lane_image_top": 192,
+      "y_bottom": 972,
+      "end_measure_exclusive": 128,
+      "owned_start": {
+        "measure": 124,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 128,
+        "beat_offset": 0.0
+      },
+      "y_top": 204.0
+    },
+    {
+      "id": 34,
+      "column_id": 34,
+      "column_index": 34,
+      "xcol": 4320,
+      "lane_x": 4320,
+      "lane_right": 4375,
+      "start_measure": 128,
+      "printed_last_measure": 132,
+      "anchors": [
+        {
+          "measure": 128,
+          "y": 972,
+          "source_label_bbox": [
+            4290,
+            965,
+            4319,
+            972
+          ]
+        },
+        {
+          "measure": 129,
+          "y": 780,
+          "source_label_bbox": [
+            4290,
+            773,
+            4319,
+            780
+          ]
+        },
+        {
+          "measure": 130,
+          "y": 588,
+          "source_label_bbox": [
+            4290,
+            581,
+            4319,
+            588
+          ]
+        },
+        {
+          "measure": 131,
+          "y": 348,
+          "source_label_bbox": [
+            4290,
+            341,
+            4319,
+            348
+          ]
+        },
+        {
+          "measure": 132,
+          "y": 156,
+          "source_label_bbox": [
+            4290,
+            149,
+            4319,
+            156
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780,
+        732,
+        684,
+        636,
+        588,
+        540,
+        492,
+        444,
+        396,
+        348,
+        300,
+        252,
+        204,
+        156
+      ],
+      "lane_image_top": 144,
+      "y_bottom": 972,
+      "end_measure_exclusive": 132,
+      "owned_start": {
+        "measure": 128,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 132,
+        "beat_offset": 0.0
+      },
+      "y_top": 156.0
+    },
+    {
+      "id": 35,
+      "column_id": 35,
+      "column_index": 35,
+      "xcol": 4445,
+      "lane_x": 4445,
+      "lane_right": 4500,
+      "start_measure": 132,
+      "printed_last_measure": 135,
+      "anchors": [
+        {
+          "measure": 132,
+          "y": 972,
+          "source_label_bbox": [
+            4415,
+            965,
+            4444,
+            972
+          ]
+        },
+        {
+          "measure": 133,
+          "y": 780,
+          "source_label_bbox": [
+            4415,
+            773,
+            4444,
+            780
+          ]
+        },
+        {
+          "measure": 134,
+          "y": 588,
+          "source_label_bbox": [
+            4415,
+            581,
+            4444,
+            588
+          ]
+        },
+        {
+          "measure": 135,
+          "y": 396,
+          "source_label_bbox": [
+            4415,
+            389,
+            4444,
+            396
+          ]
+        }
+      ],
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780,
+        732,
+        684,
+        636,
+        588,
+        540,
+        492,
+        444,
+        396,
+        348
+      ],
+      "lane_image_top": 336,
+      "y_bottom": 972,
+      "end_measure_exclusive": 135,
+      "owned_start": {
+        "measure": 132,
+        "beat_offset": 0.0
+      },
+      "owned_end": {
+        "measure": 135,
+        "beat_offset": 1.25
+      },
+      "y_top": 336.0
+    }
+  ],
+  "measures": [
+    {
+      "measure": 1,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780
+      ],
+      "source_column_id": 0,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 0.0,
+      "global_beat_start": 0.0,
+      "absolute_beat_end": 4.0,
+      "global_beat_end": 4.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 2,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780
+      ],
+      "source_column_id": 1,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 4.0,
+      "global_beat_start": 4.0,
+      "absolute_beat_end": 8.0,
+      "global_beat_end": 8.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 3,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        780,
+        732,
+        684,
+        636,
+        588
+      ],
+      "source_column_id": 1,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 8.0,
+      "global_beat_start": 8.0,
+      "absolute_beat_end": 12.0,
+      "global_beat_end": 12.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 4,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        588,
+        540,
+        492,
+        444,
+        396
+      ],
+      "source_column_id": 1,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 12.0,
+      "global_beat_start": 12.0,
+      "absolute_beat_end": 16.0,
+      "global_beat_end": 16.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 5,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780
+      ],
+      "source_column_id": 2,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 16.0,
+      "global_beat_start": 16.0,
+      "absolute_beat_end": 20.0,
+      "global_beat_end": 20.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 6,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        780,
+        732,
+        684,
+        636,
+        588
+      ],
+      "source_column_id": 2,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 20.0,
+      "global_beat_start": 20.0,
+      "absolute_beat_end": 24.0,
+      "global_beat_end": 24.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 7,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        588,
+        540,
+        492,
+        444,
+        396
+      ],
+      "source_column_id": 2,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 24.0,
+      "global_beat_start": 24.0,
+      "absolute_beat_end": 28.0,
+      "global_beat_end": 28.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 8,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "source_column_id": 2,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 28.0,
+      "global_beat_start": 28.0,
+      "absolute_beat_end": 32.0,
+      "global_beat_end": 32.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 9,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780
+      ],
+      "source_column_id": 3,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 32.0,
+      "global_beat_start": 32.0,
+      "absolute_beat_end": 36.0,
+      "global_beat_end": 36.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 10,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        780,
+        732,
+        684,
+        636,
+        588
+      ],
+      "source_column_id": 3,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 36.0,
+      "global_beat_start": 36.0,
+      "absolute_beat_end": 40.0,
+      "global_beat_end": 40.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 11,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        588,
+        540,
+        492,
+        444,
+        396
+      ],
+      "source_column_id": 3,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 40.0,
+      "global_beat_start": 40.0,
+      "absolute_beat_end": 44.0,
+      "global_beat_end": 44.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 12,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "source_column_id": 3,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 44.0,
+      "global_beat_start": 44.0,
+      "absolute_beat_end": 48.0,
+      "global_beat_end": 48.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 13,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780
+      ],
+      "source_column_id": 4,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 48.0,
+      "global_beat_start": 48.0,
+      "absolute_beat_end": 52.0,
+      "global_beat_end": 52.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 14,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        780,
+        732,
+        684,
+        636,
+        588
+      ],
+      "source_column_id": 4,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 52.0,
+      "global_beat_start": 52.0,
+      "absolute_beat_end": 56.0,
+      "global_beat_end": 56.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 15,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        588,
+        540,
+        492,
+        444,
+        396
+      ],
+      "source_column_id": 4,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 56.0,
+      "global_beat_start": 56.0,
+      "absolute_beat_end": 60.0,
+      "global_beat_end": 60.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 16,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "source_column_id": 4,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 60.0,
+      "global_beat_start": 60.0,
+      "absolute_beat_end": 64.0,
+      "global_beat_end": 64.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 17,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780
+      ],
+      "source_column_id": 5,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 64.0,
+      "global_beat_start": 64.0,
+      "absolute_beat_end": 68.0,
+      "global_beat_end": 68.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 18,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        780,
+        732,
+        684,
+        636,
+        588
+      ],
+      "source_column_id": 5,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 68.0,
+      "global_beat_start": 68.0,
+      "absolute_beat_end": 72.0,
+      "global_beat_end": 72.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 19,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        588,
+        540,
+        492,
+        444,
+        396
+      ],
+      "source_column_id": 5,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 72.0,
+      "global_beat_start": 72.0,
+      "absolute_beat_end": 76.0,
+      "global_beat_end": 76.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 20,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "source_column_id": 5,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 76.0,
+      "global_beat_start": 76.0,
+      "absolute_beat_end": 80.0,
+      "global_beat_end": 80.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 21,
+      "beats_per_measure": 5,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780,
+        732
+      ],
+      "source_column_id": 6,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 80.0,
+      "global_beat_start": 80.0,
+      "absolute_beat_end": 85.0,
+      "global_beat_end": 85.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 22,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        732,
+        684,
+        636,
+        588,
+        540
+      ],
+      "source_column_id": 6,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 85.0,
+      "global_beat_start": 85.0,
+      "absolute_beat_end": 89.0,
+      "global_beat_end": 89.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 23,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780
+      ],
+      "source_column_id": 7,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 89.0,
+      "global_beat_start": 89.0,
+      "absolute_beat_end": 93.0,
+      "global_beat_end": 93.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 24,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        780,
+        732,
+        684,
+        636,
+        588
+      ],
+      "source_column_id": 7,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 93.0,
+      "global_beat_start": 93.0,
+      "absolute_beat_end": 97.0,
+      "global_beat_end": 97.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 25,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        588,
+        540,
+        492,
+        444,
+        396
+      ],
+      "source_column_id": 7,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 97.0,
+      "global_beat_start": 97.0,
+      "absolute_beat_end": 101.0,
+      "global_beat_end": 101.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 26,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "source_column_id": 7,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 101.0,
+      "global_beat_start": 101.0,
+      "absolute_beat_end": 105.0,
+      "global_beat_end": 105.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 27,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780
+      ],
+      "source_column_id": 8,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 105.0,
+      "global_beat_start": 105.0,
+      "absolute_beat_end": 109.0,
+      "global_beat_end": 109.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 28,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        780,
+        732,
+        684,
+        636,
+        588
+      ],
+      "source_column_id": 8,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 109.0,
+      "global_beat_start": 109.0,
+      "absolute_beat_end": 113.0,
+      "global_beat_end": 113.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 29,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        588,
+        540,
+        492,
+        444,
+        396
+      ],
+      "source_column_id": 8,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 113.0,
+      "global_beat_start": 113.0,
+      "absolute_beat_end": 117.0,
+      "global_beat_end": 117.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 30,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "source_column_id": 8,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 117.0,
+      "global_beat_start": 117.0,
+      "absolute_beat_end": 121.0,
+      "global_beat_end": 121.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 31,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780
+      ],
+      "source_column_id": 9,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 121.0,
+      "global_beat_start": 121.0,
+      "absolute_beat_end": 125.0,
+      "global_beat_end": 125.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 32,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        780,
+        732,
+        684,
+        636,
+        588
+      ],
+      "source_column_id": 9,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 125.0,
+      "global_beat_start": 125.0,
+      "absolute_beat_end": 129.0,
+      "global_beat_end": 129.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 33,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        588,
+        540,
+        492,
+        444,
+        396
+      ],
+      "source_column_id": 9,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 129.0,
+      "global_beat_start": 129.0,
+      "absolute_beat_end": 133.0,
+      "global_beat_end": 133.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 34,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "source_column_id": 9,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 133.0,
+      "global_beat_start": 133.0,
+      "absolute_beat_end": 137.0,
+      "global_beat_end": 137.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 35,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780
+      ],
+      "source_column_id": 10,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 137.0,
+      "global_beat_start": 137.0,
+      "absolute_beat_end": 141.0,
+      "global_beat_end": 141.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 36,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        780,
+        732,
+        684,
+        636,
+        588
+      ],
+      "source_column_id": 10,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 141.0,
+      "global_beat_start": 141.0,
+      "absolute_beat_end": 145.0,
+      "global_beat_end": 145.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 37,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        588,
+        540,
+        492,
+        444,
+        396
+      ],
+      "source_column_id": 10,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 145.0,
+      "global_beat_start": 145.0,
+      "absolute_beat_end": 149.0,
+      "global_beat_end": 149.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 38,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "source_column_id": 10,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 149.0,
+      "global_beat_start": 149.0,
+      "absolute_beat_end": 153.0,
+      "global_beat_end": 153.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 39,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780
+      ],
+      "source_column_id": 11,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 153.0,
+      "global_beat_start": 153.0,
+      "absolute_beat_end": 157.0,
+      "global_beat_end": 157.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 40,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        780,
+        732,
+        684,
+        636,
+        588
+      ],
+      "source_column_id": 11,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 157.0,
+      "global_beat_start": 157.0,
+      "absolute_beat_end": 161.0,
+      "global_beat_end": 161.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 41,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        588,
+        540,
+        492,
+        444,
+        396
+      ],
+      "source_column_id": 11,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 161.0,
+      "global_beat_start": 161.0,
+      "absolute_beat_end": 165.0,
+      "global_beat_end": 165.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 42,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "source_column_id": 11,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 165.0,
+      "global_beat_start": 165.0,
+      "absolute_beat_end": 169.0,
+      "global_beat_end": 169.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 43,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780
+      ],
+      "source_column_id": 12,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 169.0,
+      "global_beat_start": 169.0,
+      "absolute_beat_end": 173.0,
+      "global_beat_end": 173.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 44,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        780,
+        732,
+        684,
+        636,
+        588
+      ],
+      "source_column_id": 12,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 173.0,
+      "global_beat_start": 173.0,
+      "absolute_beat_end": 177.0,
+      "global_beat_end": 177.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 45,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        588,
+        540,
+        492,
+        444,
+        396
+      ],
+      "source_column_id": 12,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 177.0,
+      "global_beat_start": 177.0,
+      "absolute_beat_end": 181.0,
+      "global_beat_end": 181.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 46,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "source_column_id": 12,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 181.0,
+      "global_beat_start": 181.0,
+      "absolute_beat_end": 185.0,
+      "global_beat_end": 185.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 47,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780
+      ],
+      "source_column_id": 13,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 185.0,
+      "global_beat_start": 185.0,
+      "absolute_beat_end": 189.0,
+      "global_beat_end": 189.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 48,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        780,
+        732,
+        684,
+        636,
+        588
+      ],
+      "source_column_id": 13,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 189.0,
+      "global_beat_start": 189.0,
+      "absolute_beat_end": 193.0,
+      "global_beat_end": 193.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 49,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        588,
+        540,
+        492,
+        444,
+        396
+      ],
+      "source_column_id": 13,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 193.0,
+      "global_beat_start": 193.0,
+      "absolute_beat_end": 197.0,
+      "global_beat_end": 197.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 50,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "source_column_id": 13,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 197.0,
+      "global_beat_start": 197.0,
+      "absolute_beat_end": 201.0,
+      "global_beat_end": 201.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 51,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780
+      ],
+      "source_column_id": 14,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 201.0,
+      "global_beat_start": 201.0,
+      "absolute_beat_end": 205.0,
+      "global_beat_end": 205.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 52,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        780,
+        732,
+        684,
+        636,
+        588
+      ],
+      "source_column_id": 14,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 205.0,
+      "global_beat_start": 205.0,
+      "absolute_beat_end": 209.0,
+      "global_beat_end": 209.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 53,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        588,
+        540,
+        492,
+        444,
+        396
+      ],
+      "source_column_id": 14,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 209.0,
+      "global_beat_start": 209.0,
+      "absolute_beat_end": 213.0,
+      "global_beat_end": 213.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 54,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "source_column_id": 14,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 213.0,
+      "global_beat_start": 213.0,
+      "absolute_beat_end": 217.0,
+      "global_beat_end": 217.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 55,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780
+      ],
+      "source_column_id": 15,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 217.0,
+      "global_beat_start": 217.0,
+      "absolute_beat_end": 221.0,
+      "global_beat_end": 221.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 56,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        780,
+        732,
+        684,
+        636,
+        588
+      ],
+      "source_column_id": 15,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 221.0,
+      "global_beat_start": 221.0,
+      "absolute_beat_end": 225.0,
+      "global_beat_end": 225.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 57,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        588,
+        540,
+        492,
+        444,
+        396
+      ],
+      "source_column_id": 15,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 225.0,
+      "global_beat_start": 225.0,
+      "absolute_beat_end": 229.0,
+      "global_beat_end": 229.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 58,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "source_column_id": 15,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 229.0,
+      "global_beat_start": 229.0,
+      "absolute_beat_end": 233.0,
+      "global_beat_end": 233.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 59,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780
+      ],
+      "source_column_id": 16,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 233.0,
+      "global_beat_start": 233.0,
+      "absolute_beat_end": 237.0,
+      "global_beat_end": 237.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 60,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        780,
+        732,
+        684,
+        636,
+        588
+      ],
+      "source_column_id": 16,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 237.0,
+      "global_beat_start": 237.0,
+      "absolute_beat_end": 241.0,
+      "global_beat_end": 241.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 61,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 96,
+      "grid_rows": [
+        588,
+        492,
+        396,
+        300,
+        204
+      ],
+      "source_column_id": 16,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 241.0,
+      "global_beat_start": 241.0,
+      "absolute_beat_end": 245.0,
+      "global_beat_end": 245.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 62,
+      "beats_per_measure": 3,
+      "pixels_per_beat": 96,
+      "grid_rows": [
+        972,
+        876,
+        780,
+        684
+      ],
+      "source_column_id": 17,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 245.0,
+      "global_beat_start": 245.0,
+      "absolute_beat_end": 248.0,
+      "global_beat_end": 248.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 63,
+      "beats_per_measure": 3,
+      "pixels_per_beat": 96,
+      "grid_rows": [
+        684,
+        588,
+        492,
+        396
+      ],
+      "source_column_id": 17,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 248.0,
+      "global_beat_start": 248.0,
+      "absolute_beat_end": 251.0,
+      "global_beat_end": 251.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 64,
+      "beats_per_measure": 2,
+      "pixels_per_beat": 96,
+      "grid_rows": [
+        972,
+        876,
+        780
+      ],
+      "source_column_id": 18,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 251.0,
+      "global_beat_start": 251.0,
+      "absolute_beat_end": 253.0,
+      "global_beat_end": 253.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 65,
+      "beats_per_measure": 2,
+      "pixels_per_beat": 96,
+      "grid_rows": [
+        780,
+        684,
+        588
+      ],
+      "source_column_id": 18,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 253.0,
+      "global_beat_start": 253.0,
+      "absolute_beat_end": 255.0,
+      "global_beat_end": 255.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 66,
+      "beats_per_measure": 2,
+      "pixels_per_beat": 96,
+      "grid_rows": [
+        588,
+        492,
+        396
+      ],
+      "source_column_id": 18,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 255.0,
+      "global_beat_start": 255.0,
+      "absolute_beat_end": 257.0,
+      "global_beat_end": 257.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 67,
+      "beats_per_measure": 2,
+      "pixels_per_beat": 96,
+      "grid_rows": [
+        396,
+        300,
+        204
+      ],
+      "source_column_id": 18,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 257.0,
+      "global_beat_start": 257.0,
+      "absolute_beat_end": 259.0,
+      "global_beat_end": 259.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 68,
+      "beats_per_measure": 2,
+      "pixels_per_beat": 96,
+      "grid_rows": [
+        972,
+        876,
+        780
+      ],
+      "source_column_id": 19,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 259.0,
+      "global_beat_start": 259.0,
+      "absolute_beat_end": 261.0,
+      "global_beat_end": 261.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 69,
+      "beats_per_measure": 2,
+      "pixels_per_beat": 96,
+      "grid_rows": [
+        780,
+        684,
+        588
+      ],
+      "source_column_id": 19,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 261.0,
+      "global_beat_start": 261.0,
+      "absolute_beat_end": 263.0,
+      "global_beat_end": 263.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 70,
+      "beats_per_measure": 2,
+      "pixels_per_beat": 96,
+      "grid_rows": [
+        588,
+        492,
+        396
+      ],
+      "source_column_id": 19,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 263.0,
+      "global_beat_start": 263.0,
+      "absolute_beat_end": 265.0,
+      "global_beat_end": 265.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 71,
+      "beats_per_measure": 2,
+      "pixels_per_beat": 96,
+      "grid_rows": [
+        396,
+        300,
+        204
+      ],
+      "source_column_id": 19,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 265.0,
+      "global_beat_start": 265.0,
+      "absolute_beat_end": 267.0,
+      "global_beat_end": 267.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 72,
+      "beats_per_measure": 2,
+      "pixels_per_beat": 96,
+      "grid_rows": [
+        972,
+        876,
+        780
+      ],
+      "source_column_id": 20,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 267.0,
+      "global_beat_start": 267.0,
+      "absolute_beat_end": 269.0,
+      "global_beat_end": 269.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 73,
+      "beats_per_measure": 2,
+      "pixels_per_beat": 96,
+      "grid_rows": [
+        780,
+        684,
+        588
+      ],
+      "source_column_id": 20,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 269.0,
+      "global_beat_start": 269.0,
+      "absolute_beat_end": 271.0,
+      "global_beat_end": 271.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 74,
+      "beats_per_measure": 2,
+      "pixels_per_beat": 96,
+      "grid_rows": [
+        588,
+        492,
+        396
+      ],
+      "source_column_id": 20,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 271.0,
+      "global_beat_start": 271.0,
+      "absolute_beat_end": 273.0,
+      "global_beat_end": 273.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 75,
+      "beats_per_measure": 2,
+      "pixels_per_beat": 96,
+      "grid_rows": [
+        396,
+        300,
+        204
+      ],
+      "source_column_id": 20,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 273.0,
+      "global_beat_start": 273.0,
+      "absolute_beat_end": 275.0,
+      "global_beat_end": 275.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 76,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 96,
+      "grid_rows": [
+        972,
+        876,
+        780,
+        684,
+        588
+      ],
+      "source_column_id": 21,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 275.0,
+      "global_beat_start": 275.0,
+      "absolute_beat_end": 279.0,
+      "global_beat_end": 279.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 77,
+      "beats_per_measure": 3,
+      "pixels_per_beat": 72,
+      "grid_rows": [
+        588,
+        516,
+        444,
+        372
+      ],
+      "source_column_id": 21,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 279.0,
+      "global_beat_start": 279.0,
+      "absolute_beat_end": 282.0,
+      "global_beat_end": 282.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 78,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        372,
+        324,
+        276,
+        228,
+        180
+      ],
+      "source_column_id": 21,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 282.0,
+      "global_beat_start": 282.0,
+      "absolute_beat_end": 286.0,
+      "global_beat_end": 286.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 79,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780
+      ],
+      "source_column_id": 22,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 286.0,
+      "global_beat_start": 286.0,
+      "absolute_beat_end": 290.0,
+      "global_beat_end": 290.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 80,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        780,
+        732,
+        684,
+        636,
+        588
+      ],
+      "source_column_id": 22,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 290.0,
+      "global_beat_start": 290.0,
+      "absolute_beat_end": 294.0,
+      "global_beat_end": 294.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 81,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        588,
+        540,
+        492,
+        444,
+        396
+      ],
+      "source_column_id": 22,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 294.0,
+      "global_beat_start": 294.0,
+      "absolute_beat_end": 298.0,
+      "global_beat_end": 298.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 82,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "source_column_id": 22,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 298.0,
+      "global_beat_start": 298.0,
+      "absolute_beat_end": 302.0,
+      "global_beat_end": 302.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 83,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780
+      ],
+      "source_column_id": 23,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 302.0,
+      "global_beat_start": 302.0,
+      "absolute_beat_end": 306.0,
+      "global_beat_end": 306.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 84,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        780,
+        732,
+        684,
+        636,
+        588
+      ],
+      "source_column_id": 23,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 306.0,
+      "global_beat_start": 306.0,
+      "absolute_beat_end": 310.0,
+      "global_beat_end": 310.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 85,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        588,
+        540,
+        492,
+        444,
+        396
+      ],
+      "source_column_id": 23,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 310.0,
+      "global_beat_start": 310.0,
+      "absolute_beat_end": 314.0,
+      "global_beat_end": 314.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 86,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "source_column_id": 23,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 314.0,
+      "global_beat_start": 314.0,
+      "absolute_beat_end": 318.0,
+      "global_beat_end": 318.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 87,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780
+      ],
+      "source_column_id": 24,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 318.0,
+      "global_beat_start": 318.0,
+      "absolute_beat_end": 322.0,
+      "global_beat_end": 322.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 88,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        780,
+        732,
+        684,
+        636,
+        588
+      ],
+      "source_column_id": 24,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 322.0,
+      "global_beat_start": 322.0,
+      "absolute_beat_end": 326.0,
+      "global_beat_end": 326.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 89,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        588,
+        540,
+        492,
+        444,
+        396
+      ],
+      "source_column_id": 24,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 326.0,
+      "global_beat_start": 326.0,
+      "absolute_beat_end": 330.0,
+      "global_beat_end": 330.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 90,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "source_column_id": 24,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 330.0,
+      "global_beat_start": 330.0,
+      "absolute_beat_end": 334.0,
+      "global_beat_end": 334.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 91,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780
+      ],
+      "source_column_id": 25,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 334.0,
+      "global_beat_start": 334.0,
+      "absolute_beat_end": 338.0,
+      "global_beat_end": 338.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 92,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        780,
+        732,
+        684,
+        636,
+        588
+      ],
+      "source_column_id": 25,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 338.0,
+      "global_beat_start": 338.0,
+      "absolute_beat_end": 342.0,
+      "global_beat_end": 342.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 93,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        588,
+        540,
+        492,
+        444,
+        396
+      ],
+      "source_column_id": 25,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 342.0,
+      "global_beat_start": 342.0,
+      "absolute_beat_end": 346.0,
+      "global_beat_end": 346.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 94,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "source_column_id": 25,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 346.0,
+      "global_beat_start": 346.0,
+      "absolute_beat_end": 350.0,
+      "global_beat_end": 350.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 95,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780
+      ],
+      "source_column_id": 26,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 350.0,
+      "global_beat_start": 350.0,
+      "absolute_beat_end": 354.0,
+      "global_beat_end": 354.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 96,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        780,
+        732,
+        684,
+        636,
+        588
+      ],
+      "source_column_id": 26,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 354.0,
+      "global_beat_start": 354.0,
+      "absolute_beat_end": 358.0,
+      "global_beat_end": 358.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 97,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        588,
+        540,
+        492,
+        444,
+        396
+      ],
+      "source_column_id": 26,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 358.0,
+      "global_beat_start": 358.0,
+      "absolute_beat_end": 362.0,
+      "global_beat_end": 362.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 98,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "source_column_id": 26,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 362.0,
+      "global_beat_start": 362.0,
+      "absolute_beat_end": 366.0,
+      "global_beat_end": 366.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 99,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780
+      ],
+      "source_column_id": 27,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 366.0,
+      "global_beat_start": 366.0,
+      "absolute_beat_end": 370.0,
+      "global_beat_end": 370.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 100,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        780,
+        732,
+        684,
+        636,
+        588
+      ],
+      "source_column_id": 27,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 370.0,
+      "global_beat_start": 370.0,
+      "absolute_beat_end": 374.0,
+      "global_beat_end": 374.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 101,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        588,
+        540,
+        492,
+        444,
+        396
+      ],
+      "source_column_id": 27,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 374.0,
+      "global_beat_start": 374.0,
+      "absolute_beat_end": 378.0,
+      "global_beat_end": 378.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 102,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "source_column_id": 27,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 378.0,
+      "global_beat_start": 378.0,
+      "absolute_beat_end": 382.0,
+      "global_beat_end": 382.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 103,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        204,
+        156,
+        108,
+        60,
+        12
+      ],
+      "source_column_id": 27,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 382.0,
+      "global_beat_start": 382.0,
+      "absolute_beat_end": 386.0,
+      "global_beat_end": 386.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 104,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780
+      ],
+      "source_column_id": 28,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 386.0,
+      "global_beat_start": 386.0,
+      "absolute_beat_end": 390.0,
+      "global_beat_end": 390.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 105,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        780,
+        732,
+        684,
+        636,
+        588
+      ],
+      "source_column_id": 28,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 390.0,
+      "global_beat_start": 390.0,
+      "absolute_beat_end": 394.0,
+      "global_beat_end": 394.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 106,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        588,
+        540,
+        492,
+        444,
+        396
+      ],
+      "source_column_id": 28,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 394.0,
+      "global_beat_start": 394.0,
+      "absolute_beat_end": 398.0,
+      "global_beat_end": 398.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 107,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "source_column_id": 28,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 398.0,
+      "global_beat_start": 398.0,
+      "absolute_beat_end": 402.0,
+      "global_beat_end": 402.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 108,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780
+      ],
+      "source_column_id": 29,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 402.0,
+      "global_beat_start": 402.0,
+      "absolute_beat_end": 406.0,
+      "global_beat_end": 406.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 109,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        780,
+        732,
+        684,
+        636,
+        588
+      ],
+      "source_column_id": 29,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 406.0,
+      "global_beat_start": 406.0,
+      "absolute_beat_end": 410.0,
+      "global_beat_end": 410.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 110,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        588,
+        540,
+        492,
+        444,
+        396
+      ],
+      "source_column_id": 29,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 410.0,
+      "global_beat_start": 410.0,
+      "absolute_beat_end": 414.0,
+      "global_beat_end": 414.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 111,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "source_column_id": 29,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 414.0,
+      "global_beat_start": 414.0,
+      "absolute_beat_end": 418.0,
+      "global_beat_end": 418.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 112,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780
+      ],
+      "source_column_id": 30,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 418.0,
+      "global_beat_start": 418.0,
+      "absolute_beat_end": 422.0,
+      "global_beat_end": 422.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 113,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        780,
+        732,
+        684,
+        636,
+        588
+      ],
+      "source_column_id": 30,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 422.0,
+      "global_beat_start": 422.0,
+      "absolute_beat_end": 426.0,
+      "global_beat_end": 426.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 114,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        588,
+        540,
+        492,
+        444,
+        396
+      ],
+      "source_column_id": 30,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 426.0,
+      "global_beat_start": 426.0,
+      "absolute_beat_end": 430.0,
+      "global_beat_end": 430.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 115,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "source_column_id": 30,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 430.0,
+      "global_beat_start": 430.0,
+      "absolute_beat_end": 434.0,
+      "global_beat_end": 434.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 116,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780
+      ],
+      "source_column_id": 31,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 434.0,
+      "global_beat_start": 434.0,
+      "absolute_beat_end": 438.0,
+      "global_beat_end": 438.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 117,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        780,
+        732,
+        684,
+        636,
+        588
+      ],
+      "source_column_id": 31,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 438.0,
+      "global_beat_start": 438.0,
+      "absolute_beat_end": 442.0,
+      "global_beat_end": 442.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 118,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        588,
+        540,
+        492,
+        444,
+        396
+      ],
+      "source_column_id": 31,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 442.0,
+      "global_beat_start": 442.0,
+      "absolute_beat_end": 446.0,
+      "global_beat_end": 446.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 119,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "source_column_id": 31,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 446.0,
+      "global_beat_start": 446.0,
+      "absolute_beat_end": 450.0,
+      "global_beat_end": 450.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 120,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780
+      ],
+      "source_column_id": 32,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 450.0,
+      "global_beat_start": 450.0,
+      "absolute_beat_end": 454.0,
+      "global_beat_end": 454.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 121,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        780,
+        732,
+        684,
+        636,
+        588
+      ],
+      "source_column_id": 32,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 454.0,
+      "global_beat_start": 454.0,
+      "absolute_beat_end": 458.0,
+      "global_beat_end": 458.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 122,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        588,
+        540,
+        492,
+        444,
+        396
+      ],
+      "source_column_id": 32,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 458.0,
+      "global_beat_start": 458.0,
+      "absolute_beat_end": 462.0,
+      "global_beat_end": 462.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 123,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "source_column_id": 32,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 462.0,
+      "global_beat_start": 462.0,
+      "absolute_beat_end": 466.0,
+      "global_beat_end": 466.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 124,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780
+      ],
+      "source_column_id": 33,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 466.0,
+      "global_beat_start": 466.0,
+      "absolute_beat_end": 470.0,
+      "global_beat_end": 470.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 125,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        780,
+        732,
+        684,
+        636,
+        588
+      ],
+      "source_column_id": 33,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 470.0,
+      "global_beat_start": 470.0,
+      "absolute_beat_end": 474.0,
+      "global_beat_end": 474.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 126,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        588,
+        540,
+        492,
+        444,
+        396
+      ],
+      "source_column_id": 33,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 474.0,
+      "global_beat_start": 474.0,
+      "absolute_beat_end": 478.0,
+      "global_beat_end": 478.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 127,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        396,
+        348,
+        300,
+        252,
+        204
+      ],
+      "source_column_id": 33,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 478.0,
+      "global_beat_start": 478.0,
+      "absolute_beat_end": 482.0,
+      "global_beat_end": 482.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 128,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780
+      ],
+      "source_column_id": 34,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 482.0,
+      "global_beat_start": 482.0,
+      "absolute_beat_end": 486.0,
+      "global_beat_end": 486.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 129,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        780,
+        732,
+        684,
+        636,
+        588
+      ],
+      "source_column_id": 34,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 486.0,
+      "global_beat_start": 486.0,
+      "absolute_beat_end": 490.0,
+      "global_beat_end": 490.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 130,
+      "beats_per_measure": 5,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        588,
+        540,
+        492,
+        444,
+        396,
+        348
+      ],
+      "source_column_id": 34,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 490.0,
+      "global_beat_start": 490.0,
+      "absolute_beat_end": 495.0,
+      "global_beat_end": 495.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 131,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        348,
+        300,
+        252,
+        204,
+        156
+      ],
+      "source_column_id": 34,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 495.0,
+      "global_beat_start": 495.0,
+      "absolute_beat_end": 499.0,
+      "global_beat_end": 499.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 132,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        972,
+        924,
+        876,
+        828,
+        780
+      ],
+      "source_column_id": 35,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 499.0,
+      "global_beat_start": 499.0,
+      "absolute_beat_end": 503.0,
+      "global_beat_end": 503.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 133,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        780,
+        732,
+        684,
+        636,
+        588
+      ],
+      "source_column_id": 35,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 503.0,
+      "global_beat_start": 503.0,
+      "absolute_beat_end": 507.0,
+      "global_beat_end": 507.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 134,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        588,
+        540,
+        492,
+        444,
+        396
+      ],
+      "source_column_id": 35,
+      "source_evidence": "printed measure labels plus each horizontal quarter-beat grid line",
+      "absolute_beat_start": 507.0,
+      "global_beat_start": 507.0,
+      "absolute_beat_end": 511.0,
+      "global_beat_end": 511.0,
+      "meter_status": "image_inferred_pending_human_review"
+    },
+    {
+      "measure": 135,
+      "beats_per_measure": 4,
+      "pixels_per_beat": 48,
+      "grid_rows": [
+        396,
+        348
+      ],
+      "source_column_id": 35,
+      "source_evidence": "one quarter beat rendered above m135; full meter unknown; 4/4 assumed for empty tail only",
+      "uncertainty": "partially_rendered_empty_tail_meter_unconfirmed",
+      "absolute_beat_start": 511.0,
+      "global_beat_start": 511.0,
+      "absolute_beat_end": 515.0,
+      "global_beat_end": 515.0,
+      "meter_status": "image_inferred_pending_human_review"
+    }
+  ],
+  "measure_segments": [
+    {
+      "measure": 1,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 0,
+      "xcol": 70,
+      "y_start": 972,
+      "y_end": 780,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 0.0,
+      "absolute_beat_end": 4.0
+    },
+    {
+      "measure": 2,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 1,
+      "xcol": 195,
+      "y_start": 972,
+      "y_end": 780,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 4.0,
+      "absolute_beat_end": 8.0
+    },
+    {
+      "measure": 3,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 1,
+      "xcol": 195,
+      "y_start": 780,
+      "y_end": 588,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 8.0,
+      "absolute_beat_end": 12.0
+    },
+    {
+      "measure": 4,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 1,
+      "xcol": 195,
+      "y_start": 588,
+      "y_end": 396,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 12.0,
+      "absolute_beat_end": 16.0
+    },
+    {
+      "measure": 5,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 2,
+      "xcol": 320,
+      "y_start": 972,
+      "y_end": 780,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 16.0,
+      "absolute_beat_end": 20.0
+    },
+    {
+      "measure": 6,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 2,
+      "xcol": 320,
+      "y_start": 780,
+      "y_end": 588,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 20.0,
+      "absolute_beat_end": 24.0
+    },
+    {
+      "measure": 7,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 2,
+      "xcol": 320,
+      "y_start": 588,
+      "y_end": 396,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 24.0,
+      "absolute_beat_end": 28.0
+    },
+    {
+      "measure": 8,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 2,
+      "xcol": 320,
+      "y_start": 396,
+      "y_end": 204,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 28.0,
+      "absolute_beat_end": 32.0
+    },
+    {
+      "measure": 9,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 3,
+      "xcol": 445,
+      "y_start": 972,
+      "y_end": 780,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 32.0,
+      "absolute_beat_end": 36.0
+    },
+    {
+      "measure": 10,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 3,
+      "xcol": 445,
+      "y_start": 780,
+      "y_end": 588,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 36.0,
+      "absolute_beat_end": 40.0
+    },
+    {
+      "measure": 11,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 3,
+      "xcol": 445,
+      "y_start": 588,
+      "y_end": 396,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 40.0,
+      "absolute_beat_end": 44.0
+    },
+    {
+      "measure": 12,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 3,
+      "xcol": 445,
+      "y_start": 396,
+      "y_end": 204,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 44.0,
+      "absolute_beat_end": 48.0
+    },
+    {
+      "measure": 13,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 4,
+      "xcol": 570,
+      "y_start": 972,
+      "y_end": 780,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 48.0,
+      "absolute_beat_end": 52.0
+    },
+    {
+      "measure": 14,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 4,
+      "xcol": 570,
+      "y_start": 780,
+      "y_end": 588,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 52.0,
+      "absolute_beat_end": 56.0
+    },
+    {
+      "measure": 15,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 4,
+      "xcol": 570,
+      "y_start": 588,
+      "y_end": 396,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 56.0,
+      "absolute_beat_end": 60.0
+    },
+    {
+      "measure": 16,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 4,
+      "xcol": 570,
+      "y_start": 396,
+      "y_end": 204,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 60.0,
+      "absolute_beat_end": 64.0
+    },
+    {
+      "measure": 17,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 5,
+      "xcol": 695,
+      "y_start": 972,
+      "y_end": 780,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 64.0,
+      "absolute_beat_end": 68.0
+    },
+    {
+      "measure": 18,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 5,
+      "xcol": 695,
+      "y_start": 780,
+      "y_end": 588,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 68.0,
+      "absolute_beat_end": 72.0
+    },
+    {
+      "measure": 19,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 5,
+      "xcol": 695,
+      "y_start": 588,
+      "y_end": 396,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 72.0,
+      "absolute_beat_end": 76.0
+    },
+    {
+      "measure": 20,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 5,
+      "xcol": 695,
+      "y_start": 396,
+      "y_end": 204,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 76.0,
+      "absolute_beat_end": 80.0
+    },
+    {
+      "measure": 21,
+      "beat_start": 0.0,
+      "beat_end": 5.0,
+      "column_id": 6,
+      "xcol": 820,
+      "y_start": 972,
+      "y_end": 732,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 80.0,
+      "absolute_beat_end": 85.0
+    },
+    {
+      "measure": 22,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 6,
+      "xcol": 820,
+      "y_start": 732,
+      "y_end": 540,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 85.0,
+      "absolute_beat_end": 89.0
+    },
+    {
+      "measure": 23,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 7,
+      "xcol": 945,
+      "y_start": 972,
+      "y_end": 780,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 89.0,
+      "absolute_beat_end": 93.0
+    },
+    {
+      "measure": 24,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 7,
+      "xcol": 945,
+      "y_start": 780,
+      "y_end": 588,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 93.0,
+      "absolute_beat_end": 97.0
+    },
+    {
+      "measure": 25,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 7,
+      "xcol": 945,
+      "y_start": 588,
+      "y_end": 396,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 97.0,
+      "absolute_beat_end": 101.0
+    },
+    {
+      "measure": 26,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 7,
+      "xcol": 945,
+      "y_start": 396,
+      "y_end": 204,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 101.0,
+      "absolute_beat_end": 105.0
+    },
+    {
+      "measure": 27,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 8,
+      "xcol": 1070,
+      "y_start": 972,
+      "y_end": 780,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 105.0,
+      "absolute_beat_end": 109.0
+    },
+    {
+      "measure": 28,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 8,
+      "xcol": 1070,
+      "y_start": 780,
+      "y_end": 588,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 109.0,
+      "absolute_beat_end": 113.0
+    },
+    {
+      "measure": 29,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 8,
+      "xcol": 1070,
+      "y_start": 588,
+      "y_end": 396,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 113.0,
+      "absolute_beat_end": 117.0
+    },
+    {
+      "measure": 30,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 8,
+      "xcol": 1070,
+      "y_start": 396,
+      "y_end": 204,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 117.0,
+      "absolute_beat_end": 121.0
+    },
+    {
+      "measure": 31,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 9,
+      "xcol": 1195,
+      "y_start": 972,
+      "y_end": 780,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 121.0,
+      "absolute_beat_end": 125.0
+    },
+    {
+      "measure": 32,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 9,
+      "xcol": 1195,
+      "y_start": 780,
+      "y_end": 588,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 125.0,
+      "absolute_beat_end": 129.0
+    },
+    {
+      "measure": 33,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 9,
+      "xcol": 1195,
+      "y_start": 588,
+      "y_end": 396,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 129.0,
+      "absolute_beat_end": 133.0
+    },
+    {
+      "measure": 34,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 9,
+      "xcol": 1195,
+      "y_start": 396,
+      "y_end": 204,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 133.0,
+      "absolute_beat_end": 137.0
+    },
+    {
+      "measure": 35,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 10,
+      "xcol": 1320,
+      "y_start": 972,
+      "y_end": 780,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 137.0,
+      "absolute_beat_end": 141.0
+    },
+    {
+      "measure": 36,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 10,
+      "xcol": 1320,
+      "y_start": 780,
+      "y_end": 588,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 141.0,
+      "absolute_beat_end": 145.0
+    },
+    {
+      "measure": 37,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 10,
+      "xcol": 1320,
+      "y_start": 588,
+      "y_end": 396,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 145.0,
+      "absolute_beat_end": 149.0
+    },
+    {
+      "measure": 38,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 10,
+      "xcol": 1320,
+      "y_start": 396,
+      "y_end": 204,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 149.0,
+      "absolute_beat_end": 153.0
+    },
+    {
+      "measure": 39,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 11,
+      "xcol": 1445,
+      "y_start": 972,
+      "y_end": 780,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 153.0,
+      "absolute_beat_end": 157.0
+    },
+    {
+      "measure": 40,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 11,
+      "xcol": 1445,
+      "y_start": 780,
+      "y_end": 588,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 157.0,
+      "absolute_beat_end": 161.0
+    },
+    {
+      "measure": 41,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 11,
+      "xcol": 1445,
+      "y_start": 588,
+      "y_end": 396,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 161.0,
+      "absolute_beat_end": 165.0
+    },
+    {
+      "measure": 42,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 11,
+      "xcol": 1445,
+      "y_start": 396,
+      "y_end": 204,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 165.0,
+      "absolute_beat_end": 169.0
+    },
+    {
+      "measure": 43,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 12,
+      "xcol": 1570,
+      "y_start": 972,
+      "y_end": 780,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 169.0,
+      "absolute_beat_end": 173.0
+    },
+    {
+      "measure": 44,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 12,
+      "xcol": 1570,
+      "y_start": 780,
+      "y_end": 588,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 173.0,
+      "absolute_beat_end": 177.0
+    },
+    {
+      "measure": 45,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 12,
+      "xcol": 1570,
+      "y_start": 588,
+      "y_end": 396,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 177.0,
+      "absolute_beat_end": 181.0
+    },
+    {
+      "measure": 46,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 12,
+      "xcol": 1570,
+      "y_start": 396,
+      "y_end": 204,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 181.0,
+      "absolute_beat_end": 185.0
+    },
+    {
+      "measure": 47,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 13,
+      "xcol": 1695,
+      "y_start": 972,
+      "y_end": 780,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 185.0,
+      "absolute_beat_end": 189.0
+    },
+    {
+      "measure": 48,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 13,
+      "xcol": 1695,
+      "y_start": 780,
+      "y_end": 588,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 189.0,
+      "absolute_beat_end": 193.0
+    },
+    {
+      "measure": 49,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 13,
+      "xcol": 1695,
+      "y_start": 588,
+      "y_end": 396,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 193.0,
+      "absolute_beat_end": 197.0
+    },
+    {
+      "measure": 50,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 13,
+      "xcol": 1695,
+      "y_start": 396,
+      "y_end": 204,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 197.0,
+      "absolute_beat_end": 201.0
+    },
+    {
+      "measure": 51,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 14,
+      "xcol": 1820,
+      "y_start": 972,
+      "y_end": 780,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 201.0,
+      "absolute_beat_end": 205.0
+    },
+    {
+      "measure": 52,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 14,
+      "xcol": 1820,
+      "y_start": 780,
+      "y_end": 588,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 205.0,
+      "absolute_beat_end": 209.0
+    },
+    {
+      "measure": 53,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 14,
+      "xcol": 1820,
+      "y_start": 588,
+      "y_end": 396,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 209.0,
+      "absolute_beat_end": 213.0
+    },
+    {
+      "measure": 54,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 14,
+      "xcol": 1820,
+      "y_start": 396,
+      "y_end": 204,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 213.0,
+      "absolute_beat_end": 217.0
+    },
+    {
+      "measure": 55,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 15,
+      "xcol": 1945,
+      "y_start": 972,
+      "y_end": 780,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 217.0,
+      "absolute_beat_end": 221.0
+    },
+    {
+      "measure": 56,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 15,
+      "xcol": 1945,
+      "y_start": 780,
+      "y_end": 588,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 221.0,
+      "absolute_beat_end": 225.0
+    },
+    {
+      "measure": 57,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 15,
+      "xcol": 1945,
+      "y_start": 588,
+      "y_end": 396,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 225.0,
+      "absolute_beat_end": 229.0
+    },
+    {
+      "measure": 58,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 15,
+      "xcol": 1945,
+      "y_start": 396,
+      "y_end": 204,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 229.0,
+      "absolute_beat_end": 233.0
+    },
+    {
+      "measure": 59,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 16,
+      "xcol": 2070,
+      "y_start": 972,
+      "y_end": 780,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 233.0,
+      "absolute_beat_end": 237.0
+    },
+    {
+      "measure": 60,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 16,
+      "xcol": 2070,
+      "y_start": 780,
+      "y_end": 588,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 237.0,
+      "absolute_beat_end": 241.0
+    },
+    {
+      "measure": 61,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 16,
+      "xcol": 2070,
+      "y_start": 588,
+      "y_end": 204,
+      "pixels_per_beat": 96,
+      "absolute_beat_start": 241.0,
+      "absolute_beat_end": 245.0
+    },
+    {
+      "measure": 62,
+      "beat_start": 0.0,
+      "beat_end": 3.0,
+      "column_id": 17,
+      "xcol": 2195,
+      "y_start": 972,
+      "y_end": 684,
+      "pixels_per_beat": 96,
+      "absolute_beat_start": 245.0,
+      "absolute_beat_end": 248.0
+    },
+    {
+      "measure": 63,
+      "beat_start": 0.0,
+      "beat_end": 3.0,
+      "column_id": 17,
+      "xcol": 2195,
+      "y_start": 684,
+      "y_end": 396,
+      "pixels_per_beat": 96,
+      "absolute_beat_start": 248.0,
+      "absolute_beat_end": 251.0
+    },
+    {
+      "measure": 64,
+      "beat_start": 0.0,
+      "beat_end": 2.0,
+      "column_id": 18,
+      "xcol": 2320,
+      "y_start": 972,
+      "y_end": 780,
+      "pixels_per_beat": 96,
+      "absolute_beat_start": 251.0,
+      "absolute_beat_end": 253.0
+    },
+    {
+      "measure": 65,
+      "beat_start": 0.0,
+      "beat_end": 2.0,
+      "column_id": 18,
+      "xcol": 2320,
+      "y_start": 780,
+      "y_end": 588,
+      "pixels_per_beat": 96,
+      "absolute_beat_start": 253.0,
+      "absolute_beat_end": 255.0
+    },
+    {
+      "measure": 66,
+      "beat_start": 0.0,
+      "beat_end": 2.0,
+      "column_id": 18,
+      "xcol": 2320,
+      "y_start": 588,
+      "y_end": 396,
+      "pixels_per_beat": 96,
+      "absolute_beat_start": 255.0,
+      "absolute_beat_end": 257.0
+    },
+    {
+      "measure": 67,
+      "beat_start": 0.0,
+      "beat_end": 2.0,
+      "column_id": 18,
+      "xcol": 2320,
+      "y_start": 396,
+      "y_end": 204,
+      "pixels_per_beat": 96,
+      "absolute_beat_start": 257.0,
+      "absolute_beat_end": 259.0
+    },
+    {
+      "measure": 68,
+      "beat_start": 0.0,
+      "beat_end": 2.0,
+      "column_id": 19,
+      "xcol": 2445,
+      "y_start": 972,
+      "y_end": 780,
+      "pixels_per_beat": 96,
+      "absolute_beat_start": 259.0,
+      "absolute_beat_end": 261.0
+    },
+    {
+      "measure": 69,
+      "beat_start": 0.0,
+      "beat_end": 2.0,
+      "column_id": 19,
+      "xcol": 2445,
+      "y_start": 780,
+      "y_end": 588,
+      "pixels_per_beat": 96,
+      "absolute_beat_start": 261.0,
+      "absolute_beat_end": 263.0
+    },
+    {
+      "measure": 70,
+      "beat_start": 0.0,
+      "beat_end": 2.0,
+      "column_id": 19,
+      "xcol": 2445,
+      "y_start": 588,
+      "y_end": 396,
+      "pixels_per_beat": 96,
+      "absolute_beat_start": 263.0,
+      "absolute_beat_end": 265.0
+    },
+    {
+      "measure": 71,
+      "beat_start": 0.0,
+      "beat_end": 2.0,
+      "column_id": 19,
+      "xcol": 2445,
+      "y_start": 396,
+      "y_end": 204,
+      "pixels_per_beat": 96,
+      "absolute_beat_start": 265.0,
+      "absolute_beat_end": 267.0
+    },
+    {
+      "measure": 72,
+      "beat_start": 0.0,
+      "beat_end": 2.0,
+      "column_id": 20,
+      "xcol": 2570,
+      "y_start": 972,
+      "y_end": 780,
+      "pixels_per_beat": 96,
+      "absolute_beat_start": 267.0,
+      "absolute_beat_end": 269.0
+    },
+    {
+      "measure": 73,
+      "beat_start": 0.0,
+      "beat_end": 2.0,
+      "column_id": 20,
+      "xcol": 2570,
+      "y_start": 780,
+      "y_end": 588,
+      "pixels_per_beat": 96,
+      "absolute_beat_start": 269.0,
+      "absolute_beat_end": 271.0
+    },
+    {
+      "measure": 74,
+      "beat_start": 0.0,
+      "beat_end": 2.0,
+      "column_id": 20,
+      "xcol": 2570,
+      "y_start": 588,
+      "y_end": 396,
+      "pixels_per_beat": 96,
+      "absolute_beat_start": 271.0,
+      "absolute_beat_end": 273.0
+    },
+    {
+      "measure": 75,
+      "beat_start": 0.0,
+      "beat_end": 2.0,
+      "column_id": 20,
+      "xcol": 2570,
+      "y_start": 396,
+      "y_end": 204,
+      "pixels_per_beat": 96,
+      "absolute_beat_start": 273.0,
+      "absolute_beat_end": 275.0
+    },
+    {
+      "measure": 76,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 21,
+      "xcol": 2695,
+      "y_start": 972,
+      "y_end": 588,
+      "pixels_per_beat": 96,
+      "absolute_beat_start": 275.0,
+      "absolute_beat_end": 279.0
+    },
+    {
+      "measure": 77,
+      "beat_start": 0.0,
+      "beat_end": 3.0,
+      "column_id": 21,
+      "xcol": 2695,
+      "y_start": 588,
+      "y_end": 372,
+      "pixels_per_beat": 72,
+      "absolute_beat_start": 279.0,
+      "absolute_beat_end": 282.0
+    },
+    {
+      "measure": 78,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 21,
+      "xcol": 2695,
+      "y_start": 372,
+      "y_end": 180,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 282.0,
+      "absolute_beat_end": 286.0
+    },
+    {
+      "measure": 79,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 22,
+      "xcol": 2820,
+      "y_start": 972,
+      "y_end": 780,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 286.0,
+      "absolute_beat_end": 290.0
+    },
+    {
+      "measure": 80,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 22,
+      "xcol": 2820,
+      "y_start": 780,
+      "y_end": 588,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 290.0,
+      "absolute_beat_end": 294.0
+    },
+    {
+      "measure": 81,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 22,
+      "xcol": 2820,
+      "y_start": 588,
+      "y_end": 396,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 294.0,
+      "absolute_beat_end": 298.0
+    },
+    {
+      "measure": 82,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 22,
+      "xcol": 2820,
+      "y_start": 396,
+      "y_end": 204,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 298.0,
+      "absolute_beat_end": 302.0
+    },
+    {
+      "measure": 83,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 23,
+      "xcol": 2945,
+      "y_start": 972,
+      "y_end": 780,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 302.0,
+      "absolute_beat_end": 306.0
+    },
+    {
+      "measure": 84,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 23,
+      "xcol": 2945,
+      "y_start": 780,
+      "y_end": 588,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 306.0,
+      "absolute_beat_end": 310.0
+    },
+    {
+      "measure": 85,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 23,
+      "xcol": 2945,
+      "y_start": 588,
+      "y_end": 396,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 310.0,
+      "absolute_beat_end": 314.0
+    },
+    {
+      "measure": 86,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 23,
+      "xcol": 2945,
+      "y_start": 396,
+      "y_end": 204,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 314.0,
+      "absolute_beat_end": 318.0
+    },
+    {
+      "measure": 87,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 24,
+      "xcol": 3070,
+      "y_start": 972,
+      "y_end": 780,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 318.0,
+      "absolute_beat_end": 322.0
+    },
+    {
+      "measure": 88,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 24,
+      "xcol": 3070,
+      "y_start": 780,
+      "y_end": 588,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 322.0,
+      "absolute_beat_end": 326.0
+    },
+    {
+      "measure": 89,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 24,
+      "xcol": 3070,
+      "y_start": 588,
+      "y_end": 396,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 326.0,
+      "absolute_beat_end": 330.0
+    },
+    {
+      "measure": 90,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 24,
+      "xcol": 3070,
+      "y_start": 396,
+      "y_end": 204,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 330.0,
+      "absolute_beat_end": 334.0
+    },
+    {
+      "measure": 91,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 25,
+      "xcol": 3195,
+      "y_start": 972,
+      "y_end": 780,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 334.0,
+      "absolute_beat_end": 338.0
+    },
+    {
+      "measure": 92,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 25,
+      "xcol": 3195,
+      "y_start": 780,
+      "y_end": 588,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 338.0,
+      "absolute_beat_end": 342.0
+    },
+    {
+      "measure": 93,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 25,
+      "xcol": 3195,
+      "y_start": 588,
+      "y_end": 396,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 342.0,
+      "absolute_beat_end": 346.0
+    },
+    {
+      "measure": 94,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 25,
+      "xcol": 3195,
+      "y_start": 396,
+      "y_end": 204,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 346.0,
+      "absolute_beat_end": 350.0
+    },
+    {
+      "measure": 95,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 26,
+      "xcol": 3320,
+      "y_start": 972,
+      "y_end": 780,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 350.0,
+      "absolute_beat_end": 354.0
+    },
+    {
+      "measure": 96,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 26,
+      "xcol": 3320,
+      "y_start": 780,
+      "y_end": 588,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 354.0,
+      "absolute_beat_end": 358.0
+    },
+    {
+      "measure": 97,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 26,
+      "xcol": 3320,
+      "y_start": 588,
+      "y_end": 396,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 358.0,
+      "absolute_beat_end": 362.0
+    },
+    {
+      "measure": 98,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 26,
+      "xcol": 3320,
+      "y_start": 396,
+      "y_end": 204,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 362.0,
+      "absolute_beat_end": 366.0
+    },
+    {
+      "measure": 99,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 27,
+      "xcol": 3445,
+      "y_start": 972,
+      "y_end": 780,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 366.0,
+      "absolute_beat_end": 370.0
+    },
+    {
+      "measure": 100,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 27,
+      "xcol": 3445,
+      "y_start": 780,
+      "y_end": 588,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 370.0,
+      "absolute_beat_end": 374.0
+    },
+    {
+      "measure": 101,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 27,
+      "xcol": 3445,
+      "y_start": 588,
+      "y_end": 396,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 374.0,
+      "absolute_beat_end": 378.0
+    },
+    {
+      "measure": 102,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 27,
+      "xcol": 3445,
+      "y_start": 396,
+      "y_end": 204,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 378.0,
+      "absolute_beat_end": 382.0
+    },
+    {
+      "measure": 103,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 27,
+      "xcol": 3445,
+      "y_start": 204,
+      "y_end": 12,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 382.0,
+      "absolute_beat_end": 386.0
+    },
+    {
+      "measure": 104,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 28,
+      "xcol": 3570,
+      "y_start": 972,
+      "y_end": 780,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 386.0,
+      "absolute_beat_end": 390.0
+    },
+    {
+      "measure": 105,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 28,
+      "xcol": 3570,
+      "y_start": 780,
+      "y_end": 588,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 390.0,
+      "absolute_beat_end": 394.0
+    },
+    {
+      "measure": 106,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 28,
+      "xcol": 3570,
+      "y_start": 588,
+      "y_end": 396,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 394.0,
+      "absolute_beat_end": 398.0
+    },
+    {
+      "measure": 107,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 28,
+      "xcol": 3570,
+      "y_start": 396,
+      "y_end": 204,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 398.0,
+      "absolute_beat_end": 402.0
+    },
+    {
+      "measure": 108,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 29,
+      "xcol": 3695,
+      "y_start": 972,
+      "y_end": 780,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 402.0,
+      "absolute_beat_end": 406.0
+    },
+    {
+      "measure": 109,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 29,
+      "xcol": 3695,
+      "y_start": 780,
+      "y_end": 588,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 406.0,
+      "absolute_beat_end": 410.0
+    },
+    {
+      "measure": 110,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 29,
+      "xcol": 3695,
+      "y_start": 588,
+      "y_end": 396,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 410.0,
+      "absolute_beat_end": 414.0
+    },
+    {
+      "measure": 111,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 29,
+      "xcol": 3695,
+      "y_start": 396,
+      "y_end": 204,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 414.0,
+      "absolute_beat_end": 418.0
+    },
+    {
+      "measure": 112,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 30,
+      "xcol": 3820,
+      "y_start": 972,
+      "y_end": 780,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 418.0,
+      "absolute_beat_end": 422.0
+    },
+    {
+      "measure": 113,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 30,
+      "xcol": 3820,
+      "y_start": 780,
+      "y_end": 588,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 422.0,
+      "absolute_beat_end": 426.0
+    },
+    {
+      "measure": 114,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 30,
+      "xcol": 3820,
+      "y_start": 588,
+      "y_end": 396,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 426.0,
+      "absolute_beat_end": 430.0
+    },
+    {
+      "measure": 115,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 30,
+      "xcol": 3820,
+      "y_start": 396,
+      "y_end": 204,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 430.0,
+      "absolute_beat_end": 434.0
+    },
+    {
+      "measure": 116,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 31,
+      "xcol": 3945,
+      "y_start": 972,
+      "y_end": 780,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 434.0,
+      "absolute_beat_end": 438.0
+    },
+    {
+      "measure": 117,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 31,
+      "xcol": 3945,
+      "y_start": 780,
+      "y_end": 588,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 438.0,
+      "absolute_beat_end": 442.0
+    },
+    {
+      "measure": 118,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 31,
+      "xcol": 3945,
+      "y_start": 588,
+      "y_end": 396,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 442.0,
+      "absolute_beat_end": 446.0
+    },
+    {
+      "measure": 119,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 31,
+      "xcol": 3945,
+      "y_start": 396,
+      "y_end": 204,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 446.0,
+      "absolute_beat_end": 450.0
+    },
+    {
+      "measure": 120,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 32,
+      "xcol": 4070,
+      "y_start": 972,
+      "y_end": 780,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 450.0,
+      "absolute_beat_end": 454.0
+    },
+    {
+      "measure": 121,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 32,
+      "xcol": 4070,
+      "y_start": 780,
+      "y_end": 588,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 454.0,
+      "absolute_beat_end": 458.0
+    },
+    {
+      "measure": 122,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 32,
+      "xcol": 4070,
+      "y_start": 588,
+      "y_end": 396,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 458.0,
+      "absolute_beat_end": 462.0
+    },
+    {
+      "measure": 123,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 32,
+      "xcol": 4070,
+      "y_start": 396,
+      "y_end": 204,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 462.0,
+      "absolute_beat_end": 466.0
+    },
+    {
+      "measure": 124,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 33,
+      "xcol": 4195,
+      "y_start": 972,
+      "y_end": 780,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 466.0,
+      "absolute_beat_end": 470.0
+    },
+    {
+      "measure": 125,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 33,
+      "xcol": 4195,
+      "y_start": 780,
+      "y_end": 588,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 470.0,
+      "absolute_beat_end": 474.0
+    },
+    {
+      "measure": 126,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 33,
+      "xcol": 4195,
+      "y_start": 588,
+      "y_end": 396,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 474.0,
+      "absolute_beat_end": 478.0
+    },
+    {
+      "measure": 127,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 33,
+      "xcol": 4195,
+      "y_start": 396,
+      "y_end": 204,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 478.0,
+      "absolute_beat_end": 482.0
+    },
+    {
+      "measure": 128,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 34,
+      "xcol": 4320,
+      "y_start": 972,
+      "y_end": 780,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 482.0,
+      "absolute_beat_end": 486.0
+    },
+    {
+      "measure": 129,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 34,
+      "xcol": 4320,
+      "y_start": 780,
+      "y_end": 588,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 486.0,
+      "absolute_beat_end": 490.0
+    },
+    {
+      "measure": 130,
+      "beat_start": 0.0,
+      "beat_end": 5.0,
+      "column_id": 34,
+      "xcol": 4320,
+      "y_start": 588,
+      "y_end": 348,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 490.0,
+      "absolute_beat_end": 495.0
+    },
+    {
+      "measure": 131,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 34,
+      "xcol": 4320,
+      "y_start": 348,
+      "y_end": 156,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 495.0,
+      "absolute_beat_end": 499.0
+    },
+    {
+      "measure": 132,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 35,
+      "xcol": 4445,
+      "y_start": 972,
+      "y_end": 780,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 499.0,
+      "absolute_beat_end": 503.0
+    },
+    {
+      "measure": 133,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 35,
+      "xcol": 4445,
+      "y_start": 780,
+      "y_end": 588,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 503.0,
+      "absolute_beat_end": 507.0
+    },
+    {
+      "measure": 134,
+      "beat_start": 0.0,
+      "beat_end": 4.0,
+      "column_id": 35,
+      "xcol": 4445,
+      "y_start": 588,
+      "y_end": 396,
+      "pixels_per_beat": 48,
+      "absolute_beat_start": 507.0,
+      "absolute_beat_end": 511.0
+    },
+    {
+      "measure": 135,
+      "beat_start": 0.0,
+      "beat_end": 1.25,
+      "column_id": 35,
+      "xcol": 4445,
+      "y_start": 396,
+      "y_end": 336,
+      "pixels_per_beat": 48,
+      "partial_empty_tail": true,
+      "absolute_beat_start": 511.0,
+      "absolute_beat_end": 512.25
+    }
+  ],
+  "tempo_events": [
+    {
+      "measure": 1,
+      "beat_offset": 0.0,
+      "absolute_beat": 0.0,
+      "bpm": 234,
+      "source_column_id": 0,
+      "source_y": 972,
+      "source_label_bbox": [
+        125,
+        965,
+        170,
+        972
+      ],
+      "evidence": "exact glyph match of printed color-coded BPM label"
+    },
+    {
+      "measure": 61,
+      "beat_offset": 0.0,
+      "absolute_beat": 241.0,
+      "bpm": 117,
+      "source_column_id": 16,
+      "source_y": 588,
+      "source_label_bbox": [
+        2125,
+        581,
+        2170,
+        588
+      ],
+      "evidence": "exact glyph match of printed color-coded BPM label"
+    },
+    {
+      "measure": 77,
+      "beat_offset": 0.0,
+      "absolute_beat": 279.0,
+      "bpm": 140,
+      "source_column_id": 21,
+      "source_y": 588,
+      "source_label_bbox": [
+        2750,
+        581,
+        2795,
+        588
+      ],
+      "evidence": "exact glyph match of printed color-coded BPM label"
+    },
+    {
+      "measure": 78,
+      "beat_offset": 0.0,
+      "absolute_beat": 282.0,
+      "bpm": 175,
+      "source_column_id": 21,
+      "source_y": 372,
+      "source_label_bbox": [
+        2750,
+        365,
+        2795,
+        372
+      ],
+      "evidence": "exact glyph match of printed color-coded BPM label"
+    },
+    {
+      "measure": 78,
+      "beat_offset": 2.0,
+      "absolute_beat": 284.0,
+      "bpm": 199,
+      "source_column_id": 21,
+      "source_y": 276,
+      "source_label_bbox": [
+        2750,
+        269,
+        2795,
+        276
+      ],
+      "evidence": "exact glyph match of printed color-coded BPM label"
+    },
+    {
+      "measure": 79,
+      "beat_offset": 0.0,
+      "absolute_beat": 286.0,
+      "bpm": 214,
+      "source_column_id": 22,
+      "source_y": 972,
+      "source_label_bbox": [
+        2875,
+        965,
+        2920,
+        972
+      ],
+      "evidence": "exact glyph match of printed color-coded BPM label"
+    },
+    {
+      "measure": 79,
+      "beat_offset": 2.0,
+      "absolute_beat": 288.0,
+      "bpm": 234,
+      "source_column_id": 22,
+      "source_y": 876,
+      "source_label_bbox": [
+        2875,
+        869,
+        2920,
+        876
+      ],
+      "evidence": "exact glyph match of printed color-coded BPM label"
+    }
+  ],
+  "review_status": "pending_user",
+  "quarter_grid_interpretation": "Each 34-gray beat line counts one quarter note; unusual meter is retained.",
+  "chart_end": {
+    "measure": 135,
+    "beat_offset": 1.25,
+    "meaning": "rendered lane end; song/audio/chart timing end not proven",
+    "absolute_beat": 512.25,
+    "seconds_from_chart_start": 141.91724259240814
+  },
+  "uncertainties": [
+    "Last empty measure 135 is partially rendered; its full time signature is unconfirmed.",
+    "Image pixels per beat are measured from grid; they are not inferred from BPM.",
+    "Meters count printed quarter grid lines and are image-inferred, not official chart-file metadata.",
+    "Audio offset and stops are not encoded in this raster transcription."
+  ],
+  "last_observed_action": {
+    "measure": 131,
+    "beat_offset": 3.5,
+    "absolute_beat": 498.5,
+    "source_column_id": 34,
+    "source_boundary_y": 180,
+    "interpretation": "last BT-D chip bottom+1=180; pink knob ends at the same node, with a 3px graphic cap above it",
+    "quality": "image_inferred_pending_human_review",
+    "knob_endpoint_uncertainty_px": 3,
+    "knob_endpoint_uncertainty_beats": 0.0625,
+    "raw_layer_end_evidence": [
+      {
+        "layer": "buttons_normal.png",
+        "last_nonempty_column_id": 34,
+        "earliest_y_in_last_column": 177,
+        "final_column_35_is_empty": true
+      },
+      {
+        "layer": "holds_normal.png",
+        "last_nonempty_column_id": 33,
+        "earliest_y_in_last_column": 228,
+        "final_column_35_is_empty": true
+      },
+      {
+        "layer": "laser_left_normal.png",
+        "last_nonempty_column_id": 33,
+        "earliest_y_in_last_column": 573,
+        "final_column_35_is_empty": true
+      },
+      {
+        "layer": "laser_left_icon_normal.png",
+        "last_nonempty_column_id": 32,
+        "earliest_y_in_last_column": 585,
+        "final_column_35_is_empty": true
+      },
+      {
+        "layer": "laser_right_normal.png",
+        "last_nonempty_column_id": 34,
+        "earliest_y_in_last_column": 177,
+        "final_column_35_is_empty": true
+      },
+      {
+        "layer": "laser_right_icon_normal.png",
+        "last_nonempty_column_id": 34,
+        "earliest_y_in_last_column": 921,
+        "final_column_35_is_empty": true
+      }
+    ]
+  },
+  "validation": {
+    "printed_measure_labels_exactly_decoded": 170,
+    "consecutive_measure_numbers_verified": true,
+    "tempo_labels_exactly_decoded": 7,
+    "beat_point_roundtrips": 2184,
+    "maximum_absolute_beat_roundtrip_error": 0.0,
+    "every_complete_measure_has_regular_quarter_spacing": true,
+    "all_note_and_knob_layers_empty_in_column_35": true
+  }
+}

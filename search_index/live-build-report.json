@@ -1,0 +1,5218 @@
+{
+  "started_at_utc": "2026-10-23T18:23:58.297957+00:00",
+  "entries": 1923,
+  "updated": 101,
+  "metadata_updated": 0,
+  "unchanged": 524,
+  "deleted_or_excluded": 0,
+  "excluded": [
+    {
+      "chart_key": "0376-exh",
+      "reason": "status:failed"
+    },
+    {
+      "chart_key": "0811-exh",
+      "reason": "status:failed"
+    },
+    {
+      "chart_key": "0834-mxm",
+      "reason": "status:failed"
+    },
+    {
+      "chart_key": "0836-exh",
+      "reason": "status:failed"
+    },
+    {
+      "chart_key": "0914-exh",
+      "reason": "status:failed"
+    },
+    {
+      "chart_key": "1023-mxm",
+      "reason": "status:failed"
+    },
+    {
+      "chart_key": "1038-exh",
+      "reason": "status:failed"
+    },
+    {
+      "chart_key": "1378-mxm",
+      "reason": "status:failed"
+    },
+    {
+      "chart_key": "1488-mxm",
+      "reason": "status:failed"
+    },
+    {
+      "chart_key": "1547-exh",
+      "reason": "status:failed"
+    },
+    {
+      "chart_key": "1628-mxm",
+      "reason": "status:failed"
+    },
+    {
+      "chart_key": "1691-mxm",
+      "reason": "status:failed"
+    },
+    {
+      "chart_key": "1702-exh",
+      "reason": "status:failed"
+    },
+    {
+      "chart_key": "1786-mxm",
+      "reason": "status:running"
+    },
+    {
+      "chart_key": "1796-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1801-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1803-mxm",
+      "reason": "status:running"
+    },
+    {
+      "chart_key": "1804-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1806-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1812-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1815-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1816-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1818-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1821-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1823-mxm",
+      "reason": "status:running"
+    },
+    {
+      "chart_key": "1826-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1827-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1828-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1830-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1834-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1838-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1839-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1840-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1842-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1847-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1849-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1851-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1853-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1854-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1855-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1858-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1859-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1860-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1861-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1867-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1869-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1871-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1875-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1876-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1877-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1880-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1882-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1884-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1887-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1890-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1891-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1892-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1893-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1894-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1895-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1904-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1905-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1906-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1908-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1910-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1914-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1915-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1916-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1917-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1918-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1919-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1921-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1922-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1925-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1928-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1931-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1932-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1933-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1935-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1937-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1939-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1940-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1941-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1942-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1959-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1962-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1963-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1965-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1966-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1970-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1972-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1973-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1974-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1978-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1984-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1986-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1987-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1990-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1991-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1997-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1998-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2000-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2003-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2005-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2007-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2008-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2010-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2015-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2018-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2019-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2020-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2021-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2022-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2024-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2026-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2027-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2029-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2030-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2032-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2033-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2039-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2040-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2041-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2042-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2053-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2057-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2058-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2062-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2066-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2068-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2069-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2072-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2073-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2074-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2075-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2076-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2083-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2084-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2086-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2088-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2095-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2097-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2100-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2101-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2102-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2104-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2105-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2106-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2119-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2123-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2124-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2125-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2126-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2150-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2151-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2154-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2156-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2157-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2158-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2162-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2164-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2165-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2166-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2168-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2170-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2173-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2175-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2177-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2180-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2184-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2186-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2187-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2188-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2190-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2191-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2192-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2193-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2195-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2196-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2201-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2202-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2205-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2207-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2211-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2213-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2214-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2217-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2218-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2219-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2221-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2222-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2224-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2225-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2226-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2227-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2229-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2230-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2231-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2233-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2234-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2235-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2236-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2241-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2243-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2245-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2246-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2247-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2250-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2251-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2252-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2254-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2255-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2256-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2260-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2262-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2263-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2264-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2265-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2270-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2274-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2275-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2276-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2286-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2287-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2289-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2291-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2294-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2302-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2304-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2310-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2323-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2324-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2325-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2326-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2327-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2328-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2329-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2331-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2333-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2334-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2335-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2338-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2339-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2341-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2342-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2343-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2345-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2346-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2347-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2349-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2350-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2351-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2352-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2354-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2355-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2357-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2360-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2361-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2362-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2365-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2368-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2372-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2375-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2382-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2383-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2387-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2388-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2391-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2394-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2395-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2396-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2397-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2398-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2399-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2400-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2401-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2408-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2409-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2415-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2419-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0002-hvn",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0014-hvn",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0030-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0036-inf",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0037-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0044-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0047-inf",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0060-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0063-hvn",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0067-nabla",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0073-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0091-hvn",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0104-hvn",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0109-hvn",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0117-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0122-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0124-inf",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0126-inf",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0128-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0131-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0151-hvn",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0152-nabla",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0158-vvd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0166-hvn",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0173-hvn",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0180-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0183-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0184-hvn",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0211-vvd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0213-vvd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0216-vvd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0228-hvn",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0239-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0241-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0250-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0252-hvn",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0271-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0272-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0282-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0295-vvd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0299-vvd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0302-nabla",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0304-vvd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0315-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0332-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0333-vvd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0348-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0353-nabla",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0360-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0362-hvn",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0363-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0364-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0365-hvn",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0366-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0367-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0374-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0389-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0390-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0418-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0444-hvn",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0450-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0459-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0466-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0495-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0499-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0507-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0510-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0522-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0525-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0532-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0540-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0542-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0543-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0551-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0593-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0595-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0597-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0600-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0610-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0612-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0632-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0634-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0635-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0642-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0645-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0650-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0652-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0653-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0654-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0657-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0661-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0679-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0683-nabla",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0687-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0692-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0693-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0694-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0695-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0697-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0698-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0704-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0706-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0707-hvn",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0708-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0709-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0711-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0715-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0717-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0718-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0720-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0725-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0731-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0743-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0758-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0779-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0786-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0787-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0788-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0788-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0789-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0790-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0791-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0793-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0795-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0801-nabla",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0803-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0805-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0806-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0807-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0808-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0809-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0810-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0814-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0816-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0818-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0819-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0824-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0825-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0830-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0831-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0842-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0871-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0889-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0909-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0910-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0911-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0912-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0915-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0917-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0922-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0924-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0925-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0927-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0929-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0931-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0941-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0947-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0964-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0965-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0971-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0975-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0979-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0980-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0982-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0995-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1007-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1009-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1011-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1013-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1018-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1024-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1025-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1030-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1031-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1032-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1035-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1037-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1038-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1040-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1042-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1049-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1051-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1052-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1053-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1055-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1058-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1059-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1060-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1062-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1066-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1070-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1072-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1084-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1089-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1091-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1094-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1096-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1097-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1098-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1099-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1100-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1105-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1106-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1107-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1108-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1117-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1118-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1119-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1120-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1121-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1130-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1138-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1140-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1143-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1144-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1145-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1149-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1150-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1152-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1165-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1166-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1167-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1174-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1175-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1179-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1180-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1185-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1186-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1190-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1191-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1192-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1193-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1195-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1196-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1197-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1199-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1200-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1201-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1202-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1206-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1211-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1215-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1216-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1218-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1220-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1222-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1224-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1225-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1226-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1238-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1239-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1240-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1244-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1246-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1247-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1250-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1253-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1257-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1258-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1261-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1263-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1265-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1267-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1270-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1274-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1275-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1276-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1277-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1278-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1280-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1289-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1298-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1301-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1302-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1306-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1308-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1309-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1310-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1319-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1321-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1325-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1326-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1327-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1328-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1332-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1333-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1334-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1335-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1336-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1343-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1345-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1346-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1347-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1348-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1349-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1361-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1362-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1365-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1366-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1367-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1368-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1370-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1373-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1374-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1376-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1377-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1379-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1380-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1382-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1383-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1384-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1385-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1386-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1392-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1393-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1394-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1396-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1397-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1400-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1407-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1410-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1415-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1419-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1433-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1434-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1435-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1436-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1437-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1439-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1459-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1460-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1461-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1462-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1463-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1465-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1466-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1468-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1474-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1475-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1477-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1480-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1481-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1485-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1495-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1497-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1499-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1500-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1501-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1502-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1503-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1505-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1515-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1517-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1519-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1520-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1521-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1522-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1525-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1526-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1527-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1530-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1531-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1535-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1536-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1550-vvd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1551-vvd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1554-vvd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1555-vvd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1558-vvd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1560-vvd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1561-vvd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1562-vvd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1566-vvd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1571-vvd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1575-vvd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1577-vvd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1579-vvd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1580-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1584-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1585-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1586-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1587-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1589-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1590-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1592-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1594-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1598-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1599-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1601-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1602-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1603-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1607-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1608-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1610-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1611-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1613-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1614-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1618-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1619-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1620-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1625-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1630-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1631-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1632-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1640-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1641-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1642-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1646-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1647-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1651-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1652-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1660-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1665-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1666-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1668-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1670-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1671-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1676-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1679-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1680-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1682-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1683-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1684-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1689-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1693-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1695-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1696-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1697-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1699-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1701-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1703-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1704-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1705-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1708-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1710-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1712-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1713-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1714-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1715-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1718-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1722-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1725-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1727-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1728-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1735-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1738-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1741-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1742-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1743-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1744-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1745-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1747-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1753-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1766-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1767-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1774-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1775-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1776-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1777-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1778-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1779-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1780-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1781-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1782-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1783-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1784-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1785-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1787-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1788-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1789-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1790-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1791-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1794-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1795-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1797-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1800-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1807-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1808-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1809-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1810-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1811-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1813-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1819-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1820-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1822-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1824-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1825-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1829-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1832-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1833-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1835-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1837-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1841-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1843-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1844-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1846-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1848-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1850-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1852-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1862-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1863-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1864-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1865-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1866-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1868-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1870-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1872-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1883-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1885-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1886-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1888-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1889-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1896-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1897-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1898-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1899-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1900-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1901-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1902-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1903-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1907-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1909-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1912-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1913-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1920-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1923-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1924-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1926-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1927-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1929-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1930-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1934-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1936-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1943-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1944-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1945-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1946-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1947-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1948-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1949-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1950-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1951-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1952-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1953-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1954-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1955-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1956-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1957-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1958-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1960-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1964-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1967-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1968-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1969-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1971-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1975-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1976-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1977-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1979-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1980-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1983-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1985-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1988-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1989-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1992-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1993-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1994-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1995-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1996-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1999-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2001-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2002-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2004-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2006-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2009-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2011-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2012-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2013-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2014-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2016-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2017-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2023-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2025-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2028-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2031-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2037-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2038-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2043-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2044-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2045-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2046-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2047-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2048-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2049-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2050-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2051-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2052-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2054-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2055-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2056-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2059-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2061-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2063-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2064-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2065-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2067-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2070-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2077-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2078-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2079-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2080-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2081-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2082-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2085-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2087-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2089-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2090-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2091-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2092-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2093-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2094-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2096-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2098-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2099-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2103-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2107-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2108-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2109-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2110-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2111-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2112-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2113-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2114-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2115-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2116-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2117-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2118-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2120-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2121-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2122-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2127-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2128-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2129-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2130-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2131-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2132-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2133-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2134-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2135-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2136-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2137-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2138-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2139-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2140-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2141-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2142-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2143-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2144-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2145-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2146-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2147-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2148-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2149-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2152-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2153-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2155-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2159-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2160-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2161-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2163-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2167-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2169-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2174-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2176-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2178-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2179-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2181-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2182-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2183-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2185-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2189-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2194-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2197-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2198-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2199-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2200-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2203-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2204-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2206-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2208-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2209-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2210-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2212-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2215-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2216-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2220-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2223-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2228-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2232-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2237-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2238-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2239-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2240-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2242-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2244-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2249-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2253-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2257-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2258-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2259-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2261-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2266-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2267-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2268-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2269-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2271-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2272-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2277-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2278-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2281-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2282-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2283-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2284-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2285-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2288-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2293-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2295-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2296-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2298-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2299-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2301-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2303-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2305-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2306-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2307-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2308-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2309-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2311-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2313-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2314-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2315-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2317-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2318-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2319-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2320-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2330-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2332-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2336-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2337-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2340-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2344-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2348-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2353-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2356-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2358-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2359-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2363-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2364-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2366-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2367-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2369-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2370-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2371-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2373-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2374-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2376-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2377-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2378-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2380-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2384-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2385-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2386-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2389-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2392-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2393-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2402-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2403-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2404-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2405-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2406-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2407-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2410-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2411-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2412-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2413-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2414-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2416-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2417-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2418-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0073-inf",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0116-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0214-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0220-nabla",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0221-vvd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0229-hvn",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0247-vvd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0258-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0259-hvn",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0271-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0273-vvd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0289-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0339-vvd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0342-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0360-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0366-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0367-hvn",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0374-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0376-hvn",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0393-vvd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0418-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0443-hvn",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0450-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0469-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0495-hvn",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0525-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0532-vvd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0610-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0623-nabla",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0632-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0633-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0634-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0635-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0636-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0653-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0657-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0675-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0692-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0693-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0694-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0695-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0697-nabla",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0699-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0704-hvn",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0705-hvn",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0706-hvn",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0709-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0789-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0790-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0824-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0836-xcd",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0913-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0914-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0915-grv",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "0927-hvn",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1032-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1033-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1044-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1101-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1102-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1104-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1136-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1148-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1150-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1176-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1177-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1178-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1188-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1189-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1221-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1271-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1272-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1273-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1316-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1329-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1360-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1363-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1369-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1464-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1467-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1482-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1483-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1496-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1498-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1528-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1542-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1547-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1548-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1581-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1582-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1583-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1588-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1591-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1593-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1612-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1639-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1648-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1659-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1661-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1662-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1664-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1672-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1674-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1678-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1681-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1702-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1734-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1736-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1762-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1763-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1764-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1765-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1768-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1769-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1770-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1771-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1772-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1773-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1812-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1847-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1849-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1854-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1887-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1890-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1891-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1892-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1893-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1894-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1895-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1906-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1908-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1910-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1919-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1921-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1938-exh",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1939-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1940-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1941-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1942-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1963-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1970-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1972-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1973-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1974-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1978-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "1997-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2010-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2034-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2039-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2040-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2041-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2042-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2062-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2083-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2084-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2086-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2088-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2097-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2119-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2123-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2124-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2150-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2151-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2154-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2158-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2164-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2168-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2170-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2171-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2177-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2180-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2188-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2190-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2191-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2201-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2202-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2222-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2225-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2226-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2227-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2230-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2233-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2246-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2250-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2254-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2255-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2256-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2262-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2263-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2264-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2275-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2286-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2310-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2321-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2322-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2323-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2324-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2325-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2326-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2327-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2328-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2329-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2331-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2338-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2341-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2346-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2347-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2349-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2355-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2361-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2362-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2372-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2375-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2382-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2394-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2395-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2396-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2397-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2398-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2399-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2400-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2407-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2408-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2409-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2413-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2415-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2419-mxm",
+      "reason": "status:missing"
+    },
+    {
+      "chart_key": "2253-mxm",
+      "reason": "status:failed"
+    },
+    {
+      "chart_key": "2406-mxm",
+      "reason": "status:failed"
+    }
+  ],
+  "charts_read": 625,
+  "source_bytes_read": 634541304,
+  "tokenizer_version": "1.0.1",
+  "index_version": "1.0.0",
+  "generation": 1012,
+  "charts": 625,
+  "onsets": 391618,
+  "postings": 1172979,
+  "excluded_count": 1298,
+  "excluded_reasons": {
+    "status:failed": 15,
+    "status:running": 3,
+    "status:missing": 1280
+  },
+  "elapsed_seconds": 16.8395243,
+  "db_bytes": 142454784
+}

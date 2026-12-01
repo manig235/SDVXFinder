@@ -1,0 +1,15 @@
+{
+  "recorded_date": "2026-10-25",
+  "source": "explicit_user_feedback",
+  "observation": "JSON으로 복원한 직각 노브의 방향이 보이지 않는다. 기존처럼 진입 지점을 표현해 달라는 요청.",
+  "reference": {
+    "song": "Pure Ruby",
+    "difficulty": "MXM",
+    "measure": 48,
+    "user_image": "samples/user-feedback/2026-10-25/slam-entry-original-feedback.png"
+  },
+  "implementation": "tools/json-chart-renderer.js",
+  "rule": "표시용 JSON의 from_position에 세로 진입 꼬리와 밝은 캡을 표시한다. 노브 색상으로 이동 방향을 추정하지 않는다.",
+  "boundary": "시간·출발·도착 위치와 분석/검색 데이터 및 간략화 규칙을 변경하지 않는 표시 보완.",
+  "preview": "benchmarks/slam-direction-preview-2026-10-25/comparison.html"
+}

@@ -1,0 +1,101 @@
+{
+  "started_at_utc": "2026-10-23T23:22:26.939329+00:00",
+  "entries": 1923,
+  "updated": 1279,
+  "metadata_updated": 0,
+  "unchanged": 625,
+  "deleted_or_excluded": 0,
+  "excluded": [
+    {
+      "chart_key": "1378-mxm",
+      "reason": "status:failed"
+    },
+    {
+      "chart_key": "1880-mxm",
+      "reason": "status:failed"
+    },
+    {
+      "chart_key": "2003-mxm",
+      "reason": "status:failed"
+    },
+    {
+      "chart_key": "2188-exh",
+      "reason": "status:failed"
+    },
+    {
+      "chart_key": "2226-exh",
+      "reason": "status:failed"
+    },
+    {
+      "chart_key": "2351-mxm",
+      "reason": "status:failed"
+    },
+    {
+      "chart_key": "2396-exh",
+      "reason": "status:failed"
+    },
+    {
+      "chart_key": "1800-mxm",
+      "reason": "status:failed"
+    },
+    {
+      "chart_key": "2115-mxm",
+      "reason": "status:failed"
+    },
+    {
+      "chart_key": "2120-mxm",
+      "reason": "status:failed"
+    },
+    {
+      "chart_key": "2145-mxm",
+      "reason": "status:failed"
+    },
+    {
+      "chart_key": "2261-mxm",
+      "reason": "status:failed"
+    },
+    {
+      "chart_key": "2271-mxm",
+      "reason": "status:failed"
+    },
+    {
+      "chart_key": "2313-mxm",
+      "reason": "status:failed"
+    },
+    {
+      "chart_key": "2318-mxm",
+      "reason": "status:failed"
+    },
+    {
+      "chart_key": "2332-mxm",
+      "reason": "status:failed"
+    },
+    {
+      "chart_key": "2384-mxm",
+      "reason": "status:failed"
+    },
+    {
+      "chart_key": "2253-mxm",
+      "reason": "status:running"
+    },
+    {
+      "chart_key": "2406-mxm",
+      "reason": "status:failed"
+    }
+  ],
+  "charts_read": 1904,
+  "source_bytes_read": 2120747262,
+  "tokenizer_version": "1.0.1",
+  "index_version": "1.0.0",
+  "generation": 2291,
+  "charts": 1904,
+  "onsets": 1307715,
+  "postings": 3917433,
+  "excluded_count": 19,
+  "excluded_reasons": {
+    "status:failed": 18,
+    "status:running": 1
+  },
+  "elapsed_seconds": 198.0323507,
+  "db_bytes": 476860416
+}

@@ -1,0 +1,455 @@
+{
+  "schema_version": "1.0",
+  "audit_scope": {
+    "measures": [
+      1,
+      80
+    ],
+    "review_status": "pending_user",
+    "kind": "independent_source_comparison",
+    "not_a_human_confirmation": true
+  },
+  "checks": {
+    "chip_connected_components": {
+      "method": "Independent 4-connected components of BT (r>175,g>195,b>205) and orange FX (r>220,g>70,b<80), alpha>180;8pixel minimum. Map bbox center to lane and bottom to time. No existing detector imported. Threshold changed after checking actual BT sprite RGB185/203/219: purewhite subset is only7pixels.",
+      "components": 714,
+      "chart_chips": 714,
+      "component_mismatches": [],
+      "unmatched_chart_chips": []
+    },
+    "hold_pixel_coverage": {
+      "method": "All colored hold pixels alpha>100 in owned1-80 source area checked against source-body bbox union. Orange requires r>230,g>70,b<60; BT g>150,b>170. Red transparent background in62 (r255,g7,b11,a107) excluded as non-note source tint. Coverage is not gameplay semantic proof.",
+      "qualified_source_pixels": 40088,
+      "uncovered_count": 0,
+      "uncovered_examples": []
+    },
+    "knob_center_sampling": {
+      "method": "Every eighth image row: compare the alpha >=150 source span midpoint with reconstructed event geometry in musical time. Exclude slam ribbons +/-4px, spans wider than12px, and rows without a stored path. This is geometric sampling, not semantic timing validation.",
+      "samples": 2106,
+      "max_midpoint_error_px": 0.87113,
+      "over_1_6_px": [],
+      "representative_samples": [
+        {
+          "column_id": 1,
+          "knob": "left",
+          "x": 244.5,
+          "y": 496,
+          "error_px": 0.06875,
+          "path_id": "knob-path-0001"
+        },
+        {
+          "column_id": 4,
+          "knob": "left",
+          "x": 620.0,
+          "y": 544,
+          "error_px": 0.0,
+          "path_id": "knob-path-0008"
+        },
+        {
+          "column_id": 8,
+          "knob": "left",
+          "x": 1120.0,
+          "y": 632,
+          "error_px": 0.0,
+          "path_id": "knob-path-0017"
+        },
+        {
+          "column_id": 10,
+          "knob": "left",
+          "x": 1347.0,
+          "y": 848,
+          "error_px": 0.0,
+          "path_id": "knob-path-0019"
+        },
+        {
+          "column_id": 11,
+          "knob": "left",
+          "x": 1449.0,
+          "y": 840,
+          "error_px": 0.0,
+          "path_id": "knob-path-0027"
+        },
+        {
+          "column_id": 12,
+          "knob": "left",
+          "x": 1574.0,
+          "y": 832,
+          "error_px": 0.0,
+          "path_id": "knob-path-0041"
+        },
+        {
+          "column_id": 13,
+          "knob": "left",
+          "x": 1722.0,
+          "y": 776,
+          "error_px": 0.0,
+          "path_id": "knob-path-0059"
+        },
+        {
+          "column_id": 15,
+          "knob": "left",
+          "x": 1949.0,
+          "y": 440,
+          "error_px": 0.0,
+          "path_id": "knob-path-0071"
+        },
+        {
+          "column_id": 18,
+          "knob": "left",
+          "x": 2330.5,
+          "y": 424,
+          "error_px": 0.00262,
+          "path_id": "knob-path-0077"
+        },
+        {
+          "column_id": 19,
+          "knob": "left",
+          "x": 2449.0,
+          "y": 352,
+          "error_px": 0.0,
+          "path_id": "knob-path-0078"
+        },
+        {
+          "column_id": 20,
+          "knob": "left",
+          "x": 2617.5,
+          "y": 280,
+          "error_px": 0.25,
+          "path_id": "knob-path-0080"
+        },
+        {
+          "column_id": 21,
+          "knob": "left",
+          "x": 2745.0,
+          "y": 184,
+          "error_px": 0.0,
+          "path_id": "knob-path-0085"
+        },
+        {
+          "column_id": 21,
+          "knob": "left",
+          "x": 2745.0,
+          "y": 896,
+          "error_px": 0.0,
+          "path_id": "knob-path-0082"
+        },
+        {
+          "column_id": 1,
+          "knob": "right",
+          "x": 225.5,
+          "y": 768,
+          "error_px": 0.00208,
+          "path_id": "knob-path-0002"
+        },
+        {
+          "column_id": 5,
+          "knob": "right",
+          "x": 704.5,
+          "y": 352,
+          "error_px": 0.50001,
+          "path_id": "knob-path-0013"
+        },
+        {
+          "column_id": 10,
+          "knob": "right",
+          "x": 1324.0,
+          "y": 440,
+          "error_px": 0.0,
+          "path_id": "knob-path-0024"
+        },
+        {
+          "column_id": 11,
+          "knob": "right",
+          "x": 1449.0,
+          "y": 552,
+          "error_px": 0.0,
+          "path_id": "knob-path-0036"
+        },
+        {
+          "column_id": 12,
+          "knob": "right",
+          "x": 1574.0,
+          "y": 528,
+          "error_px": 0.0,
+          "path_id": "knob-path-0051"
+        },
+        {
+          "column_id": 13,
+          "knob": "right",
+          "x": 1745.0,
+          "y": 512,
+          "error_px": 0.0,
+          "path_id": "knob-path-0058"
+        },
+        {
+          "column_id": 14,
+          "knob": "right",
+          "x": 1870.0,
+          "y": 776,
+          "error_px": 0.0,
+          "path_id": "knob-path-0063"
+        },
+        {
+          "column_id": 15,
+          "knob": "right",
+          "x": 1995.0,
+          "y": 744,
+          "error_px": 0.0,
+          "path_id": "knob-path-0066"
+        },
+        {
+          "column_id": 19,
+          "knob": "right",
+          "x": 2482.5,
+          "y": 640,
+          "error_px": 0.28125,
+          "path_id": "knob-path-0079"
+        },
+        {
+          "column_id": 20,
+          "knob": "right",
+          "x": 2613.5,
+          "y": 568,
+          "error_px": 0.3881,
+          "path_id": "knob-path-0081"
+        },
+        {
+          "column_id": 21,
+          "knob": "right",
+          "x": 2745.0,
+          "y": 480,
+          "error_px": 0.0,
+          "path_id": "knob-path-0083"
+        },
+        {
+          "column_id": 22,
+          "knob": "right",
+          "x": 2824.0,
+          "y": 816,
+          "error_px": 0.0,
+          "path_id": "knob-path-0091"
+        }
+      ],
+      "version_note": "Original whole-scope check before reversal preservation fix. Focused post-fix curve/constant-path check appears in focused_post_fix_check."
+    }
+  },
+  "visual_source_inspection": [
+    {
+      "measures": [
+        1,
+        5
+      ],
+      "image": "audit-early-intro.png",
+      "observed": "Measure1 is blank. Two opposing straight slopes start at2 and end at4+2. The preceding source column has only start-cap decoration. No extra timed intro curve is represented."
+    },
+    {
+      "measures": [
+        21,
+        22
+      ],
+      "image": "audit-early-21.png",
+      "observed": "Only the left knob slams left at21+1; the right knob stays stationary until its trace ends. Five quarter-grid gaps between printed21 and22 match5beats."
+    },
+    {
+      "measures": [
+        23,
+        34
+      ],
+      "image": "audit-early-intro.png",
+      "observed": "Right slope runs23+1.5 to24, stays stationary until25+1.5, then slopes to26+1. Left phrase runs27+1.5 through30. Inspected BT/FX hold bodies at25-26 and29-34."
+    },
+    {
+      "measures": [
+        61,
+        64
+      ],
+      "image": "audit-early-tempo.png",
+      "observed": "Printed BPM117 at61. Four BT holds run61-62. Measure61 uses96pixels per quarter;62 and63 each have3quarters;64 starts2quarter measures."
+    },
+    {
+      "measures": [
+        74,
+        75
+      ],
+      "image": "audit-early-tempo.png",
+      "observed": "Right knob slopes in74. Left curve in75 moves right then left. Geometry is preserved; reversal-time uncertainty is described below."
+    },
+    {
+      "measures": [
+        76,
+        80
+      ],
+      "image": "audit-early-tempo.png",
+      "observed": "Both knobs slam right at76. Left reversals at77/78/79 and right reversal at78+2 match the source layers. Printed BPM140/175/199/214/234 match calibration. Measure77 has3quarters. Boundary continuity at79-80 and six notes per quarter in80 match the source."
+    }
+  ],
+  "issues": [
+    {
+      "severity": "low",
+      "measure": 68,
+      "event_id": "knob-path-0078",
+      "source_coords": {
+        "column_id": 19,
+        "xcol": 2445,
+        "y_range": [
+          192,
+          978
+        ]
+      },
+      "observed": "Metadata says polyline/variable, but all reduced point positions are0 and the source is stationary. No move event is emitted.",
+      "expected_or_uncertainty": "Normalize constant final paths to shape=stationary and direction=stationary. Parent notified; it may subsequently apply this fix.",
+      "status": "fixed",
+      "recheck": {
+        "observed_shape": "stationary",
+        "observed_direction": "stationary",
+        "all_points_position_zero": true,
+        "emitted_moves": 0
+      }
+    },
+    {
+      "severity": "medium",
+      "measure": 75,
+      "event_id": "knob-path-0080",
+      "source_coords": {
+        "column_id": 20,
+        "xcol": 2570,
+        "layer": "laser_left_normal.png",
+        "alpha_150_center_peak_x": 2620,
+        "peak_plateau_y_inclusive": [
+          297,
+          302
+        ],
+        "model_turn_y": 291.5,
+        "source_samples": [
+          {
+            "y": 297,
+            "midpoint_x": 2620
+          },
+          {
+            "y": 298,
+            "midpoint_x": 2620
+          },
+          {
+            "y": 299,
+            "midpoint_x": 2620
+          },
+          {
+            "y": 300,
+            "midpoint_x": 2620
+          },
+          {
+            "y": 301,
+            "midpoint_x": 2620
+          },
+          {
+            "y": 302,
+            "midpoint_x": 2620
+          }
+        ]
+      },
+      "observed": "Source alpha>=150 span midpoint reaches its maximum x=2620 at y297-302. Plateau midpoint y299.5 maps to measure75+1.005208. RDP turnpoint is measure75+1.088542(y291.5), approximately8pixels later. A1.2pixel horizontal error bound permits this near a flat curve peak, but corner_time_uncertainty_px=1 does not cover the temporal uncertainty.",
+      "expected_or_uncertainty": "Ground reversal time in the raw-trace extremum interval, or explicitly mark temporal uncertainty unknown/approximate. Horizontal simplification residual must not imply a1pixel time guarantee. Parent notified; pending user review.",
+      "status": "mitigated",
+      "recheck": {
+        "source_peak_alpha150_y_inclusive": [
+          297,
+          302
+        ],
+        "new_model_turn_y": 300.49997,
+        "new_model_turn": {
+          "measure": 75,
+          "beat_offset": 0.994792,
+          "position": 1.0,
+          "quarter_beat": 273.994792,
+          "seconds_from_chart_start": 78.715278,
+          "beat_offset_fraction": [
+            191,
+            192
+          ]
+        },
+        "turn_inside_source_plateau": true,
+        "corner_time_uncertainty_px": null,
+        "timing_note": "Horizontal simplification error does not imply a temporal error bound; direction changes use raw extrema plateaus.",
+        "reversal_evidence": {
+          "time": {
+            "measure": 75,
+            "beat_offset": 0.994792,
+            "quarter_beat": 273.994792,
+            "seconds_from_chart_start": 78.715278,
+            "beat_offset_fraction": [
+              191,
+              192
+            ]
+          },
+          "plateau_start": {
+            "measure": 75,
+            "beat_offset": 0.911458,
+            "quarter_beat": 273.911458,
+            "seconds_from_chart_start": 78.672543,
+            "beat_offset_fraction": [
+              175,
+              192
+            ]
+          },
+          "plateau_end": {
+            "measure": 75,
+            "beat_offset": 1.088542,
+            "quarter_beat": 274.088542,
+            "seconds_from_chart_start": 78.763355,
+            "beat_offset_fraction": [
+              209,
+              192
+            ]
+          },
+          "position": 1.0,
+          "time_uncertainty_source_rows": 9.5,
+          "basis": "median_center_trace_extremum_plateau_prominence_2px"
+        },
+        "interpretation": "Turnpoint now falls inside independently observed alpha150 source peak plateau; broad alpha80 plateau is explicitly retained. Temporal1pixel guarantee removed. User review still pending."
+      }
+    }
+  ],
+  "conclusion": "검사한 범위와 기준에서 버튼 누락이나 주요 노브 방향의 눈에 띄는 불일치는 없었습니다. 발견한 정지경로 메타데이터는 수정됐으며,75마디 곡선 반전점은 독립 관찰한 최고점 구간 안으로 보정되고 시각 불확실성이 명시됐습니다.73~75마디의 긴 정지 구간에 허위 이동 이벤트는 없습니다. 모든 결과는 사용자 검수 전입니다.",
+  "difficulty_judgement": null,
+  "source_files": [
+    "../source/buttons_normal.png",
+    "../source/holds_normal.png",
+    "../source/laser_left_normal.png",
+    "../source/laser_right_normal.png",
+    "../source-composite.png"
+  ],
+  "focused_post_fix_check": {
+    "chart_full_sha256": "fdaef4b42301bf2c61b23ac5f14e78091e0181ee597631c9aef29daf9e96bb59",
+    "constant_path_0078": "passed",
+    "curve_peak_75": "passed within independently observed plateau",
+    "curve_path_samples": 96,
+    "curve_path_sample_max_error_px": 0.588236,
+    "long_stationary_plateau_73_to75": {
+      "path_id": "knob-path-0080",
+      "quarter_beat_interval": [
+        270.494792,
+        273.005208
+      ],
+      "move_ids_with_positive_overlap": [],
+      "zero_displacement_control_points_inside": [
+        {
+          "measure": 73,
+          "beat_offset": 1.494792,
+          "position": 0.0
+        },
+        {
+          "measure": 74,
+          "beat_offset": 0.744792,
+          "position": 0.0
+        },
+        {
+          "measure": 75,
+          "beat_offset": 0.005208,
+          "position": 0.0
+        }
+      ],
+      "note": "A long extremum plateau midpoint appears in reversal_evidence, but haszero displacement and emitsno movement event. Do not count this midpoint as an instantaneous physical reversal; the stored interval is a stationary connection between two motion phrases."
+    },
+    "review_status": "pending_user"
+  }
+}

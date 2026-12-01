@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "id": "random-1364-mxm",
+  "title": "GODHEART",
+  "artist": "BlackY",
+  "difficulty": "MXM",
+  "difficulty_type": "maximum",
+  "level": 19.2,
+  "integer_part_of_source_level": 19,
+  "bpm": "190",
+  "source_url": "https://sdvxindex.com/s/1364/5/",
+  "metadata_url": "https://sdvxindex.com/song-data/1364xa.json",
+  "retrieved_date": "2026-10-24",
+  "review_status": "pending_user",
+  "source_reported_counts": {
+    "chip_count": 634,
+    "hold_count": 404,
+    "tsumami_count": 1656,
+    "max_chain": 2694
+  },
+  "count_semantics": "hold_count and tsumami_count are chain contributions, not physical objects."
+}

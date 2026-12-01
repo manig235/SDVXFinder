@@ -1,0 +1,264 @@
+{
+  "chips": {
+    "independent_template_runs": 789,
+    "band_scan_runs": 789,
+    "missing_from_band_scan": [],
+    "extra_in_band_scan": [],
+    "pixel_audit": {
+      "raw_runs": 789,
+      "qualified_pixels": 25173,
+      "assigned_pixels": 25173,
+      "unassigned_pixel_count": 0,
+      "unassigned_bounds": null
+    }
+  },
+  "holds": {
+    "independent_template_runs": 67,
+    "band_scan_runs": 67,
+    "missing_from_band_scan": [],
+    "extra_in_band_scan": [],
+    "pixel_audit": {
+      "raw_runs": 67,
+      "qualified_pixels": 24720,
+      "assigned_pixels": 24720,
+      "unassigned_pixel_count": 0,
+      "unassigned_bounds": null
+    }
+  },
+  "partial_chip_glyphs": [],
+  "short_hold_segments": [
+    {
+      "raw_id": "raw-holds-02-FX-L-1050",
+      "lane": "FX-L",
+      "kind": "hold",
+      "column_id": 2,
+      "xcol": 320,
+      "bbox": [
+        328,
+        1044,
+        347,
+        1050
+      ],
+      "source_event_y": 1050,
+      "row_count": 6,
+      "colored_pixel_count": 66,
+      "min_row_width": 11,
+      "max_row_width": 11
+    },
+    {
+      "raw_id": "raw-holds-03-FX-L-1050",
+      "lane": "FX-L",
+      "kind": "hold",
+      "column_id": 3,
+      "xcol": 445,
+      "bbox": [
+        453,
+        1044,
+        472,
+        1050
+      ],
+      "source_event_y": 1050,
+      "row_count": 6,
+      "colored_pixel_count": 66,
+      "min_row_width": 11,
+      "max_row_width": 11
+    }
+  ],
+  "status": "complete_pending_user",
+  "chips_saved": 769,
+  "holds_saved": 62,
+  "excluded_source_runs": [
+    {
+      "raw_id": "raw-chips-00-BT-A-0468",
+      "reason": "column_overdraw",
+      "source_event_y": 468,
+      "owned_event_ids": [
+        "chip-full-0003"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-01-BT-A-0348",
+      "reason": "column_overdraw",
+      "source_event_y": 348,
+      "owned_event_ids": [
+        "chip-full-0035"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-01-BT-B-0348",
+      "reason": "column_overdraw",
+      "source_event_y": 348,
+      "owned_event_ids": [
+        "chip-full-0036"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-02-BT-A-0324",
+      "reason": "column_overdraw",
+      "source_event_y": 324,
+      "owned_event_ids": [
+        "chip-full-0088"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-03-FX-L-0468",
+      "reason": "column_overdraw",
+      "source_event_y": 468,
+      "owned_event_ids": [
+        "chip-full-0108"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-03-FX-R-0468",
+      "reason": "column_overdraw",
+      "source_event_y": 468,
+      "owned_event_ids": [
+        "chip-full-0109"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-04-FX-R-0468",
+      "reason": "column_overdraw",
+      "source_event_y": 468,
+      "owned_event_ids": [
+        "chip-full-0141"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-05-BT-A-0468",
+      "reason": "column_overdraw",
+      "source_event_y": 468,
+      "owned_event_ids": [
+        "chip-full-0160"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-05-BT-D-0468",
+      "reason": "column_overdraw",
+      "source_event_y": 468,
+      "owned_event_ids": [
+        "chip-full-0161"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-06-FX-L-0276",
+      "reason": "column_overdraw",
+      "source_event_y": 276,
+      "owned_event_ids": [
+        "chip-full-0219"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-07-BT-A-0012",
+      "reason": "column_overdraw",
+      "source_event_y": 12,
+      "owned_event_ids": [
+        "chip-full-0276"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-08-BT-A-0276",
+      "reason": "column_overdraw",
+      "source_event_y": 276,
+      "owned_event_ids": [
+        "chip-full-0308"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-11-BT-D-0276",
+      "reason": "column_overdraw",
+      "source_event_y": 276,
+      "owned_event_ids": [
+        "chip-full-0382"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-12-BT-D-0324",
+      "reason": "column_overdraw",
+      "source_event_y": 324,
+      "owned_event_ids": [
+        "chip-full-0439"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-13-BT-D-0372",
+      "reason": "column_overdraw",
+      "source_event_y": 372,
+      "owned_event_ids": [
+        "chip-full-0478"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-13-FX-R-0372",
+      "reason": "column_overdraw",
+      "source_event_y": 372,
+      "owned_event_ids": [
+        "chip-full-0479"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-14-BT-B-0516",
+      "reason": "column_overdraw",
+      "source_event_y": 516,
+      "owned_event_ids": [
+        "chip-full-0506"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-15-BT-B-0276",
+      "reason": "column_overdraw",
+      "source_event_y": 276,
+      "owned_event_ids": [
+        "chip-full-0570"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-18-BT-A-0276",
+      "reason": "column_overdraw",
+      "source_event_y": 276,
+      "owned_event_ids": [
+        "chip-full-0648"
+      ]
+    },
+    {
+      "raw_id": "raw-chips-20-BT-D-1050",
+      "reason": "column_overdraw",
+      "source_event_y": 1050,
+      "owned_event_ids": [
+        "chip-full-0692"
+      ]
+    },
+    {
+      "raw_id": "raw-holds-02-FX-L-1050",
+      "reason": "column_overdraw",
+      "owned_event_ids": [
+        "hold-full-0004"
+      ]
+    },
+    {
+      "raw_id": "raw-holds-03-FX-L-1050",
+      "reason": "column_overdraw",
+      "owned_event_ids": [
+        "hold-full-0007"
+      ]
+    },
+    {
+      "raw_id": "raw-holds-06-BT-D-0276",
+      "reason": "column_overdraw",
+      "owned_event_ids": [
+        "hold-full-0021"
+      ]
+    }
+  ],
+  "excluded_source_runs_without_owned_event_match": [],
+  "endcap_chip_duplicates_removed": [],
+  "hold_source_spans_saved": 64,
+  "column_connected_holds": [
+    "hold-full-0056",
+    "hold-full-0062"
+  ],
+  "all_chip_ids_unique": true,
+  "all_hold_ids_unique": true,
+  "short_holds_preserved": [],
+  "selected_range_regression": []
+}

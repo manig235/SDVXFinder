@@ -1,0 +1,87 @@
+{
+  "retrieved_at_kst": "2026-10-24T02:45:36.068786+09:00",
+  "metadata_url": "https://sdvxindex.com/song-data/2157xa.json",
+  "chart_url": "https://sdvxindex.com/s/2157/5/",
+  "files": [
+    {
+      "file": "lane.png",
+      "url": "https://sdvxindexasset.com/img/2157_sadisticroad_enterskip/2157_sadisticroad_enterskip_5m_xl_layers/lane.png",
+      "bytes": 70056,
+      "size": [
+        151,
+        21791
+      ],
+      "sha256": "e975bc73ff1fa47cbec8593d03c683df81ac813c8396cb4bb08f389115df195b"
+    },
+    {
+      "file": "holds_normal.png",
+      "url": "https://sdvxindexasset.com/img/2157_sadisticroad_enterskip/2157_sadisticroad_enterskip_5m_xl_layers/holds_normal.png",
+      "bytes": 59311,
+      "size": [
+        151,
+        21791
+      ],
+      "sha256": "19724b79ba5ec4231a176de60f340d51699df6ea50702a9a57ad25512b833f8a"
+    },
+    {
+      "file": "laser_left_normal.png",
+      "url": "https://sdvxindexasset.com/img/2157_sadisticroad_enterskip/2157_sadisticroad_enterskip_5m_xl_layers/laser_left_normal.png",
+      "bytes": 141002,
+      "size": [
+        151,
+        21791
+      ],
+      "sha256": "99e19f1bbcf8b7e90256983e0829e02d0c612d3f812261b6c20c7e21bade5d39"
+    },
+    {
+      "file": "laser_left_icon_normal.png",
+      "url": "https://sdvxindexasset.com/img/2157_sadisticroad_enterskip/2157_sadisticroad_enterskip_5m_xl_layers/laser_left_icon_normal.png",
+      "bytes": 67575,
+      "size": [
+        151,
+        21791
+      ],
+      "sha256": "0d4e5d24006723fd6eb11baf4054a7a9d5e496de86f81db3337e3e12cd973c83"
+    },
+    {
+      "file": "laser_right_normal.png",
+      "url": "https://sdvxindexasset.com/img/2157_sadisticroad_enterskip/2157_sadisticroad_enterskip_5m_xl_layers/laser_right_normal.png",
+      "bytes": 165390,
+      "size": [
+        151,
+        21791
+      ],
+      "sha256": "dc6b1ba2178450b603d3d67cc14038ace9dcc03ea72fa348c4b2c821c902d69f"
+    },
+    {
+      "file": "laser_right_icon_normal.png",
+      "url": "https://sdvxindexasset.com/img/2157_sadisticroad_enterskip/2157_sadisticroad_enterskip_5m_xl_layers/laser_right_icon_normal.png",
+      "bytes": 68173,
+      "size": [
+        151,
+        21791
+      ],
+      "sha256": "6171f647781cb5032b111c7c86969d4aaa81b5bc569e7761b4be69ee0e47aec1"
+    },
+    {
+      "file": "text_normal.png",
+      "url": "https://sdvxindexasset.com/img/2157_sadisticroad_enterskip/2157_sadisticroad_enterskip_5m_xl_layers/text_normal.png",
+      "bytes": 64661,
+      "size": [
+        151,
+        21791
+      ],
+      "sha256": "a7fe490f4a24be3c0bde8f1b773f7b993167b5f55221070b93adf65fd593030f"
+    },
+    {
+      "file": "buttons_normal.png",
+      "url": "https://sdvxindexasset.com/img/2157_sadisticroad_enterskip/2157_sadisticroad_enterskip_5m_xl_layers/buttons_normal.png",
+      "bytes": 70466,
+      "size": [
+        151,
+        21791
+      ],
+      "sha256": "d006ecba1e68370a73ae13e92a5f766f652fc026f808a65f6fd41c402b682586"
+    }
+  ]
+}

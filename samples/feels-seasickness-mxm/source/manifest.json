@@ -1,0 +1,87 @@
+{
+  "retrieved_date": "2026-10-24",
+  "metadata_url": "https://sdvxindex.com/song-data/1361xa.json",
+  "chart_url": "https://sdvxindex.com/s/1361/5/",
+  "files": [
+    {
+      "file": "lane.png",
+      "url": "https://sdvxindexasset.com/img/1361_feelsseasickness_kameria/1361_feelsseasickness_kameria_5m_xl_layers/lane.png",
+      "bytes": 67256,
+      "size": [
+        151,
+        22522
+      ],
+      "sha256": "11900b6f341cbce9df4d5fb536c54a19ea181b64085ab356b7cda6064f55abac"
+    },
+    {
+      "file": "holds_normal.png",
+      "url": "https://sdvxindexasset.com/img/1361_feelsseasickness_kameria/1361_feelsseasickness_kameria_5m_xl_layers/holds_normal.png",
+      "bytes": 62686,
+      "size": [
+        151,
+        22522
+      ],
+      "sha256": "b1d4cb1af09e96ee0bf62151fa729997e2bca1c6d51869beaaea5163528ddf2d"
+    },
+    {
+      "file": "laser_left_normal.png",
+      "url": "https://sdvxindexasset.com/img/1361_feelsseasickness_kameria/1361_feelsseasickness_kameria_5m_xl_layers/laser_left_normal.png",
+      "bytes": 171713,
+      "size": [
+        151,
+        22522
+      ],
+      "sha256": "a83894b35f356cddd221e31793e2c60e7e89c5dc1d3e77ba6c6545dad8f22698"
+    },
+    {
+      "file": "laser_left_icon_normal.png",
+      "url": "https://sdvxindexasset.com/img/1361_feelsseasickness_kameria/1361_feelsseasickness_kameria_5m_xl_layers/laser_left_icon_normal.png",
+      "bytes": 69917,
+      "size": [
+        151,
+        22522
+      ],
+      "sha256": "20f2de54ccedbf81aeb409145c10be5210de39cc7b566eb542f8d6258acbc8f4"
+    },
+    {
+      "file": "laser_right_normal.png",
+      "url": "https://sdvxindexasset.com/img/1361_feelsseasickness_kameria/1361_feelsseasickness_kameria_5m_xl_layers/laser_right_normal.png",
+      "bytes": 196510,
+      "size": [
+        151,
+        22522
+      ],
+      "sha256": "a2740ef72c668665f7176da9deb9cf0415b3c5920dfe39e0016c8a7a79faa206"
+    },
+    {
+      "file": "laser_right_icon_normal.png",
+      "url": "https://sdvxindexasset.com/img/1361_feelsseasickness_kameria/1361_feelsseasickness_kameria_5m_xl_layers/laser_right_icon_normal.png",
+      "bytes": 70471,
+      "size": [
+        151,
+        22522
+      ],
+      "sha256": "2f2b1028396612779a55dfefe95d052bd27e101da6619dc3129a118f6722303f"
+    },
+    {
+      "file": "text_normal.png",
+      "url": "https://sdvxindexasset.com/img/1361_feelsseasickness_kameria/1361_feelsseasickness_kameria_5m_xl_layers/text_normal.png",
+      "bytes": 64664,
+      "size": [
+        151,
+        22522
+      ],
+      "sha256": "36df221aa078e2ffd48f9b65822c354b531242ccbadcc8793f9e07363aecb6e0"
+    },
+    {
+      "file": "buttons_normal.png",
+      "url": "https://sdvxindexasset.com/img/1361_feelsseasickness_kameria/1361_feelsseasickness_kameria_5m_xl_layers/buttons_normal.png",
+      "bytes": 68523,
+      "size": [
+        151,
+        22522
+      ],
+      "sha256": "fd7564bed3044e88b5f785c0b40f316a86f93865de320300e2b46edc67bcdaf3"
+    }
+  ]
+}

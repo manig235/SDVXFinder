@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "categories": 12,
+  "desktop_cards_checked": 42,
+  "mobile_width": 390,
+  "page_errors": [],
+  "snapshots": [
+    "qa-period_two.png",
+    "qa-overlap_trill.png",
+    "qa-overlap_staircase.png",
+    "qa-hand_moving_trill.png",
+    "qa-staircase.png",
+    "qa-anchor_variable.png",
+    "qa-motif.png",
+    "qa-chord_relation.png",
+    "qa-fx_compound_chord.png",
+    "qa-bt_fx_weave.png",
+    "qa-hold_state.png",
+    "qa-boundary_offset.png"
+  ]
+}

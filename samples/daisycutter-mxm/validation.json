@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "status": "structurally_valid_raster_transcription_pending_human_review",
+  "structural_errors": [],
+  "summary": {
+    "chips": 253,
+    "holds": 59,
+    "slams": 442,
+    "knob_paths": 381,
+    "knob_moves": 279,
+    "knob_connections": 66,
+    "rendered_measures": 96,
+    "rendered_timeline_seconds": 120.621728,
+    "last_observed_action_seconds": 116.858639
+  },
+  "calibration": {
+    "printed_measure_labels_exactly_decoded": 96,
+    "consecutive_measure_numbers_verified": true,
+    "complete_measures_regular_quarter_grid": true,
+    "pixels_per_quarter_beat": 48,
+    "tempo_labels_exactly_decoded": 1
+  },
+  "source_chip_count_matches": true,
+  "button_qualified_pixels_unassigned": {
+    "chips": 0,
+    "holds": 0
+  },
+  "button_independent_scan_differences": {
+    "chips": {
+      "missing_from_band_scan": 0,
+      "extra_in_band_scan": 0
+    },
+    "holds": {
+      "missing_from_band_scan": 0,
+      "extra_in_band_scan": 0
+    }
+  },
+  "knob_validation": {
+    "columns": 1,
+    "counts": {
+      "slams": 442,
+      "paths": 381,
+      "moves": 279,
+      "connections": 66
+    },
+    "issues_by_kind": {
+      "post_slam_motion_onset_ambiguous": 41
+    },
+    "unresolved_slam_directions": 0,
+    "maximum_simplification_residual_px": 1.166667,
+    "maximum_raw_rendered_center_residual_px": 1.166667,
+    "extrapolated_post_slam_paths": 0,
+    "ambiguous_post_slam_motion_onsets": 41,
+    "unrepresented_source_rows": 0,
+    "source_nonempty_rows": 22884,
+    "range_slam_counts": {
+      "35-40": 16,
+      "55-60": 29,
+      "91-100": 9,
+      "116-120": 0
+    },
+    "independent_icon_coverage": {
+      "owned_icons": 92,
+      "matched_path_start": 22,
+      "matched_slam": 70
+    },
+    "all_pending_user_review": true
+  },
+  "source_manifest": "source/manifest.json",
+  "all_source_layers_sha256_preserved": true,
+  "raster_coverage": "all 96 printed measures and all event layers processed; no selected-range sampling",
+  "difficulty_prediction_evaluated": false,
+  "uncertainties": [
+    "특정 운지·필수 손교차·정량 난이도는 래스터만으로 확정하지 않았다.",
+    "41개 직각 직후 사선 시작점은 그래픽 겹침에 따른 불확실성이 남는다.",
+    "마지막 빈 96마디는 화면 상단에서 부분적으로 잘리며 실제 오디오 종료가 아니다."
+  ]
+}

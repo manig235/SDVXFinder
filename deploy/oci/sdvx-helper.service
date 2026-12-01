@@ -1,0 +1,22 @@
+[Unit]
+Description=SDVX Helper phrase search
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=sdvx-helper
+Group=sdvx-helper
+WorkingDirectory=/opt/sdvx-helper
+EnvironmentFile=/etc/sdvx-helper.env
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/python3 -m search_index.web --allow-host=${SDVX_ALLOWED_HOST}
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target

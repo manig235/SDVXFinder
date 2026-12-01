@@ -1,0 +1,29 @@
+test_incremental_change_delete_exclude_and_version (test_engine.ImportTests) ... ok
+test_interruption_resume_has_no_duplicate_postings (test_engine.ImportTests) ... ok
+test_live_source_status_race_is_not_committed (test_engine.ImportTests) ... ok
+test_status_hash_invalid_json_exclusion_and_no_sample_bypass (test_engine.ImportTests) ... ok
+test_transaction_failure_preserves_old_chart_and_postings (test_engine.ImportTests) ... ok
+test_wal_reader_keeps_consistent_old_generation_during_update (test_engine.ImportTests) ... ok
+test_dyscontrolled_16_54_original_transcription (test_engine.PublicRegressionTests) ... ok
+test_cross_measure_variable_meter_and_uniform_beat_scale (test_engine.SemanticsTests) ... ok
+test_duplicate_collections_and_source_range_exclusion (test_engine.SemanticsTests) ... ok
+test_inherited_holds_end_without_input_and_restart (test_engine.SemanticsTests) ... ok
+test_knob_context_filter_and_additional_burden (test_engine.SemanticsTests) ... ok
+test_mirror_is_explicit_and_does_not_permute_fx_with_bt (test_engine.SemanticsTests) ... ok
+test_multiple_lengths_and_short_queries_match_oracle (test_engine.SemanticsTests) ... ok
+test_result_limit_preserves_total_count_and_ranking (test_engine.SemanticsTests) ... ok
+test_simultaneous_and_small_offsets_are_not_quantized (test_engine.SemanticsTests) ... ok
+test_slower_tempo_and_strict_fx_vs_relaxed_explanation (test_engine.SemanticsTests) ... ok
+test_tempo_changes_and_rests_cannot_hide_faster_intervals (test_engine.SemanticsTests) ... ok
+test_all_grams_must_align_and_only_survivors_decode_sources (test_optimization.OptimizationTests) ... ok
+test_boundary_holds_tolerances_chords_mirror_and_speed_bounds (test_optimization.OptimizationTests) ... ok
+test_feature_rows_follow_changed_and_removed_sources_atomically (test_optimization.OptimizationTests) ... ok
+test_hold_prefilter_is_strict_only_and_end_only_events_still_checked (test_optimization.OptimizationTests) ... ok
+test_legacy_db_partial_backfill_interruption_resume_and_snapshot (test_optimization.OptimizationTests) ... ok
+test_serialized_thirds_and_nearby_endpoints_keep_original_boundary_semantics (test_optimization.OptimizationTests) ... ok
+test_short_queries_and_long_duration_extra_inputs (test_optimization.OptimizationTests) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 2.001s
+
+OK

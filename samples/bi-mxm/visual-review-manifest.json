@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0.0",
+  "reviewer": "/root/bi",
+  "review_date": "2026-10-24",
+  "all_four_pages_inspected_by_model": true,
+  "basis": "Agent explicitly reported visual inspection of all four source/reconstruction QA pages in this session; independent auditor checked representative source regions.",
+  "files": [
+    {
+      "path": "full/inspect-knobs-page-1.png",
+      "sha256": "b6449e468ecde278cb6db12eb5f95f1298a65cdd60bc1c7fa59b7fbb30a14dfe"
+    },
+    {
+      "path": "full/inspect-knobs-page-2.png",
+      "sha256": "8711f17fb76f2dc9a1c5498ff28dfc570c77499070aeb759a3f2764f88c4919a"
+    },
+    {
+      "path": "full/inspect-knobs-page-3.png",
+      "sha256": "3ceaf46767d9c46941a968542ed8b80a9f11473ffc58f6af7349170b5ea869fa"
+    },
+    {
+      "path": "full/inspect-knobs-page-4.png",
+      "sha256": "323d0c4ac1e467266f5ee82c0f31850337e70e0e3d425ba27ed68eea256b7c67"
+    },
+    {
+      "path": "source/buttons_normal.png",
+      "sha256": "29fae1170b29119c6a1ade661b7738a959139e6d0cdd0655020e14e9698b1360"
+    },
+    {
+      "path": "source/chain_events_holds_normal.png",
+      "sha256": "1298168fa1e69e1edfdcea076339712fbad36eda7bd4a18400c8cb4792f357b6"
+    },
+    {
+      "path": "source/chain_events_track1_normal.png",
+      "sha256": "f4da15fcf9a5ccb2851cb9a3c0acc9366eb59d6b31a857c40c7cd90e112ac585"
+    },
+    {
+      "path": "source/chain_events_track8_normal.png",
+      "sha256": "faab353125f74210983ce3d96482f5b491199fa47382cb30f9f96431759163de"
+    },
+    {
+      "path": "source/holds_normal.png",
+      "sha256": "4834a31d8da2aac657ab595df5e67b2cfdca772f5f6aeadfde8f53486e61be80"
+    },
+    {
+      "path": "source/lane.png",
+      "sha256": "155441ee391808be2f9a812c43cba875ef1f7f777b25274d8c0dce804a4c740e"
+    },
+    {
+      "path": "source/laser_left_icon_normal.png",
+      "sha256": "329fa3c8c81aed7607349f0bc76727e8f3390035594010184e7eaf8ad80b9c91"
+    },
+    {
+      "path": "source/laser_left_normal.png",
+      "sha256": "c96673e03660734236fc75db52c52c9c672acff9a45d5756f652541b34467aa3"
+    },
+    {
+      "path": "source/laser_right_icon_normal.png",
+      "sha256": "8a5ce3fe1f4d3a8b9c749da64e390b0fa6061b0f07b1bd535173280ca89c5044"
+    },
+    {
+      "path": "source/laser_right_normal.png",
+      "sha256": "2430aa7170e6fd0710c160bbf8f5b227fb4b81d75edf9f5863aebdd19fc81d19"
+    },
+    {
+      "path": "source/text_normal.png",
+      "sha256": "4b5a4a04e043169871e38d3e0f9205aba4c89514b76f08196ed4439237d82610"
+    }
+  ]
+}

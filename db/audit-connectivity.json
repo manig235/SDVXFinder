@@ -1,0 +1,243 @@
+{
+  "schema_version": "1.0",
+  "recorded_date": "2026-10-24",
+  "review_status": "independent_source_alpha_audit_pending_human_review",
+  "method": "8-connected original alpha>80 row spans within each logical knob; exact column ownership seam and touching incoming pixel spans only; merge existing path groups only",
+  "beat_gap_used_as_evidence": false,
+  "charts": [
+    {
+      "sample_id": "bi-mxm",
+      "before": {
+        "path_connections": 84,
+        "slams": 289,
+        "knob_paths": 212,
+        "knob_moves": 32
+      },
+      "after": {
+        "path_connections": 83,
+        "slams": 289,
+        "knob_paths": 212,
+        "knob_moves": 32
+      },
+      "source_geometry_unchanged": true,
+      "merge_evidence": [
+        {
+          "original_connection_ids": [
+            "knob-connection-0052",
+            "knob-connection-0053"
+          ],
+          "knob": "right",
+          "start": {
+            "measure": 34,
+            "beat_offset": 3.0,
+            "position": 0.0
+          },
+          "end": {
+            "measure": 35,
+            "beat_offset": 0.75,
+            "position": 0.0
+          },
+          "path_ids": [
+            "knob-path-0055",
+            "knob-path-0056",
+            "knob-path-0057",
+            "knob-path-0058"
+          ],
+          "source_alpha_evidence": {
+            "basis": "source_alpha_proven_merge_of_existing_path_connections",
+            "source_components": [
+              {
+                "column_id": 8,
+                "component_index": 0,
+                "source_y_range": [
+                  264,
+                  324
+                ],
+                "source_x_extent": [
+                  1070,
+                  1125
+                ],
+                "owned_start": {
+                  "measure": 34,
+                  "beat_offset": 3.0
+                },
+                "owned_end": {
+                  "measure": 35,
+                  "beat_offset": 0.0
+                },
+                "incoming_start_edge_relative_x": [
+                  0,
+                  55
+                ],
+                "incoming_end_edge_relative_x": [
+                  46,
+                  55
+                ],
+                "alpha_row_count": 60
+              },
+              {
+                "column_id": 9,
+                "component_index": 4,
+                "source_y_range": [
+                  996,
+                  1050
+                ],
+                "source_x_extent": [
+                  1195,
+                  1250
+                ],
+                "owned_start": {
+                  "measure": 35,
+                  "beat_offset": 0.0
+                },
+                "owned_end": {
+                  "measure": 35,
+                  "beat_offset": 1.0
+                },
+                "incoming_start_edge_relative_x": [
+                  46,
+                  55
+                ],
+                "incoming_end_edge_relative_x": [
+                  46,
+                  55
+                ],
+                "alpha_row_count": 54
+              }
+            ],
+            "source_alpha_connection_extent": {
+              "start": {
+                "measure": 34,
+                "beat_offset": 3.0
+              },
+              "end": {
+                "measure": 35,
+                "beat_offset": 1.0
+              }
+            },
+            "original_connection_ids": [
+              "knob-connection-0052",
+              "knob-connection-0053"
+            ],
+            "timing_semantics": "envelope_of_original_path_connections; source_tails_preserved_only_as_evidence",
+            "seam_rule": "exact_owned_time_boundary_and_touching_source_pixel_extents"
+          }
+        }
+      ],
+      "alpha_component_count": 113,
+      "alpha_component_count_includes_slam_only_components": true,
+      "path_membership_counts": {
+        "1": 212
+      },
+      "slam_membership_counts": {
+        "1": 289
+      },
+      "simplification_neighbor_or_disposition_changes": [],
+      "issues": [],
+      "action": "merge_only_source_proven_bi_seam",
+      "provenance": {
+        "trace_file": "samples/bi-mxm/full/knob-traces-full.json",
+        "trace_sha256": "ad3a99d5a8cf5ca7fd4caed3d343b913a290351d223f534146f967059c297628",
+        "calibration_sha256": "e460300252b5c109ea702709e1458e10cacda211fb620ca3b317be9c636e4645",
+        "helper_sha256": "0551482ad86b387d6f680010c7d621b2a06d4e0719425c3824442f995fb63e91"
+      },
+      "pipeline_reexecution_deterministic": true,
+      "deterministic_artifact_sha256": {
+        "knobs-full.json": "776a3c3af88097a598c278c3fde0a5eb43e674e97e781d3ec4ff9052cbda8645",
+        "knobs-validation.json": "b28285a325dda91ed0b76c2d4c8c3aded2f1d30a26947f395dda31f020de028b",
+        "knob-traces-full.json": "ad3a99d5a8cf5ca7fd4caed3d343b913a290351d223f534146f967059c297628",
+        "connection-alpha-evidence.json": "6cba0deeb9aaa6470d221e4c37b7d27cbd1a0ea417db8f55a9919a04a7a44ac1",
+        "inspect-knobs-page-1.png": "b6449e468ecde278cb6db12eb5f95f1298a65cdd60bc1c7fa59b7fbb30a14dfe",
+        "inspect-knobs-page-2.png": "8711f17fb76f2dc9a1c5498ff28dfc570c77499070aeb759a3f2764f88c4919a",
+        "inspect-knobs-page-3.png": "3ceaf46767d9c46941a968542ed8b80a9f11473ffc58f6af7349170b5ea869fa",
+        "inspect-knobs-page-4.png": "323d0c4ac1e467266f5ee82c0f31850337e70e0e3d425ba27ed68eea256b7c67"
+      }
+    },
+    {
+      "sample_id": "chrono-diver-pendulums-mxm",
+      "before": {
+        "path_connections": 27,
+        "slams": 106,
+        "knob_paths": 76,
+        "knob_moves": 26
+      },
+      "after": {
+        "path_connections": 27,
+        "slams": 106,
+        "knob_paths": 76,
+        "knob_moves": 26
+      },
+      "source_geometry_unchanged": true,
+      "merge_evidence": [],
+      "alpha_component_count": 43,
+      "alpha_component_count_includes_slam_only_components": true,
+      "path_membership_counts": {
+        "1": 76
+      },
+      "slam_membership_counts": {
+        "1": 106
+      },
+      "simplification_neighbor_or_disposition_changes": [],
+      "issues": [],
+      "action": "no_change_existing_path_grouping_matches_alpha",
+      "provenance": {
+        "trace_file": "samples/chrono-diver-pendulums-mxm/full/knob-traces-full.json",
+        "trace_sha256": "328445bc7cfcd0a1e737166cd19981a29004dda5f82b855a7562b8f9942d9a7a",
+        "calibration_sha256": "600c9be2ca1153ee1651ffcbf6b4932ee32c419af21a0c5dcb2c8213a6e67f36",
+        "helper_sha256": "0551482ad86b387d6f680010c7d621b2a06d4e0719425c3824442f995fb63e91"
+      }
+    },
+    {
+      "sample_id": "daisycutter-mxm",
+      "before": {
+        "path_connections": 66,
+        "slams": 442,
+        "knob_paths": 381,
+        "knob_moves": 279
+      },
+      "after": {
+        "path_connections": 66,
+        "slams": 442,
+        "knob_paths": 381,
+        "knob_moves": 279
+      },
+      "source_geometry_unchanged": true,
+      "merge_evidence": [],
+      "alpha_component_count": 92,
+      "alpha_component_count_includes_slam_only_components": true,
+      "path_membership_counts": {
+        "1": 381
+      },
+      "slam_membership_counts": {
+        "1": 442
+      },
+      "simplification_neighbor_or_disposition_changes": [],
+      "issues": [],
+      "action": "no_change_existing_path_grouping_matches_alpha",
+      "provenance": {
+        "trace_file": "samples/daisycutter-mxm/full/knob-traces-full.json",
+        "trace_sha256": "50be52cbe0ff15632bd562093484a8878cbe4255bc0f73901edf6dd170cd6162",
+        "calibration_sha256": "d4b4767fb953f3b37cc6fbf757028f7c300c953325e461c676e66d04e4702e3a",
+        "helper_sha256": "0551482ad86b387d6f680010c7d621b2a06d4e0719425c3824442f995fb63e91"
+      }
+    }
+  ],
+  "summary": {
+    "confirmed_connection_merges": 1,
+    "charts_changed": [
+      "bi-mxm"
+    ],
+    "charts_preserved": [
+      "chrono-diver-pendulums-mxm",
+      "daisycutter-mxm"
+    ],
+    "original_geometry_changes": 0,
+    "simplification_neighbor_or_disposition_changes": 0,
+    "limitations": [
+      "Source alpha continuity establishes raster connectivity, not exact musical sustain duration.",
+      "Slam-only raster components do not create new path connections.",
+      "Existing decoration and path timing semantics are retained."
+    ],
+    "bi_counts_consistent_in_chart_knobs_validation": true
+  }
+}

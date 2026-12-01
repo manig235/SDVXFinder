@@ -1,0 +1,27 @@
+{
+  "created_at_kst": "2026-10-25T09:37:59.762464+09:00",
+  "manifest": "corpus/manifest.json",
+  "manifest_sha256": "5e9737fdb15fa01b4bcadb7c3c403c8dbd42133f5eff0cd916d92bf96ec39557",
+  "database": "corpus/corpus.sqlite",
+  "selected": 8658,
+  "status_counts": {
+    "included": 8658
+  },
+  "included": 8658,
+  "excluded": [],
+  "scope": "Automatic raster evidence snapshot; no new difficulty labels or human validation.",
+  "table_counts": {
+    "charts": 8658,
+    "measures": 829727,
+    "tempo_events": 21604,
+    "events": 5902503,
+    "knob_points": 1631052,
+    "measure_features": 829727,
+    "patterns": 0,
+    "sources": 69284
+  },
+  "sqlite_integrity": "ok",
+  "foreign_key_errors": [],
+  "elapsed_seconds": 788.839,
+  "database_bytes": 9037279232
+}

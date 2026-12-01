@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "id": "random-2157-mxm",
+  "title": "SAD1STIC Я04D",
+  "artist": "Enterskip",
+  "difficulty": "MXM",
+  "difficulty_type": "maximum",
+  "level": 19.3,
+  "integer_part_of_source_level": 19,
+  "bpm": "292",
+  "source_url": "https://sdvxindex.com/s/2157/5/",
+  "metadata_url": "https://sdvxindex.com/song-data/2157xa.json",
+  "retrieved_date": "2026-10-24",
+  "review_status": "pending_user",
+  "source_reported_counts": {
+    "chip_count": 1047,
+    "hold_count": 258,
+    "tsumami_count": 864,
+    "max_chain": 2169
+  },
+  "count_semantics": "hold_count and tsumami_count are chain contributions, not physical objects."
+}

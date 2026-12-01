@@ -1,0 +1,3183 @@
+{
+  "schema_version": "1.0.0",
+  "song": "び",
+  "difficulty": "MXM",
+  "source": "full/chart-full.json",
+  "review_status": "automated_raster_analysis_pending_human_review",
+  "primary_classification": "노브 직각 연속과 장시간 단일 레인 연타의 결합",
+  "secondary_features": [
+    "BPM 169 고정",
+    "가변 마디 길이",
+    "후반 BT·FX 동시치기"
+  ],
+  "summary_ko": "전반·중반에는 직각 중심 노브 구절이 반복되고, 61~68마디의 BT-B 16분 115연타가 두드러진다. 짧아지는 마디 길이와 후반 동시치기를 별도 특징으로 보존했다.",
+  "statistics": {
+    "objects": {
+      "chips": 769,
+      "holds": 62,
+      "slams": 289,
+      "knob_paths": 212,
+      "knob_moves": 32,
+      "knob_connections": 83,
+      "rendered_measures": 89,
+      "rendered_timeline_seconds": 118.13609467,
+      "last_observed_action_seconds": 114.58579882
+    },
+    "chips_by_lane": {
+      "BT-B": 284,
+      "BT-A": 89,
+      "FX-L": 75,
+      "BT-C": 155,
+      "BT-D": 90,
+      "FX-R": 76
+    },
+    "slams_by_knob": {
+      "right": 136,
+      "left": 153
+    },
+    "button_onsets": 626,
+    "simultaneous_onset_size_histogram": {
+      "1": 508,
+      "2": 94,
+      "4": 1,
+      "3": 23
+    },
+    "bt_fx_same_onset_count": 52,
+    "chip_onsets_by_connected_knob_count": {
+      "0": 376,
+      "1": 89,
+      "2": 161
+    },
+    "knob_display_simplification": {
+      "short_diagonal": 287,
+      "retain_counter_slam": 2
+    }
+  },
+  "features": [
+    {
+      "id": "long-bt-b-repeat",
+      "primary": "단일 레인 연타",
+      "secondary": [
+        "BT-B",
+        "16분 일정 간격",
+        "장시간 반복"
+      ],
+      "measures": [
+        61,
+        68
+      ],
+      "evidence": {
+        "lane": "BT-B",
+        "notes": 115,
+        "interval_quarter_beats": 0.25,
+        "start": {
+          "measure": 61,
+          "beat_offset": 0,
+          "quarter_beat": 218.0
+        },
+        "end": {
+          "measure": 68,
+          "beat_offset": 0.5,
+          "quarter_beat": 246.5
+        },
+        "event_ids": [
+          "chip-full-0506",
+          "chip-full-0507",
+          "chip-full-0508",
+          "chip-full-0509",
+          "chip-full-0510",
+          "chip-full-0511",
+          "chip-full-0512",
+          "chip-full-0513",
+          "chip-full-0514",
+          "chip-full-0515",
+          "chip-full-0516",
+          "chip-full-0517",
+          "chip-full-0518",
+          "chip-full-0519",
+          "chip-full-0520",
+          "chip-full-0521",
+          "chip-full-0522",
+          "chip-full-0523",
+          "chip-full-0524",
+          "chip-full-0525",
+          "chip-full-0526",
+          "chip-full-0527",
+          "chip-full-0528",
+          "chip-full-0529",
+          "chip-full-0530",
+          "chip-full-0531",
+          "chip-full-0532",
+          "chip-full-0533",
+          "chip-full-0534",
+          "chip-full-0535",
+          "chip-full-0536",
+          "chip-full-0537",
+          "chip-full-0538",
+          "chip-full-0539",
+          "chip-full-0540",
+          "chip-full-0541",
+          "chip-full-0542",
+          "chip-full-0543",
+          "chip-full-0544",
+          "chip-full-0545",
+          "chip-full-0546",
+          "chip-full-0547",
+          "chip-full-0548",
+          "chip-full-0549",
+          "chip-full-0550",
+          "chip-full-0551",
+          "chip-full-0552",
+          "chip-full-0553",
+          "chip-full-0554",
+          "chip-full-0555",
+          "chip-full-0556",
+          "chip-full-0557",
+          "chip-full-0558",
+          "chip-full-0559",
+          "chip-full-0560",
+          "chip-full-0561",
+          "chip-full-0562",
+          "chip-full-0563",
+          "chip-full-0564",
+          "chip-full-0565",
+          "chip-full-0566",
+          "chip-full-0567",
+          "chip-full-0568",
+          "chip-full-0569",
+          "chip-full-0570",
+          "chip-full-0571",
+          "chip-full-0572",
+          "chip-full-0573",
+          "chip-full-0574",
+          "chip-full-0575",
+          "chip-full-0576",
+          "chip-full-0577",
+          "chip-full-0578",
+          "chip-full-0579",
+          "chip-full-0580",
+          "chip-full-0581",
+          "chip-full-0582",
+          "chip-full-0583",
+          "chip-full-0584",
+          "chip-full-0585",
+          "chip-full-0586",
+          "chip-full-0587",
+          "chip-full-0588",
+          "chip-full-0589",
+          "chip-full-0590",
+          "chip-full-0591",
+          "chip-full-0592",
+          "chip-full-0593",
+          "chip-full-0594",
+          "chip-full-0595",
+          "chip-full-0596",
+          "chip-full-0597",
+          "chip-full-0598",
+          "chip-full-0599",
+          "chip-full-0600",
+          "chip-full-0601",
+          "chip-full-0602",
+          "chip-full-0603",
+          "chip-full-0604",
+          "chip-full-0605",
+          "chip-full-0606",
+          "chip-full-0607",
+          "chip-full-0608",
+          "chip-full-0609",
+          "chip-full-0610",
+          "chip-full-0611",
+          "chip-full-0612",
+          "chip-full-0613",
+          "chip-full-0614",
+          "chip-full-0615",
+          "chip-full-0616",
+          "chip-full-0617",
+          "chip-full-0618",
+          "chip-full-0619",
+          "chip-full-0620"
+        ]
+      },
+      "interpretation": "BT-B의 연속 사건 115개가 0.25박 간격으로 이어진다. 다른 레인 사건의 동시 존재나 운지까지 이 분류에서 단정하지 않는다.",
+      "description": "BT-B의 연속 사건 115개가 0.25박 간격으로 이어진다. 다른 레인 사건의 동시 존재나 운지까지 이 분류에서 단정하지 않는다.",
+      "event_ids": {
+        "chips": [
+          "chip-full-0506",
+          "chip-full-0507",
+          "chip-full-0508",
+          "chip-full-0509",
+          "chip-full-0510",
+          "chip-full-0511",
+          "chip-full-0512",
+          "chip-full-0513",
+          "chip-full-0514",
+          "chip-full-0515",
+          "chip-full-0516",
+          "chip-full-0517",
+          "chip-full-0518",
+          "chip-full-0519",
+          "chip-full-0520",
+          "chip-full-0521",
+          "chip-full-0522",
+          "chip-full-0523",
+          "chip-full-0524",
+          "chip-full-0525",
+          "chip-full-0526",
+          "chip-full-0527",
+          "chip-full-0528",
+          "chip-full-0529",
+          "chip-full-0530",
+          "chip-full-0531",
+          "chip-full-0532",
+          "chip-full-0533",
+          "chip-full-0534",
+          "chip-full-0535",
+          "chip-full-0536",
+          "chip-full-0537",
+          "chip-full-0538",
+          "chip-full-0539",
+          "chip-full-0540",
+          "chip-full-0541",
+          "chip-full-0542",
+          "chip-full-0543",
+          "chip-full-0544",
+          "chip-full-0545",
+          "chip-full-0546",
+          "chip-full-0547",
+          "chip-full-0548",
+          "chip-full-0549",
+          "chip-full-0550",
+          "chip-full-0551",
+          "chip-full-0552",
+          "chip-full-0553",
+          "chip-full-0554",
+          "chip-full-0555",
+          "chip-full-0556",
+          "chip-full-0557",
+          "chip-full-0558",
+          "chip-full-0559",
+          "chip-full-0560",
+          "chip-full-0561",
+          "chip-full-0562",
+          "chip-full-0563",
+          "chip-full-0564",
+          "chip-full-0565",
+          "chip-full-0566",
+          "chip-full-0567",
+          "chip-full-0568",
+          "chip-full-0569",
+          "chip-full-0570",
+          "chip-full-0571",
+          "chip-full-0572",
+          "chip-full-0573",
+          "chip-full-0574",
+          "chip-full-0575",
+          "chip-full-0576",
+          "chip-full-0577",
+          "chip-full-0578",
+          "chip-full-0579",
+          "chip-full-0580",
+          "chip-full-0581",
+          "chip-full-0582",
+          "chip-full-0583",
+          "chip-full-0584",
+          "chip-full-0585",
+          "chip-full-0586",
+          "chip-full-0587",
+          "chip-full-0588",
+          "chip-full-0589",
+          "chip-full-0590",
+          "chip-full-0591",
+          "chip-full-0592",
+          "chip-full-0593",
+          "chip-full-0594",
+          "chip-full-0595",
+          "chip-full-0596",
+          "chip-full-0597",
+          "chip-full-0598",
+          "chip-full-0599",
+          "chip-full-0600",
+          "chip-full-0601",
+          "chip-full-0602",
+          "chip-full-0603",
+          "chip-full-0604",
+          "chip-full-0605",
+          "chip-full-0606",
+          "chip-full-0607",
+          "chip-full-0608",
+          "chip-full-0609",
+          "chip-full-0610",
+          "chip-full-0611",
+          "chip-full-0612",
+          "chip-full-0613",
+          "chip-full-0614",
+          "chip-full-0615",
+          "chip-full-0616",
+          "chip-full-0617",
+          "chip-full-0618",
+          "chip-full-0619",
+          "chip-full-0620",
+          "chip-full-0621",
+          "chip-full-0622",
+          "chip-full-0623"
+        ],
+        "holds": [
+          "hold-full-0054",
+          "hold-full-0055",
+          "hold-full-0056"
+        ],
+        "slams": [
+          "slam-0172",
+          "slam-0173",
+          "slam-0174"
+        ],
+        "knob_moves": []
+      },
+      "evidence_basis": "full-chart calibrated raster events, exact source sprite and quarter-grid provenance"
+    },
+    {
+      "id": "dense-knob-slams",
+      "primary": "노브 직각 연속",
+      "secondary": [
+        "좌우 노브 구별",
+        "마디별 최대 11개 직각"
+      ],
+      "measures": [
+        [
+          39,
+          42
+        ],
+        [
+          69,
+          74
+        ]
+      ],
+      "evidence": {
+        "per_measure_slam_counts": {
+          "39": 11,
+          "40": 11,
+          "41": 11,
+          "42": 11,
+          "69": 11,
+          "70": 11,
+          "71": 11,
+          "72": 11,
+          "73": 11,
+          "74": 11
+        },
+        "source_slams_preserved": true,
+        "simplification_display_counts": {
+          "short_diagonal": 287,
+          "retain_counter_slam": 2
+        }
+      },
+      "interpretation": "원본에서는 조밀한 직각이 반복된다. 표시용 간략화는 같은 노브의 인접 사선을 비교하며 실제 직각 시점을 보존한다.",
+      "description": "원본에서는 조밀한 직각이 반복된다. 표시용 간략화는 같은 노브의 인접 사선을 비교하며 실제 직각 시점을 보존한다.",
+      "event_ids": {
+        "chips": [
+          "chip-full-0624",
+          "chip-full-0625",
+          "chip-full-0626",
+          "chip-full-0627",
+          "chip-full-0628",
+          "chip-full-0629",
+          "chip-full-0630",
+          "chip-full-0631",
+          "chip-full-0632",
+          "chip-full-0633",
+          "chip-full-0634",
+          "chip-full-0635",
+          "chip-full-0636",
+          "chip-full-0637",
+          "chip-full-0638"
+        ],
+        "holds": [],
+        "slams": [
+          "slam-0109",
+          "slam-0110",
+          "slam-0111",
+          "slam-0112",
+          "slam-0113",
+          "slam-0114",
+          "slam-0115",
+          "slam-0116",
+          "slam-0117",
+          "slam-0118",
+          "slam-0119",
+          "slam-0120",
+          "slam-0121",
+          "slam-0122",
+          "slam-0123",
+          "slam-0124",
+          "slam-0125",
+          "slam-0126",
+          "slam-0127",
+          "slam-0128",
+          "slam-0129",
+          "slam-0130",
+          "slam-0131",
+          "slam-0132",
+          "slam-0133",
+          "slam-0134",
+          "slam-0135",
+          "slam-0136",
+          "slam-0137",
+          "slam-0138",
+          "slam-0139",
+          "slam-0140",
+          "slam-0141",
+          "slam-0142",
+          "slam-0143",
+          "slam-0144",
+          "slam-0145",
+          "slam-0146",
+          "slam-0147",
+          "slam-0148",
+          "slam-0149",
+          "slam-0150",
+          "slam-0151",
+          "slam-0152",
+          "slam-0175",
+          "slam-0176",
+          "slam-0177",
+          "slam-0178",
+          "slam-0179",
+          "slam-0180",
+          "slam-0181",
+          "slam-0182",
+          "slam-0183",
+          "slam-0184",
+          "slam-0185",
+          "slam-0186",
+          "slam-0187",
+          "slam-0188",
+          "slam-0189",
+          "slam-0190",
+          "slam-0191",
+          "slam-0192",
+          "slam-0193",
+          "slam-0194",
+          "slam-0195",
+          "slam-0196",
+          "slam-0197",
+          "slam-0198",
+          "slam-0199",
+          "slam-0200",
+          "slam-0201",
+          "slam-0202",
+          "slam-0203",
+          "slam-0204",
+          "slam-0205",
+          "slam-0206",
+          "slam-0207",
+          "slam-0208",
+          "slam-0209",
+          "slam-0210",
+          "slam-0211",
+          "slam-0212",
+          "slam-0213",
+          "slam-0214",
+          "slam-0215",
+          "slam-0216",
+          "slam-0217",
+          "slam-0218",
+          "slam-0219",
+          "slam-0220",
+          "slam-0221",
+          "slam-0222",
+          "slam-0223",
+          "slam-0224",
+          "slam-0225",
+          "slam-0226",
+          "slam-0227",
+          "slam-0228",
+          "slam-0229",
+          "slam-0230",
+          "slam-0231",
+          "slam-0232",
+          "slam-0233",
+          "slam-0234",
+          "slam-0235",
+          "slam-0236",
+          "slam-0237",
+          "slam-0238",
+          "slam-0239",
+          "slam-0240"
+        ],
+        "knob_moves": [
+          "move-0015",
+          "move-0016",
+          "move-0017",
+          "move-0018",
+          "move-0019",
+          "move-0020",
+          "move-0021",
+          "move-0022",
+          "move-0023",
+          "move-0024"
+        ]
+      },
+      "evidence_basis": "full-chart calibrated raster events, exact source sprite and quarter-grid provenance"
+    },
+    {
+      "id": "variable-bar-length",
+      "primary": "가변 마디 길이 인지",
+      "secondary": [
+        "BPM 169 고정",
+        "짧아지는 마디선 간격"
+      ],
+      "measures": [
+        51,
+        57
+      ],
+      "evidence": {
+        "beats_per_measure": [
+          {
+            "measure": 51,
+            "quarter_beats": 3.5
+          },
+          {
+            "measure": 52,
+            "quarter_beats": 3.0
+          },
+          {
+            "measure": 53,
+            "quarter_beats": 2.5
+          },
+          {
+            "measure": 54,
+            "quarter_beats": 2.0
+          },
+          {
+            "measure": 55,
+            "quarter_beats": 1.5
+          },
+          {
+            "measure": 56,
+            "quarter_beats": 1.0
+          },
+          {
+            "measure": 57,
+            "quarter_beats": 0.5
+          }
+        ],
+        "tempo_events": [
+          {
+            "measure": 1,
+            "beat_offset": 0.0,
+            "absolute_beat": 0.0,
+            "bpm": 169,
+            "source_column_id": 0,
+            "source_y": 1044,
+            "source_label_bbox": [
+              125,
+              1037,
+              170,
+              1044
+            ],
+            "evidence": "printed green BPM 169 plus source song metadata",
+            "quarter_beat": 0.0,
+            "seconds_from_chart_start": 0.0,
+            "beat_offset_fraction": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      "interpretation": "53~57마디가 2.5→2→1.5→1→0.5박으로 짧아진다. BPM 상승으로 해석하지 않는다.",
+      "description": "53~57마디가 2.5→2→1.5→1→0.5박으로 짧아진다. BPM 상승으로 해석하지 않는다.",
+      "event_ids": {
+        "chips": [
+          "chip-full-0439",
+          "chip-full-0440",
+          "chip-full-0441",
+          "chip-full-0442",
+          "chip-full-0443",
+          "chip-full-0444",
+          "chip-full-0445",
+          "chip-full-0446",
+          "chip-full-0447",
+          "chip-full-0448",
+          "chip-full-0449",
+          "chip-full-0450",
+          "chip-full-0451",
+          "chip-full-0452",
+          "chip-full-0453",
+          "chip-full-0454",
+          "chip-full-0455",
+          "chip-full-0456",
+          "chip-full-0457",
+          "chip-full-0458",
+          "chip-full-0459",
+          "chip-full-0460",
+          "chip-full-0461",
+          "chip-full-0462",
+          "chip-full-0463",
+          "chip-full-0464",
+          "chip-full-0465",
+          "chip-full-0466",
+          "chip-full-0467",
+          "chip-full-0468",
+          "chip-full-0469",
+          "chip-full-0470",
+          "chip-full-0471",
+          "chip-full-0472",
+          "chip-full-0473",
+          "chip-full-0474",
+          "chip-full-0475",
+          "chip-full-0476",
+          "chip-full-0477"
+        ],
+        "holds": [
+          "hold-full-0046",
+          "hold-full-0047",
+          "hold-full-0048",
+          "hold-full-0049",
+          "hold-full-0050",
+          "hold-full-0051"
+        ],
+        "slams": [
+          "slam-0163",
+          "slam-0164",
+          "slam-0165",
+          "slam-0166",
+          "slam-0167",
+          "slam-0168",
+          "slam-0169",
+          "slam-0170"
+        ],
+        "knob_moves": []
+      },
+      "evidence_basis": "full-chart calibrated raster events, exact source sprite and quarter-grid provenance"
+    },
+    {
+      "id": "late-chords",
+      "primary": "BT·FX 복합",
+      "secondary": [
+        "BT·FX 동시 입력",
+        "12분 FX 양쪽 반복",
+        "84마디의 12분 BT 계단에 양 FX 반복 통합"
+      ],
+      "measures": [
+        83,
+        84
+      ],
+      "evidence": {
+        "measure_stats": [
+          {
+            "measure": 83,
+            "quarter_beat_start": 306.0,
+            "beats_per_measure": 4.0,
+            "chips": 30,
+            "chip_onsets": 10,
+            "slams": 0,
+            "chip_density_per_quarter_beat": 7.5,
+            "chip_lanes": {
+              "BT-B": 9,
+              "BT-C": 9,
+              "BT-D": 5,
+              "BT-A": 5,
+              "FX-L": 1,
+              "FX-R": 1
+            },
+            "holds_starting": 0
+          },
+          {
+            "measure": 84,
+            "quarter_beat_start": 310.0,
+            "beats_per_measure": 4.0,
+            "chips": 26,
+            "chip_onsets": 10,
+            "slams": 1,
+            "chip_density_per_quarter_beat": 6.5,
+            "chip_lanes": {
+              "BT-A": 2,
+              "FX-L": 7,
+              "FX-R": 7,
+              "BT-B": 4,
+              "BT-C": 4,
+              "BT-D": 2
+            },
+            "holds_starting": 1
+          }
+        ],
+        "fx_repeats": [
+          {
+            "lane": "FX-L",
+            "notes": 6,
+            "interval_quarter_beats": 0.333333,
+            "start": {
+              "measure": 84,
+              "beat_offset": 0,
+              "quarter_beat": 310.0
+            },
+            "end": {
+              "measure": 84,
+              "beat_offset": 1.666667,
+              "quarter_beat": 311.666667
+            },
+            "event_ids": [
+              "chip-full-0743",
+              "chip-full-0746",
+              "chip-full-0749",
+              "chip-full-0752",
+              "chip-full-0755",
+              "chip-full-0758"
+            ]
+          },
+          {
+            "lane": "FX-R",
+            "notes": 6,
+            "interval_quarter_beats": 0.333333,
+            "start": {
+              "measure": 84,
+              "beat_offset": 0,
+              "quarter_beat": 310.0
+            },
+            "end": {
+              "measure": 84,
+              "beat_offset": 1.666667,
+              "quarter_beat": 311.666667
+            },
+            "event_ids": [
+              "chip-full-0744",
+              "chip-full-0747",
+              "chip-full-0750",
+              "chip-full-0753",
+              "chip-full-0756",
+              "chip-full-0759"
+            ]
+          }
+        ]
+      },
+      "interpretation": "83마디는 칩 30개, 84마디는 26개다. 84마디 시작에는 FX-L·FX-R이 각각 1/3박 간격 6회 반복된다. 동일시점 양쪽 FX 사건은 트릴로 부르지 않는다.",
+      "description": "83마디는 칩 30개, 84마디는 26개다. 84마디 시작에는 FX-L·FX-R이 각각 1/3박 간격 6회 반복된다. 동일시점 양쪽 FX 사건은 트릴로 부르지 않는다.",
+      "event_ids": {
+        "chips": [
+          "chip-full-0712",
+          "chip-full-0713",
+          "chip-full-0714",
+          "chip-full-0715",
+          "chip-full-0716",
+          "chip-full-0717",
+          "chip-full-0718",
+          "chip-full-0719",
+          "chip-full-0720",
+          "chip-full-0721",
+          "chip-full-0722",
+          "chip-full-0723",
+          "chip-full-0724",
+          "chip-full-0725",
+          "chip-full-0726",
+          "chip-full-0727",
+          "chip-full-0728",
+          "chip-full-0729",
+          "chip-full-0730",
+          "chip-full-0731",
+          "chip-full-0732",
+          "chip-full-0733",
+          "chip-full-0734",
+          "chip-full-0735",
+          "chip-full-0736",
+          "chip-full-0737",
+          "chip-full-0738",
+          "chip-full-0739",
+          "chip-full-0740",
+          "chip-full-0741",
+          "chip-full-0742",
+          "chip-full-0743",
+          "chip-full-0744",
+          "chip-full-0745",
+          "chip-full-0746",
+          "chip-full-0747",
+          "chip-full-0748",
+          "chip-full-0749",
+          "chip-full-0750",
+          "chip-full-0751",
+          "chip-full-0752",
+          "chip-full-0753",
+          "chip-full-0754",
+          "chip-full-0755",
+          "chip-full-0756",
+          "chip-full-0757",
+          "chip-full-0758",
+          "chip-full-0759",
+          "chip-full-0760",
+          "chip-full-0761",
+          "chip-full-0762",
+          "chip-full-0763",
+          "chip-full-0764",
+          "chip-full-0765",
+          "chip-full-0766",
+          "chip-full-0767"
+        ],
+        "holds": [
+          "hold-full-0062"
+        ],
+        "slams": [
+          "slam-0279"
+        ],
+        "knob_moves": []
+      },
+      "evidence_basis": "full-chart calibrated raster events, exact source sprite and quarter-grid provenance"
+    },
+    {
+      "id": "fx-integrated-staircases",
+      "primary": "BT·FX 복합",
+      "secondary": [
+        "12분 상승 계단 두 구절",
+        "같은 타점의 FX 입력"
+      ],
+      "measures": [
+        [
+          46,
+          46
+        ],
+        [
+          84,
+          84
+        ]
+      ],
+      "description": "46·84마디 첫 1⅔박의 BT A–B–C / B–C–D 두 계단에 FX가 같은 타점으로 통합된다. 46마디는 FX-R 세 번 뒤 FX-L 세 번, 84마디는 양 FX가 매 타점 함께 반복된다.",
+      "evidence": {
+        "BT_sequence": [
+          "BT-A",
+          "BT-B",
+          "BT-C",
+          "BT-B",
+          "BT-C",
+          "BT-D"
+        ],
+        "interval_quarter_beats": 0.3333333333333333,
+        "onsets": {
+          "46": [
+            {
+              "beat_offset": 0,
+              "lanes": [
+                "BT-A",
+                "FX-R"
+              ],
+              "event_ids": [
+                "chip-full-0367",
+                "chip-full-0368"
+              ]
+            },
+            {
+              "beat_offset": 0.333333,
+              "lanes": [
+                "BT-B",
+                "FX-R"
+              ],
+              "event_ids": [
+                "chip-full-0369",
+                "chip-full-0370"
+              ]
+            },
+            {
+              "beat_offset": 0.666667,
+              "lanes": [
+                "BT-C",
+                "FX-R"
+              ],
+              "event_ids": [
+                "chip-full-0371",
+                "chip-full-0372"
+              ]
+            },
+            {
+              "beat_offset": 1.0,
+              "lanes": [
+                "BT-B",
+                "FX-L"
+              ],
+              "event_ids": [
+                "chip-full-0373",
+                "chip-full-0374"
+              ]
+            },
+            {
+              "beat_offset": 1.333333,
+              "lanes": [
+                "BT-C",
+                "FX-L"
+              ],
+              "event_ids": [
+                "chip-full-0375",
+                "chip-full-0376"
+              ]
+            },
+            {
+              "beat_offset": 1.666667,
+              "lanes": [
+                "BT-D",
+                "FX-L"
+              ],
+              "event_ids": [
+                "chip-full-0377",
+                "chip-full-0378"
+              ]
+            }
+          ],
+          "84": [
+            {
+              "beat_offset": 0,
+              "lanes": [
+                "BT-A",
+                "FX-L",
+                "FX-R"
+              ],
+              "event_ids": [
+                "chip-full-0742",
+                "chip-full-0743",
+                "chip-full-0744"
+              ]
+            },
+            {
+              "beat_offset": 0.333333,
+              "lanes": [
+                "BT-B",
+                "FX-L",
+                "FX-R"
+              ],
+              "event_ids": [
+                "chip-full-0745",
+                "chip-full-0746",
+                "chip-full-0747"
+              ]
+            },
+            {
+              "beat_offset": 0.666667,
+              "lanes": [
+                "BT-C",
+                "FX-L",
+                "FX-R"
+              ],
+              "event_ids": [
+                "chip-full-0748",
+                "chip-full-0749",
+                "chip-full-0750"
+              ]
+            },
+            {
+              "beat_offset": 1.0,
+              "lanes": [
+                "BT-B",
+                "FX-L",
+                "FX-R"
+              ],
+              "event_ids": [
+                "chip-full-0751",
+                "chip-full-0752",
+                "chip-full-0753"
+              ]
+            },
+            {
+              "beat_offset": 1.333333,
+              "lanes": [
+                "BT-C",
+                "FX-L",
+                "FX-R"
+              ],
+              "event_ids": [
+                "chip-full-0754",
+                "chip-full-0755",
+                "chip-full-0756"
+              ]
+            },
+            {
+              "beat_offset": 1.666667,
+              "lanes": [
+                "BT-D",
+                "FX-L",
+                "FX-R"
+              ],
+              "event_ids": [
+                "chip-full-0757",
+                "chip-full-0758",
+                "chip-full-0759"
+              ]
+            }
+          ]
+        }
+      },
+      "knowledge_rule": "fx-integrated-staircase-is-compound",
+      "audit_source": "../../db/audit-patterns.json",
+      "event_ids": {
+        "chips": [
+          "chip-full-0367",
+          "chip-full-0368",
+          "chip-full-0369",
+          "chip-full-0370",
+          "chip-full-0371",
+          "chip-full-0372",
+          "chip-full-0373",
+          "chip-full-0374",
+          "chip-full-0375",
+          "chip-full-0376",
+          "chip-full-0377",
+          "chip-full-0378",
+          "chip-full-0379",
+          "chip-full-0380",
+          "chip-full-0381",
+          "chip-full-0742",
+          "chip-full-0743",
+          "chip-full-0744",
+          "chip-full-0745",
+          "chip-full-0746",
+          "chip-full-0747",
+          "chip-full-0748",
+          "chip-full-0749",
+          "chip-full-0750",
+          "chip-full-0751",
+          "chip-full-0752",
+          "chip-full-0753",
+          "chip-full-0754",
+          "chip-full-0755",
+          "chip-full-0756",
+          "chip-full-0757",
+          "chip-full-0758",
+          "chip-full-0759",
+          "chip-full-0760",
+          "chip-full-0761",
+          "chip-full-0762",
+          "chip-full-0763",
+          "chip-full-0764",
+          "chip-full-0765",
+          "chip-full-0766",
+          "chip-full-0767"
+        ],
+        "holds": [
+          "hold-full-0040",
+          "hold-full-0041",
+          "hold-full-0062"
+        ],
+        "slams": [
+          "slam-0279"
+        ],
+        "knob_moves": []
+      },
+      "evidence_basis": "full-chart calibrated raster events, exact source sprite and quarter-grid provenance"
+    },
+    {
+      "id": "bt-fx-compound-trill-50",
+      "primary": "BT·FX 복합",
+      "secondary": [
+        "16분 복합 트릴",
+        "C+FX-R ↔ B+FX-L"
+      ],
+      "measures": [
+        50,
+        50
+      ],
+      "description": "50마디 0~1.75박에서 C+FX-R과 B+FX-L이 0.25박 간격으로 8회 반복된다. 각 시점이 복수 버튼이므로 단일칩 전역 트릴 검출기의 빈 결과와 별도로 기록한다.",
+      "evidence": {
+        "onsets": [
+          {
+            "beat_offset": 0,
+            "lanes": [
+              "BT-C",
+              "FX-R"
+            ],
+            "event_ids": [
+              "chip-full-0421",
+              "chip-full-0422"
+            ]
+          },
+          {
+            "beat_offset": 0.25,
+            "lanes": [
+              "BT-B",
+              "FX-L"
+            ],
+            "event_ids": [
+              "chip-full-0423",
+              "chip-full-0424"
+            ]
+          },
+          {
+            "beat_offset": 0.5,
+            "lanes": [
+              "BT-C",
+              "FX-R"
+            ],
+            "event_ids": [
+              "chip-full-0425",
+              "chip-full-0426"
+            ]
+          },
+          {
+            "beat_offset": 0.75,
+            "lanes": [
+              "BT-B",
+              "FX-L"
+            ],
+            "event_ids": [
+              "chip-full-0427",
+              "chip-full-0428"
+            ]
+          },
+          {
+            "beat_offset": 1.0,
+            "lanes": [
+              "BT-C",
+              "FX-R"
+            ],
+            "event_ids": [
+              "chip-full-0429",
+              "chip-full-0430"
+            ]
+          },
+          {
+            "beat_offset": 1.25,
+            "lanes": [
+              "BT-B",
+              "FX-L"
+            ],
+            "event_ids": [
+              "chip-full-0431",
+              "chip-full-0432"
+            ]
+          },
+          {
+            "beat_offset": 1.5,
+            "lanes": [
+              "BT-C",
+              "FX-R"
+            ],
+            "event_ids": [
+              "chip-full-0433",
+              "chip-full-0434"
+            ]
+          },
+          {
+            "beat_offset": 1.75,
+            "lanes": [
+              "BT-B",
+              "FX-L"
+            ],
+            "event_ids": [
+              "chip-full-0435",
+              "chip-full-0436"
+            ]
+          }
+        ]
+      },
+      "audit_source": "../../db/audit-patterns.json",
+      "event_ids": {
+        "chips": [
+          "chip-full-0421",
+          "chip-full-0422",
+          "chip-full-0423",
+          "chip-full-0424",
+          "chip-full-0425",
+          "chip-full-0426",
+          "chip-full-0427",
+          "chip-full-0428",
+          "chip-full-0429",
+          "chip-full-0430",
+          "chip-full-0431",
+          "chip-full-0432",
+          "chip-full-0433",
+          "chip-full-0434",
+          "chip-full-0435",
+          "chip-full-0436",
+          "chip-full-0437",
+          "chip-full-0438"
+        ],
+        "holds": [],
+        "slams": [
+          "slam-0161",
+          "slam-0162"
+        ],
+        "knob_moves": []
+      },
+      "evidence_basis": "full-chart calibrated raster events, exact source sprite and quarter-grid provenance"
+    }
+  ],
+  "measures": [
+    {
+      "measure": 1,
+      "quarter_beat_start": 0.0,
+      "beats_per_measure": 4.0,
+      "chips": 0,
+      "chip_onsets": 0,
+      "slams": 0,
+      "chip_density_per_quarter_beat": 0.0,
+      "chip_lanes": {},
+      "holds_starting": 0
+    },
+    {
+      "measure": 2,
+      "quarter_beat_start": 4.0,
+      "beats_per_measure": 4.0,
+      "chips": 0,
+      "chip_onsets": 0,
+      "slams": 1,
+      "chip_density_per_quarter_beat": 0.0,
+      "chip_lanes": {},
+      "holds_starting": 2
+    },
+    {
+      "measure": 3,
+      "quarter_beat_start": 8.0,
+      "beats_per_measure": 4.0,
+      "chips": 2,
+      "chip_onsets": 2,
+      "slams": 4,
+      "chip_density_per_quarter_beat": 0.5,
+      "chip_lanes": {
+        "BT-B": 2
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 4,
+      "quarter_beat_start": 12.0,
+      "beats_per_measure": 4.0,
+      "chips": 10,
+      "chip_onsets": 10,
+      "slams": 8,
+      "chip_density_per_quarter_beat": 2.5,
+      "chip_lanes": {
+        "BT-A": 3,
+        "FX-L": 2,
+        "BT-B": 3,
+        "BT-C": 2
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 5,
+      "quarter_beat_start": 16.0,
+      "beats_per_measure": 3.0,
+      "chips": 6,
+      "chip_onsets": 6,
+      "slams": 5,
+      "chip_density_per_quarter_beat": 2.0,
+      "chip_lanes": {
+        "BT-A": 2,
+        "FX-L": 2,
+        "BT-B": 1,
+        "BT-C": 1
+      },
+      "holds_starting": 1
+    },
+    {
+      "measure": 6,
+      "quarter_beat_start": 19.0,
+      "beats_per_measure": 4.0,
+      "chips": 9,
+      "chip_onsets": 9,
+      "slams": 8,
+      "chip_density_per_quarter_beat": 2.25,
+      "chip_lanes": {
+        "BT-D": 5,
+        "FX-R": 2,
+        "BT-C": 2
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 7,
+      "quarter_beat_start": 23.0,
+      "beats_per_measure": 3.5,
+      "chips": 7,
+      "chip_onsets": 7,
+      "slams": 6,
+      "chip_density_per_quarter_beat": 2.0,
+      "chip_lanes": {
+        "BT-C": 4,
+        "FX-R": 2,
+        "BT-B": 1
+      },
+      "holds_starting": 1
+    },
+    {
+      "measure": 8,
+      "quarter_beat_start": 26.5,
+      "beats_per_measure": 4.0,
+      "chips": 17,
+      "chip_onsets": 10,
+      "slams": 2,
+      "chip_density_per_quarter_beat": 4.25,
+      "chip_lanes": {
+        "BT-A": 3,
+        "BT-B": 7,
+        "BT-C": 4,
+        "FX-L": 1,
+        "FX-R": 2
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 9,
+      "quarter_beat_start": 30.5,
+      "beats_per_measure": 3.0,
+      "chips": 12,
+      "chip_onsets": 6,
+      "slams": 2,
+      "chip_density_per_quarter_beat": 4.0,
+      "chip_lanes": {
+        "BT-C": 6,
+        "BT-D": 3,
+        "BT-B": 3
+      },
+      "holds_starting": 1
+    },
+    {
+      "measure": 10,
+      "quarter_beat_start": 33.5,
+      "beats_per_measure": 4.0,
+      "chips": 14,
+      "chip_onsets": 9,
+      "slams": 4,
+      "chip_density_per_quarter_beat": 3.5,
+      "chip_lanes": {
+        "BT-A": 2,
+        "BT-D": 2,
+        "BT-B": 3,
+        "BT-C": 3,
+        "FX-L": 2,
+        "FX-R": 2
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 11,
+      "quarter_beat_start": 37.5,
+      "beats_per_measure": 4.0,
+      "chips": 10,
+      "chip_onsets": 7,
+      "slams": 4,
+      "chip_density_per_quarter_beat": 2.5,
+      "chip_lanes": {
+        "BT-D": 2,
+        "BT-A": 2,
+        "BT-B": 3,
+        "BT-C": 3
+      },
+      "holds_starting": 2
+    },
+    {
+      "measure": 12,
+      "quarter_beat_start": 41.5,
+      "beats_per_measure": 4.0,
+      "chips": 5,
+      "chip_onsets": 5,
+      "slams": 0,
+      "chip_density_per_quarter_beat": 1.25,
+      "chip_lanes": {
+        "BT-A": 2,
+        "BT-B": 3
+      },
+      "holds_starting": 2
+    },
+    {
+      "measure": 13,
+      "quarter_beat_start": 45.5,
+      "beats_per_measure": 4.0,
+      "chips": 7,
+      "chip_onsets": 7,
+      "slams": 0,
+      "chip_density_per_quarter_beat": 1.75,
+      "chip_lanes": {
+        "BT-A": 2,
+        "BT-B": 3,
+        "BT-C": 1,
+        "BT-D": 1
+      },
+      "holds_starting": 1
+    },
+    {
+      "measure": 14,
+      "quarter_beat_start": 49.5,
+      "beats_per_measure": 4.0,
+      "chips": 8,
+      "chip_onsets": 8,
+      "slams": 2,
+      "chip_density_per_quarter_beat": 2.0,
+      "chip_lanes": {
+        "BT-A": 2,
+        "BT-B": 2,
+        "BT-D": 2,
+        "BT-C": 2
+      },
+      "holds_starting": 3
+    },
+    {
+      "measure": 15,
+      "quarter_beat_start": 53.5,
+      "beats_per_measure": 4.0,
+      "chips": 12,
+      "chip_onsets": 5,
+      "slams": 0,
+      "chip_density_per_quarter_beat": 3.0,
+      "chip_lanes": {
+        "FX-L": 4,
+        "FX-R": 4,
+        "BT-B": 1,
+        "BT-D": 1,
+        "BT-A": 1,
+        "BT-C": 1
+      },
+      "holds_starting": 2
+    },
+    {
+      "measure": 16,
+      "quarter_beat_start": 57.5,
+      "beats_per_measure": 4.0,
+      "chips": 13,
+      "chip_onsets": 7,
+      "slams": 0,
+      "chip_density_per_quarter_beat": 3.25,
+      "chip_lanes": {
+        "FX-L": 4,
+        "FX-R": 4,
+        "BT-B": 2,
+        "BT-A": 1,
+        "BT-C": 1,
+        "BT-D": 1
+      },
+      "holds_starting": 2
+    },
+    {
+      "measure": 17,
+      "quarter_beat_start": 61.5,
+      "beats_per_measure": 4.0,
+      "chips": 8,
+      "chip_onsets": 5,
+      "slams": 2,
+      "chip_density_per_quarter_beat": 2.0,
+      "chip_lanes": {
+        "BT-B": 2,
+        "FX-L": 2,
+        "FX-R": 2,
+        "BT-C": 2
+      },
+      "holds_starting": 1
+    },
+    {
+      "measure": 18,
+      "quarter_beat_start": 65.5,
+      "beats_per_measure": 4.0,
+      "chips": 4,
+      "chip_onsets": 4,
+      "slams": 1,
+      "chip_density_per_quarter_beat": 1.0,
+      "chip_lanes": {
+        "FX-R": 1,
+        "BT-D": 1,
+        "BT-C": 1,
+        "BT-B": 1
+      },
+      "holds_starting": 2
+    },
+    {
+      "measure": 19,
+      "quarter_beat_start": 69.5,
+      "beats_per_measure": 4.0,
+      "chips": 8,
+      "chip_onsets": 8,
+      "slams": 1,
+      "chip_density_per_quarter_beat": 2.0,
+      "chip_lanes": {
+        "FX-L": 1,
+        "BT-A": 3,
+        "BT-B": 3,
+        "BT-C": 1
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 20,
+      "quarter_beat_start": 73.5,
+      "beats_per_measure": 4.0,
+      "chips": 7,
+      "chip_onsets": 6,
+      "slams": 3,
+      "chip_density_per_quarter_beat": 1.75,
+      "chip_lanes": {
+        "BT-C": 3,
+        "FX-L": 1,
+        "FX-R": 1,
+        "BT-B": 2
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 21,
+      "quarter_beat_start": 77.5,
+      "beats_per_measure": 4.0,
+      "chips": 16,
+      "chip_onsets": 15,
+      "slams": 0,
+      "chip_density_per_quarter_beat": 4.0,
+      "chip_lanes": {
+        "BT-A": 3,
+        "BT-D": 4,
+        "BT-B": 6,
+        "BT-C": 3
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 22,
+      "quarter_beat_start": 81.5,
+      "beats_per_measure": 4.0,
+      "chips": 13,
+      "chip_onsets": 12,
+      "slams": 2,
+      "chip_density_per_quarter_beat": 3.25,
+      "chip_lanes": {
+        "BT-B": 4,
+        "BT-C": 4,
+        "BT-D": 3,
+        "FX-L": 1,
+        "FX-R": 1
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 23,
+      "quarter_beat_start": 85.5,
+      "beats_per_measure": 4.0,
+      "chips": 15,
+      "chip_onsets": 15,
+      "slams": 0,
+      "chip_density_per_quarter_beat": 3.75,
+      "chip_lanes": {
+        "BT-C": 7,
+        "BT-A": 3,
+        "BT-B": 3,
+        "BT-D": 2
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 24,
+      "quarter_beat_start": 89.5,
+      "beats_per_measure": 4.0,
+      "chips": 15,
+      "chip_onsets": 13,
+      "slams": 0,
+      "chip_density_per_quarter_beat": 3.75,
+      "chip_lanes": {
+        "BT-C": 4,
+        "BT-B": 4,
+        "BT-A": 3,
+        "FX-L": 2,
+        "FX-R": 2
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 25,
+      "quarter_beat_start": 93.5,
+      "beats_per_measure": 3.5,
+      "chips": 11,
+      "chip_onsets": 9,
+      "slams": 0,
+      "chip_density_per_quarter_beat": 3.142857,
+      "chip_lanes": {
+        "FX-L": 4,
+        "BT-C": 4,
+        "BT-B": 2,
+        "BT-D": 1
+      },
+      "holds_starting": 3
+    },
+    {
+      "measure": 26,
+      "quarter_beat_start": 97.0,
+      "beats_per_measure": 3.5,
+      "chips": 12,
+      "chip_onsets": 9,
+      "slams": 0,
+      "chip_density_per_quarter_beat": 3.428571,
+      "chip_lanes": {
+        "BT-A": 2,
+        "FX-R": 4,
+        "BT-B": 4,
+        "BT-C": 2
+      },
+      "holds_starting": 2
+    },
+    {
+      "measure": 27,
+      "quarter_beat_start": 100.5,
+      "beats_per_measure": 3.5,
+      "chips": 12,
+      "chip_onsets": 8,
+      "slams": 0,
+      "chip_density_per_quarter_beat": 3.428571,
+      "chip_lanes": {
+        "BT-C": 5,
+        "FX-L": 4,
+        "BT-D": 2,
+        "BT-B": 1
+      },
+      "holds_starting": 2
+    },
+    {
+      "measure": 28,
+      "quarter_beat_start": 104.0,
+      "beats_per_measure": 4.0,
+      "chips": 6,
+      "chip_onsets": 5,
+      "slams": 0,
+      "chip_density_per_quarter_beat": 1.5,
+      "chip_lanes": {
+        "BT-A": 1,
+        "FX-R": 3,
+        "BT-B": 1,
+        "FX-L": 1
+      },
+      "holds_starting": 5
+    },
+    {
+      "measure": 29,
+      "quarter_beat_start": 108.0,
+      "beats_per_measure": 3.0,
+      "chips": 0,
+      "chip_onsets": 0,
+      "slams": 1,
+      "chip_density_per_quarter_beat": 0.0,
+      "chip_lanes": {},
+      "holds_starting": 2
+    },
+    {
+      "measure": 30,
+      "quarter_beat_start": 111.0,
+      "beats_per_measure": 4.0,
+      "chips": 16,
+      "chip_onsets": 6,
+      "slams": 0,
+      "chip_density_per_quarter_beat": 4.0,
+      "chip_lanes": {
+        "BT-A": 3,
+        "BT-C": 2,
+        "BT-D": 3,
+        "BT-B": 2,
+        "FX-L": 3,
+        "FX-R": 3
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 31,
+      "quarter_beat_start": 115.0,
+      "beats_per_measure": 4.0,
+      "chips": 11,
+      "chip_onsets": 11,
+      "slams": 6,
+      "chip_density_per_quarter_beat": 2.75,
+      "chip_lanes": {
+        "BT-A": 4,
+        "BT-C": 3,
+        "BT-B": 2,
+        "BT-D": 2
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 32,
+      "quarter_beat_start": 119.0,
+      "beats_per_measure": 4.0,
+      "chips": 5,
+      "chip_onsets": 5,
+      "slams": 9,
+      "chip_density_per_quarter_beat": 1.25,
+      "chip_lanes": {
+        "BT-C": 1,
+        "BT-B": 2,
+        "BT-D": 2
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 33,
+      "quarter_beat_start": 123.0,
+      "beats_per_measure": 4.0,
+      "chips": 11,
+      "chip_onsets": 11,
+      "slams": 6,
+      "chip_density_per_quarter_beat": 2.75,
+      "chip_lanes": {
+        "BT-D": 4,
+        "BT-B": 3,
+        "BT-C": 2,
+        "BT-A": 2
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 34,
+      "quarter_beat_start": 127.0,
+      "beats_per_measure": 4.0,
+      "chips": 5,
+      "chip_onsets": 5,
+      "slams": 9,
+      "chip_density_per_quarter_beat": 1.25,
+      "chip_lanes": {
+        "BT-B": 1,
+        "BT-C": 2,
+        "BT-A": 2
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 35,
+      "quarter_beat_start": 131.0,
+      "beats_per_measure": 4.0,
+      "chips": 11,
+      "chip_onsets": 11,
+      "slams": 6,
+      "chip_density_per_quarter_beat": 2.75,
+      "chip_lanes": {
+        "BT-A": 4,
+        "BT-B": 3,
+        "BT-C": 2,
+        "BT-D": 2
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 36,
+      "quarter_beat_start": 135.0,
+      "beats_per_measure": 4.0,
+      "chips": 5,
+      "chip_onsets": 5,
+      "slams": 10,
+      "chip_density_per_quarter_beat": 1.25,
+      "chip_lanes": {
+        "BT-B": 1,
+        "BT-C": 2,
+        "BT-D": 2
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 37,
+      "quarter_beat_start": 139.0,
+      "beats_per_measure": 4.0,
+      "chips": 11,
+      "chip_onsets": 11,
+      "slams": 6,
+      "chip_density_per_quarter_beat": 2.75,
+      "chip_lanes": {
+        "BT-D": 4,
+        "BT-C": 3,
+        "BT-B": 2,
+        "BT-A": 2
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 38,
+      "quarter_beat_start": 143.0,
+      "beats_per_measure": 3.0,
+      "chips": 7,
+      "chip_onsets": 6,
+      "slams": 0,
+      "chip_density_per_quarter_beat": 2.333333,
+      "chip_lanes": {
+        "BT-C": 2,
+        "BT-B": 2,
+        "BT-A": 1,
+        "BT-D": 1,
+        "FX-L": 1
+      },
+      "holds_starting": 1
+    },
+    {
+      "measure": 39,
+      "quarter_beat_start": 146.0,
+      "beats_per_measure": 4.0,
+      "chips": 0,
+      "chip_onsets": 0,
+      "slams": 11,
+      "chip_density_per_quarter_beat": 0.0,
+      "chip_lanes": {},
+      "holds_starting": 0
+    },
+    {
+      "measure": 40,
+      "quarter_beat_start": 150.0,
+      "beats_per_measure": 4.0,
+      "chips": 0,
+      "chip_onsets": 0,
+      "slams": 11,
+      "chip_density_per_quarter_beat": 0.0,
+      "chip_lanes": {},
+      "holds_starting": 0
+    },
+    {
+      "measure": 41,
+      "quarter_beat_start": 154.0,
+      "beats_per_measure": 4.0,
+      "chips": 0,
+      "chip_onsets": 0,
+      "slams": 11,
+      "chip_density_per_quarter_beat": 0.0,
+      "chip_lanes": {},
+      "holds_starting": 0
+    },
+    {
+      "measure": 42,
+      "quarter_beat_start": 158.0,
+      "beats_per_measure": 4.0,
+      "chips": 0,
+      "chip_onsets": 0,
+      "slams": 11,
+      "chip_density_per_quarter_beat": 0.0,
+      "chip_lanes": {},
+      "holds_starting": 0
+    },
+    {
+      "measure": 43,
+      "quarter_beat_start": 162.0,
+      "beats_per_measure": 4.0,
+      "chips": 0,
+      "chip_onsets": 0,
+      "slams": 1,
+      "chip_density_per_quarter_beat": 0.0,
+      "chip_lanes": {},
+      "holds_starting": 3
+    },
+    {
+      "measure": 44,
+      "quarter_beat_start": 166.0,
+      "beats_per_measure": 4.0,
+      "chips": 13,
+      "chip_onsets": 10,
+      "slams": 0,
+      "chip_density_per_quarter_beat": 3.25,
+      "chip_lanes": {
+        "BT-B": 9,
+        "FX-R": 4
+      },
+      "holds_starting": 1
+    },
+    {
+      "measure": 45,
+      "quarter_beat_start": 170.0,
+      "beats_per_measure": 4.0,
+      "chips": 12,
+      "chip_onsets": 12,
+      "slams": 4,
+      "chip_density_per_quarter_beat": 3.0,
+      "chip_lanes": {
+        "BT-D": 2,
+        "BT-C": 4,
+        "BT-A": 2,
+        "BT-B": 4
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 46,
+      "quarter_beat_start": 174.0,
+      "beats_per_measure": 4.0,
+      "chips": 15,
+      "chip_onsets": 9,
+      "slams": 0,
+      "chip_density_per_quarter_beat": 3.75,
+      "chip_lanes": {
+        "BT-A": 1,
+        "FX-R": 3,
+        "BT-B": 3,
+        "BT-C": 4,
+        "FX-L": 3,
+        "BT-D": 1
+      },
+      "holds_starting": 2
+    },
+    {
+      "measure": 47,
+      "quarter_beat_start": 178.0,
+      "beats_per_measure": 4.0,
+      "chips": 12,
+      "chip_onsets": 12,
+      "slams": 1,
+      "chip_density_per_quarter_beat": 3.0,
+      "chip_lanes": {
+        "BT-D": 4,
+        "BT-C": 4,
+        "BT-B": 2,
+        "BT-A": 2
+      },
+      "holds_starting": 1
+    },
+    {
+      "measure": 48,
+      "quarter_beat_start": 182.0,
+      "beats_per_measure": 4.0,
+      "chips": 13,
+      "chip_onsets": 13,
+      "slams": 0,
+      "chip_density_per_quarter_beat": 3.25,
+      "chip_lanes": {
+        "BT-A": 2,
+        "BT-B": 5,
+        "BT-C": 4,
+        "BT-D": 2
+      },
+      "holds_starting": 2
+    },
+    {
+      "measure": 49,
+      "quarter_beat_start": 186.0,
+      "beats_per_measure": 4.0,
+      "chips": 14,
+      "chip_onsets": 12,
+      "slams": 2,
+      "chip_density_per_quarter_beat": 3.5,
+      "chip_lanes": {
+        "BT-A": 3,
+        "BT-B": 3,
+        "BT-C": 3,
+        "BT-D": 3,
+        "FX-L": 2
+      },
+      "holds_starting": 1
+    },
+    {
+      "measure": 50,
+      "quarter_beat_start": 190.0,
+      "beats_per_measure": 3.0,
+      "chips": 18,
+      "chip_onsets": 10,
+      "slams": 2,
+      "chip_density_per_quarter_beat": 6.0,
+      "chip_lanes": {
+        "BT-C": 4,
+        "FX-R": 4,
+        "BT-B": 4,
+        "FX-L": 4,
+        "BT-A": 2
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 51,
+      "quarter_beat_start": 193.0,
+      "beats_per_measure": 3.5,
+      "chips": 14,
+      "chip_onsets": 13,
+      "slams": 1,
+      "chip_density_per_quarter_beat": 4.0,
+      "chip_lanes": {
+        "BT-D": 4,
+        "BT-C": 4,
+        "BT-B": 4,
+        "FX-L": 1,
+        "FX-R": 1
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 52,
+      "quarter_beat_start": 196.5,
+      "beats_per_measure": 3.0,
+      "chips": 9,
+      "chip_onsets": 8,
+      "slams": 1,
+      "chip_density_per_quarter_beat": 3.0,
+      "chip_lanes": {
+        "BT-B": 3,
+        "BT-C": 4,
+        "FX-L": 1,
+        "FX-R": 1
+      },
+      "holds_starting": 1
+    },
+    {
+      "measure": 53,
+      "quarter_beat_start": 199.5,
+      "beats_per_measure": 2.5,
+      "chips": 6,
+      "chip_onsets": 5,
+      "slams": 1,
+      "chip_density_per_quarter_beat": 2.4,
+      "chip_lanes": {
+        "BT-D": 1,
+        "BT-C": 1,
+        "BT-A": 1,
+        "BT-B": 1,
+        "FX-L": 1,
+        "FX-R": 1
+      },
+      "holds_starting": 2
+    },
+    {
+      "measure": 54,
+      "quarter_beat_start": 202.0,
+      "beats_per_measure": 2.0,
+      "chips": 4,
+      "chip_onsets": 3,
+      "slams": 1,
+      "chip_density_per_quarter_beat": 2.0,
+      "chip_lanes": {
+        "BT-B": 1,
+        "BT-C": 1,
+        "FX-L": 1,
+        "FX-R": 1
+      },
+      "holds_starting": 2
+    },
+    {
+      "measure": 55,
+      "quarter_beat_start": 204.0,
+      "beats_per_measure": 1.5,
+      "chips": 3,
+      "chip_onsets": 3,
+      "slams": 1,
+      "chip_density_per_quarter_beat": 2.0,
+      "chip_lanes": {
+        "BT-D": 1,
+        "BT-C": 1,
+        "FX-L": 1
+      },
+      "holds_starting": 1
+    },
+    {
+      "measure": 56,
+      "quarter_beat_start": 205.5,
+      "beats_per_measure": 1.0,
+      "chips": 3,
+      "chip_onsets": 3,
+      "slams": 1,
+      "chip_density_per_quarter_beat": 3.0,
+      "chip_lanes": {
+        "BT-A": 1,
+        "BT-B": 1,
+        "FX-R": 1
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 57,
+      "quarter_beat_start": 206.5,
+      "beats_per_measure": 0.5,
+      "chips": 0,
+      "chip_onsets": 0,
+      "slams": 2,
+      "chip_density_per_quarter_beat": 0.0,
+      "chip_lanes": {},
+      "holds_starting": 0
+    },
+    {
+      "measure": 58,
+      "quarter_beat_start": 207.0,
+      "beats_per_measure": 4.0,
+      "chips": 24,
+      "chip_onsets": 12,
+      "slams": 0,
+      "chip_density_per_quarter_beat": 6.0,
+      "chip_lanes": {
+        "BT-D": 3,
+        "FX-R": 4,
+        "BT-A": 3,
+        "FX-L": 4,
+        "BT-C": 5,
+        "BT-B": 5
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 59,
+      "quarter_beat_start": 211.0,
+      "beats_per_measure": 3.0,
+      "chips": 0,
+      "chip_onsets": 0,
+      "slams": 1,
+      "chip_density_per_quarter_beat": 0.0,
+      "chip_lanes": {},
+      "holds_starting": 2
+    },
+    {
+      "measure": 60,
+      "quarter_beat_start": 214.0,
+      "beats_per_measure": 4.0,
+      "chips": 4,
+      "chip_onsets": 4,
+      "slams": 0,
+      "chip_density_per_quarter_beat": 1.0,
+      "chip_lanes": {
+        "BT-B": 4
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 61,
+      "quarter_beat_start": 218.0,
+      "beats_per_measure": 4.0,
+      "chips": 16,
+      "chip_onsets": 16,
+      "slams": 0,
+      "chip_density_per_quarter_beat": 4.0,
+      "chip_lanes": {
+        "BT-B": 16
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 62,
+      "quarter_beat_start": 222.0,
+      "beats_per_measure": 4.0,
+      "chips": 16,
+      "chip_onsets": 16,
+      "slams": 0,
+      "chip_density_per_quarter_beat": 4.0,
+      "chip_lanes": {
+        "BT-B": 16
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 63,
+      "quarter_beat_start": 226.0,
+      "beats_per_measure": 4.0,
+      "chips": 16,
+      "chip_onsets": 16,
+      "slams": 0,
+      "chip_density_per_quarter_beat": 4.0,
+      "chip_lanes": {
+        "BT-B": 16
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 64,
+      "quarter_beat_start": 230.0,
+      "beats_per_measure": 4.0,
+      "chips": 16,
+      "chip_onsets": 16,
+      "slams": 0,
+      "chip_density_per_quarter_beat": 4.0,
+      "chip_lanes": {
+        "BT-B": 16
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 65,
+      "quarter_beat_start": 234.0,
+      "beats_per_measure": 4.0,
+      "chips": 16,
+      "chip_onsets": 16,
+      "slams": 0,
+      "chip_density_per_quarter_beat": 4.0,
+      "chip_lanes": {
+        "BT-B": 16
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 66,
+      "quarter_beat_start": 238.0,
+      "beats_per_measure": 4.0,
+      "chips": 16,
+      "chip_onsets": 16,
+      "slams": 0,
+      "chip_density_per_quarter_beat": 4.0,
+      "chip_lanes": {
+        "BT-B": 16
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 67,
+      "quarter_beat_start": 242.0,
+      "beats_per_measure": 4.0,
+      "chips": 16,
+      "chip_onsets": 16,
+      "slams": 0,
+      "chip_density_per_quarter_beat": 4.0,
+      "chip_lanes": {
+        "BT-B": 16
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 68,
+      "quarter_beat_start": 246.0,
+      "beats_per_measure": 4.0,
+      "chips": 6,
+      "chip_onsets": 6,
+      "slams": 3,
+      "chip_density_per_quarter_beat": 1.5,
+      "chip_lanes": {
+        "BT-B": 6
+      },
+      "holds_starting": 3
+    },
+    {
+      "measure": 69,
+      "quarter_beat_start": 250.0,
+      "beats_per_measure": 4.0,
+      "chips": 3,
+      "chip_onsets": 3,
+      "slams": 11,
+      "chip_density_per_quarter_beat": 0.75,
+      "chip_lanes": {
+        "FX-L": 3
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 70,
+      "quarter_beat_start": 254.0,
+      "beats_per_measure": 4.0,
+      "chips": 4,
+      "chip_onsets": 4,
+      "slams": 11,
+      "chip_density_per_quarter_beat": 1.0,
+      "chip_lanes": {
+        "FX-L": 4
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 71,
+      "quarter_beat_start": 258.0,
+      "beats_per_measure": 4.0,
+      "chips": 4,
+      "chip_onsets": 4,
+      "slams": 11,
+      "chip_density_per_quarter_beat": 1.0,
+      "chip_lanes": {
+        "FX-R": 4
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 72,
+      "quarter_beat_start": 262.0,
+      "beats_per_measure": 4.0,
+      "chips": 4,
+      "chip_onsets": 4,
+      "slams": 11,
+      "chip_density_per_quarter_beat": 1.0,
+      "chip_lanes": {
+        "FX-R": 4
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 73,
+      "quarter_beat_start": 266.0,
+      "beats_per_measure": 4.0,
+      "chips": 0,
+      "chip_onsets": 0,
+      "slams": 11,
+      "chip_density_per_quarter_beat": 0.0,
+      "chip_lanes": {},
+      "holds_starting": 0
+    },
+    {
+      "measure": 74,
+      "quarter_beat_start": 270.0,
+      "beats_per_measure": 4.0,
+      "chips": 0,
+      "chip_onsets": 0,
+      "slams": 11,
+      "chip_density_per_quarter_beat": 0.0,
+      "chip_lanes": {},
+      "holds_starting": 0
+    },
+    {
+      "measure": 75,
+      "quarter_beat_start": 274.0,
+      "beats_per_measure": 4.0,
+      "chips": 0,
+      "chip_onsets": 0,
+      "slams": 10,
+      "chip_density_per_quarter_beat": 0.0,
+      "chip_lanes": {},
+      "holds_starting": 0
+    },
+    {
+      "measure": 76,
+      "quarter_beat_start": 278.0,
+      "beats_per_measure": 4.0,
+      "chips": 9,
+      "chip_onsets": 9,
+      "slams": 4,
+      "chip_density_per_quarter_beat": 2.25,
+      "chip_lanes": {
+        "BT-B": 2,
+        "BT-C": 2,
+        "BT-A": 3,
+        "BT-D": 2
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 77,
+      "quarter_beat_start": 282.0,
+      "beats_per_measure": 4.0,
+      "chips": 11,
+      "chip_onsets": 11,
+      "slams": 5,
+      "chip_density_per_quarter_beat": 2.75,
+      "chip_lanes": {
+        "BT-A": 1,
+        "BT-D": 2,
+        "BT-B": 2,
+        "BT-C": 2,
+        "FX-L": 2,
+        "FX-R": 2
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 78,
+      "quarter_beat_start": 286.0,
+      "beats_per_measure": 4.0,
+      "chips": 8,
+      "chip_onsets": 8,
+      "slams": 7,
+      "chip_density_per_quarter_beat": 2.0,
+      "chip_lanes": {
+        "BT-B": 2,
+        "BT-C": 2,
+        "BT-A": 2,
+        "BT-D": 2
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 79,
+      "quarter_beat_start": 290.0,
+      "beats_per_measure": 4.0,
+      "chips": 10,
+      "chip_onsets": 10,
+      "slams": 6,
+      "chip_density_per_quarter_beat": 2.5,
+      "chip_lanes": {
+        "BT-D": 2,
+        "BT-A": 2,
+        "BT-C": 2,
+        "BT-B": 2,
+        "FX-R": 2
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 80,
+      "quarter_beat_start": 294.0,
+      "beats_per_measure": 4.0,
+      "chips": 16,
+      "chip_onsets": 16,
+      "slams": 4,
+      "chip_density_per_quarter_beat": 4.0,
+      "chip_lanes": {
+        "FX-L": 2,
+        "BT-C": 6,
+        "BT-B": 4,
+        "BT-A": 2,
+        "BT-D": 2
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 81,
+      "quarter_beat_start": 298.0,
+      "beats_per_measure": 4.0,
+      "chips": 3,
+      "chip_onsets": 3,
+      "slams": 1,
+      "chip_density_per_quarter_beat": 0.75,
+      "chip_lanes": {
+        "BT-B": 3
+      },
+      "holds_starting": 3
+    },
+    {
+      "measure": 82,
+      "quarter_beat_start": 302.0,
+      "beats_per_measure": 4.0,
+      "chips": 16,
+      "chip_onsets": 8,
+      "slams": 1,
+      "chip_density_per_quarter_beat": 4.0,
+      "chip_lanes": {
+        "BT-B": 4,
+        "BT-C": 4,
+        "BT-A": 2,
+        "BT-D": 2,
+        "FX-L": 2,
+        "FX-R": 2
+      },
+      "holds_starting": 2
+    },
+    {
+      "measure": 83,
+      "quarter_beat_start": 306.0,
+      "beats_per_measure": 4.0,
+      "chips": 30,
+      "chip_onsets": 10,
+      "slams": 0,
+      "chip_density_per_quarter_beat": 7.5,
+      "chip_lanes": {
+        "BT-B": 9,
+        "BT-C": 9,
+        "BT-D": 5,
+        "BT-A": 5,
+        "FX-L": 1,
+        "FX-R": 1
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 84,
+      "quarter_beat_start": 310.0,
+      "beats_per_measure": 4.0,
+      "chips": 26,
+      "chip_onsets": 10,
+      "slams": 1,
+      "chip_density_per_quarter_beat": 6.5,
+      "chip_lanes": {
+        "BT-A": 2,
+        "FX-L": 7,
+        "FX-R": 7,
+        "BT-B": 4,
+        "BT-C": 4,
+        "BT-D": 2
+      },
+      "holds_starting": 1
+    },
+    {
+      "measure": 85,
+      "quarter_beat_start": 314.0,
+      "beats_per_measure": 3.5,
+      "chips": 0,
+      "chip_onsets": 0,
+      "slams": 6,
+      "chip_density_per_quarter_beat": 0.0,
+      "chip_lanes": {},
+      "holds_starting": 0
+    },
+    {
+      "measure": 86,
+      "quarter_beat_start": 317.5,
+      "beats_per_measure": 5.25,
+      "chips": 0,
+      "chip_onsets": 0,
+      "slams": 4,
+      "chip_density_per_quarter_beat": 0.0,
+      "chip_lanes": {},
+      "holds_starting": 0
+    },
+    {
+      "measure": 87,
+      "quarter_beat_start": 322.75,
+      "beats_per_measure": 4.0,
+      "chips": 2,
+      "chip_onsets": 1,
+      "slams": 0,
+      "chip_density_per_quarter_beat": 0.5,
+      "chip_lanes": {
+        "FX-L": 1,
+        "FX-R": 1
+      },
+      "holds_starting": 0
+    },
+    {
+      "measure": 88,
+      "quarter_beat_start": 326.75,
+      "beats_per_measure": 4.0,
+      "chips": 0,
+      "chip_onsets": 0,
+      "slams": 0,
+      "chip_density_per_quarter_beat": 0.0,
+      "chip_lanes": {},
+      "holds_starting": 0
+    },
+    {
+      "measure": 89,
+      "quarter_beat_start": 330.75,
+      "beats_per_measure": 2.0,
+      "chips": 0,
+      "chip_onsets": 0,
+      "slams": 0,
+      "chip_density_per_quarter_beat": 0.0,
+      "chip_lanes": {},
+      "holds_starting": 0
+    }
+  ],
+  "constant_lane_repeat_runs": [
+    {
+      "lane": "BT-B",
+      "notes": 115,
+      "interval_quarter_beats": 0.25,
+      "start": {
+        "measure": 61,
+        "beat_offset": 0,
+        "quarter_beat": 218.0
+      },
+      "end": {
+        "measure": 68,
+        "beat_offset": 0.5,
+        "quarter_beat": 246.5
+      },
+      "event_ids": [
+        "chip-full-0506",
+        "chip-full-0507",
+        "chip-full-0508",
+        "chip-full-0509",
+        "chip-full-0510",
+        "chip-full-0511",
+        "chip-full-0512",
+        "chip-full-0513",
+        "chip-full-0514",
+        "chip-full-0515",
+        "chip-full-0516",
+        "chip-full-0517",
+        "chip-full-0518",
+        "chip-full-0519",
+        "chip-full-0520",
+        "chip-full-0521",
+        "chip-full-0522",
+        "chip-full-0523",
+        "chip-full-0524",
+        "chip-full-0525",
+        "chip-full-0526",
+        "chip-full-0527",
+        "chip-full-0528",
+        "chip-full-0529",
+        "chip-full-0530",
+        "chip-full-0531",
+        "chip-full-0532",
+        "chip-full-0533",
+        "chip-full-0534",
+        "chip-full-0535",
+        "chip-full-0536",
+        "chip-full-0537",
+        "chip-full-0538",
+        "chip-full-0539",
+        "chip-full-0540",
+        "chip-full-0541",
+        "chip-full-0542",
+        "chip-full-0543",
+        "chip-full-0544",
+        "chip-full-0545",
+        "chip-full-0546",
+        "chip-full-0547",
+        "chip-full-0548",
+        "chip-full-0549",
+        "chip-full-0550",
+        "chip-full-0551",
+        "chip-full-0552",
+        "chip-full-0553",
+        "chip-full-0554",
+        "chip-full-0555",
+        "chip-full-0556",
+        "chip-full-0557",
+        "chip-full-0558",
+        "chip-full-0559",
+        "chip-full-0560",
+        "chip-full-0561",
+        "chip-full-0562",
+        "chip-full-0563",
+        "chip-full-0564",
+        "chip-full-0565",
+        "chip-full-0566",
+        "chip-full-0567",
+        "chip-full-0568",
+        "chip-full-0569",
+        "chip-full-0570",
+        "chip-full-0571",
+        "chip-full-0572",
+        "chip-full-0573",
+        "chip-full-0574",
+        "chip-full-0575",
+        "chip-full-0576",
+        "chip-full-0577",
+        "chip-full-0578",
+        "chip-full-0579",
+        "chip-full-0580",
+        "chip-full-0581",
+        "chip-full-0582",
+        "chip-full-0583",
+        "chip-full-0584",
+        "chip-full-0585",
+        "chip-full-0586",
+        "chip-full-0587",
+        "chip-full-0588",
+        "chip-full-0589",
+        "chip-full-0590",
+        "chip-full-0591",
+        "chip-full-0592",
+        "chip-full-0593",
+        "chip-full-0594",
+        "chip-full-0595",
+        "chip-full-0596",
+        "chip-full-0597",
+        "chip-full-0598",
+        "chip-full-0599",
+        "chip-full-0600",
+        "chip-full-0601",
+        "chip-full-0602",
+        "chip-full-0603",
+        "chip-full-0604",
+        "chip-full-0605",
+        "chip-full-0606",
+        "chip-full-0607",
+        "chip-full-0608",
+        "chip-full-0609",
+        "chip-full-0610",
+        "chip-full-0611",
+        "chip-full-0612",
+        "chip-full-0613",
+        "chip-full-0614",
+        "chip-full-0615",
+        "chip-full-0616",
+        "chip-full-0617",
+        "chip-full-0618",
+        "chip-full-0619",
+        "chip-full-0620"
+      ]
+    },
+    {
+      "lane": "FX-L",
+      "notes": 6,
+      "interval_quarter_beats": 0.333333,
+      "start": {
+        "measure": 84,
+        "beat_offset": 0,
+        "quarter_beat": 310.0
+      },
+      "end": {
+        "measure": 84,
+        "beat_offset": 1.666667,
+        "quarter_beat": 311.666667
+      },
+      "event_ids": [
+        "chip-full-0743",
+        "chip-full-0746",
+        "chip-full-0749",
+        "chip-full-0752",
+        "chip-full-0755",
+        "chip-full-0758"
+      ]
+    },
+    {
+      "lane": "FX-R",
+      "notes": 6,
+      "interval_quarter_beats": 0.333333,
+      "start": {
+        "measure": 84,
+        "beat_offset": 0,
+        "quarter_beat": 310.0
+      },
+      "end": {
+        "measure": 84,
+        "beat_offset": 1.666667,
+        "quarter_beat": 311.666667
+      },
+      "event_ids": [
+        "chip-full-0744",
+        "chip-full-0747",
+        "chip-full-0750",
+        "chip-full-0753",
+        "chip-full-0756",
+        "chip-full-0759"
+      ]
+    }
+  ],
+  "strict_single_chip_trills": [],
+  "bt_fx_simultaneous_onsets": [
+    {
+      "quarter_beat": 54.5,
+      "measure": 15,
+      "beat_offset": 1.0,
+      "lanes": [
+        "BT-A",
+        "BT-C",
+        "FX-L",
+        "FX-R"
+      ]
+    },
+    {
+      "quarter_beat": 59.5,
+      "measure": 16,
+      "beat_offset": 2.0,
+      "lanes": [
+        "BT-A",
+        "FX-L",
+        "FX-R"
+      ]
+    },
+    {
+      "quarter_beat": 60.5,
+      "measure": 16,
+      "beat_offset": 3.0,
+      "lanes": [
+        "BT-B",
+        "FX-L",
+        "FX-R"
+      ]
+    },
+    {
+      "quarter_beat": 61.5,
+      "measure": 17,
+      "beat_offset": 0,
+      "lanes": [
+        "BT-B",
+        "FX-L",
+        "FX-R"
+      ]
+    },
+    {
+      "quarter_beat": 94.25,
+      "measure": 25,
+      "beat_offset": 0.75,
+      "lanes": [
+        "BT-C",
+        "FX-L"
+      ]
+    },
+    {
+      "quarter_beat": 95.0,
+      "measure": 25,
+      "beat_offset": 1.5,
+      "lanes": [
+        "BT-D",
+        "FX-L"
+      ]
+    },
+    {
+      "quarter_beat": 97.0,
+      "measure": 26,
+      "beat_offset": 0,
+      "lanes": [
+        "BT-A",
+        "FX-R"
+      ]
+    },
+    {
+      "quarter_beat": 97.75,
+      "measure": 26,
+      "beat_offset": 0.75,
+      "lanes": [
+        "BT-B",
+        "FX-R"
+      ]
+    },
+    {
+      "quarter_beat": 98.5,
+      "measure": 26,
+      "beat_offset": 1.5,
+      "lanes": [
+        "BT-B",
+        "FX-R"
+      ]
+    },
+    {
+      "quarter_beat": 100.5,
+      "measure": 27,
+      "beat_offset": 0,
+      "lanes": [
+        "BT-C",
+        "FX-L"
+      ]
+    },
+    {
+      "quarter_beat": 101.25,
+      "measure": 27,
+      "beat_offset": 0.75,
+      "lanes": [
+        "BT-D",
+        "FX-L"
+      ]
+    },
+    {
+      "quarter_beat": 102.0,
+      "measure": 27,
+      "beat_offset": 1.5,
+      "lanes": [
+        "BT-C",
+        "FX-L"
+      ]
+    },
+    {
+      "quarter_beat": 102.75,
+      "measure": 27,
+      "beat_offset": 2.25,
+      "lanes": [
+        "BT-C",
+        "FX-L"
+      ]
+    },
+    {
+      "quarter_beat": 104.0,
+      "measure": 28,
+      "beat_offset": 0,
+      "lanes": [
+        "BT-A",
+        "FX-R"
+      ]
+    },
+    {
+      "quarter_beat": 112.5,
+      "measure": 30,
+      "beat_offset": 1.5,
+      "lanes": [
+        "BT-C",
+        "BT-D",
+        "FX-L"
+      ]
+    },
+    {
+      "quarter_beat": 113.25,
+      "measure": 30,
+      "beat_offset": 2.25,
+      "lanes": [
+        "BT-A",
+        "BT-B",
+        "FX-R"
+      ]
+    },
+    {
+      "quarter_beat": 145.0,
+      "measure": 38,
+      "beat_offset": 2.0,
+      "lanes": [
+        "BT-D",
+        "FX-L"
+      ]
+    },
+    {
+      "quarter_beat": 166.0,
+      "measure": 44,
+      "beat_offset": 0,
+      "lanes": [
+        "BT-B",
+        "FX-R"
+      ]
+    },
+    {
+      "quarter_beat": 168.0,
+      "measure": 44,
+      "beat_offset": 2.0,
+      "lanes": [
+        "BT-B",
+        "FX-R"
+      ]
+    },
+    {
+      "quarter_beat": 169.0,
+      "measure": 44,
+      "beat_offset": 3.0,
+      "lanes": [
+        "BT-B",
+        "FX-R"
+      ]
+    },
+    {
+      "quarter_beat": 174.0,
+      "measure": 46,
+      "beat_offset": 0,
+      "lanes": [
+        "BT-A",
+        "FX-R"
+      ]
+    },
+    {
+      "quarter_beat": 174.333333,
+      "measure": 46,
+      "beat_offset": 0.333333,
+      "lanes": [
+        "BT-B",
+        "FX-R"
+      ]
+    },
+    {
+      "quarter_beat": 174.666667,
+      "measure": 46,
+      "beat_offset": 0.666667,
+      "lanes": [
+        "BT-C",
+        "FX-R"
+      ]
+    },
+    {
+      "quarter_beat": 175.0,
+      "measure": 46,
+      "beat_offset": 1.0,
+      "lanes": [
+        "BT-B",
+        "FX-L"
+      ]
+    },
+    {
+      "quarter_beat": 175.333333,
+      "measure": 46,
+      "beat_offset": 1.333333,
+      "lanes": [
+        "BT-C",
+        "FX-L"
+      ]
+    },
+    {
+      "quarter_beat": 175.666667,
+      "measure": 46,
+      "beat_offset": 1.666667,
+      "lanes": [
+        "BT-D",
+        "FX-L"
+      ]
+    },
+    {
+      "quarter_beat": 187.75,
+      "measure": 49,
+      "beat_offset": 1.75,
+      "lanes": [
+        "BT-C",
+        "FX-L"
+      ]
+    },
+    {
+      "quarter_beat": 188.5,
+      "measure": 49,
+      "beat_offset": 2.5,
+      "lanes": [
+        "BT-D",
+        "FX-L"
+      ]
+    },
+    {
+      "quarter_beat": 190.0,
+      "measure": 50,
+      "beat_offset": 0,
+      "lanes": [
+        "BT-C",
+        "FX-R"
+      ]
+    },
+    {
+      "quarter_beat": 190.25,
+      "measure": 50,
+      "beat_offset": 0.25,
+      "lanes": [
+        "BT-B",
+        "FX-L"
+      ]
+    },
+    {
+      "quarter_beat": 190.5,
+      "measure": 50,
+      "beat_offset": 0.5,
+      "lanes": [
+        "BT-C",
+        "FX-R"
+      ]
+    },
+    {
+      "quarter_beat": 190.75,
+      "measure": 50,
+      "beat_offset": 0.75,
+      "lanes": [
+        "BT-B",
+        "FX-L"
+      ]
+    },
+    {
+      "quarter_beat": 191.0,
+      "measure": 50,
+      "beat_offset": 1.0,
+      "lanes": [
+        "BT-C",
+        "FX-R"
+      ]
+    },
+    {
+      "quarter_beat": 191.25,
+      "measure": 50,
+      "beat_offset": 1.25,
+      "lanes": [
+        "BT-B",
+        "FX-L"
+      ]
+    },
+    {
+      "quarter_beat": 191.5,
+      "measure": 50,
+      "beat_offset": 1.5,
+      "lanes": [
+        "BT-C",
+        "FX-R"
+      ]
+    },
+    {
+      "quarter_beat": 191.75,
+      "measure": 50,
+      "beat_offset": 1.75,
+      "lanes": [
+        "BT-B",
+        "FX-L"
+      ]
+    },
+    {
+      "quarter_beat": 207.0,
+      "measure": 58,
+      "beat_offset": 0,
+      "lanes": [
+        "BT-D",
+        "FX-R"
+      ]
+    },
+    {
+      "quarter_beat": 207.333333,
+      "measure": 58,
+      "beat_offset": 0.333333,
+      "lanes": [
+        "BT-D",
+        "FX-R"
+      ]
+    },
+    {
+      "quarter_beat": 207.666667,
+      "measure": 58,
+      "beat_offset": 0.666667,
+      "lanes": [
+        "BT-A",
+        "FX-L"
+      ]
+    },
+    {
+      "quarter_beat": 208.0,
+      "measure": 58,
+      "beat_offset": 1.0,
+      "lanes": [
+        "BT-A",
+        "FX-L"
+      ]
+    },
+    {
+      "quarter_beat": 208.333333,
+      "measure": 58,
+      "beat_offset": 1.333333,
+      "lanes": [
+        "BT-C",
+        "FX-R"
+      ]
+    },
+    {
+      "quarter_beat": 208.666667,
+      "measure": 58,
+      "beat_offset": 1.666667,
+      "lanes": [
+        "BT-C",
+        "FX-R"
+      ]
+    },
+    {
+      "quarter_beat": 209.0,
+      "measure": 58,
+      "beat_offset": 2.0,
+      "lanes": [
+        "BT-B",
+        "FX-L"
+      ]
+    },
+    {
+      "quarter_beat": 209.333333,
+      "measure": 58,
+      "beat_offset": 2.333333,
+      "lanes": [
+        "BT-B",
+        "FX-L"
+      ]
+    },
+    {
+      "quarter_beat": 309.0,
+      "measure": 83,
+      "beat_offset": 3.0,
+      "lanes": [
+        "BT-C",
+        "BT-D",
+        "FX-L"
+      ]
+    },
+    {
+      "quarter_beat": 309.5,
+      "measure": 83,
+      "beat_offset": 3.5,
+      "lanes": [
+        "BT-A",
+        "BT-B",
+        "FX-R"
+      ]
+    },
+    {
+      "quarter_beat": 310.0,
+      "measure": 84,
+      "beat_offset": 0,
+      "lanes": [
+        "BT-A",
+        "FX-L",
+        "FX-R"
+      ]
+    },
+    {
+      "quarter_beat": 310.333333,
+      "measure": 84,
+      "beat_offset": 0.333333,
+      "lanes": [
+        "BT-B",
+        "FX-L",
+        "FX-R"
+      ]
+    },
+    {
+      "quarter_beat": 310.666667,
+      "measure": 84,
+      "beat_offset": 0.666667,
+      "lanes": [
+        "BT-C",
+        "FX-L",
+        "FX-R"
+      ]
+    },
+    {
+      "quarter_beat": 311.0,
+      "measure": 84,
+      "beat_offset": 1.0,
+      "lanes": [
+        "BT-B",
+        "FX-L",
+        "FX-R"
+      ]
+    },
+    {
+      "quarter_beat": 311.333333,
+      "measure": 84,
+      "beat_offset": 1.333333,
+      "lanes": [
+        "BT-C",
+        "FX-L",
+        "FX-R"
+      ]
+    },
+    {
+      "quarter_beat": 311.666667,
+      "measure": 84,
+      "beat_offset": 1.666667,
+      "lanes": [
+        "BT-D",
+        "FX-L",
+        "FX-R"
+      ]
+    }
+  ],
+  "interpretation_limits": [
+    "질적 특징의 관찰이며 수치 난이도 점수 또는 다른 곡과의 보편적 서열이 아니다.",
+    "노브 연결 중 버튼 입력은 동시 존재의 근거이며 특정 손배치 또는 강제 원핸드를 뜻하지 않는다.",
+    "BT·FX 계단 흐름이 확인된 구절에만 BT·FX 복합을 적용한다. 이 분석은 단순 동시 존재에서 계단 분류를 만들지 않았다.",
+    "마지막 89마디는 렌더 꼬리이며 전체 박자는 미확인이다."
+  ]
+}

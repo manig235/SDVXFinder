@@ -1,0 +1,51 @@
+{
+  "rebuild": "python tools/transcribe_continuous_chart.py everlasting-message-ult",
+  "review_status": "pending_user",
+  "files": [
+    {
+      "path": "buttons-full.json",
+      "sha256": "00c35bb4f151f75b7c15d4e9019a904f3b519cfba8740898b91c7a1bb8bef353",
+      "bytes": 930393
+    },
+    {
+      "path": "buttons-validation.json",
+      "sha256": "4ea8e3759ae67b6707ecf0c8c2c4815683dee3086455417a50b4f6380a95c91e",
+      "bytes": 1166
+    },
+    {
+      "path": "calibration-full.json",
+      "sha256": "b3163a56da980a1e3a1c24f0eeab89d168362a414451189117bfc024bd1d9b47",
+      "bytes": 68971
+    },
+    {
+      "path": "chart-full.json",
+      "sha256": "548070309665911793eab8b4c9d0ae2e304594344d9c2709258adb0316bdb8c6",
+      "bytes": 1520346
+    },
+    {
+      "path": "knob-traces-full.json",
+      "sha256": "77e33cb6156d19f7a5b5349cdf4fa0967e251d420160a829ed6a52aa73df14a3",
+      "bytes": 351020
+    },
+    {
+      "path": "knobs-full.json",
+      "sha256": "b7fd6469101fbf4145453a083e41445632fde0621d4a18927732cd6a114eb68c",
+      "bytes": 360253
+    },
+    {
+      "path": "knobs-validation.json",
+      "sha256": "4a6f93f5abef1fd37cd6b3c77f7475ea197b87cdff5a710cc918c8356fd2fdba",
+      "bytes": 746
+    },
+    {
+      "path": "raw-buttons-full.json",
+      "sha256": "b8499cab24db5c1cf5a5fef9c150f8467732b89e41351efdc7abf068cf5bd451",
+      "bytes": 282823
+    },
+    {
+      "path": "validation-full.json",
+      "sha256": "98b900a55bfef6d5bb22ac6171f9a908ce48040607ef16e481971758b8efbc98",
+      "bytes": 2197
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "schema_version": "1.0.0",
+  "id": "bi-mxm",
+  "song": "び",
+  "title": "び",
+  "artist": "立秋 feat.ちょこ",
+  "difficulty": "MXM",
+  "source_chart_id": "1389/5",
+  "displayed_level": 18.8,
+  "integer_part_of_source_level": 18,
+  "bpm": 169,
+  "effector": "びーフジョッキー",
+  "release_date": "2019-03-15",
+  "source_url": "https://sdvxindex.com/s/1389/5/",
+  "source_layer_base": "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/",
+  "retrieved_date": "2026-10-24",
+  "source_metadata_raw": {
+    "level": 18.8,
+    "type": "maximum",
+    "imagePath": "/img/1389_bi_risshu/1389_bi_risshu_5m_cmod_rendered.png",
+    "columnPath": "/img/1389_bi_risshu/1389_bi_risshu_5m_column_rendered.png",
+    "effectorName": "びーフジョッキー",
+    "illustratorName": "hard",
+    "max_exscore": "6169",
+    "radar": {
+      "notes": 111,
+      "peak": 94,
+      "tsumami": 70,
+      "tricky": 200,
+      "handtrip": 13,
+      "onehand": 90
+    },
+    "jacketArtPath": "https://sdvxindex.com//img/1389_bi_risshu/jk_1389_1_b.webp",
+    "chip_count": "769",
+    "hold_count": "209",
+    "tsumami_count": "953",
+    "max_chain": "1931",
+    "xlChartLayers": {
+      "horizontal": {
+        "sources": [
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_layers/lane.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_layers/holds_normal.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_layers/chain_events_holds_normal.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_layers/laser_left_normal.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_layers/laser_left_icon_normal.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_layers/chain_events_track1_normal.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_layers/laser_right_normal.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_layers/laser_right_icon_normal.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_layers/chain_events_track8_normal.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_layers/text_normal.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_layers/buttons_normal.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_layers/puc_pace_text.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_layers/text_light.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_layers/holds_mirror.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_layers/chain_events_holds_mirror.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_layers/laser_left_mirror.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_layers/laser_left_icon_mirror.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_layers/chain_events_track8_mirror.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_layers/laser_right_mirror.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_layers/laser_right_icon_mirror.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_layers/chain_events_track1_mirror.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_layers/buttons_mirror.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_layers/laser_left_simplified.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_layers/laser_left_icon_simplified.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_layers/chain_events_track1_simplified.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_layers/laser_right_simplified.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_layers/laser_right_icon_simplified.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_layers/chain_events_track8_simplified.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_layers/laser_left_mirror_simplified.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_layers/laser_left_icon_mirror_simplified.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_layers/chain_events_track8_mirror_simplified.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_layers/laser_right_mirror_simplified.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_layers/laser_right_icon_mirror_simplified.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_layers/chain_events_track1_mirror_simplified.png"
+        ],
+        "normal": {
+          "normal": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "light": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            12,
+            10,
+            11
+          ]
+        },
+        "mirror": {
+          "normal": [
+            0,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            9,
+            21,
+            11
+          ],
+          "light": [
+            0,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            12,
+            21,
+            11
+          ]
+        },
+        "simplified": {
+          "normal": [
+            0,
+            1,
+            2,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            9,
+            10,
+            11
+          ],
+          "light": [
+            0,
+            1,
+            2,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            12,
+            10,
+            11
+          ]
+        },
+        "mirrorSimplified": {
+          "normal": [
+            0,
+            13,
+            14,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            9,
+            21,
+            11
+          ],
+          "light": [
+            0,
+            13,
+            14,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            12,
+            21,
+            11
+          ]
+        }
+      },
+      "column": {
+        "sources": [
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/lane.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/holds_normal.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/chain_events_holds_normal.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/laser_left_normal.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/laser_left_icon_normal.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/chain_events_track1_normal.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/laser_right_normal.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/laser_right_icon_normal.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/chain_events_track8_normal.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/text_normal.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/buttons_normal.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/puc_pace_text.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/text_light.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/holds_mirror.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/chain_events_holds_mirror.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/laser_left_mirror.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/laser_left_icon_mirror.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/chain_events_track8_mirror.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/laser_right_mirror.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/laser_right_icon_mirror.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/chain_events_track1_mirror.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/buttons_mirror.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/laser_left_simplified.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/laser_left_icon_simplified.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/chain_events_track1_simplified.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/laser_right_simplified.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/laser_right_icon_simplified.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/chain_events_track8_simplified.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/laser_left_mirror_simplified.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/laser_left_icon_mirror_simplified.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/chain_events_track8_mirror_simplified.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/laser_right_mirror_simplified.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/laser_right_icon_mirror_simplified.png",
+          "https://sdvxindexasset.com/img/1389_bi_risshu/1389_bi_risshu_5m_xl_columns/chain_events_track1_mirror_simplified.png"
+        ],
+        "normal": {
+          "normal": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "light": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            12,
+            10,
+            11
+          ]
+        },
+        "mirror": {
+          "normal": [
+            0,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            9,
+            21,
+            11
+          ],
+          "light": [
+            0,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            12,
+            21,
+            11
+          ]
+        },
+        "simplified": {
+          "normal": [
+            0,
+            1,
+            2,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            9,
+            10,
+            11
+          ],
+          "light": [
+            0,
+            1,
+            2,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            12,
+            10,
+            11
+          ]
+        },
+        "mirrorSimplified": {
+          "normal": [
+            0,
+            13,
+            14,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            9,
+            21,
+            11
+          ],
+          "light": [
+            0,
+            13,
+            14,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            12,
+            21,
+            11
+          ]
+        }
+      }
+    }
+  },
+  "source_counts_semantics": {
+    "chip_count": "game button chips; directly comparable to 769 extracted chips",
+    "hold_count": "209 source chain ticks; not 62 physical hold objects",
+    "tsumami_count": "953 source knob chain ticks; not number of geometric slams or paths"
+  },
+  "source_pages": [
+    "https://sdvxindex.com/songsv1.4.7.json",
+    "https://sdvxindex.com/song-data/1389xa.json"
+  ],
+  "coverage": {
+    "scope": "full_rendered_chart",
+    "measures": [
+      1,
+      89
+    ],
+    "last_measure": "partially rendered tail",
+    "events_status": "automated_full_raster_transcription_pending_human_review"
+  },
+  "files": {
+    "chart": "full/chart-full.json",
+    "analysis": "analysis.json",
+    "validation": "validation.json"
+  }
+}

@@ -1,0 +1,413 @@
+{
+  "schema_version": "1.0",
+  "auditor": "independent subagent audit_patterns",
+  "recorded_date": "2026-10-24",
+  "inputs": [
+    "AGENTS.md",
+    "pattern-knowledge.json",
+    "samples/daisycutter-mxm/analysis.json",
+    "samples/daisycutter-mxm/full/chart-full.json",
+    "samples/daisycutter-mxm/validation.json",
+    "samples/daisycutter-mxm/README.md",
+    "samples/bi-mxm/analysis.json",
+    "samples/bi-mxm/full/chart-full.json",
+    "samples/bi-mxm/validation.json",
+    "samples/bi-mxm/README.md"
+  ],
+  "scope": "Independent event checks, original-raster representative visual audit, all saved source hashes, and all slam display-rule classifications for Daisycutter MXM and び MXM. No external refetch, no native chart or audio verification.",
+  "checks": {
+    "bi_115_repeat_source_scan": {
+      "center_pixel_runs": 115,
+      "first_quarter_beat": 218.0,
+      "last_quarter_beat": 246.5,
+      "unique_intervals": [
+        0.25
+      ],
+      "passed": true
+    },
+    "daisycutter_m92_trill_source_scan": {
+      "source_chip_runs": 16,
+      "onsets": [
+        [
+          0.0,
+          "BT-C"
+        ],
+        [
+          0.25,
+          "BT-B"
+        ],
+        [
+          0.5,
+          "BT-C"
+        ],
+        [
+          0.75,
+          "BT-B"
+        ],
+        [
+          1.0,
+          "BT-C"
+        ],
+        [
+          1.25,
+          "BT-B"
+        ],
+        [
+          1.5,
+          "BT-C"
+        ],
+        [
+          1.75,
+          "BT-B"
+        ],
+        [
+          2.0,
+          "BT-C"
+        ],
+        [
+          2.25,
+          "BT-B"
+        ],
+        [
+          2.5,
+          "BT-C"
+        ],
+        [
+          2.75,
+          "BT-B"
+        ],
+        [
+          3.0,
+          "BT-C"
+        ],
+        [
+          3.25,
+          "BT-B"
+        ],
+        [
+          3.5,
+          "BT-C"
+        ],
+        [
+          3.75,
+          "BT-B"
+        ]
+      ],
+      "passed": true
+    }
+  },
+  "sample_audits": {
+    "daisycutter-mxm": {
+      "source_sha256_checks": [
+        {
+          "path": "samples/daisycutter-mxm/source/lane.png",
+          "matches": true
+        },
+        {
+          "path": "samples/daisycutter-mxm/source/holds_normal.png",
+          "matches": true
+        },
+        {
+          "path": "samples/daisycutter-mxm/source/chain_events_holds_normal.png",
+          "matches": true
+        },
+        {
+          "path": "samples/daisycutter-mxm/source/laser_left_normal.png",
+          "matches": true
+        },
+        {
+          "path": "samples/daisycutter-mxm/source/laser_left_icon_normal.png",
+          "matches": true
+        },
+        {
+          "path": "samples/daisycutter-mxm/source/chain_events_track1_normal.png",
+          "matches": true
+        },
+        {
+          "path": "samples/daisycutter-mxm/source/laser_right_normal.png",
+          "matches": true
+        },
+        {
+          "path": "samples/daisycutter-mxm/source/laser_right_icon_normal.png",
+          "matches": true
+        },
+        {
+          "path": "samples/daisycutter-mxm/source/chain_events_track8_normal.png",
+          "matches": true
+        },
+        {
+          "path": "samples/daisycutter-mxm/source/text_normal.png",
+          "matches": true
+        },
+        {
+          "path": "samples/daisycutter-mxm/source/buttons_normal.png",
+          "matches": true
+        }
+      ],
+      "all_source_hashes_match": true,
+      "counts_match_chart_summary": true,
+      "slams_independently_reclassified": 442,
+      "independent_rule_scope": "same knob; same path connection by path_id membership; stop at another slam; full-chart neighbors",
+      "classification_disagreements": [],
+      "neighbor_id_disagreements": [],
+      "stored_dispositions": {
+        "absorb_into_diagonal": 50,
+        "short_diagonal": 351,
+        "retain_counter_slam": 41
+      },
+      "raw_slam_geometry_changes": [],
+      "human_review": false,
+      "visual_audit_scope": "representative source crops; Daisycutter QA page 4; no claim of independent full-chart visual review"
+    },
+    "bi-mxm": {
+      "source_sha256_checks": [
+        {
+          "path": "samples/bi-mxm/source/buttons_normal.png",
+          "matches": true
+        },
+        {
+          "path": "samples/bi-mxm/source/chain_events_holds_normal.png",
+          "matches": true
+        },
+        {
+          "path": "samples/bi-mxm/source/chain_events_track1_normal.png",
+          "matches": true
+        },
+        {
+          "path": "samples/bi-mxm/source/chain_events_track8_normal.png",
+          "matches": true
+        },
+        {
+          "path": "samples/bi-mxm/source/holds_normal.png",
+          "matches": true
+        },
+        {
+          "path": "samples/bi-mxm/source/lane.png",
+          "matches": true
+        },
+        {
+          "path": "samples/bi-mxm/source/laser_left_icon_normal.png",
+          "matches": true
+        },
+        {
+          "path": "samples/bi-mxm/source/laser_left_normal.png",
+          "matches": true
+        },
+        {
+          "path": "samples/bi-mxm/source/laser_right_icon_normal.png",
+          "matches": true
+        },
+        {
+          "path": "samples/bi-mxm/source/laser_right_normal.png",
+          "matches": true
+        },
+        {
+          "path": "samples/bi-mxm/source/text_normal.png",
+          "matches": true
+        },
+        {
+          "path": "samples/bi-mxm/source/song-detail.json",
+          "matches": true
+        }
+      ],
+      "all_source_hashes_match": true,
+      "counts_match_chart_summary": true,
+      "slams_independently_reclassified": 289,
+      "independent_rule_scope": "same knob; same path connection by path_id membership; stop at another slam; full-chart neighbors",
+      "classification_disagreements": [],
+      "neighbor_id_disagreements": [],
+      "stored_dispositions": {
+        "short_diagonal": 287,
+        "retain_counter_slam": 2
+      },
+      "raw_slam_geometry_changes": [],
+      "human_review": false,
+      "visual_audit_scope": "representative source crops; Daisycutter QA page 4; no claim of independent full-chart visual review"
+    }
+  },
+  "confirmed_findings": [
+    {
+      "sample": "bi-mxm",
+      "fact": "BT-B chips from measure 61 beat 0 through measure 68 beat 0.5 are 115 single-lane events, interval 0.25 quarter beats. Source-center scan independently matches."
+    },
+    {
+      "sample": "bi-mxm",
+      "fact": "Measures 51–57 lengths are 3.5, 3, 2.5, 2, 1.5, 1, 0.5 quarter beats. Only tempo event is BPM 169. Shortening bar lengths are not tempo acceleration."
+    },
+    {
+      "sample": "daisycutter-mxm",
+      "fact": "Measure 92 has 16 C–B trill chips at 0.25 beat spacing while both FX holds last from measure 92 beat 0 through measure 93 beat 0."
+    },
+    {
+      "sample": "daisycutter-mxm",
+      "fact": "Measures 78–79 repeat BT-C under BT-B/D holds; measures 80–81 repeat BT-B under BT-A/C holds; measures 82–83 transition to dual FX holds with BT-C/B chips and same-time slams. The section label hold/knob/button compound is supported."
+    }
+  ],
+  "recommended_feature_additions_or_refinements": [
+    {
+      "sample": "bi-mxm",
+      "measure": 46,
+      "beat_range_inclusive": [
+        0,
+        1.666667
+      ],
+      "primary": "BT·FX 복합",
+      "secondary": [
+        "12분 BT A–B–C / B–C–D 상승 계단",
+        "각 타점 FX-R 3회 뒤 FX-L 3회"
+      ],
+      "chip_event_ids": [
+        "chip-full-0367",
+        "chip-full-0368",
+        "chip-full-0369",
+        "chip-full-0370",
+        "chip-full-0371",
+        "chip-full-0372",
+        "chip-full-0373",
+        "chip-full-0374",
+        "chip-full-0375",
+        "chip-full-0376",
+        "chip-full-0377",
+        "chip-full-0378"
+      ],
+      "source_image": "db/audit-bi-btfx-original.png",
+      "evidence_status": "observed_in_original_raster_and_chart_events",
+      "difficulty_inference": null,
+      "knowledge_rule": "fx-integrated-staircase-is-compound"
+    },
+    {
+      "sample": "bi-mxm",
+      "measure": 50,
+      "beat_range_inclusive": [
+        0,
+        1.75
+      ],
+      "primary": "BT·FX 복합",
+      "secondary": [
+        "16분 C–B 트릴",
+        "동시 FX-R–L 트릴",
+        "0~1.75박 8타점"
+      ],
+      "chip_event_ids": [
+        "chip-full-0421",
+        "chip-full-0422",
+        "chip-full-0423",
+        "chip-full-0424",
+        "chip-full-0425",
+        "chip-full-0426",
+        "chip-full-0427",
+        "chip-full-0428",
+        "chip-full-0429",
+        "chip-full-0430",
+        "chip-full-0431",
+        "chip-full-0432",
+        "chip-full-0433",
+        "chip-full-0434",
+        "chip-full-0435",
+        "chip-full-0436"
+      ],
+      "source_image": "db/audit-bi-btfx-original.png",
+      "evidence_status": "observed_in_original_raster_and_chart_events",
+      "difficulty_inference": null,
+      "knowledge_rule": "prefer-trill-over-alternation"
+    },
+    {
+      "sample": "bi-mxm",
+      "measure": 84,
+      "beat_range_inclusive": [
+        0,
+        1.666667
+      ],
+      "primary": "BT·FX 복합",
+      "secondary": [
+        "12분 BT A–B–C / B–C–D 상승 계단",
+        "각 타점 양 FX 동시 입력"
+      ],
+      "chip_event_ids": [
+        "chip-full-0742",
+        "chip-full-0743",
+        "chip-full-0744",
+        "chip-full-0745",
+        "chip-full-0746",
+        "chip-full-0747",
+        "chip-full-0748",
+        "chip-full-0749",
+        "chip-full-0750",
+        "chip-full-0751",
+        "chip-full-0752",
+        "chip-full-0753",
+        "chip-full-0754",
+        "chip-full-0755",
+        "chip-full-0756",
+        "chip-full-0757",
+        "chip-full-0758",
+        "chip-full-0759"
+      ],
+      "source_image": "db/audit-bi-btfx-original.png",
+      "evidence_status": "observed_in_original_raster_and_chart_events",
+      "difficulty_inference": null,
+      "knowledge_rule": "fx-integrated-staircase-is-compound"
+    }
+  ],
+  "findings": [
+    {
+      "id": "bi-btfx-staircase-label-under-specific",
+      "severity": "analysis_refinement",
+      "sample": "bi-mxm",
+      "finding": "Measure 46 and measure 84 contain actual BT staircase phrases with FX integrated at the same onsets. Measure 84 late-chords primary currently uses 동시치기·연타 결합, which is less aligned with the user-calibrated primary label BT·FX 복합.",
+      "recommendation": "Add explicit per-phrase BT·FX 복합 labels for measure 46 and measure 84 and keep 12분 계단 / FX repetitions secondary. Update chart annotations and analysis together."
+    },
+    {
+      "id": "bi-chord-trill-not-captured-by-strict-detector",
+      "severity": "analysis_refinement",
+      "sample": "bi-mxm",
+      "finding": "strict_single_chip_trills is empty because it excludes simultaneous chip onsets. Measure 50 has the paired onsets [BT-C,FX-R] and [BT-B,FX-L] alternating for 8 onsets at 0.25 beats.",
+      "recommendation": "Preserve strict detector result but add the compound trill feature; do not imply the entire chart has no trills."
+    },
+    {
+      "id": "bi-qa-claim-is-hardcoded-on-rebuild",
+      "severity": "provenance_note",
+      "sample": "bi-mxm",
+      "finding": "full/analyze_chart.py writes visual_qa.all_four_pages_inspected_by_model=true unconditionally. run_full_pipeline.py does not render/reinspect those QA pages. Retained images may have been manually inspected by the original agent, but a rebuild itself cannot establish that claim.",
+      "recommendation": "Store QA review as a separate dated manifest with chart/image hashes and have generated validation reference it, or keep this as a recorded historical review rather than an unconditional build assertion."
+    }
+  ],
+  "visual_evidence": [
+    {
+      "path": "db/audit-daisycutter-original.png",
+      "description": "Original source enlargement for m78–79, m80–81, m82–83, m92–93",
+      "directly_viewed_by_auditor": true,
+      "sha256": "1b65596886ed6fde602c953528093b04d77358bddff4b042b7606089f6c2e6a5"
+    },
+    {
+      "path": "db/audit-bi-original.png",
+      "description": "Original source enlargement for m51–57, m61–64, m65–68",
+      "directly_viewed_by_auditor": true,
+      "sha256": "e5550a9ba875cf939416f03d3d8ae9a2b7ec45727906107473aaab580b9c3785"
+    },
+    {
+      "path": "db/audit-bi-btfx-original.png",
+      "description": "Original source enlargement for m46, m50, m84",
+      "directly_viewed_by_auditor": true,
+      "sha256": "7a513c9e210bd0d88ae687c783609496374aec105ac96865daf7e14b1edf5c8e"
+    },
+    {
+      "path": "samples/daisycutter-mxm/full/qa-page-4.png",
+      "description": "Source vs reconstructed geometry for m73–96",
+      "directly_viewed_by_auditor": true,
+      "sha256": "25d11fe5b4e4d818703f594da6f0784ae21b3bec4861c94085b4cd6d98e92ab8"
+    },
+    {
+      "path": "samples/bi-mxm/evidence-bt-b-repeat.png",
+      "description": "Original composite representative BT-B repetition and subsequent knob phrase",
+      "directly_viewed_by_auditor": true,
+      "sha256": "ab54334e4a0be3fa14e5560f3ccca40cb7bb90fa23d7495de2aef673115d24c5"
+    }
+  ],
+  "limitations": [
+    "Only representative source images were independently visually audited in this audit; whole-raster automated checks do not imply human/native-file review.",
+    "Daisycutter has 41 recorded post-slam onset ambiguities; び has 2. Raw measured geometry and original source remain preserved.",
+    "No numeric difficulty rankings or mandatory fingering inferred.",
+    "No new user correction was received during this audit; pattern-knowledge.json was not modified."
+  ]
+}

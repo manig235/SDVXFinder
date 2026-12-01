@@ -1,0 +1,16 @@
+{
+  "source_snapshot_sha256": "a7376fe44e00253d2920719e2cf3f7e78b3eca9c10c7d67459eeb4cbcc776565",
+  "source_generation": 2291,
+  "feature_version": "1.0.0",
+  "implementation_sha256": {
+    "search_index\\search.py": "38fb48d12b529cb5de52cfa1bace53aea5a8343dd382c4a9da8b910c47d69110",
+    "search_index\\features.py": "f7a0ccccd3256cdc52d7dc21b9c560740cbd034314526b63aba3f8b53f70ebd9",
+    "search_index\\index.py": "6384bea9e78c87ece30872fb7cf1ac2067e543379058beae716585ab6200fb84",
+    "search_index\\model.py": "a40d74c512580d07a58e25d8473841799cb88e88eaa888552497b3c02a2c0f5a",
+    "search_index\\__main__.py": "727eebb4171f9aa39c7150a89b0376f91f67eee16cd46b89ebf91464fd0a6ee0",
+    "search_index\\measure_optimization.py": "e8f206bfd5aaf7156275bcebc6c32d0c156221aba68265536e11745a9ec3556a"
+  },
+  "tests_passed": 24,
+  "real_sample_oracle_cases": 12,
+  "all_result_evidence_equal": true
+}

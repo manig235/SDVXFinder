@@ -1,0 +1,109 @@
+<div id="bloomin-pattern-analysis">
+  <style>
+    #bloomin-pattern-analysis .compare {display:grid;grid-template-columns:126px minmax(0,1fr);gap:12px;margin-top:12px;}
+    #bloomin-pattern-analysis .pattern-chart,#bloomin-pattern-analysis .source-chart {display:block;width:100%;height:436px;}
+    #bloomin-pattern-analysis .pattern-chart text {fill:var(--foreground);font-size:12px;}
+    #bloomin-pattern-analysis .legend {display:flex;flex-wrap:wrap;gap:12px;margin:12px 0;}
+    #bloomin-pattern-analysis .swatch {display:inline-block;width:16px;height:4px;vertical-align:middle;background:var(--foreground);}
+    #bloomin-pattern-analysis .fx {background:var(--viz-series-3);}
+    #bloomin-pattern-analysis .left {background:var(--viz-series-1);}
+    #bloomin-pattern-analysis .right {background:var(--viz-series-2);}
+    #bloomin-pattern-analysis .selected-detail {min-height:44px;overflow-wrap:anywhere;}
+    #bloomin-pattern-analysis .motif {margin-top:12px;overflow-wrap:anywhere;}
+    #bloomin-pattern-analysis .panel-label {min-height:44px;}
+    #bloomin-pattern-analysis .range-summary td:first-child {white-space:nowrap;}
+    @media(max-width:480px){#bloomin-pattern-analysis .compare{grid-template-columns:92px minmax(0,1fr);gap:8px;}}
+  </style>
+  <h3>Bl∞min’ MXM · 패턴 특징</h3>
+  <div class="text-small">원본 이미지 대조 · 검수 전 · 시간은 아래 → 위</div>
+  <table class="table table-sm">
+    <thead><tr><th>마디</th><th>특징</th><th class="text-end">버튼 입력<br>JSON / 원본 대조</th></tr></thead>
+    <tbody class="range-summary"></tbody>
+  </table>
+  <div class="viz-controls">
+    <label class="form-label">대표 마디<select class="form-select example-select" aria-label="대표 마디"></select></label>
+  </div>
+  <div class="motif" aria-live="polite"></div>
+  <div class="legend text-small"><span><i class="swatch"></i> BT</span><span><i class="swatch fx"></i> FX</span><span><i class="swatch left"></i> L 노브</span><span><i class="swatch right"></i> R 노브 · 점선</span><span class="missing-legend" hidden>빈 사각형 · JSON 누락</span></div>
+  <div class="compare">
+    <div><div class="text-small panel-label">원본</div><svg class="source-chart" role="img" aria-label="선택 마디의 원본 이미지"></svg></div>
+    <div><div class="text-small panel-label">버튼 대조 · 노브는 기존 추출 후보</div><svg class="pattern-chart" role="img" aria-label="버튼 입력과 노브 후보의 복원"></svg></div>
+  </div>
+  <label class="form-label">확인 시점 <span class="time-value tabular-nums"></span><input class="form-range time-select" aria-label="확인 시점" type="range" min="0" max="1" step="1" value="0"></label>
+  <div class="selected-detail text-small tabular-nums" aria-live="polite"></div>
+  <script type="application/json" class="pattern-data">__PATTERN_DATA__</script>
+  <script>
+  (()=>{
+    const root=document.getElementById('bloomin-pattern-analysis');
+    const data=JSON.parse(root.querySelector('.pattern-data').textContent);
+    const select=root.querySelector('.example-select'),slider=root.querySelector('.time-select');
+    const chart=root.querySelector('.pattern-chart'),source=root.querySelector('.source-chart');
+    const NS='http://www.w3.org/2000/svg';
+    const titles={35:'양쪽 노브 + BT 롱',37:'16분 트릴 → 24분 계단',39:'BT·FX 4개 동시 입력',55:'16분 계단 배열',57:'16분 계단 배열',58:'16분 계단 → 2개 동시 입력',59:'BT 2개 롱 → 16분 입력',91:'12분 간격 + 노브 이동',93:'노브 확장 · 직각 후보',96:'BT 롱 교체 + FX 트릴',98:'BT 롱 → FX 롱 전환',117:'12분 B–D 트릴',118:'12분 간격 + 같은 버튼 반복',119:'후반 24분 C–B 트릴',120:'BT·FX 동시 입력'};
+    const rangeLabels={35:'노브·롱·변속 리듬',55:'16분 계단 포함',91:'12분·롱 교체·노브 확장',116:'12분 트릴 → 24분 트릴'};
+    const title=e=>e.classification?`${e.classification.primary} · ${e.classification.secondary.join(' · ')}`:titles[e.measure];
+    let measure=55,index=0,timeline=[];
+    const abs=p=>p.measure*4+p.beat_offset;
+    const eventKey=c=>`${c.measure}:${c.beat_offset.toFixed(6)}:${c.lane}`;
+    const format=n=>Number(n.toFixed(4)).toString();
+    root.querySelector('.missing-legend').hidden=!data.ranges.some(r=>r.missing_chips.length);
+    function el(svg,tag,attrs,text){const n=document.createElementNS(NS,tag);for(const[k,v]of Object.entries(attrs))n.setAttribute(k,v);if(text!==undefined)n.textContent=text;svg.appendChild(n);return n;}
+    for(const r of data.ranges){const tr=document.createElement('tr');for(const value of [`${r.start_measure}–${r.end_measure}`,r.primary_pattern_classes.length?r.primary_pattern_classes.join(' · '):rangeLabels[r.start_measure],`${r.exported.chips} / ${r.raster_reference.chips}`]){const td=document.createElement('td');td.textContent=value;tr.appendChild(td);}tr.lastChild.className='text-end tabular-nums';root.querySelector('.range-summary').appendChild(tr);}
+    for(const e of data.examples){const o=document.createElement('option');o.value=e.measure;o.textContent=`${e.measure} · ${title(e)}`;select.appendChild(o);}
+    function example(){return data.examples.find(e=>e.measure===measure);}
+    function options(){
+      const e=example(),times=[0];
+      e.chips.forEach(c=>times.push(c.beat_offset));e.slams.forEach(s=>times.push(s.beat_offset));
+      timeline=[...new Set(times.map(t=>Number(t.toFixed(6))))].sort((a,b)=>a-b);
+      index=Math.min(index,timeline.length-1);select.value=String(measure);slider.max=String(timeline.length-1);slider.value=String(index);
+      const f=e.features;let proof=`${title(e)} · 입력 ${f.chips}개 / 시점 ${f.onsets}개`;
+      if(f.trills.length){const t=f.trills[0];proof+=` · ${t.lanes.map(l=>l.slice(3)).join('↔')} ${t.count}연속 · ${t.interval_beats}박 간격`;}
+      else if(f.four_key_stairs.length){const s=f.four_key_stairs[0];proof+=` · ${s.lanes.map(l=>l.slice(3)).join('→')} · ${s.interval_beats}박 간격`;}
+      root.querySelector('.motif').textContent=proof;
+    }
+    function draw(){
+      const width=chart.getBoundingClientRect().width;if(width<1)return;
+      const e=example(),t=timeline[index],top=32,bottom=416,height=436;
+      const y=b=>bottom-b*96,axis=64;
+      const positions=[0,1,...e.paths.flatMap(p=>p.points.map(q=>q.position)),...e.slams.flatMap(s=>[s.from_position,s.to_position])];
+      const lo=Math.min(...positions)-.12,hi=Math.max(...positions)+.12;
+      const x=p=>axis+5+(p-lo)/(hi-lo)*(width-axis-12);
+      chart.setAttribute('viewBox',`0 0 ${width} ${height}`);chart.replaceChildren();
+      el(chart,'title',{},`${measure}마디 ${title(e)}`);
+      el(chart,'desc',{},'세로축은 박, 가로축은 버튼 레인과 노브 위치입니다. 빈 사각형은 원본 색상 스캔에서 발견했지만 JSON에 없는 입력입니다.');
+      const defs=el(chart,'defs',{}),clip=el(defs,'clipPath',{id:'pattern-chart-clip'});el(clip,'rect',{x:axis,y:top-3,width:Math.max(1,width-axis),height:bottom-top+6});
+      el(chart,'rect',{'data-chart-frame':'',x:axis,y:top,width:Math.max(1,width-axis-2),height:bottom-top,fill:'none',stroke:'var(--border)'});
+      for(let b=0;b<=4;b+=.25){el(chart,'line',{x1:axis,x2:width-2,y1:y(b),y2:y(b),stroke:'var(--border)','stroke-width':Number.isInteger(b)?1:.4});if(Number.isInteger(b)&&b<4)el(chart,'text',{x:4,y:y(b)+4},`${b+1}박`);}
+      el(chart,'text',{x:4,y:16,class:'axis-title','data-axis':'y'},'시점 (박)');
+      el(chart,'text',{x:width-2,y:16,'text-anchor':'end',class:'axis-title','data-axis':'x'},'레인');
+      const coords={'BT-A':8/46,'BT-B':18/46,'BT-C':28/46,'BT-D':38/46,'FX-L':13/46,'FX-R':33/46};
+      for(const lane of ['BT-A','BT-B','BT-C','BT-D']){const xx=x(coords[lane]);el(chart,'line',{x1:xx,x2:xx,y1:top,y2:bottom,stroke:'var(--border)','stroke-width':.6});el(chart,'text',{x:xx,y:29,'text-anchor':'middle'},lane.slice(3));}
+      const g=el(chart,'g',{'clip-path':'url(#pattern-chart-clip)'});
+      for(const h of e.holds){const a=Math.max(0,abs(h.start)-measure*4),b=Math.min(4,abs(h.end)-measure*4),fx=h.lane.startsWith('FX');el(g,'rect',{x:x(coords[h.lane])-(fx?9.5:3.5)/46*(width-axis-12)/(hi-lo),y:y(b),width:(fx?19:7)/46*(width-axis-12)/(hi-lo),height:(b-a)*96,fill:fx?'var(--viz-series-3)':'var(--foreground)',opacity:.22});}
+      for(const p of e.paths){el(g,'path',{d:p.points.map((q,i)=>`${i?'L':'M'}${x(q.position)} ${y(abs(q)-measure*4)}`).join(' '),fill:'none',stroke:p.knob==='left'?'var(--viz-series-1)':'var(--viz-series-2)','stroke-width':2,'stroke-dasharray':p.knob==='right'?'5 3':'none',opacity:.65});}
+      for(const s of e.slams){el(g,'line',{x1:x(s.from_position),x2:x(s.to_position),y1:y(s.beat_offset),y2:y(s.beat_offset),stroke:s.knob==='left'?'var(--viz-series-1)':'var(--viz-series-2)','stroke-width':3,'stroke-dasharray':s.knob==='right'?'5 3':'none',opacity:.65});}
+      const exported=new Set(e.exported_chips.map(eventKey));
+      for(const c of [...e.chips].sort((a,b)=>Number(b.lane.startsWith('FX'))-Number(a.lane.startsWith('FX')))){
+        const fx=c.lane.startsWith('FX'),missing=!exported.has(eventKey(c)),w=(fx?19:9)/46*(width-axis-12)/(hi-lo);
+        el(g,'rect',{x:x(coords[c.lane])-w/2,y:y(c.beat_offset)-2.5,width:w,height:5,fill:missing?'none':fx?'var(--viz-series-3)':'var(--foreground)',stroke:missing?'var(--foreground)':'none','stroke-width':1.5});
+      }
+      el(chart,'line',{x1:axis,x2:width-2,y1:y(t),y2:y(t),stroke:'var(--foreground)','stroke-width':1});
+      const sw=source.getBoundingClientRect().width;source.setAttribute('viewBox',`0 0 ${sw} ${height}`);source.replaceChildren();
+      el(source,'image',{href:e.source_image,x:0,y:top,width:sw,height:384,preserveAspectRatio:'none'});
+      el(source,'rect',{x:.5,y:y(t)-3,width:sw-1,height:6,fill:'none',stroke:'var(--foreground)'});
+      root.querySelector('.time-value').textContent=`${measure}마디 ${format(1+t)}박`;
+      const at=e.chips.filter(c=>Math.abs(c.beat_offset-t)<1e-5);
+      let detail=at.map(c=>`${c.lane}${exported.has(eventKey(c))?'':' (JSON 누락)'}`).join(' + ');
+      if(at.length){const c=at[0];detail+=` · 원본 y=${c.source_event_y}px · 열 x=${c.source_column_left_x}px`;const prev=timeline.filter(v=>v<t-1e-5&&e.chips.some(c=>Math.abs(c.beat_offset-v)<1e-5)).pop();if(prev!==undefined)detail+=` · 직전 입력과 ${format(t-prev)}박`;}
+      else detail=e.slams.some(s=>Math.abs(s.beat_offset-t)<1e-5)?'노브 직각 후보 · 버튼 입력 없음':'버튼 입력 없음';
+      root.querySelector('.selected-detail').textContent=detail;
+    }
+    function save(){window.openai?.setWidgetState?.({modelContent:{song:'Bl∞min MXM',analysis:'observable pattern features and raster audit',selected_measure:measure,selected_beat:1+timeline[index]},privateContent:{measure,index}})?.catch(()=>{});}
+    function restore(state){const p=state?.privateContent;if(p&&data.examples.some(e=>e.measure===p.measure)){measure=p.measure;index=Number.isInteger(p.index)&&p.index>=0?p.index:0;}options();draw();}
+    select.addEventListener('change',()=>{measure=Number(select.value);index=0;options();draw();save();});
+    slider.addEventListener('input',()=>{index=Number(slider.value);draw();});slider.addEventListener('change',save);
+    window.addEventListener('openai:set_globals',e=>{if(e.detail?.globals?.widgetState)restore(e.detail.globals.widgetState);});
+    new ResizeObserver(draw).observe(chart);restore(window.openai?.widgetState);
+  })();
+  </script>
+</div>

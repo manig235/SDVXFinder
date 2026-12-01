@@ -1,0 +1,4093 @@
+{
+  "engine_versions": {
+    "tokenizer": "1.0.1",
+    "index": "1.0.0"
+  },
+  "query": {
+    "chart_key": "query:C:\\Users\\Manig\\SDVX_HELPER\\samples\\dyscontrolled-galaxy-mxm\\full\\chart-full.json",
+    "song": "Dyscontrolled Galaxy",
+    "difficulty": "MXM",
+    "level": 19.8,
+    "start": {
+      "measure": 16,
+      "beat_offset": 0.0,
+      "quarter_beat": 60.0,
+      "seconds_from_chart_start": 22.36024844720497
+    },
+    "end": {
+      "measure": 17,
+      "beat_offset": 0.0,
+      "quarter_beat": 64.0,
+      "seconds_from_chart_start": 23.850931677018632
+    },
+    "range_semantics": "[start,end) new inputs; hold releases at end included",
+    "source_url": "https://sdvxindex.com/s/1103/5/",
+    "review_status": "pending_user",
+    "source_chart_sha256": "417d8022df575e6f9adc0d54e5fa26baeca24874c4c2530fcafccc109a956acf",
+    "source_chart_path": "C:\\Users\\Manig\\SDVX_HELPER\\samples\\dyscontrolled-galaxy-mxm\\full\\chart-full.json",
+    "initial_held": [],
+    "button_points": [
+      {
+        "q": 60,
+        "seconds": 22.360248,
+        "chips": [
+          "BT-C"
+        ],
+        "starts": [
+          "FX-L",
+          "FX-R"
+        ],
+        "ends": [],
+        "refs": [
+          "chips:chip-full-0186",
+          "holds:hold-full-0007",
+          "holds:hold-full-0008"
+        ],
+        "before": [],
+        "after": [
+          "FX-L",
+          "FX-R"
+        ],
+        "new": [
+          "BT-C",
+          "FX-L",
+          "FX-R"
+        ]
+      },
+      {
+        "q": 60.125,
+        "seconds": 22.406832,
+        "chips": [
+          "BT-B"
+        ],
+        "starts": [],
+        "ends": [],
+        "refs": [
+          "chips:chip-full-0187"
+        ],
+        "before": [
+          "FX-L",
+          "FX-R"
+        ],
+        "after": [
+          "FX-L",
+          "FX-R"
+        ],
+        "new": [
+          "BT-B"
+        ]
+      },
+      {
+        "q": 60.25,
+        "seconds": 22.453416,
+        "chips": [
+          "BT-A"
+        ],
+        "starts": [],
+        "ends": [],
+        "refs": [
+          "chips:chip-full-0188"
+        ],
+        "before": [
+          "FX-L",
+          "FX-R"
+        ],
+        "after": [
+          "FX-L",
+          "FX-R"
+        ],
+        "new": [
+          "BT-A"
+        ]
+      },
+      {
+        "q": 60.375,
+        "seconds": 22.5,
+        "chips": [
+          "BT-B"
+        ],
+        "starts": [],
+        "ends": [],
+        "refs": [
+          "chips:chip-full-0189"
+        ],
+        "before": [
+          "FX-L",
+          "FX-R"
+        ],
+        "after": [
+          "FX-L",
+          "FX-R"
+        ],
+        "new": [
+          "BT-B"
+        ]
+      },
+      {
+        "q": 60.5,
+        "seconds": 22.546584,
+        "chips": [
+          "BT-C"
+        ],
+        "starts": [],
+        "ends": [],
+        "refs": [
+          "chips:chip-full-0190"
+        ],
+        "before": [
+          "FX-L",
+          "FX-R"
+        ],
+        "after": [
+          "FX-L",
+          "FX-R"
+        ],
+        "new": [
+          "BT-C"
+        ]
+      },
+      {
+        "q": 60.625,
+        "seconds": 22.593168,
+        "chips": [
+          "BT-D"
+        ],
+        "starts": [],
+        "ends": [],
+        "refs": [
+          "chips:chip-full-0191"
+        ],
+        "before": [
+          "FX-L",
+          "FX-R"
+        ],
+        "after": [
+          "FX-L",
+          "FX-R"
+        ],
+        "new": [
+          "BT-D"
+        ]
+      },
+      {
+        "q": 60.75,
+        "seconds": 22.639752,
+        "chips": [
+          "BT-C"
+        ],
+        "starts": [],
+        "ends": [],
+        "refs": [
+          "chips:chip-full-0192"
+        ],
+        "before": [
+          "FX-L",
+          "FX-R"
+        ],
+        "after": [
+          "FX-L",
+          "FX-R"
+        ],
+        "new": [
+          "BT-C"
+        ]
+      },
+      {
+        "q": 60.875,
+        "seconds": 22.686335,
+        "chips": [
+          "BT-B"
+        ],
+        "starts": [],
+        "ends": [],
+        "refs": [
+          "chips:chip-full-0193"
+        ],
+        "before": [
+          "FX-L",
+          "FX-R"
+        ],
+        "after": [
+          "FX-L",
+          "FX-R"
+        ],
+        "new": [
+          "BT-B"
+        ]
+      },
+      {
+        "q": 61.0,
+        "seconds": 22.732919,
+        "chips": [
+          "BT-A"
+        ],
+        "starts": [],
+        "ends": [],
+        "refs": [
+          "chips:chip-full-0194"
+        ],
+        "before": [
+          "FX-L",
+          "FX-R"
+        ],
+        "after": [
+          "FX-L",
+          "FX-R"
+        ],
+        "new": [
+          "BT-A"
+        ]
+      },
+      {
+        "q": 61.125,
+        "seconds": 22.779503,
+        "chips": [
+          "BT-B"
+        ],
+        "starts": [],
+        "ends": [],
+        "refs": [
+          "chips:chip-full-0195"
+        ],
+        "before": [
+          "FX-L",
+          "FX-R"
+        ],
+        "after": [
+          "FX-L",
+          "FX-R"
+        ],
+        "new": [
+          "BT-B"
+        ]
+      },
+      {
+        "q": 61.25,
+        "seconds": 22.826087,
+        "chips": [
+          "BT-C"
+        ],
+        "starts": [],
+        "ends": [],
+        "refs": [
+          "chips:chip-full-0196"
+        ],
+        "before": [
+          "FX-L",
+          "FX-R"
+        ],
+        "after": [
+          "FX-L",
+          "FX-R"
+        ],
+        "new": [
+          "BT-C"
+        ]
+      },
+      {
+        "q": 61.375,
+        "seconds": 22.872671,
+        "chips": [
+          "BT-D"
+        ],
+        "starts": [],
+        "ends": [],
+        "refs": [
+          "chips:chip-full-0197"
+        ],
+        "before": [
+          "FX-L",
+          "FX-R"
+        ],
+        "after": [
+          "FX-L",
+          "FX-R"
+        ],
+        "new": [
+          "BT-D"
+        ]
+      },
+      {
+        "q": 61.5,
+        "seconds": 22.919255,
+        "chips": [
+          "BT-C"
+        ],
+        "starts": [],
+        "ends": [],
+        "refs": [
+          "chips:chip-full-0198"
+        ],
+        "before": [
+          "FX-L",
+          "FX-R"
+        ],
+        "after": [
+          "FX-L",
+          "FX-R"
+        ],
+        "new": [
+          "BT-C"
+        ]
+      },
+      {
+        "q": 61.625,
+        "seconds": 22.965839,
+        "chips": [
+          "BT-B"
+        ],
+        "starts": [],
+        "ends": [],
+        "refs": [
+          "chips:chip-full-0199"
+        ],
+        "before": [
+          "FX-L",
+          "FX-R"
+        ],
+        "after": [
+          "FX-L",
+          "FX-R"
+        ],
+        "new": [
+          "BT-B"
+        ]
+      },
+      {
+        "q": 61.75,
+        "seconds": 23.012422,
+        "chips": [
+          "BT-A"
+        ],
+        "starts": [],
+        "ends": [],
+        "refs": [
+          "chips:chip-full-0200"
+        ],
+        "before": [
+          "FX-L",
+          "FX-R"
+        ],
+        "after": [
+          "FX-L",
+          "FX-R"
+        ],
+        "new": [
+          "BT-A"
+        ]
+      },
+      {
+        "q": 61.875,
+        "seconds": 23.059006,
+        "chips": [
+          "BT-B"
+        ],
+        "starts": [],
+        "ends": [],
+        "refs": [
+          "chips:chip-full-0201"
+        ],
+        "before": [
+          "FX-L",
+          "FX-R"
+        ],
+        "after": [
+          "FX-L",
+          "FX-R"
+        ],
+        "new": [
+          "BT-B"
+        ]
+      },
+      {
+        "q": 62.0,
+        "seconds": 23.10559,
+        "chips": [
+          "BT-C"
+        ],
+        "starts": [],
+        "ends": [
+          "FX-L",
+          "FX-R"
+        ],
+        "refs": [
+          "chips:chip-full-0202",
+          "holds:hold-full-0007",
+          "holds:hold-full-0008"
+        ],
+        "before": [
+          "FX-L",
+          "FX-R"
+        ],
+        "after": [],
+        "new": [
+          "BT-C"
+        ]
+      },
+      {
+        "q": 62.25,
+        "seconds": 23.198758,
+        "chips": [
+          "BT-C"
+        ],
+        "starts": [],
+        "ends": [],
+        "refs": [
+          "chips:chip-full-0203"
+        ],
+        "before": [],
+        "after": [],
+        "new": [
+          "BT-C"
+        ]
+      },
+      {
+        "q": 62.5,
+        "seconds": 23.291925,
+        "chips": [
+          "BT-C"
+        ],
+        "starts": [],
+        "ends": [],
+        "refs": [
+          "chips:chip-full-0204"
+        ],
+        "before": [],
+        "after": [],
+        "new": [
+          "BT-C"
+        ]
+      },
+      {
+        "q": 62.75,
+        "seconds": 23.385093,
+        "chips": [
+          "BT-C"
+        ],
+        "starts": [],
+        "ends": [],
+        "refs": [
+          "chips:chip-full-0205"
+        ],
+        "before": [],
+        "after": [],
+        "new": [
+          "BT-C"
+        ]
+      },
+      {
+        "q": 63.0,
+        "seconds": 23.478261,
+        "chips": [
+          "BT-C"
+        ],
+        "starts": [],
+        "ends": [],
+        "refs": [
+          "chips:chip-full-0206"
+        ],
+        "before": [],
+        "after": [],
+        "new": [
+          "BT-C"
+        ]
+      },
+      {
+        "q": 63.5,
+        "seconds": 23.664596,
+        "chips": [
+          "BT-C"
+        ],
+        "starts": [],
+        "ends": [],
+        "refs": [
+          "chips:chip-full-0207"
+        ],
+        "before": [],
+        "after": [],
+        "new": [
+          "BT-C"
+        ]
+      }
+    ],
+    "source_event_ids": [
+      "chips:chip-full-0186",
+      "chips:chip-full-0187",
+      "chips:chip-full-0188",
+      "chips:chip-full-0189",
+      "chips:chip-full-0190",
+      "chips:chip-full-0191",
+      "chips:chip-full-0192",
+      "chips:chip-full-0193",
+      "chips:chip-full-0194",
+      "chips:chip-full-0195",
+      "chips:chip-full-0196",
+      "chips:chip-full-0197",
+      "chips:chip-full-0198",
+      "chips:chip-full-0199",
+      "chips:chip-full-0200",
+      "chips:chip-full-0201",
+      "chips:chip-full-0202",
+      "chips:chip-full-0203",
+      "chips:chip-full-0204",
+      "chips:chip-full-0205",
+      "chips:chip-full-0206",
+      "chips:chip-full-0207",
+      "holds:hold-full-0007",
+      "holds:hold-full-0008"
+    ],
+    "source_events": {
+      "chips:chip-full-0186": {
+        "id": "chip-full-0186",
+        "kind": "chip",
+        "lane": "BT-C",
+        "measure": 16,
+        "beat_offset": 0,
+        "absolute_beat": 60.0,
+        "source_bbox": [
+          598,
+          585,
+          607,
+          588
+        ],
+        "source_event_y": 588,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-04-BT-C-0588",
+          "column_id": 4,
+          "xcol": 570
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 60,
+        "seconds_from_chart_start": 22.360248,
+        "beat_offset_fraction": [
+          0,
+          1
+        ]
+      },
+      "chips:chip-full-0187": {
+        "id": "chip-full-0187",
+        "kind": "chip",
+        "lane": "BT-B",
+        "measure": 16,
+        "beat_offset": 0.125,
+        "absolute_beat": 60.125,
+        "source_bbox": [
+          588,
+          579,
+          597,
+          582
+        ],
+        "source_event_y": 582,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-04-BT-B-0582",
+          "column_id": 4,
+          "xcol": 570
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 60.125,
+        "seconds_from_chart_start": 22.406832,
+        "beat_offset_fraction": [
+          1,
+          8
+        ]
+      },
+      "chips:chip-full-0188": {
+        "id": "chip-full-0188",
+        "kind": "chip",
+        "lane": "BT-A",
+        "measure": 16,
+        "beat_offset": 0.25,
+        "absolute_beat": 60.25,
+        "source_bbox": [
+          578,
+          573,
+          587,
+          576
+        ],
+        "source_event_y": 576,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-04-BT-A-0576",
+          "column_id": 4,
+          "xcol": 570
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 60.25,
+        "seconds_from_chart_start": 22.453416,
+        "beat_offset_fraction": [
+          1,
+          4
+        ]
+      },
+      "chips:chip-full-0189": {
+        "id": "chip-full-0189",
+        "kind": "chip",
+        "lane": "BT-B",
+        "measure": 16,
+        "beat_offset": 0.375,
+        "absolute_beat": 60.375,
+        "source_bbox": [
+          588,
+          567,
+          597,
+          570
+        ],
+        "source_event_y": 570,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-04-BT-B-0570",
+          "column_id": 4,
+          "xcol": 570
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 60.375,
+        "seconds_from_chart_start": 22.5,
+        "beat_offset_fraction": [
+          3,
+          8
+        ]
+      },
+      "chips:chip-full-0190": {
+        "id": "chip-full-0190",
+        "kind": "chip",
+        "lane": "BT-C",
+        "measure": 16,
+        "beat_offset": 0.5,
+        "absolute_beat": 60.5,
+        "source_bbox": [
+          598,
+          561,
+          607,
+          564
+        ],
+        "source_event_y": 564,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-04-BT-C-0564",
+          "column_id": 4,
+          "xcol": 570
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 60.5,
+        "seconds_from_chart_start": 22.546584,
+        "beat_offset_fraction": [
+          1,
+          2
+        ]
+      },
+      "chips:chip-full-0191": {
+        "id": "chip-full-0191",
+        "kind": "chip",
+        "lane": "BT-D",
+        "measure": 16,
+        "beat_offset": 0.625,
+        "absolute_beat": 60.625,
+        "source_bbox": [
+          608,
+          555,
+          617,
+          558
+        ],
+        "source_event_y": 558,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-04-BT-D-0558",
+          "column_id": 4,
+          "xcol": 570
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 60.625,
+        "seconds_from_chart_start": 22.593168,
+        "beat_offset_fraction": [
+          5,
+          8
+        ]
+      },
+      "chips:chip-full-0192": {
+        "id": "chip-full-0192",
+        "kind": "chip",
+        "lane": "BT-C",
+        "measure": 16,
+        "beat_offset": 0.75,
+        "absolute_beat": 60.75,
+        "source_bbox": [
+          598,
+          549,
+          607,
+          552
+        ],
+        "source_event_y": 552,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-04-BT-C-0552",
+          "column_id": 4,
+          "xcol": 570
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 60.75,
+        "seconds_from_chart_start": 22.639752,
+        "beat_offset_fraction": [
+          3,
+          4
+        ]
+      },
+      "chips:chip-full-0193": {
+        "id": "chip-full-0193",
+        "kind": "chip",
+        "lane": "BT-B",
+        "measure": 16,
+        "beat_offset": 0.875,
+        "absolute_beat": 60.875,
+        "source_bbox": [
+          588,
+          543,
+          597,
+          546
+        ],
+        "source_event_y": 546,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-04-BT-B-0546",
+          "column_id": 4,
+          "xcol": 570
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 60.875,
+        "seconds_from_chart_start": 22.686335,
+        "beat_offset_fraction": [
+          7,
+          8
+        ]
+      },
+      "chips:chip-full-0194": {
+        "id": "chip-full-0194",
+        "kind": "chip",
+        "lane": "BT-A",
+        "measure": 16,
+        "beat_offset": 1.0,
+        "absolute_beat": 61.0,
+        "source_bbox": [
+          578,
+          537,
+          587,
+          540
+        ],
+        "source_event_y": 540,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-04-BT-A-0540",
+          "column_id": 4,
+          "xcol": 570
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 61.0,
+        "seconds_from_chart_start": 22.732919,
+        "beat_offset_fraction": [
+          1,
+          1
+        ]
+      },
+      "chips:chip-full-0195": {
+        "id": "chip-full-0195",
+        "kind": "chip",
+        "lane": "BT-B",
+        "measure": 16,
+        "beat_offset": 1.125,
+        "absolute_beat": 61.125,
+        "source_bbox": [
+          588,
+          531,
+          597,
+          534
+        ],
+        "source_event_y": 534,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-04-BT-B-0534",
+          "column_id": 4,
+          "xcol": 570
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 61.125,
+        "seconds_from_chart_start": 22.779503,
+        "beat_offset_fraction": [
+          9,
+          8
+        ]
+      },
+      "chips:chip-full-0196": {
+        "id": "chip-full-0196",
+        "kind": "chip",
+        "lane": "BT-C",
+        "measure": 16,
+        "beat_offset": 1.25,
+        "absolute_beat": 61.25,
+        "source_bbox": [
+          598,
+          525,
+          607,
+          528
+        ],
+        "source_event_y": 528,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-04-BT-C-0528",
+          "column_id": 4,
+          "xcol": 570
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 61.25,
+        "seconds_from_chart_start": 22.826087,
+        "beat_offset_fraction": [
+          5,
+          4
+        ]
+      },
+      "chips:chip-full-0197": {
+        "id": "chip-full-0197",
+        "kind": "chip",
+        "lane": "BT-D",
+        "measure": 16,
+        "beat_offset": 1.375,
+        "absolute_beat": 61.375,
+        "source_bbox": [
+          608,
+          519,
+          617,
+          522
+        ],
+        "source_event_y": 522,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-04-BT-D-0522",
+          "column_id": 4,
+          "xcol": 570
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 61.375,
+        "seconds_from_chart_start": 22.872671,
+        "beat_offset_fraction": [
+          11,
+          8
+        ]
+      },
+      "chips:chip-full-0198": {
+        "id": "chip-full-0198",
+        "kind": "chip",
+        "lane": "BT-C",
+        "measure": 16,
+        "beat_offset": 1.5,
+        "absolute_beat": 61.5,
+        "source_bbox": [
+          598,
+          513,
+          607,
+          516
+        ],
+        "source_event_y": 516,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-04-BT-C-0516",
+          "column_id": 4,
+          "xcol": 570
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 61.5,
+        "seconds_from_chart_start": 22.919255,
+        "beat_offset_fraction": [
+          3,
+          2
+        ]
+      },
+      "chips:chip-full-0199": {
+        "id": "chip-full-0199",
+        "kind": "chip",
+        "lane": "BT-B",
+        "measure": 16,
+        "beat_offset": 1.625,
+        "absolute_beat": 61.625,
+        "source_bbox": [
+          588,
+          507,
+          597,
+          510
+        ],
+        "source_event_y": 510,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-04-BT-B-0510",
+          "column_id": 4,
+          "xcol": 570
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 61.625,
+        "seconds_from_chart_start": 22.965839,
+        "beat_offset_fraction": [
+          13,
+          8
+        ]
+      },
+      "chips:chip-full-0200": {
+        "id": "chip-full-0200",
+        "kind": "chip",
+        "lane": "BT-A",
+        "measure": 16,
+        "beat_offset": 1.75,
+        "absolute_beat": 61.75,
+        "source_bbox": [
+          578,
+          501,
+          587,
+          504
+        ],
+        "source_event_y": 504,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-04-BT-A-0504",
+          "column_id": 4,
+          "xcol": 570
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 61.75,
+        "seconds_from_chart_start": 23.012422,
+        "beat_offset_fraction": [
+          7,
+          4
+        ]
+      },
+      "chips:chip-full-0201": {
+        "id": "chip-full-0201",
+        "kind": "chip",
+        "lane": "BT-B",
+        "measure": 16,
+        "beat_offset": 1.875,
+        "absolute_beat": 61.875,
+        "source_bbox": [
+          588,
+          495,
+          597,
+          498
+        ],
+        "source_event_y": 498,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-04-BT-B-0498",
+          "column_id": 4,
+          "xcol": 570
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 61.875,
+        "seconds_from_chart_start": 23.059006,
+        "beat_offset_fraction": [
+          15,
+          8
+        ]
+      },
+      "chips:chip-full-0202": {
+        "id": "chip-full-0202",
+        "kind": "chip",
+        "lane": "BT-C",
+        "measure": 16,
+        "beat_offset": 2.0,
+        "absolute_beat": 62.0,
+        "source_bbox": [
+          598,
+          489,
+          607,
+          492
+        ],
+        "source_event_y": 492,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-04-BT-C-0492",
+          "column_id": 4,
+          "xcol": 570
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 62.0,
+        "seconds_from_chart_start": 23.10559,
+        "beat_offset_fraction": [
+          2,
+          1
+        ]
+      },
+      "chips:chip-full-0203": {
+        "id": "chip-full-0203",
+        "kind": "chip",
+        "lane": "BT-C",
+        "measure": 16,
+        "beat_offset": 2.25,
+        "absolute_beat": 62.25,
+        "source_bbox": [
+          598,
+          477,
+          607,
+          480
+        ],
+        "source_event_y": 480,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-04-BT-C-0480",
+          "column_id": 4,
+          "xcol": 570
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 62.25,
+        "seconds_from_chart_start": 23.198758,
+        "beat_offset_fraction": [
+          9,
+          4
+        ]
+      },
+      "chips:chip-full-0204": {
+        "id": "chip-full-0204",
+        "kind": "chip",
+        "lane": "BT-C",
+        "measure": 16,
+        "beat_offset": 2.5,
+        "absolute_beat": 62.5,
+        "source_bbox": [
+          598,
+          465,
+          607,
+          468
+        ],
+        "source_event_y": 468,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-04-BT-C-0468",
+          "column_id": 4,
+          "xcol": 570
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 62.5,
+        "seconds_from_chart_start": 23.291925,
+        "beat_offset_fraction": [
+          5,
+          2
+        ]
+      },
+      "chips:chip-full-0205": {
+        "id": "chip-full-0205",
+        "kind": "chip",
+        "lane": "BT-C",
+        "measure": 16,
+        "beat_offset": 2.75,
+        "absolute_beat": 62.75,
+        "source_bbox": [
+          598,
+          453,
+          607,
+          456
+        ],
+        "source_event_y": 456,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-04-BT-C-0456",
+          "column_id": 4,
+          "xcol": 570
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 62.75,
+        "seconds_from_chart_start": 23.385093,
+        "beat_offset_fraction": [
+          11,
+          4
+        ]
+      },
+      "chips:chip-full-0206": {
+        "id": "chip-full-0206",
+        "kind": "chip",
+        "lane": "BT-C",
+        "measure": 16,
+        "beat_offset": 3.0,
+        "absolute_beat": 63.0,
+        "source_bbox": [
+          598,
+          441,
+          607,
+          444
+        ],
+        "source_event_y": 444,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-04-BT-C-0444",
+          "column_id": 4,
+          "xcol": 570
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 63.0,
+        "seconds_from_chart_start": 23.478261,
+        "beat_offset_fraction": [
+          3,
+          1
+        ]
+      },
+      "chips:chip-full-0207": {
+        "id": "chip-full-0207",
+        "kind": "chip",
+        "lane": "BT-C",
+        "measure": 16,
+        "beat_offset": 3.5,
+        "absolute_beat": 63.5,
+        "source_bbox": [
+          598,
+          417,
+          607,
+          420
+        ],
+        "source_event_y": 420,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-04-BT-C-0420",
+          "column_id": 4,
+          "xcol": 570
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 63.5,
+        "seconds_from_chart_start": 23.664596,
+        "beat_offset_fraction": [
+          7,
+          2
+        ]
+      },
+      "holds:hold-full-0007": {
+        "id": "hold-full-0007",
+        "kind": "hold",
+        "lane": "FX-L",
+        "start": {
+          "measure": 16,
+          "beat_offset": 0,
+          "quarter_beat": 60,
+          "seconds_from_chart_start": 22.360248,
+          "beat_offset_fraction": [
+            0,
+            1
+          ]
+        },
+        "end": {
+          "measure": 16,
+          "beat_offset": 2.0,
+          "quarter_beat": 62.0,
+          "seconds_from_chart_start": 23.10559,
+          "beat_offset_fraction": [
+            2,
+            1
+          ]
+        },
+        "absolute_start_beat": 60.0,
+        "absolute_end_beat": 62.0,
+        "duration_beats": 2.0,
+        "source_spans": [
+          {
+            "layer": "holds_normal.png",
+            "raw_id": "raw-holds-04-FX-L-0588",
+            "column_id": 4,
+            "source_bbox": [
+              578,
+              492,
+              597,
+              588
+            ],
+            "clipped_bbox": [
+              578,
+              492,
+              597,
+              588
+            ],
+            "clipped_at_start": false,
+            "clipped_at_end": false
+          }
+        ],
+        "quality": {
+          "boundary_uncertainty_px": 1,
+          "issues": [],
+          "connectivity": "single_source_body"
+        },
+        "review_status": "pending_user"
+      },
+      "holds:hold-full-0008": {
+        "id": "hold-full-0008",
+        "kind": "hold",
+        "lane": "FX-R",
+        "start": {
+          "measure": 16,
+          "beat_offset": 0,
+          "quarter_beat": 60,
+          "seconds_from_chart_start": 22.360248,
+          "beat_offset_fraction": [
+            0,
+            1
+          ]
+        },
+        "end": {
+          "measure": 16,
+          "beat_offset": 2.0,
+          "quarter_beat": 62.0,
+          "seconds_from_chart_start": 23.10559,
+          "beat_offset_fraction": [
+            2,
+            1
+          ]
+        },
+        "absolute_start_beat": 60.0,
+        "absolute_end_beat": 62.0,
+        "duration_beats": 2.0,
+        "source_spans": [
+          {
+            "layer": "holds_normal.png",
+            "raw_id": "raw-holds-04-FX-R-0588",
+            "column_id": 4,
+            "source_bbox": [
+              598,
+              492,
+              617,
+              588
+            ],
+            "clipped_bbox": [
+              598,
+              492,
+              617,
+              588
+            ],
+            "clipped_at_start": false,
+            "clipped_at_end": false
+          }
+        ],
+        "quality": {
+          "boundary_uncertainty_px": 1,
+          "issues": [],
+          "connectivity": "single_source_body"
+        },
+        "review_status": "pending_user"
+      }
+    },
+    "measures": [
+      {
+        "measure": 16,
+        "beats_per_measure": 4,
+        "pixels_per_beat": 48,
+        "grid_rows": [
+          588,
+          540,
+          492,
+          444,
+          396
+        ],
+        "source_column_id": 4,
+        "source_evidence": "exact printed measure glyphs plus measured quarter grid lines",
+        "absolute_beat_start": 60.0,
+        "global_beat_start": 60.0,
+        "absolute_beat_end": 64.0,
+        "global_beat_end": 64.0,
+        "meter_status": "image_inferred_pending_human_review",
+        "quarter_beat_start": 60
+      }
+    ],
+    "tempo_context": [
+      {
+        "measure": 1,
+        "beat_offset": 0.0,
+        "absolute_beat": 0.0,
+        "bpm": 161,
+        "source_column_id": 0,
+        "source_y": 972,
+        "source_label_bbox": [
+          125,
+          965,
+          170,
+          972
+        ],
+        "evidence": "exact glyph match of printed BPM label",
+        "quarter_beat": 0.0,
+        "seconds_from_chart_start": 0,
+        "beat_offset_fraction": [
+          0,
+          1
+        ]
+      }
+    ],
+    "provenance": {
+      "source_files": [
+        {
+          "path": "../source/buttons_normal.png",
+          "sha256": "9606b12001895ef56544e62f47b031adf6fd1d1dac91d3bf8236d9849cef43df"
+        },
+        {
+          "path": "../source/holds_normal.png",
+          "sha256": "56736377198babef98e3047c2469452ac30bebdbbf447f834362638a61bbbaf8"
+        },
+        {
+          "path": "../source/inspect-first.png",
+          "sha256": "15a457226ca2c365b0b99badefed6ef197ab828da0757329edc87ecc7701db9d"
+        },
+        {
+          "path": "../source/inspect-tail-text.png",
+          "sha256": "ef0e61a555ba2d3b4fde1ba829fc5caf9147cac6fc5103ea94120e98a1037bf1"
+        },
+        {
+          "path": "../source/lane.png",
+          "sha256": "baa25935a6b358e932f51d4183e9121090b36b5fb51d62b71e35dcd1f7321778"
+        },
+        {
+          "path": "../source/laser_left_icon_normal.png",
+          "sha256": "56c99170cefe442994b7ee9feb8ddd265a186c02531f214133925436b9073705"
+        },
+        {
+          "path": "../source/laser_left_normal.png",
+          "sha256": "530b63276f0ef57a1111ca0be9c8012dbc16ab95b016b0d21bb5058d21bd4b81"
+        },
+        {
+          "path": "../source/laser_right_icon_normal.png",
+          "sha256": "4de7d2e30825cdc2db961da6caf344104082871947ffcd0448bf46ce62a03ffb"
+        },
+        {
+          "path": "../source/laser_right_normal.png",
+          "sha256": "60210096d1497d7ddb039b7b47714f177cdd1623cb353efb2d1fc4e52c676276"
+        },
+        {
+          "path": "../source/text_normal.png",
+          "sha256": "9e7ba801ca379f517c7e79bdcf0f918b0c424d0381463e0c82b0af79f060b29c"
+        }
+      ],
+      "component_outputs": [
+        {
+          "path": "calibration-full.json",
+          "sha256": "cb242a052e007106b819158ae212a1339f584f8996439f280bbb955a4f820e31"
+        },
+        {
+          "path": "buttons-full.json",
+          "sha256": "5589ec3deb0e6aefe064eeb92f76125a6f192ca18e3a0f131e56a71596994ee7"
+        },
+        {
+          "path": "knobs-full.json",
+          "sha256": "72e5c7894969f573fd71cc72ba034d07565683c9dfcba44e0cb8a35914a00537"
+        }
+      ],
+      "calibration_file": "calibration-full.json"
+    },
+    "import_provenance": {
+      "source_chart_sha256": "417d8022df575e6f9adc0d54e5fa26baeca24874c4c2530fcafccc109a956acf",
+      "chart_path": "C:\\Users\\Manig\\SDVX_HELPER\\samples\\dyscontrolled-galaxy-mxm\\full\\chart-full.json",
+      "origin": "local_query_snapshot"
+    },
+    "source_issues": [
+      {
+        "component": "buttons",
+        "detail": "All raster transcriptions remain pending user review."
+      },
+      {
+        "component": "buttons",
+        "detail": "Qualified sprite pixels are audited; game chain count is not a count of stored physical objects."
+      },
+      {
+        "component": "knobs",
+        "detail": {
+          "kind": "post_slam_motion_onset_ambiguous",
+          "knob": "right",
+          "column_id": 9,
+          "measure": 39,
+          "beat_offset": 0.0,
+          "source_y_range": [
+            12,
+            198
+          ],
+          "detail": {
+            "slam_time": {
+              "measure": 39,
+              "beat_offset": 0.0,
+              "quarter_beat": 152.0,
+              "seconds_from_chart_start": 56.645963,
+              "beat_offset_fraction": [
+                0,
+                1
+              ]
+            },
+            "interior_fit": {
+              "slope_position_per_pixel_y": -0.00527882797731569,
+              "through_y": 168,
+              "fit_residual_px": 0.44108695652174046,
+              "extrapolated_endpoint_error_px": 1.390326086956525,
+              "basis": "straight_interior_trace_extrapolated_to_slam_time"
+            },
+            "decision": "Measured geometry retained; actual pause versus renderer end-cap timing needs user review."
+          },
+          "quarter_beat": 152.0,
+          "seconds_from_chart_start": 56.645963,
+          "beat_offset_fraction": [
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "component": "knobs",
+        "detail": {
+          "kind": "post_slam_motion_onset_ambiguous",
+          "knob": "left",
+          "column_id": 13,
+          "measure": 55,
+          "beat_offset": 0.0,
+          "source_y_range": [
+            228,
+            390
+          ],
+          "detail": {
+            "slam_time": {
+              "measure": 55,
+              "beat_offset": 0.0,
+              "quarter_beat": 216.0,
+              "seconds_from_chart_start": 80.496894,
+              "beat_offset_fraction": [
+                0,
+                1
+              ]
+            },
+            "interior_fit": {
+              "slope_position_per_pixel_y": 0.006129489603024576,
+              "through_y": 360,
+              "fit_residual_px": 0.38673913043478914,
+              "extrapolated_endpoint_error_px": 1.7044565217391394,
+              "basis": "straight_interior_trace_extrapolated_to_slam_time"
+            },
+            "decision": "Measured geometry retained; actual pause versus renderer end-cap timing needs user review."
+          },
+          "quarter_beat": 216.0,
+          "seconds_from_chart_start": 80.496894,
+          "beat_offset_fraction": [
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "component": "calibration",
+        "detail": {
+          "kind": "source_limit",
+          "message": "Source PNG transcription is pending human review."
+        }
+      },
+      {
+        "component": "calibration",
+        "detail": {
+          "kind": "source_limit",
+          "message": "Final empty tail meter is unconfirmed; its visible duration is measured."
+        }
+      },
+      {
+        "component": "calibration",
+        "detail": {
+          "kind": "source_limit",
+          "message": "Audio offset and stops are not encoded by these PNG layers."
+        }
+      }
+    ],
+    "time_basis": {
+      "beat_unit": "quarter_note",
+      "chart_start_quarter_beat": 0,
+      "meter": "per_measure_image_inference",
+      "seconds_origin": "measure_1_start_not_audio_sync"
+    }
+  },
+  "options": {
+    "hold_mode": "strict",
+    "mirror": false,
+    "slower": false,
+    "speed_min": null,
+    "speed_max": null,
+    "allow_same_song": true,
+    "include_self": false,
+    "knob": "any",
+    "algorithm_beat_tolerance": 1e-08,
+    "source_times_quantized": false
+  },
+  "metrics": {
+    "generation": 911,
+    "retrieval": "rarest_positional_gram",
+    "charts_decoded": 14,
+    "candidate_positions": 17,
+    "phrases_compared": 16,
+    "identity_excluded_positions": 1,
+    "matches_before_limit": 1,
+    "elapsed_seconds": 0.33233769999999996
+  },
+  "results": [
+    {
+      "candidate": {
+        "chart_key": "1103-mxm",
+        "song": "Dyscontrolled Galaxy",
+        "difficulty": "MXM",
+        "level": 19.8,
+        "start": {
+          "measure": 54,
+          "beat_offset": 0.0,
+          "quarter_beat": 212.0,
+          "seconds_from_chart_start": 79.00621118012423
+        },
+        "end": {
+          "measure": 55,
+          "beat_offset": 0.0,
+          "quarter_beat": 216.0,
+          "seconds_from_chart_start": 80.4968944099379
+        },
+        "range_semantics": "[start,end) new inputs; hold releases at end included",
+        "source_url": "https://sdvxindex.com/s/1103/5/",
+        "review_status": "pending_user",
+        "source_chart_sha256": "417d8022df575e6f9adc0d54e5fa26baeca24874c4c2530fcafccc109a956acf",
+        "source_chart_path": "samples\\dyscontrolled-galaxy-mxm\\full\\chart-full.json",
+        "initial_held": [],
+        "button_points": [
+          {
+            "q": 212,
+            "seconds": 79.006211,
+            "chips": [
+              "BT-C"
+            ],
+            "starts": [
+              "FX-L",
+              "FX-R"
+            ],
+            "ends": [],
+            "refs": [
+              "chips:chip-full-0587",
+              "holds:hold-full-0054",
+              "holds:hold-full-0055"
+            ],
+            "before": [],
+            "after": [
+              "FX-L",
+              "FX-R"
+            ],
+            "new": [
+              "BT-C",
+              "FX-L",
+              "FX-R"
+            ]
+          },
+          {
+            "q": 212.125,
+            "seconds": 79.052795,
+            "chips": [
+              "BT-B"
+            ],
+            "starts": [],
+            "ends": [],
+            "refs": [
+              "chips:chip-full-0588"
+            ],
+            "before": [
+              "FX-L",
+              "FX-R"
+            ],
+            "after": [
+              "FX-L",
+              "FX-R"
+            ],
+            "new": [
+              "BT-B"
+            ]
+          },
+          {
+            "q": 212.25,
+            "seconds": 79.099379,
+            "chips": [
+              "BT-A"
+            ],
+            "starts": [],
+            "ends": [],
+            "refs": [
+              "chips:chip-full-0589"
+            ],
+            "before": [
+              "FX-L",
+              "FX-R"
+            ],
+            "after": [
+              "FX-L",
+              "FX-R"
+            ],
+            "new": [
+              "BT-A"
+            ]
+          },
+          {
+            "q": 212.375,
+            "seconds": 79.145963,
+            "chips": [
+              "BT-B"
+            ],
+            "starts": [],
+            "ends": [],
+            "refs": [
+              "chips:chip-full-0590"
+            ],
+            "before": [
+              "FX-L",
+              "FX-R"
+            ],
+            "after": [
+              "FX-L",
+              "FX-R"
+            ],
+            "new": [
+              "BT-B"
+            ]
+          },
+          {
+            "q": 212.5,
+            "seconds": 79.192547,
+            "chips": [
+              "BT-C"
+            ],
+            "starts": [],
+            "ends": [],
+            "refs": [
+              "chips:chip-full-0591"
+            ],
+            "before": [
+              "FX-L",
+              "FX-R"
+            ],
+            "after": [
+              "FX-L",
+              "FX-R"
+            ],
+            "new": [
+              "BT-C"
+            ]
+          },
+          {
+            "q": 212.625,
+            "seconds": 79.23913,
+            "chips": [
+              "BT-D"
+            ],
+            "starts": [],
+            "ends": [],
+            "refs": [
+              "chips:chip-full-0592"
+            ],
+            "before": [
+              "FX-L",
+              "FX-R"
+            ],
+            "after": [
+              "FX-L",
+              "FX-R"
+            ],
+            "new": [
+              "BT-D"
+            ]
+          },
+          {
+            "q": 212.75,
+            "seconds": 79.285714,
+            "chips": [
+              "BT-C"
+            ],
+            "starts": [],
+            "ends": [],
+            "refs": [
+              "chips:chip-full-0593"
+            ],
+            "before": [
+              "FX-L",
+              "FX-R"
+            ],
+            "after": [
+              "FX-L",
+              "FX-R"
+            ],
+            "new": [
+              "BT-C"
+            ]
+          },
+          {
+            "q": 212.875,
+            "seconds": 79.332298,
+            "chips": [
+              "BT-B"
+            ],
+            "starts": [],
+            "ends": [],
+            "refs": [
+              "chips:chip-full-0594"
+            ],
+            "before": [
+              "FX-L",
+              "FX-R"
+            ],
+            "after": [
+              "FX-L",
+              "FX-R"
+            ],
+            "new": [
+              "BT-B"
+            ]
+          },
+          {
+            "q": 213.0,
+            "seconds": 79.378882,
+            "chips": [
+              "BT-A"
+            ],
+            "starts": [],
+            "ends": [],
+            "refs": [
+              "chips:chip-full-0595"
+            ],
+            "before": [
+              "FX-L",
+              "FX-R"
+            ],
+            "after": [
+              "FX-L",
+              "FX-R"
+            ],
+            "new": [
+              "BT-A"
+            ]
+          },
+          {
+            "q": 213.125,
+            "seconds": 79.425466,
+            "chips": [
+              "BT-B"
+            ],
+            "starts": [],
+            "ends": [],
+            "refs": [
+              "chips:chip-full-0596"
+            ],
+            "before": [
+              "FX-L",
+              "FX-R"
+            ],
+            "after": [
+              "FX-L",
+              "FX-R"
+            ],
+            "new": [
+              "BT-B"
+            ]
+          },
+          {
+            "q": 213.25,
+            "seconds": 79.47205,
+            "chips": [
+              "BT-C"
+            ],
+            "starts": [],
+            "ends": [],
+            "refs": [
+              "chips:chip-full-0597"
+            ],
+            "before": [
+              "FX-L",
+              "FX-R"
+            ],
+            "after": [
+              "FX-L",
+              "FX-R"
+            ],
+            "new": [
+              "BT-C"
+            ]
+          },
+          {
+            "q": 213.375,
+            "seconds": 79.518634,
+            "chips": [
+              "BT-D"
+            ],
+            "starts": [],
+            "ends": [],
+            "refs": [
+              "chips:chip-full-0598"
+            ],
+            "before": [
+              "FX-L",
+              "FX-R"
+            ],
+            "after": [
+              "FX-L",
+              "FX-R"
+            ],
+            "new": [
+              "BT-D"
+            ]
+          },
+          {
+            "q": 213.5,
+            "seconds": 79.565217,
+            "chips": [
+              "BT-C"
+            ],
+            "starts": [],
+            "ends": [],
+            "refs": [
+              "chips:chip-full-0599"
+            ],
+            "before": [
+              "FX-L",
+              "FX-R"
+            ],
+            "after": [
+              "FX-L",
+              "FX-R"
+            ],
+            "new": [
+              "BT-C"
+            ]
+          },
+          {
+            "q": 213.625,
+            "seconds": 79.611801,
+            "chips": [
+              "BT-B"
+            ],
+            "starts": [],
+            "ends": [],
+            "refs": [
+              "chips:chip-full-0600"
+            ],
+            "before": [
+              "FX-L",
+              "FX-R"
+            ],
+            "after": [
+              "FX-L",
+              "FX-R"
+            ],
+            "new": [
+              "BT-B"
+            ]
+          },
+          {
+            "q": 213.75,
+            "seconds": 79.658385,
+            "chips": [
+              "BT-A"
+            ],
+            "starts": [],
+            "ends": [],
+            "refs": [
+              "chips:chip-full-0601"
+            ],
+            "before": [
+              "FX-L",
+              "FX-R"
+            ],
+            "after": [
+              "FX-L",
+              "FX-R"
+            ],
+            "new": [
+              "BT-A"
+            ]
+          },
+          {
+            "q": 213.875,
+            "seconds": 79.704969,
+            "chips": [
+              "BT-B"
+            ],
+            "starts": [],
+            "ends": [],
+            "refs": [
+              "chips:chip-full-0602"
+            ],
+            "before": [
+              "FX-L",
+              "FX-R"
+            ],
+            "after": [
+              "FX-L",
+              "FX-R"
+            ],
+            "new": [
+              "BT-B"
+            ]
+          },
+          {
+            "q": 214.0,
+            "seconds": 79.751553,
+            "chips": [
+              "BT-C"
+            ],
+            "starts": [],
+            "ends": [
+              "FX-L",
+              "FX-R"
+            ],
+            "refs": [
+              "chips:chip-full-0603",
+              "holds:hold-full-0054",
+              "holds:hold-full-0055"
+            ],
+            "before": [
+              "FX-L",
+              "FX-R"
+            ],
+            "after": [],
+            "new": [
+              "BT-C"
+            ]
+          },
+          {
+            "q": 214.25,
+            "seconds": 79.84472,
+            "chips": [
+              "BT-C"
+            ],
+            "starts": [],
+            "ends": [],
+            "refs": [
+              "chips:chip-full-0604"
+            ],
+            "before": [],
+            "after": [],
+            "new": [
+              "BT-C"
+            ]
+          },
+          {
+            "q": 214.5,
+            "seconds": 79.937888,
+            "chips": [
+              "BT-C"
+            ],
+            "starts": [],
+            "ends": [],
+            "refs": [
+              "chips:chip-full-0605"
+            ],
+            "before": [],
+            "after": [],
+            "new": [
+              "BT-C"
+            ]
+          },
+          {
+            "q": 214.75,
+            "seconds": 80.031056,
+            "chips": [
+              "BT-C"
+            ],
+            "starts": [],
+            "ends": [],
+            "refs": [
+              "chips:chip-full-0606"
+            ],
+            "before": [],
+            "after": [],
+            "new": [
+              "BT-C"
+            ]
+          },
+          {
+            "q": 215.0,
+            "seconds": 80.124224,
+            "chips": [
+              "BT-C"
+            ],
+            "starts": [],
+            "ends": [],
+            "refs": [
+              "chips:chip-full-0607"
+            ],
+            "before": [],
+            "after": [],
+            "new": [
+              "BT-C"
+            ]
+          },
+          {
+            "q": 215.5,
+            "seconds": 80.310559,
+            "chips": [
+              "BT-C"
+            ],
+            "starts": [],
+            "ends": [],
+            "refs": [
+              "chips:chip-full-0608"
+            ],
+            "before": [],
+            "after": [],
+            "new": [
+              "BT-C"
+            ]
+          }
+        ],
+        "source_event_ids": [
+          "chips:chip-full-0587",
+          "chips:chip-full-0588",
+          "chips:chip-full-0589",
+          "chips:chip-full-0590",
+          "chips:chip-full-0591",
+          "chips:chip-full-0592",
+          "chips:chip-full-0593",
+          "chips:chip-full-0594",
+          "chips:chip-full-0595",
+          "chips:chip-full-0596",
+          "chips:chip-full-0597",
+          "chips:chip-full-0598",
+          "chips:chip-full-0599",
+          "chips:chip-full-0600",
+          "chips:chip-full-0601",
+          "chips:chip-full-0602",
+          "chips:chip-full-0603",
+          "chips:chip-full-0604",
+          "chips:chip-full-0605",
+          "chips:chip-full-0606",
+          "chips:chip-full-0607",
+          "chips:chip-full-0608",
+          "holds:hold-full-0054",
+          "holds:hold-full-0055"
+        ],
+        "source_events": {
+          "chips:chip-full-0587": {
+            "id": "chip-full-0587",
+            "kind": "chip",
+            "lane": "BT-C",
+            "measure": 54,
+            "beat_offset": 0,
+            "absolute_beat": 212.0,
+            "source_bbox": [
+              1723,
+              585,
+              1732,
+              588
+            ],
+            "source_event_y": 588,
+            "source": {
+              "layer": "buttons_normal.png",
+              "raw_id": "raw-chips-13-BT-C-0588",
+              "column_id": 13,
+              "xcol": 1695
+            },
+            "quality": {
+              "detection": "lane_color_rows_with_independent_sprite_template_check",
+              "event_anchor_uncertainty_px": 1
+            },
+            "review_status": "pending_user",
+            "quarter_beat": 212,
+            "seconds_from_chart_start": 79.006211,
+            "beat_offset_fraction": [
+              0,
+              1
+            ]
+          },
+          "chips:chip-full-0588": {
+            "id": "chip-full-0588",
+            "kind": "chip",
+            "lane": "BT-B",
+            "measure": 54,
+            "beat_offset": 0.125,
+            "absolute_beat": 212.125,
+            "source_bbox": [
+              1713,
+              579,
+              1722,
+              582
+            ],
+            "source_event_y": 582,
+            "source": {
+              "layer": "buttons_normal.png",
+              "raw_id": "raw-chips-13-BT-B-0582",
+              "column_id": 13,
+              "xcol": 1695
+            },
+            "quality": {
+              "detection": "lane_color_rows_with_independent_sprite_template_check",
+              "event_anchor_uncertainty_px": 1
+            },
+            "review_status": "pending_user",
+            "quarter_beat": 212.125,
+            "seconds_from_chart_start": 79.052795,
+            "beat_offset_fraction": [
+              1,
+              8
+            ]
+          },
+          "chips:chip-full-0589": {
+            "id": "chip-full-0589",
+            "kind": "chip",
+            "lane": "BT-A",
+            "measure": 54,
+            "beat_offset": 0.25,
+            "absolute_beat": 212.25,
+            "source_bbox": [
+              1703,
+              573,
+              1712,
+              576
+            ],
+            "source_event_y": 576,
+            "source": {
+              "layer": "buttons_normal.png",
+              "raw_id": "raw-chips-13-BT-A-0576",
+              "column_id": 13,
+              "xcol": 1695
+            },
+            "quality": {
+              "detection": "lane_color_rows_with_independent_sprite_template_check",
+              "event_anchor_uncertainty_px": 1
+            },
+            "review_status": "pending_user",
+            "quarter_beat": 212.25,
+            "seconds_from_chart_start": 79.099379,
+            "beat_offset_fraction": [
+              1,
+              4
+            ]
+          },
+          "chips:chip-full-0590": {
+            "id": "chip-full-0590",
+            "kind": "chip",
+            "lane": "BT-B",
+            "measure": 54,
+            "beat_offset": 0.375,
+            "absolute_beat": 212.375,
+            "source_bbox": [
+              1713,
+              567,
+              1722,
+              570
+            ],
+            "source_event_y": 570,
+            "source": {
+              "layer": "buttons_normal.png",
+              "raw_id": "raw-chips-13-BT-B-0570",
+              "column_id": 13,
+              "xcol": 1695
+            },
+            "quality": {
+              "detection": "lane_color_rows_with_independent_sprite_template_check",
+              "event_anchor_uncertainty_px": 1
+            },
+            "review_status": "pending_user",
+            "quarter_beat": 212.375,
+            "seconds_from_chart_start": 79.145963,
+            "beat_offset_fraction": [
+              3,
+              8
+            ]
+          },
+          "chips:chip-full-0591": {
+            "id": "chip-full-0591",
+            "kind": "chip",
+            "lane": "BT-C",
+            "measure": 54,
+            "beat_offset": 0.5,
+            "absolute_beat": 212.5,
+            "source_bbox": [
+              1723,
+              561,
+              1732,
+              564
+            ],
+            "source_event_y": 564,
+            "source": {
+              "layer": "buttons_normal.png",
+              "raw_id": "raw-chips-13-BT-C-0564",
+              "column_id": 13,
+              "xcol": 1695
+            },
+            "quality": {
+              "detection": "lane_color_rows_with_independent_sprite_template_check",
+              "event_anchor_uncertainty_px": 1
+            },
+            "review_status": "pending_user",
+            "quarter_beat": 212.5,
+            "seconds_from_chart_start": 79.192547,
+            "beat_offset_fraction": [
+              1,
+              2
+            ]
+          },
+          "chips:chip-full-0592": {
+            "id": "chip-full-0592",
+            "kind": "chip",
+            "lane": "BT-D",
+            "measure": 54,
+            "beat_offset": 0.625,
+            "absolute_beat": 212.625,
+            "source_bbox": [
+              1733,
+              555,
+              1742,
+              558
+            ],
+            "source_event_y": 558,
+            "source": {
+              "layer": "buttons_normal.png",
+              "raw_id": "raw-chips-13-BT-D-0558",
+              "column_id": 13,
+              "xcol": 1695
+            },
+            "quality": {
+              "detection": "lane_color_rows_with_independent_sprite_template_check",
+              "event_anchor_uncertainty_px": 1
+            },
+            "review_status": "pending_user",
+            "quarter_beat": 212.625,
+            "seconds_from_chart_start": 79.23913,
+            "beat_offset_fraction": [
+              5,
+              8
+            ]
+          },
+          "chips:chip-full-0593": {
+            "id": "chip-full-0593",
+            "kind": "chip",
+            "lane": "BT-C",
+            "measure": 54,
+            "beat_offset": 0.75,
+            "absolute_beat": 212.75,
+            "source_bbox": [
+              1723,
+              549,
+              1732,
+              552
+            ],
+            "source_event_y": 552,
+            "source": {
+              "layer": "buttons_normal.png",
+              "raw_id": "raw-chips-13-BT-C-0552",
+              "column_id": 13,
+              "xcol": 1695
+            },
+            "quality": {
+              "detection": "lane_color_rows_with_independent_sprite_template_check",
+              "event_anchor_uncertainty_px": 1
+            },
+            "review_status": "pending_user",
+            "quarter_beat": 212.75,
+            "seconds_from_chart_start": 79.285714,
+            "beat_offset_fraction": [
+              3,
+              4
+            ]
+          },
+          "chips:chip-full-0594": {
+            "id": "chip-full-0594",
+            "kind": "chip",
+            "lane": "BT-B",
+            "measure": 54,
+            "beat_offset": 0.875,
+            "absolute_beat": 212.875,
+            "source_bbox": [
+              1713,
+              543,
+              1722,
+              546
+            ],
+            "source_event_y": 546,
+            "source": {
+              "layer": "buttons_normal.png",
+              "raw_id": "raw-chips-13-BT-B-0546",
+              "column_id": 13,
+              "xcol": 1695
+            },
+            "quality": {
+              "detection": "lane_color_rows_with_independent_sprite_template_check",
+              "event_anchor_uncertainty_px": 1
+            },
+            "review_status": "pending_user",
+            "quarter_beat": 212.875,
+            "seconds_from_chart_start": 79.332298,
+            "beat_offset_fraction": [
+              7,
+              8
+            ]
+          },
+          "chips:chip-full-0595": {
+            "id": "chip-full-0595",
+            "kind": "chip",
+            "lane": "BT-A",
+            "measure": 54,
+            "beat_offset": 1.0,
+            "absolute_beat": 213.0,
+            "source_bbox": [
+              1703,
+              537,
+              1712,
+              540
+            ],
+            "source_event_y": 540,
+            "source": {
+              "layer": "buttons_normal.png",
+              "raw_id": "raw-chips-13-BT-A-0540",
+              "column_id": 13,
+              "xcol": 1695
+            },
+            "quality": {
+              "detection": "lane_color_rows_with_independent_sprite_template_check",
+              "event_anchor_uncertainty_px": 1
+            },
+            "review_status": "pending_user",
+            "quarter_beat": 213.0,
+            "seconds_from_chart_start": 79.378882,
+            "beat_offset_fraction": [
+              1,
+              1
+            ]
+          },
+          "chips:chip-full-0596": {
+            "id": "chip-full-0596",
+            "kind": "chip",
+            "lane": "BT-B",
+            "measure": 54,
+            "beat_offset": 1.125,
+            "absolute_beat": 213.125,
+            "source_bbox": [
+              1713,
+              531,
+              1722,
+              534
+            ],
+            "source_event_y": 534,
+            "source": {
+              "layer": "buttons_normal.png",
+              "raw_id": "raw-chips-13-BT-B-0534",
+              "column_id": 13,
+              "xcol": 1695
+            },
+            "quality": {
+              "detection": "lane_color_rows_with_independent_sprite_template_check",
+              "event_anchor_uncertainty_px": 1
+            },
+            "review_status": "pending_user",
+            "quarter_beat": 213.125,
+            "seconds_from_chart_start": 79.425466,
+            "beat_offset_fraction": [
+              9,
+              8
+            ]
+          },
+          "chips:chip-full-0597": {
+            "id": "chip-full-0597",
+            "kind": "chip",
+            "lane": "BT-C",
+            "measure": 54,
+            "beat_offset": 1.25,
+            "absolute_beat": 213.25,
+            "source_bbox": [
+              1723,
+              525,
+              1732,
+              528
+            ],
+            "source_event_y": 528,
+            "source": {
+              "layer": "buttons_normal.png",
+              "raw_id": "raw-chips-13-BT-C-0528",
+              "column_id": 13,
+              "xcol": 1695
+            },
+            "quality": {
+              "detection": "lane_color_rows_with_independent_sprite_template_check",
+              "event_anchor_uncertainty_px": 1
+            },
+            "review_status": "pending_user",
+            "quarter_beat": 213.25,
+            "seconds_from_chart_start": 79.47205,
+            "beat_offset_fraction": [
+              5,
+              4
+            ]
+          },
+          "chips:chip-full-0598": {
+            "id": "chip-full-0598",
+            "kind": "chip",
+            "lane": "BT-D",
+            "measure": 54,
+            "beat_offset": 1.375,
+            "absolute_beat": 213.375,
+            "source_bbox": [
+              1733,
+              519,
+              1742,
+              522
+            ],
+            "source_event_y": 522,
+            "source": {
+              "layer": "buttons_normal.png",
+              "raw_id": "raw-chips-13-BT-D-0522",
+              "column_id": 13,
+              "xcol": 1695
+            },
+            "quality": {
+              "detection": "lane_color_rows_with_independent_sprite_template_check",
+              "event_anchor_uncertainty_px": 1
+            },
+            "review_status": "pending_user",
+            "quarter_beat": 213.375,
+            "seconds_from_chart_start": 79.518634,
+            "beat_offset_fraction": [
+              11,
+              8
+            ]
+          },
+          "chips:chip-full-0599": {
+            "id": "chip-full-0599",
+            "kind": "chip",
+            "lane": "BT-C",
+            "measure": 54,
+            "beat_offset": 1.5,
+            "absolute_beat": 213.5,
+            "source_bbox": [
+              1723,
+              513,
+              1732,
+              516
+            ],
+            "source_event_y": 516,
+            "source": {
+              "layer": "buttons_normal.png",
+              "raw_id": "raw-chips-13-BT-C-0516",
+              "column_id": 13,
+              "xcol": 1695
+            },
+            "quality": {
+              "detection": "lane_color_rows_with_independent_sprite_template_check",
+              "event_anchor_uncertainty_px": 1
+            },
+            "review_status": "pending_user",
+            "quarter_beat": 213.5,
+            "seconds_from_chart_start": 79.565217,
+            "beat_offset_fraction": [
+              3,
+              2
+            ]
+          },
+          "chips:chip-full-0600": {
+            "id": "chip-full-0600",
+            "kind": "chip",
+            "lane": "BT-B",
+            "measure": 54,
+            "beat_offset": 1.625,
+            "absolute_beat": 213.625,
+            "source_bbox": [
+              1713,
+              507,
+              1722,
+              510
+            ],
+            "source_event_y": 510,
+            "source": {
+              "layer": "buttons_normal.png",
+              "raw_id": "raw-chips-13-BT-B-0510",
+              "column_id": 13,
+              "xcol": 1695
+            },
+            "quality": {
+              "detection": "lane_color_rows_with_independent_sprite_template_check",
+              "event_anchor_uncertainty_px": 1
+            },
+            "review_status": "pending_user",
+            "quarter_beat": 213.625,
+            "seconds_from_chart_start": 79.611801,
+            "beat_offset_fraction": [
+              13,
+              8
+            ]
+          },
+          "chips:chip-full-0601": {
+            "id": "chip-full-0601",
+            "kind": "chip",
+            "lane": "BT-A",
+            "measure": 54,
+            "beat_offset": 1.75,
+            "absolute_beat": 213.75,
+            "source_bbox": [
+              1703,
+              501,
+              1712,
+              504
+            ],
+            "source_event_y": 504,
+            "source": {
+              "layer": "buttons_normal.png",
+              "raw_id": "raw-chips-13-BT-A-0504",
+              "column_id": 13,
+              "xcol": 1695
+            },
+            "quality": {
+              "detection": "lane_color_rows_with_independent_sprite_template_check",
+              "event_anchor_uncertainty_px": 1
+            },
+            "review_status": "pending_user",
+            "quarter_beat": 213.75,
+            "seconds_from_chart_start": 79.658385,
+            "beat_offset_fraction": [
+              7,
+              4
+            ]
+          },
+          "chips:chip-full-0602": {
+            "id": "chip-full-0602",
+            "kind": "chip",
+            "lane": "BT-B",
+            "measure": 54,
+            "beat_offset": 1.875,
+            "absolute_beat": 213.875,
+            "source_bbox": [
+              1713,
+              495,
+              1722,
+              498
+            ],
+            "source_event_y": 498,
+            "source": {
+              "layer": "buttons_normal.png",
+              "raw_id": "raw-chips-13-BT-B-0498",
+              "column_id": 13,
+              "xcol": 1695
+            },
+            "quality": {
+              "detection": "lane_color_rows_with_independent_sprite_template_check",
+              "event_anchor_uncertainty_px": 1
+            },
+            "review_status": "pending_user",
+            "quarter_beat": 213.875,
+            "seconds_from_chart_start": 79.704969,
+            "beat_offset_fraction": [
+              15,
+              8
+            ]
+          },
+          "chips:chip-full-0603": {
+            "id": "chip-full-0603",
+            "kind": "chip",
+            "lane": "BT-C",
+            "measure": 54,
+            "beat_offset": 2.0,
+            "absolute_beat": 214.0,
+            "source_bbox": [
+              1723,
+              489,
+              1732,
+              492
+            ],
+            "source_event_y": 492,
+            "source": {
+              "layer": "buttons_normal.png",
+              "raw_id": "raw-chips-13-BT-C-0492",
+              "column_id": 13,
+              "xcol": 1695
+            },
+            "quality": {
+              "detection": "lane_color_rows_with_independent_sprite_template_check",
+              "event_anchor_uncertainty_px": 1
+            },
+            "review_status": "pending_user",
+            "quarter_beat": 214.0,
+            "seconds_from_chart_start": 79.751553,
+            "beat_offset_fraction": [
+              2,
+              1
+            ]
+          },
+          "chips:chip-full-0604": {
+            "id": "chip-full-0604",
+            "kind": "chip",
+            "lane": "BT-C",
+            "measure": 54,
+            "beat_offset": 2.25,
+            "absolute_beat": 214.25,
+            "source_bbox": [
+              1723,
+              477,
+              1732,
+              480
+            ],
+            "source_event_y": 480,
+            "source": {
+              "layer": "buttons_normal.png",
+              "raw_id": "raw-chips-13-BT-C-0480",
+              "column_id": 13,
+              "xcol": 1695
+            },
+            "quality": {
+              "detection": "lane_color_rows_with_independent_sprite_template_check",
+              "event_anchor_uncertainty_px": 1
+            },
+            "review_status": "pending_user",
+            "quarter_beat": 214.25,
+            "seconds_from_chart_start": 79.84472,
+            "beat_offset_fraction": [
+              9,
+              4
+            ]
+          },
+          "chips:chip-full-0605": {
+            "id": "chip-full-0605",
+            "kind": "chip",
+            "lane": "BT-C",
+            "measure": 54,
+            "beat_offset": 2.5,
+            "absolute_beat": 214.5,
+            "source_bbox": [
+              1723,
+              465,
+              1732,
+              468
+            ],
+            "source_event_y": 468,
+            "source": {
+              "layer": "buttons_normal.png",
+              "raw_id": "raw-chips-13-BT-C-0468",
+              "column_id": 13,
+              "xcol": 1695
+            },
+            "quality": {
+              "detection": "lane_color_rows_with_independent_sprite_template_check",
+              "event_anchor_uncertainty_px": 1
+            },
+            "review_status": "pending_user",
+            "quarter_beat": 214.5,
+            "seconds_from_chart_start": 79.937888,
+            "beat_offset_fraction": [
+              5,
+              2
+            ]
+          },
+          "chips:chip-full-0606": {
+            "id": "chip-full-0606",
+            "kind": "chip",
+            "lane": "BT-C",
+            "measure": 54,
+            "beat_offset": 2.75,
+            "absolute_beat": 214.75,
+            "source_bbox": [
+              1723,
+              453,
+              1732,
+              456
+            ],
+            "source_event_y": 456,
+            "source": {
+              "layer": "buttons_normal.png",
+              "raw_id": "raw-chips-13-BT-C-0456",
+              "column_id": 13,
+              "xcol": 1695
+            },
+            "quality": {
+              "detection": "lane_color_rows_with_independent_sprite_template_check",
+              "event_anchor_uncertainty_px": 1
+            },
+            "review_status": "pending_user",
+            "quarter_beat": 214.75,
+            "seconds_from_chart_start": 80.031056,
+            "beat_offset_fraction": [
+              11,
+              4
+            ]
+          },
+          "chips:chip-full-0607": {
+            "id": "chip-full-0607",
+            "kind": "chip",
+            "lane": "BT-C",
+            "measure": 54,
+            "beat_offset": 3.0,
+            "absolute_beat": 215.0,
+            "source_bbox": [
+              1723,
+              441,
+              1732,
+              444
+            ],
+            "source_event_y": 444,
+            "source": {
+              "layer": "buttons_normal.png",
+              "raw_id": "raw-chips-13-BT-C-0444",
+              "column_id": 13,
+              "xcol": 1695
+            },
+            "quality": {
+              "detection": "lane_color_rows_with_independent_sprite_template_check",
+              "event_anchor_uncertainty_px": 1
+            },
+            "review_status": "pending_user",
+            "quarter_beat": 215.0,
+            "seconds_from_chart_start": 80.124224,
+            "beat_offset_fraction": [
+              3,
+              1
+            ]
+          },
+          "chips:chip-full-0608": {
+            "id": "chip-full-0608",
+            "kind": "chip",
+            "lane": "BT-C",
+            "measure": 54,
+            "beat_offset": 3.5,
+            "absolute_beat": 215.5,
+            "source_bbox": [
+              1723,
+              417,
+              1732,
+              420
+            ],
+            "source_event_y": 420,
+            "source": {
+              "layer": "buttons_normal.png",
+              "raw_id": "raw-chips-13-BT-C-0420",
+              "column_id": 13,
+              "xcol": 1695
+            },
+            "quality": {
+              "detection": "lane_color_rows_with_independent_sprite_template_check",
+              "event_anchor_uncertainty_px": 1
+            },
+            "review_status": "pending_user",
+            "quarter_beat": 215.5,
+            "seconds_from_chart_start": 80.310559,
+            "beat_offset_fraction": [
+              7,
+              2
+            ]
+          },
+          "holds:hold-full-0054": {
+            "id": "hold-full-0054",
+            "kind": "hold",
+            "lane": "FX-L",
+            "start": {
+              "measure": 54,
+              "beat_offset": 0,
+              "quarter_beat": 212,
+              "seconds_from_chart_start": 79.006211,
+              "beat_offset_fraction": [
+                0,
+                1
+              ]
+            },
+            "end": {
+              "measure": 54,
+              "beat_offset": 2.0,
+              "quarter_beat": 214.0,
+              "seconds_from_chart_start": 79.751553,
+              "beat_offset_fraction": [
+                2,
+                1
+              ]
+            },
+            "absolute_start_beat": 212.0,
+            "absolute_end_beat": 214.0,
+            "duration_beats": 2.0,
+            "source_spans": [
+              {
+                "layer": "holds_normal.png",
+                "raw_id": "raw-holds-13-FX-L-0588",
+                "column_id": 13,
+                "source_bbox": [
+                  1703,
+                  492,
+                  1722,
+                  588
+                ],
+                "clipped_bbox": [
+                  1703,
+                  492,
+                  1722,
+                  588
+                ],
+                "clipped_at_start": false,
+                "clipped_at_end": false
+              }
+            ],
+            "quality": {
+              "boundary_uncertainty_px": 1,
+              "issues": [],
+              "connectivity": "single_source_body"
+            },
+            "review_status": "pending_user"
+          },
+          "holds:hold-full-0055": {
+            "id": "hold-full-0055",
+            "kind": "hold",
+            "lane": "FX-R",
+            "start": {
+              "measure": 54,
+              "beat_offset": 0,
+              "quarter_beat": 212,
+              "seconds_from_chart_start": 79.006211,
+              "beat_offset_fraction": [
+                0,
+                1
+              ]
+            },
+            "end": {
+              "measure": 54,
+              "beat_offset": 2.0,
+              "quarter_beat": 214.0,
+              "seconds_from_chart_start": 79.751553,
+              "beat_offset_fraction": [
+                2,
+                1
+              ]
+            },
+            "absolute_start_beat": 212.0,
+            "absolute_end_beat": 214.0,
+            "duration_beats": 2.0,
+            "source_spans": [
+              {
+                "layer": "holds_normal.png",
+                "raw_id": "raw-holds-13-FX-R-0588",
+                "column_id": 13,
+                "source_bbox": [
+                  1723,
+                  492,
+                  1742,
+                  588
+                ],
+                "clipped_bbox": [
+                  1723,
+                  492,
+                  1742,
+                  588
+                ],
+                "clipped_at_start": false,
+                "clipped_at_end": false
+              }
+            ],
+            "quality": {
+              "boundary_uncertainty_px": 1,
+              "issues": [],
+              "connectivity": "single_source_body"
+            },
+            "review_status": "pending_user"
+          }
+        },
+        "measures": [
+          {
+            "measure": 54,
+            "beats_per_measure": 4,
+            "pixels_per_beat": 48,
+            "grid_rows": [
+              588,
+              540,
+              492,
+              444,
+              396
+            ],
+            "source_column_id": 13,
+            "source_evidence": "exact printed measure glyphs plus measured quarter grid lines",
+            "absolute_beat_start": 212.0,
+            "global_beat_start": 212.0,
+            "absolute_beat_end": 216.0,
+            "global_beat_end": 216.0,
+            "meter_status": "image_inferred_pending_human_review",
+            "quarter_beat_start": 212
+          }
+        ],
+        "tempo_context": [
+          {
+            "measure": 1,
+            "beat_offset": 0.0,
+            "absolute_beat": 0.0,
+            "bpm": 161,
+            "source_column_id": 0,
+            "source_y": 972,
+            "source_label_bbox": [
+              125,
+              965,
+              170,
+              972
+            ],
+            "evidence": "exact glyph match of printed BPM label",
+            "quarter_beat": 0.0,
+            "seconds_from_chart_start": 0,
+            "beat_offset_fraction": [
+              0,
+              1
+            ]
+          }
+        ],
+        "provenance": {
+          "source_files": [
+            {
+              "path": "../source/buttons_normal.png",
+              "sha256": "9606b12001895ef56544e62f47b031adf6fd1d1dac91d3bf8236d9849cef43df"
+            },
+            {
+              "path": "../source/holds_normal.png",
+              "sha256": "56736377198babef98e3047c2469452ac30bebdbbf447f834362638a61bbbaf8"
+            },
+            {
+              "path": "../source/inspect-first.png",
+              "sha256": "15a457226ca2c365b0b99badefed6ef197ab828da0757329edc87ecc7701db9d"
+            },
+            {
+              "path": "../source/inspect-tail-text.png",
+              "sha256": "ef0e61a555ba2d3b4fde1ba829fc5caf9147cac6fc5103ea94120e98a1037bf1"
+            },
+            {
+              "path": "../source/lane.png",
+              "sha256": "baa25935a6b358e932f51d4183e9121090b36b5fb51d62b71e35dcd1f7321778"
+            },
+            {
+              "path": "../source/laser_left_icon_normal.png",
+              "sha256": "56c99170cefe442994b7ee9feb8ddd265a186c02531f214133925436b9073705"
+            },
+            {
+              "path": "../source/laser_left_normal.png",
+              "sha256": "530b63276f0ef57a1111ca0be9c8012dbc16ab95b016b0d21bb5058d21bd4b81"
+            },
+            {
+              "path": "../source/laser_right_icon_normal.png",
+              "sha256": "4de7d2e30825cdc2db961da6caf344104082871947ffcd0448bf46ce62a03ffb"
+            },
+            {
+              "path": "../source/laser_right_normal.png",
+              "sha256": "60210096d1497d7ddb039b7b47714f177cdd1623cb353efb2d1fc4e52c676276"
+            },
+            {
+              "path": "../source/text_normal.png",
+              "sha256": "9e7ba801ca379f517c7e79bdcf0f918b0c424d0381463e0c82b0af79f060b29c"
+            }
+          ],
+          "component_outputs": [
+            {
+              "path": "calibration-full.json",
+              "sha256": "cb242a052e007106b819158ae212a1339f584f8996439f280bbb955a4f820e31"
+            },
+            {
+              "path": "buttons-full.json",
+              "sha256": "5589ec3deb0e6aefe064eeb92f76125a6f192ca18e3a0f131e56a71596994ee7"
+            },
+            {
+              "path": "knobs-full.json",
+              "sha256": "72e5c7894969f573fd71cc72ba034d07565683c9dfcba44e0cb8a35914a00537"
+            }
+          ],
+          "calibration_file": "calibration-full.json"
+        },
+        "import_provenance": {
+          "manifest_entry": {
+            "chart_key": "1103-mxm",
+            "songid": "1103",
+            "title": "Dyscontrolled Galaxy",
+            "artist": "かめりあ",
+            "type": "maximum",
+            "difficulty": "MXM",
+            "level": 19.8,
+            "integer_level": 19,
+            "source_url": "https://sdvxindex.com/s/1103/5/",
+            "metadata_url": "https://sdvxindex.com/song-data/1103xa.json",
+            "sample_dir": "samples/dyscontrolled-galaxy-mxm",
+            "chart_json": "samples/dyscontrolled-galaxy-mxm/full/chart-full.json",
+            "validation_json": "samples/dyscontrolled-galaxy-mxm/validation.json",
+            "metrics_json": "samples/dyscontrolled-galaxy-mxm/metrics.json",
+            "source_reported_counts": {
+              "chip_count": 1118,
+              "hold_count": 392,
+              "tsumami_count": 824,
+              "max_chain": 2334
+            },
+            "shard": 0
+          },
+          "status": {
+            "chart_key": "1103-mxm",
+            "status": "success",
+            "origin": "reused_existing_checked_transcription",
+            "chart_sha256": "417d8022df575e6f9adc0d54e5fa26baeca24874c4c2530fcafccc109a956acf",
+            "chart_json": "samples/dyscontrolled-galaxy-mxm/full/chart-full.json",
+            "validation_json": "samples/dyscontrolled-galaxy-mxm/validation.json",
+            "metrics_json": "samples/dyscontrolled-galaxy-mxm/metrics.json",
+            "source_chip_count_matches": true,
+            "review_status": "pending_user"
+          },
+          "status_path": "corpus\\status\\1103-mxm.json",
+          "validation": [
+            {
+              "path": "samples\\dyscontrolled-galaxy-mxm\\validation.json",
+              "sha256": "df353586b1ff5ca595df1d9455232d4caa667a621bc77932d4187b49c44ddc59",
+              "review_status": "unspecified"
+            }
+          ],
+          "chart_path": "samples\\dyscontrolled-galaxy-mxm\\full\\chart-full.json",
+          "source_chart_sha256": "417d8022df575e6f9adc0d54e5fa26baeca24874c4c2530fcafccc109a956acf",
+          "origin": "manifest_success",
+          "songid": "1103"
+        },
+        "source_issues": [
+          {
+            "component": "buttons",
+            "detail": "All raster transcriptions remain pending user review."
+          },
+          {
+            "component": "buttons",
+            "detail": "Qualified sprite pixels are audited; game chain count is not a count of stored physical objects."
+          },
+          {
+            "component": "knobs",
+            "detail": {
+              "kind": "post_slam_motion_onset_ambiguous",
+              "knob": "right",
+              "column_id": 9,
+              "measure": 39,
+              "beat_offset": 0.0,
+              "source_y_range": [
+                12,
+                198
+              ],
+              "detail": {
+                "slam_time": {
+                  "measure": 39,
+                  "beat_offset": 0.0,
+                  "quarter_beat": 152.0,
+                  "seconds_from_chart_start": 56.645963,
+                  "beat_offset_fraction": [
+                    0,
+                    1
+                  ]
+                },
+                "interior_fit": {
+                  "slope_position_per_pixel_y": -0.00527882797731569,
+                  "through_y": 168,
+                  "fit_residual_px": 0.44108695652174046,
+                  "extrapolated_endpoint_error_px": 1.390326086956525,
+                  "basis": "straight_interior_trace_extrapolated_to_slam_time"
+                },
+                "decision": "Measured geometry retained; actual pause versus renderer end-cap timing needs user review."
+              },
+              "quarter_beat": 152.0,
+              "seconds_from_chart_start": 56.645963,
+              "beat_offset_fraction": [
+                0,
+                1
+              ]
+            }
+          },
+          {
+            "component": "knobs",
+            "detail": {
+              "kind": "post_slam_motion_onset_ambiguous",
+              "knob": "left",
+              "column_id": 13,
+              "measure": 55,
+              "beat_offset": 0.0,
+              "source_y_range": [
+                228,
+                390
+              ],
+              "detail": {
+                "slam_time": {
+                  "measure": 55,
+                  "beat_offset": 0.0,
+                  "quarter_beat": 216.0,
+                  "seconds_from_chart_start": 80.496894,
+                  "beat_offset_fraction": [
+                    0,
+                    1
+                  ]
+                },
+                "interior_fit": {
+                  "slope_position_per_pixel_y": 0.006129489603024576,
+                  "through_y": 360,
+                  "fit_residual_px": 0.38673913043478914,
+                  "extrapolated_endpoint_error_px": 1.7044565217391394,
+                  "basis": "straight_interior_trace_extrapolated_to_slam_time"
+                },
+                "decision": "Measured geometry retained; actual pause versus renderer end-cap timing needs user review."
+              },
+              "quarter_beat": 216.0,
+              "seconds_from_chart_start": 80.496894,
+              "beat_offset_fraction": [
+                0,
+                1
+              ]
+            }
+          },
+          {
+            "component": "calibration",
+            "detail": {
+              "kind": "source_limit",
+              "message": "Source PNG transcription is pending human review."
+            }
+          },
+          {
+            "component": "calibration",
+            "detail": {
+              "kind": "source_limit",
+              "message": "Final empty tail meter is unconfirmed; its visible duration is measured."
+            }
+          },
+          {
+            "component": "calibration",
+            "detail": {
+              "kind": "source_limit",
+              "message": "Audio offset and stops are not encoded by these PNG layers."
+            }
+          }
+        ],
+        "time_basis": {
+          "beat_unit": "quarter_note",
+          "chart_start_quarter_beat": 0,
+          "meter": "per_measure_image_inference",
+          "seconds_origin": "measure_1_start_not_audio_sync"
+        }
+      },
+      "mirrored": false,
+      "structure": {
+        "input_sequence_match": true,
+        "hold_conditions_match": true,
+        "match_kind": "exact_structure",
+        "beat_scale_candidate_over_query": 1.0,
+        "max_alignment_residual_query_beats": 0.0,
+        "onset_residual_query_beats": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "transition_residual_query_beats": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "differences": []
+      },
+      "speed": {
+        "definition": "query_interval_seconds / candidate_interval_seconds; <1 is slower",
+        "precision_note": "ratios use stored source seconds; near-unity differences can reflect source rounding",
+        "relation": "mixed_local_speeds",
+        "per_interval_rate_ratios": [
+          0.9999999999998475,
+          1.0000000000000762,
+          1.0000000000000762,
+          0.9999999999997712,
+          1.0000214670588203,
+          1.0000000000001525,
+          0.9999785334020806,
+          0.9999999999997712,
+          1.0000000000000762,
+          1.0000000000001525,
+          0.9999999999997712,
+          1.0000214670588203,
+          1.0000000000000762,
+          0.9999785334021569,
+          0.9999999999997712,
+          1.0000000000000762,
+          1.000010733414279,
+          0.9999892667009259,
+          0.9999999999999619,
+          1.0000000000000762,
+          1.0
+        ],
+        "min_rate_ratio": 0.9999785334020806,
+        "max_rate_ratio": 1.0000214670588203,
+        "median_rate_ratio": 1.0000000000000762,
+        "query": {
+          "new_input_intervals": [
+            {
+              "from_beat": 60,
+              "to_beat": 60.125,
+              "beats": 0.125,
+              "seconds": 0.046584000000002845
+            },
+            {
+              "from_beat": 60.125,
+              "to_beat": 60.25,
+              "beats": 0.125,
+              "seconds": 0.04658399999999929
+            },
+            {
+              "from_beat": 60.25,
+              "to_beat": 60.375,
+              "beats": 0.125,
+              "seconds": 0.04658399999999929
+            },
+            {
+              "from_beat": 60.375,
+              "to_beat": 60.5,
+              "beats": 0.125,
+              "seconds": 0.04658399999999929
+            },
+            {
+              "from_beat": 60.5,
+              "to_beat": 60.625,
+              "beats": 0.125,
+              "seconds": 0.04658399999999929
+            },
+            {
+              "from_beat": 60.625,
+              "to_beat": 60.75,
+              "beats": 0.125,
+              "seconds": 0.046584000000002845
+            },
+            {
+              "from_beat": 60.75,
+              "to_beat": 60.875,
+              "beats": 0.125,
+              "seconds": 0.046582999999998265
+            },
+            {
+              "from_beat": 60.875,
+              "to_beat": 61.0,
+              "beats": 0.125,
+              "seconds": 0.04658399999999929
+            },
+            {
+              "from_beat": 61.0,
+              "to_beat": 61.125,
+              "beats": 0.125,
+              "seconds": 0.04658399999999929
+            },
+            {
+              "from_beat": 61.125,
+              "to_beat": 61.25,
+              "beats": 0.125,
+              "seconds": 0.046584000000002845
+            },
+            {
+              "from_beat": 61.25,
+              "to_beat": 61.375,
+              "beats": 0.125,
+              "seconds": 0.04658399999999929
+            },
+            {
+              "from_beat": 61.375,
+              "to_beat": 61.5,
+              "beats": 0.125,
+              "seconds": 0.04658399999999929
+            },
+            {
+              "from_beat": 61.5,
+              "to_beat": 61.625,
+              "beats": 0.125,
+              "seconds": 0.04658399999999929
+            },
+            {
+              "from_beat": 61.625,
+              "to_beat": 61.75,
+              "beats": 0.125,
+              "seconds": 0.04658300000000182
+            },
+            {
+              "from_beat": 61.75,
+              "to_beat": 61.875,
+              "beats": 0.125,
+              "seconds": 0.04658399999999929
+            },
+            {
+              "from_beat": 61.875,
+              "to_beat": 62.0,
+              "beats": 0.125,
+              "seconds": 0.04658399999999929
+            },
+            {
+              "from_beat": 62.0,
+              "to_beat": 62.25,
+              "beats": 0.25,
+              "seconds": 0.09316800000000214
+            },
+            {
+              "from_beat": 62.25,
+              "to_beat": 62.5,
+              "beats": 0.25,
+              "seconds": 0.09316699999999756
+            },
+            {
+              "from_beat": 62.5,
+              "to_beat": 62.75,
+              "beats": 0.25,
+              "seconds": 0.09316800000000214
+            },
+            {
+              "from_beat": 62.75,
+              "to_beat": 63.0,
+              "beats": 0.25,
+              "seconds": 0.09316799999999859
+            },
+            {
+              "from_beat": 63.0,
+              "to_beat": 63.5,
+              "beats": 0.5,
+              "seconds": 0.1863349999999997
+            }
+          ],
+          "same_lane_reinput_intervals": {
+            "BT-C": [
+              {
+                "from_beat": 60,
+                "to_beat": 60.5,
+                "seconds": 0.18633600000000072,
+                "beats": 0.5
+              },
+              {
+                "from_beat": 60.5,
+                "to_beat": 60.75,
+                "seconds": 0.09316800000000214,
+                "beats": 0.25
+              },
+              {
+                "from_beat": 60.75,
+                "to_beat": 61.25,
+                "seconds": 0.1863349999999997,
+                "beats": 0.5
+              },
+              {
+                "from_beat": 61.25,
+                "to_beat": 61.5,
+                "seconds": 0.09316799999999859,
+                "beats": 0.25
+              },
+              {
+                "from_beat": 61.5,
+                "to_beat": 62.0,
+                "seconds": 0.1863349999999997,
+                "beats": 0.5
+              },
+              {
+                "from_beat": 62.0,
+                "to_beat": 62.25,
+                "seconds": 0.09316800000000214,
+                "beats": 0.25
+              },
+              {
+                "from_beat": 62.25,
+                "to_beat": 62.5,
+                "seconds": 0.09316699999999756,
+                "beats": 0.25
+              },
+              {
+                "from_beat": 62.5,
+                "to_beat": 62.75,
+                "seconds": 0.09316800000000214,
+                "beats": 0.25
+              },
+              {
+                "from_beat": 62.75,
+                "to_beat": 63.0,
+                "seconds": 0.09316799999999859,
+                "beats": 0.25
+              },
+              {
+                "from_beat": 63.0,
+                "to_beat": 63.5,
+                "seconds": 0.1863349999999997,
+                "beats": 0.5
+              }
+            ],
+            "FX-L": [],
+            "FX-R": [],
+            "BT-B": [
+              {
+                "from_beat": 60.125,
+                "to_beat": 60.375,
+                "seconds": 0.09316799999999859,
+                "beats": 0.25
+              },
+              {
+                "from_beat": 60.375,
+                "to_beat": 60.875,
+                "seconds": 0.1863349999999997,
+                "beats": 0.5
+              },
+              {
+                "from_beat": 60.875,
+                "to_beat": 61.125,
+                "seconds": 0.09316799999999859,
+                "beats": 0.25
+              },
+              {
+                "from_beat": 61.125,
+                "to_beat": 61.625,
+                "seconds": 0.18633600000000072,
+                "beats": 0.5
+              },
+              {
+                "from_beat": 61.625,
+                "to_beat": 61.875,
+                "seconds": 0.09316700000000111,
+                "beats": 0.25
+              }
+            ],
+            "BT-A": [
+              {
+                "from_beat": 60.25,
+                "to_beat": 61.0,
+                "seconds": 0.2795029999999983,
+                "beats": 0.75
+              },
+              {
+                "from_beat": 61.0,
+                "to_beat": 61.75,
+                "seconds": 0.27950300000000183,
+                "beats": 0.75
+              }
+            ],
+            "BT-D": [
+              {
+                "from_beat": 60.625,
+                "to_beat": 61.375,
+                "seconds": 0.27950300000000183,
+                "beats": 0.75
+              }
+            ]
+          },
+          "button_transition_intervals": [
+            {
+              "from_beat": 60,
+              "to_beat": 60.125,
+              "beats": 0.125,
+              "seconds": 0.046584000000002845
+            },
+            {
+              "from_beat": 60.125,
+              "to_beat": 60.25,
+              "beats": 0.125,
+              "seconds": 0.04658399999999929
+            },
+            {
+              "from_beat": 60.25,
+              "to_beat": 60.375,
+              "beats": 0.125,
+              "seconds": 0.04658399999999929
+            },
+            {
+              "from_beat": 60.375,
+              "to_beat": 60.5,
+              "beats": 0.125,
+              "seconds": 0.04658399999999929
+            },
+            {
+              "from_beat": 60.5,
+              "to_beat": 60.625,
+              "beats": 0.125,
+              "seconds": 0.04658399999999929
+            },
+            {
+              "from_beat": 60.625,
+              "to_beat": 60.75,
+              "beats": 0.125,
+              "seconds": 0.046584000000002845
+            },
+            {
+              "from_beat": 60.75,
+              "to_beat": 60.875,
+              "beats": 0.125,
+              "seconds": 0.046582999999998265
+            },
+            {
+              "from_beat": 60.875,
+              "to_beat": 61.0,
+              "beats": 0.125,
+              "seconds": 0.04658399999999929
+            },
+            {
+              "from_beat": 61.0,
+              "to_beat": 61.125,
+              "beats": 0.125,
+              "seconds": 0.04658399999999929
+            },
+            {
+              "from_beat": 61.125,
+              "to_beat": 61.25,
+              "beats": 0.125,
+              "seconds": 0.046584000000002845
+            },
+            {
+              "from_beat": 61.25,
+              "to_beat": 61.375,
+              "beats": 0.125,
+              "seconds": 0.04658399999999929
+            },
+            {
+              "from_beat": 61.375,
+              "to_beat": 61.5,
+              "beats": 0.125,
+              "seconds": 0.04658399999999929
+            },
+            {
+              "from_beat": 61.5,
+              "to_beat": 61.625,
+              "beats": 0.125,
+              "seconds": 0.04658399999999929
+            },
+            {
+              "from_beat": 61.625,
+              "to_beat": 61.75,
+              "beats": 0.125,
+              "seconds": 0.04658300000000182
+            },
+            {
+              "from_beat": 61.75,
+              "to_beat": 61.875,
+              "beats": 0.125,
+              "seconds": 0.04658399999999929
+            },
+            {
+              "from_beat": 61.875,
+              "to_beat": 62.0,
+              "beats": 0.125,
+              "seconds": 0.04658399999999929
+            },
+            {
+              "from_beat": 62.0,
+              "to_beat": 62.25,
+              "beats": 0.25,
+              "seconds": 0.09316800000000214
+            },
+            {
+              "from_beat": 62.25,
+              "to_beat": 62.5,
+              "beats": 0.25,
+              "seconds": 0.09316699999999756
+            },
+            {
+              "from_beat": 62.5,
+              "to_beat": 62.75,
+              "beats": 0.25,
+              "seconds": 0.09316800000000214
+            },
+            {
+              "from_beat": 62.75,
+              "to_beat": 63.0,
+              "beats": 0.25,
+              "seconds": 0.09316799999999859
+            },
+            {
+              "from_beat": 63.0,
+              "to_beat": 63.5,
+              "beats": 0.5,
+              "seconds": 0.1863349999999997
+            }
+          ]
+        },
+        "candidate": {
+          "new_input_intervals": [
+            {
+              "from_beat": 212,
+              "to_beat": 212.125,
+              "beats": 0.125,
+              "seconds": 0.04658400000000995
+            },
+            {
+              "from_beat": 212.125,
+              "to_beat": 212.25,
+              "beats": 0.125,
+              "seconds": 0.04658399999999574
+            },
+            {
+              "from_beat": 212.25,
+              "to_beat": 212.375,
+              "beats": 0.125,
+              "seconds": 0.04658399999999574
+            },
+            {
+              "from_beat": 212.375,
+              "to_beat": 212.5,
+              "beats": 0.125,
+              "seconds": 0.04658400000000995
+            },
+            {
+              "from_beat": 212.5,
+              "to_beat": 212.625,
+              "beats": 0.125,
+              "seconds": 0.046582999999998265
+            },
+            {
+              "from_beat": 212.625,
+              "to_beat": 212.75,
+              "beats": 0.125,
+              "seconds": 0.04658399999999574
+            },
+            {
+              "from_beat": 212.75,
+              "to_beat": 212.875,
+              "beats": 0.125,
+              "seconds": 0.04658399999999574
+            },
+            {
+              "from_beat": 212.875,
+              "to_beat": 213.0,
+              "beats": 0.125,
+              "seconds": 0.04658400000000995
+            },
+            {
+              "from_beat": 213.0,
+              "to_beat": 213.125,
+              "beats": 0.125,
+              "seconds": 0.04658399999999574
+            },
+            {
+              "from_beat": 213.125,
+              "to_beat": 213.25,
+              "beats": 0.125,
+              "seconds": 0.04658399999999574
+            },
+            {
+              "from_beat": 213.25,
+              "to_beat": 213.375,
+              "beats": 0.125,
+              "seconds": 0.04658400000000995
+            },
+            {
+              "from_beat": 213.375,
+              "to_beat": 213.5,
+              "beats": 0.125,
+              "seconds": 0.046582999999998265
+            },
+            {
+              "from_beat": 213.5,
+              "to_beat": 213.625,
+              "beats": 0.125,
+              "seconds": 0.04658399999999574
+            },
+            {
+              "from_beat": 213.625,
+              "to_beat": 213.75,
+              "beats": 0.125,
+              "seconds": 0.04658399999999574
+            },
+            {
+              "from_beat": 213.75,
+              "to_beat": 213.875,
+              "beats": 0.125,
+              "seconds": 0.04658400000000995
+            },
+            {
+              "from_beat": 213.875,
+              "to_beat": 214.0,
+              "beats": 0.125,
+              "seconds": 0.04658399999999574
+            },
+            {
+              "from_beat": 214.0,
+              "to_beat": 214.25,
+              "beats": 0.25,
+              "seconds": 0.093166999999994
+            },
+            {
+              "from_beat": 214.25,
+              "to_beat": 214.5,
+              "beats": 0.25,
+              "seconds": 0.09316800000000569
+            },
+            {
+              "from_beat": 214.5,
+              "to_beat": 214.75,
+              "beats": 0.25,
+              "seconds": 0.09316800000000569
+            },
+            {
+              "from_beat": 214.75,
+              "to_beat": 215.0,
+              "beats": 0.25,
+              "seconds": 0.09316799999999148
+            },
+            {
+              "from_beat": 215.0,
+              "to_beat": 215.5,
+              "beats": 0.5,
+              "seconds": 0.1863349999999997
+            }
+          ],
+          "same_lane_reinput_intervals": {
+            "BT-C": [
+              {
+                "from_beat": 212,
+                "to_beat": 212.5,
+                "seconds": 0.18633600000001138,
+                "beats": 0.5
+              },
+              {
+                "from_beat": 212.5,
+                "to_beat": 212.75,
+                "seconds": 0.093166999999994,
+                "beats": 0.25
+              },
+              {
+                "from_beat": 212.75,
+                "to_beat": 213.25,
+                "seconds": 0.18633599999999717,
+                "beats": 0.5
+              },
+              {
+                "from_beat": 213.25,
+                "to_beat": 213.5,
+                "seconds": 0.09316700000000822,
+                "beats": 0.25
+              },
+              {
+                "from_beat": 213.5,
+                "to_beat": 214.0,
+                "seconds": 0.18633599999999717,
+                "beats": 0.5
+              },
+              {
+                "from_beat": 214.0,
+                "to_beat": 214.25,
+                "seconds": 0.093166999999994,
+                "beats": 0.25
+              },
+              {
+                "from_beat": 214.25,
+                "to_beat": 214.5,
+                "seconds": 0.09316800000000569,
+                "beats": 0.25
+              },
+              {
+                "from_beat": 214.5,
+                "to_beat": 214.75,
+                "seconds": 0.09316800000000569,
+                "beats": 0.25
+              },
+              {
+                "from_beat": 214.75,
+                "to_beat": 215.0,
+                "seconds": 0.09316799999999148,
+                "beats": 0.25
+              },
+              {
+                "from_beat": 215.0,
+                "to_beat": 215.5,
+                "seconds": 0.1863349999999997,
+                "beats": 0.5
+              }
+            ],
+            "FX-L": [],
+            "FX-R": [],
+            "BT-B": [
+              {
+                "from_beat": 212.125,
+                "to_beat": 212.375,
+                "seconds": 0.09316799999999148,
+                "beats": 0.25
+              },
+              {
+                "from_beat": 212.375,
+                "to_beat": 212.875,
+                "seconds": 0.1863349999999997,
+                "beats": 0.5
+              },
+              {
+                "from_beat": 212.875,
+                "to_beat": 213.125,
+                "seconds": 0.09316800000000569,
+                "beats": 0.25
+              },
+              {
+                "from_beat": 213.125,
+                "to_beat": 213.625,
+                "seconds": 0.1863349999999997,
+                "beats": 0.5
+              },
+              {
+                "from_beat": 213.625,
+                "to_beat": 213.875,
+                "seconds": 0.09316800000000569,
+                "beats": 0.25
+              }
+            ],
+            "BT-A": [
+              {
+                "from_beat": 212.25,
+                "to_beat": 213.0,
+                "seconds": 0.2795030000000054,
+                "beats": 0.75
+              },
+              {
+                "from_beat": 213.0,
+                "to_beat": 213.75,
+                "seconds": 0.2795029999999912,
+                "beats": 0.75
+              }
+            ],
+            "BT-D": [
+              {
+                "from_beat": 212.625,
+                "to_beat": 213.375,
+                "seconds": 0.27950400000000286,
+                "beats": 0.75
+              }
+            ]
+          },
+          "button_transition_intervals": [
+            {
+              "from_beat": 212,
+              "to_beat": 212.125,
+              "beats": 0.125,
+              "seconds": 0.04658400000000995
+            },
+            {
+              "from_beat": 212.125,
+              "to_beat": 212.25,
+              "beats": 0.125,
+              "seconds": 0.04658399999999574
+            },
+            {
+              "from_beat": 212.25,
+              "to_beat": 212.375,
+              "beats": 0.125,
+              "seconds": 0.04658399999999574
+            },
+            {
+              "from_beat": 212.375,
+              "to_beat": 212.5,
+              "beats": 0.125,
+              "seconds": 0.04658400000000995
+            },
+            {
+              "from_beat": 212.5,
+              "to_beat": 212.625,
+              "beats": 0.125,
+              "seconds": 0.046582999999998265
+            },
+            {
+              "from_beat": 212.625,
+              "to_beat": 212.75,
+              "beats": 0.125,
+              "seconds": 0.04658399999999574
+            },
+            {
+              "from_beat": 212.75,
+              "to_beat": 212.875,
+              "beats": 0.125,
+              "seconds": 0.04658399999999574
+            },
+            {
+              "from_beat": 212.875,
+              "to_beat": 213.0,
+              "beats": 0.125,
+              "seconds": 0.04658400000000995
+            },
+            {
+              "from_beat": 213.0,
+              "to_beat": 213.125,
+              "beats": 0.125,
+              "seconds": 0.04658399999999574
+            },
+            {
+              "from_beat": 213.125,
+              "to_beat": 213.25,
+              "beats": 0.125,
+              "seconds": 0.04658399999999574
+            },
+            {
+              "from_beat": 213.25,
+              "to_beat": 213.375,
+              "beats": 0.125,
+              "seconds": 0.04658400000000995
+            },
+            {
+              "from_beat": 213.375,
+              "to_beat": 213.5,
+              "beats": 0.125,
+              "seconds": 0.046582999999998265
+            },
+            {
+              "from_beat": 213.5,
+              "to_beat": 213.625,
+              "beats": 0.125,
+              "seconds": 0.04658399999999574
+            },
+            {
+              "from_beat": 213.625,
+              "to_beat": 213.75,
+              "beats": 0.125,
+              "seconds": 0.04658399999999574
+            },
+            {
+              "from_beat": 213.75,
+              "to_beat": 213.875,
+              "beats": 0.125,
+              "seconds": 0.04658400000000995
+            },
+            {
+              "from_beat": 213.875,
+              "to_beat": 214.0,
+              "beats": 0.125,
+              "seconds": 0.04658399999999574
+            },
+            {
+              "from_beat": 214.0,
+              "to_beat": 214.25,
+              "beats": 0.25,
+              "seconds": 0.093166999999994
+            },
+            {
+              "from_beat": 214.25,
+              "to_beat": 214.5,
+              "beats": 0.25,
+              "seconds": 0.09316800000000569
+            },
+            {
+              "from_beat": 214.5,
+              "to_beat": 214.75,
+              "beats": 0.25,
+              "seconds": 0.09316800000000569
+            },
+            {
+              "from_beat": 214.75,
+              "to_beat": 215.0,
+              "beats": 0.25,
+              "seconds": 0.09316799999999148
+            },
+            {
+              "from_beat": 215.0,
+              "to_beat": 215.5,
+              "beats": 0.5,
+              "seconds": 0.1863349999999997
+            }
+          ]
+        }
+      },
+      "knob_context": {
+        "activity_match": true,
+        "candidate_additional_knob_activity": false,
+        "query": {
+          "active_intervals": [],
+          "slams": [],
+          "refs": [],
+          "representation": "original_chart_connections_and_events",
+          "activity_basis": "union_of_original_connections_paths_moves",
+          "path_similarity_implemented": false
+        },
+        "candidate": {
+          "active_intervals": [],
+          "slams": [],
+          "refs": [],
+          "representation": "original_chart_connections_and_events",
+          "activity_basis": "union_of_original_connections_paths_moves",
+          "path_similarity_implemented": false
+        },
+        "precision_scope": "connection activity and slam timestamps only; no path/direction similarity"
+      },
+      "practice_claim": "slower input intervals do not establish lower overall difficulty or practice efficacy"
+    }
+  ]
+}

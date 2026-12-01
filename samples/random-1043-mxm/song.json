@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "id": "random-1043-mxm",
+  "title": "Legendary Road",
+  "artist": "kanone",
+  "difficulty": "MXM",
+  "difficulty_type": "maximum",
+  "level": 18.8,
+  "integer_part_of_source_level": 18,
+  "bpm": "248",
+  "source_url": "https://sdvxindex.com/s/1043/5/",
+  "metadata_url": "https://sdvxindex.com/song-data/1043xa.json",
+  "retrieved_date": "2026-10-24",
+  "review_status": "pending_user",
+  "source_reported_counts": {
+    "chip_count": 996,
+    "hold_count": 585,
+    "tsumami_count": 1064,
+    "max_chain": 2645
+  },
+  "count_semantics": "hold_count and tsumami_count are chain contributions, not physical objects."
+}

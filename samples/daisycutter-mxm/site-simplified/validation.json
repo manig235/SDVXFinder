@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "site_declared_source_selection_used": true,
+  "png_files": 18,
+  "matching_layer_dimensions": [
+    151,
+    18443
+  ],
+  "all_measures_in_comparison": true,
+  "comparison_measures": 96,
+  "protected_inputs_unchanged": true,
+  "custom_simplification_performed": false,
+  "custom_slam_equivalence_asserted": false
+}

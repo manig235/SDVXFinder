@@ -1,0 +1,22 @@
+{
+  "started_at_utc": "2026-10-25T00:59:48.156678+00:00",
+  "entries": 8659,
+  "updated": 0,
+  "metadata_updated": 0,
+  "features_updated": 0,
+  "unchanged": 8659,
+  "deleted_or_excluded": 0,
+  "excluded": [],
+  "charts_read": 8659,
+  "source_bytes_read": 5409147044,
+  "tokenizer_version": "1.0.1",
+  "index_version": "1.0.0",
+  "generation": 9046,
+  "charts": 8659,
+  "onsets": 3426935,
+  "postings": 10254849,
+  "excluded_count": 0,
+  "excluded_reasons": {},
+  "elapsed_seconds": 121.5708719999966,
+  "db_bytes": 1381138432
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0.0",
+  "recorded_date": "2026-10-24",
+  "source": "explicit_user_feedback_and_clarification",
+  "user_statement": "근데 단순히 진입 타이밍이랑 다른것보다도, 그 차이가 크지 않은게 메인인거같아",
+  "user_clarification": "롱노트 시작·끝이나 다른 노트의 시점이 조금씩 어긋나, 동시인지 순서가 있는지 구분하기 어렵다는 뜻",
+  "status": "user_confirmed_qualitative_difficulty_factor",
+  "main_point": "시점이 서로 다르다는 사실보다, 차이가 작아 동시와 순차를 구분하기 어렵다는 점이 핵심이다.",
+  "difficulty_dimension": "temporal_discrimination_within_readability",
+  "proposed_measurements": [
+    "입력 시작·홀드 시작·홀드 종료 사이의 부호 있는 시간 차이(ms와 박 단위)",
+    "해당 구절의 기본 입력 간격에 대한 시간 차이의 비율",
+    "가까운 사건의 종류: 누르기–누르기, 누르기–떼기, 떼기–떼기",
+    "시간 차이를 판별할 수 있는 원본 해상도와 전사 불확실성",
+    "실제 스크롤·배속 정보가 있을 때의 화면상 거리"
+  ],
+  "event_pairs_explicitly_marked_by_user": [],
+  "numeric_small_difference_threshold_ms": null,
+  "difficulty_weight": null,
+  "implementation_status": "analysis_criterion_recorded_event_pair_feature_extractor_not_yet_implemented",
+  "boundaries": [
+    "모든 비동시 입력을 같은 난도 요인으로 세지 않는다.",
+    "모든 짧은 간격을 고난도로 확정하지 않는다. 배열·리듬 맥락과 함께 평가한다.",
+    "특정 마디의 어느 사건 쌍이 실패 원인인지 사용자가 직접 지정한 것은 아니다.",
+    "래스터의 작은 좌표 차이를 전사 불확실성 확인 없이 실제 시점 차이로 확정하지 않는다.",
+    "게임의 실제 동시 처리 가능 범위나 특정 운지는 이 피드백에서 추정하지 않는다."
+  ]
+}

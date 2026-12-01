@@ -1,0 +1,87 @@
+{
+  "retrieved_date": "2026-10-24",
+  "metadata_url": "https://sdvxindex.com/song-data/2085xa.json",
+  "chart_url": "https://sdvxindex.com/s/2085/5/",
+  "files": [
+    {
+      "file": "lane.png",
+      "url": "https://sdvxindexasset.com/img/2085_akasha_blacky/2085_akasha_blacky_5m_xl_layers/lane.png",
+      "bytes": 54156,
+      "size": [
+        151,
+        17963
+      ],
+      "sha256": "714a24e521d4b6dca38721c60dadfe88dc5c591f3b8a7e32545db590a8c1c5d6"
+    },
+    {
+      "file": "holds_normal.png",
+      "url": "https://sdvxindexasset.com/img/2085_akasha_blacky/2085_akasha_blacky_5m_xl_layers/holds_normal.png",
+      "bytes": 49950,
+      "size": [
+        151,
+        17963
+      ],
+      "sha256": "00b2ca73b09a6fdada9ca22d7211a8df737164f4fc3505ae61e06468e7533134"
+    },
+    {
+      "file": "laser_left_normal.png",
+      "url": "https://sdvxindexasset.com/img/2085_akasha_blacky/2085_akasha_blacky_5m_xl_layers/laser_left_normal.png",
+      "bytes": 139839,
+      "size": [
+        151,
+        17963
+      ],
+      "sha256": "134a6d595134be313daffcc110977f8fecbe93171d60a93bfbc7f17b2c3a9d10"
+    },
+    {
+      "file": "laser_left_icon_normal.png",
+      "url": "https://sdvxindexasset.com/img/2085_akasha_blacky/2085_akasha_blacky_5m_xl_layers/laser_left_icon_normal.png",
+      "bytes": 56600,
+      "size": [
+        151,
+        17963
+      ],
+      "sha256": "d783a754b7f873af67b8cd77ceb37d48c48d5d620e1c109bc478413b702b9a00"
+    },
+    {
+      "file": "laser_right_normal.png",
+      "url": "https://sdvxindexasset.com/img/2085_akasha_blacky/2085_akasha_blacky_5m_xl_layers/laser_right_normal.png",
+      "bytes": 160832,
+      "size": [
+        151,
+        17963
+      ],
+      "sha256": "639599bbb8d300c910ee4b3de473bb2d66c4cca966f8f313dab84c9b9f641a60"
+    },
+    {
+      "file": "laser_right_icon_normal.png",
+      "url": "https://sdvxindexasset.com/img/2085_akasha_blacky/2085_akasha_blacky_5m_xl_layers/laser_right_icon_normal.png",
+      "bytes": 57057,
+      "size": [
+        151,
+        17963
+      ],
+      "sha256": "16829654c423a2581d89d1b4ef35a6b51bc89cc745332e6dcac9d540e934f48c"
+    },
+    {
+      "file": "text_normal.png",
+      "url": "https://sdvxindexasset.com/img/2085_akasha_blacky/2085_akasha_blacky_5m_xl_layers/text_normal.png",
+      "bytes": 50310,
+      "size": [
+        151,
+        17963
+      ],
+      "sha256": "eb76f8e71ef8fbc2893caa96c3fb7f4e90e5810f2d9c2d18593636778c0b0604"
+    },
+    {
+      "file": "buttons_normal.png",
+      "url": "https://sdvxindexasset.com/img/2085_akasha_blacky/2085_akasha_blacky_5m_xl_layers/buttons_normal.png",
+      "bytes": 57579,
+      "size": [
+        151,
+        17963
+      ],
+      "sha256": "3cabe40c606822ea9837d08159091e3fb012a1586902fd9afe56a8d50dd4612c"
+    }
+  ]
+}

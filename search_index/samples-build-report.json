@@ -1,0 +1,20 @@
+{
+  "started_at_utc": "2026-10-23T18:09:31.331475+00:00",
+  "entries": 15,
+  "updated": 15,
+  "unchanged": 0,
+  "deleted_or_excluded": 0,
+  "excluded": [],
+  "charts_read": 15,
+  "source_bytes_read": 21667704,
+  "tokenizer_version": "1.0.0",
+  "index_version": "1.0.0",
+  "generation": 15,
+  "charts": 15,
+  "onsets": 11625,
+  "postings": 34830,
+  "excluded_count": 0,
+  "excluded_reasons": {},
+  "elapsed_seconds": 0.9752859,
+  "db_bytes": 5640192
+}

@@ -1,0 +1,4292 @@
+{
+  "query": "9TH5IN MXM around 99–102; alternating LR+BT / BT; >=6 consecutive uniform onsets",
+  "scope": "Existing indexed snapshots; heuristic candidates, no difficulty or practice efficacy validation",
+  "results": [
+    {
+      "chart_key": "0935-mxm",
+      "song": "Twilight ∞ nighT",
+      "difficulty": "MXM",
+      "level": 17,
+      "source_url": "https://sdvxindex.com/s/935/5/",
+      "start": {
+        "id": "chip-full-0141",
+        "kind": "chip",
+        "lane": "FX-L",
+        "measure": 14,
+        "beat_offset": 0.5,
+        "absolute_beat": 52.5,
+        "source_bbox": [
+          56,
+          14215,
+          75,
+          14218
+        ],
+        "source_event_y": 14218,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-FX-L-14218",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 52.5,
+        "seconds_from_chart_start": 25.40322581
+      },
+      "last": {
+        "measure": 14,
+        "beat_offset": 3.0,
+        "quarter_beat": 55.0,
+        "seconds_from_chart_start": 26.61290323
+      },
+      "sequence": [
+        "B+L+R",
+        "C",
+        "D+L+R",
+        "C",
+        "B+L+R",
+        "A"
+      ],
+      "onsets": 6,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        61.99999842933351,
+        62.00000099200036
+      ],
+      "rate_vs_9th5in_range": [
+        0.55855854440841,
+        0.5585585674954988
+      ],
+      "unique_bt_on_fx": 2,
+      "unique_bt_between_fx": 2,
+      "holds_overlapping": 6,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "0935-mxm",
+      "song": "Twilight ∞ nighT",
+      "difficulty": "MXM",
+      "level": 17,
+      "source_url": "https://sdvxindex.com/s/935/5/",
+      "start": {
+        "id": "chip-full-0147",
+        "kind": "chip",
+        "lane": "FX-L",
+        "measure": 15,
+        "beat_offset": 0.5,
+        "absolute_beat": 56.5,
+        "source_bbox": [
+          56,
+          13927,
+          75,
+          13930
+        ],
+        "source_event_y": 13930,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-FX-L-13930",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 56.5,
+        "seconds_from_chart_start": 27.33870968
+      },
+      "last": {
+        "measure": 15,
+        "beat_offset": 3.0,
+        "quarter_beat": 59.0,
+        "seconds_from_chart_start": 28.5483871
+      },
+      "sequence": [
+        "C+L+R",
+        "B",
+        "A+L+R",
+        "B",
+        "C+L+R",
+        "D"
+      ],
+      "onsets": 6,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        61.99999842933351,
+        62.00000099200036
+      ],
+      "rate_vs_9th5in_range": [
+        0.55855854440841,
+        0.5585585674954988
+      ],
+      "unique_bt_on_fx": 2,
+      "unique_bt_between_fx": 2,
+      "holds_overlapping": 6,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "1254-mxm",
+      "song": "Secret Traveler -MeniRemix-",
+      "difficulty": "MXM",
+      "level": 17,
+      "source_url": "https://sdvxindex.com/s/1254/5/",
+      "start": {
+        "id": "chip-full-0043",
+        "kind": "chip",
+        "lane": "BT-B",
+        "measure": 6,
+        "beat_offset": 1.0,
+        "absolute_beat": 23.0,
+        "source_bbox": [
+          66,
+          18067,
+          75,
+          18070
+        ],
+        "source_event_y": 18070,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-B-18070",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 23.0,
+        "seconds_from_chart_start": 10.53435115
+      },
+      "last": {
+        "id": "chip-full-0071",
+        "kind": "chip",
+        "lane": "BT-B",
+        "measure": 9,
+        "beat_offset": 3.0,
+        "absolute_beat": 37.0,
+        "source_bbox": [
+          67,
+          17059,
+          74,
+          17062
+        ],
+        "source_event_y": 17062,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-B-17062",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 37.0,
+        "seconds_from_chart_start": 16.94656489
+      },
+      "sequence": [
+        "B+L+R",
+        "A+C",
+        "C+L+R",
+        "B+D",
+        "A+L+R",
+        "A+C",
+        "D+L+R",
+        "B+C",
+        "D+L+R",
+        "A+D",
+        "A+L+R",
+        "B+C",
+        "C+L+R",
+        "A+D",
+        "B+L+R"
+      ],
+      "onsets": 15,
+      "gap_beats": 1.0,
+      "sixteenth_bpm_range": [
+        32.74999979804162,
+        32.75000051308336
+      ],
+      "rate_vs_9th5in_range": [
+        0.2950450432256002,
+        0.2950450496674176
+      ],
+      "unique_bt_on_fx": 4,
+      "unique_bt_between_fx": 4,
+      "holds_overlapping": 8,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "1270-mxm",
+      "song": "Xronièr",
+      "difficulty": "MXM",
+      "level": 20,
+      "source_url": "https://sdvxindex.com/s/1270/5/",
+      "start": {
+        "id": "chip-full-0283",
+        "kind": "chip",
+        "lane": "FX-L",
+        "measure": 40,
+        "beat_offset": 0,
+        "absolute_beat": 156.0,
+        "source_bbox": [
+          56,
+          17084,
+          75,
+          17087
+        ],
+        "source_event_y": 17087,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-FX-L-17087",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 156.0,
+        "seconds_from_chart_start": 40.0
+      },
+      "last": {
+        "measure": 40,
+        "beat_offset": 2.5,
+        "quarter_beat": 158.5,
+        "seconds_from_chart_start": 40.64102564
+      },
+      "sequence": [
+        "A+L+R",
+        "B",
+        "C+L+R",
+        "D",
+        "C+L+R",
+        "B"
+      ],
+      "onsets": 6,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        116.99999836199557,
+        117.00000748800326
+      ],
+      "rate_vs_9th5in_range": [
+        1.0540540392972575,
+        1.054054121513543
+      ],
+      "unique_bt_on_fx": 2,
+      "unique_bt_between_fx": 2,
+      "holds_overlapping": 6,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "2037-mxm",
+      "song": "APØCALYPSE RAY",
+      "difficulty": "MXM",
+      "level": 20,
+      "source_url": "https://sdvxindex.com/s/2037/5/",
+      "start": {
+        "id": "chip-full-1054",
+        "kind": "chip",
+        "lane": "BT-B",
+        "measure": 100,
+        "beat_offset": 0,
+        "absolute_beat": 396.0,
+        "source_bbox": [
+          67,
+          1724,
+          74,
+          1727
+        ],
+        "source_event_y": 1727,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-B-1727",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 396.0,
+        "seconds_from_chart_start": 112.0754717
+      },
+      "last": {
+        "id": "chip-full-1069",
+        "kind": "chip",
+        "lane": "BT-C",
+        "measure": 100,
+        "beat_offset": 1.75,
+        "absolute_beat": 397.75,
+        "source_bbox": [
+          76,
+          1640,
+          85,
+          1643
+        ],
+        "source_event_y": 1643,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-C-1643",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 397.75,
+        "seconds_from_chart_start": 112.57075472
+      },
+      "sequence": [
+        "B+L+R",
+        "C",
+        "B+L+R",
+        "C",
+        "B+L+R",
+        "C",
+        "B+L+R",
+        "C"
+      ],
+      "onsets": 8,
+      "gap_beats": 0.25,
+      "sixteenth_bpm_range": [
+        211.99999095463497,
+        212.00002091736965
+      ],
+      "rate_vs_9th5in_range": [
+        1.909909828420135,
+        1.9099100983546817
+      ],
+      "unique_bt_on_fx": 1,
+      "unique_bt_between_fx": 1,
+      "holds_overlapping": 0,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "2037-mxm",
+      "song": "APØCALYPSE RAY",
+      "difficulty": "MXM",
+      "level": 20,
+      "source_url": "https://sdvxindex.com/s/2037/5/",
+      "start": {
+        "id": "chip-full-1077",
+        "kind": "chip",
+        "lane": "BT-C",
+        "measure": 101,
+        "beat_offset": 0,
+        "absolute_beat": 400.0,
+        "source_bbox": [
+          77,
+          1532,
+          84,
+          1535
+        ],
+        "source_event_y": 1535,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-C-1535",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 400.0,
+        "seconds_from_chart_start": 113.20754717
+      },
+      "last": {
+        "id": "chip-full-1092",
+        "kind": "chip",
+        "lane": "BT-B",
+        "measure": 101,
+        "beat_offset": 1.75,
+        "absolute_beat": 401.75,
+        "source_bbox": [
+          66,
+          1448,
+          75,
+          1451
+        ],
+        "source_event_y": 1451,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-B-1451",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 401.75,
+        "seconds_from_chart_start": 113.70283019
+      },
+      "sequence": [
+        "C+L+R",
+        "B",
+        "C+L+R",
+        "B",
+        "C+L+R",
+        "B",
+        "C+L+R",
+        "B"
+      ],
+      "onsets": 8,
+      "gap_beats": 0.25,
+      "sixteenth_bpm_range": [
+        211.99999095463497,
+        212.00002091736965
+      ],
+      "rate_vs_9th5in_range": [
+        1.909909828420135,
+        1.9099100983546817
+      ],
+      "unique_bt_on_fx": 1,
+      "unique_bt_between_fx": 1,
+      "holds_overlapping": 0,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "1966-mxm",
+      "song": "Element of SPADA",
+      "difficulty": "MXM",
+      "level": 17,
+      "source_url": "https://sdvxindex.com/s/1966/5/",
+      "start": {
+        "id": "chip-full-0505",
+        "kind": "chip",
+        "lane": "BT-D",
+        "measure": 95,
+        "beat_offset": 0,
+        "absolute_beat": 283.0,
+        "source_bbox": [
+          87,
+          4172,
+          94,
+          4175
+        ],
+        "source_event_y": 4175,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-D-4175",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 283.0,
+        "seconds_from_chart_start": 99.88235294
+      },
+      "last": {
+        "id": "chip-full-0516",
+        "kind": "chip",
+        "lane": "BT-A",
+        "measure": 95,
+        "beat_offset": 2.5,
+        "absolute_beat": 285.5,
+        "source_bbox": [
+          56,
+          4052,
+          65,
+          4055
+        ],
+        "source_event_y": 4055,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-A-4055",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 285.5,
+        "seconds_from_chart_start": 100.76470588
+      },
+      "sequence": [
+        "D+L+R",
+        "C",
+        "C+L+R",
+        "B",
+        "B+L+R",
+        "A"
+      ],
+      "onsets": 6,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        84.99999914999611,
+        85.00000396666678
+      ],
+      "rate_vs_9th5in_range": [
+        0.7657657581080731,
+        0.7657658015015025
+      ],
+      "unique_bt_on_fx": 3,
+      "unique_bt_between_fx": 3,
+      "holds_overlapping": 0,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "1966-mxm",
+      "song": "Element of SPADA",
+      "difficulty": "MXM",
+      "level": 17,
+      "source_url": "https://sdvxindex.com/s/1966/5/",
+      "start": {
+        "id": "chip-full-0526",
+        "kind": "chip",
+        "lane": "BT-A",
+        "measure": 97,
+        "beat_offset": 0,
+        "absolute_beat": 289.0,
+        "source_bbox": [
+          57,
+          3884,
+          64,
+          3887
+        ],
+        "source_event_y": 3887,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-A-3887",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 289.0,
+        "seconds_from_chart_start": 102.0
+      },
+      "last": {
+        "id": "chip-full-0537",
+        "kind": "chip",
+        "lane": "BT-D",
+        "measure": 97,
+        "beat_offset": 2.5,
+        "absolute_beat": 291.5,
+        "source_bbox": [
+          86,
+          3764,
+          95,
+          3767
+        ],
+        "source_event_y": 3767,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-D-3767",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 291.5,
+        "seconds_from_chart_start": 102.88235294
+      },
+      "sequence": [
+        "A+L+R",
+        "B",
+        "B+L+R",
+        "C",
+        "C+L+R",
+        "D"
+      ],
+      "onsets": 6,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        84.99999914999611,
+        85.00000396666678
+      ],
+      "rate_vs_9th5in_range": [
+        0.7657657581080731,
+        0.7657658015015025
+      ],
+      "unique_bt_on_fx": 3,
+      "unique_bt_between_fx": 3,
+      "holds_overlapping": 0,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "2033-mxm",
+      "song": "無意識レクイエム",
+      "difficulty": "MXM",
+      "level": 17,
+      "source_url": "https://sdvxindex.com/s/2033/5/",
+      "start": {
+        "id": "chip-full-0380",
+        "kind": "chip",
+        "lane": "BT-D",
+        "measure": 67,
+        "beat_offset": 1.0,
+        "absolute_beat": 292.0,
+        "source_bbox": [
+          87,
+          4364,
+          94,
+          4367
+        ],
+        "source_event_y": 4367,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-D-4367",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 292.0,
+        "seconds_from_chart_start": 89.84615385
+      },
+      "last": {
+        "id": "chip-full-0391",
+        "kind": "chip",
+        "lane": "BT-C",
+        "measure": 67,
+        "beat_offset": 3.5,
+        "absolute_beat": 294.5,
+        "source_bbox": [
+          76,
+          4244,
+          85,
+          4247
+        ],
+        "source_event_y": 4247,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-C-4247",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 294.5,
+        "seconds_from_chart_start": 90.61538462
+      },
+      "sequence": [
+        "D+L+R",
+        "B",
+        "A+L+R",
+        "C",
+        "B+L+R",
+        "C"
+      ],
+      "onsets": 6,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        97.49999609999983,
+        97.50000243749577
+      ],
+      "rate_vs_9th5in_range": [
+        0.8783783432432418,
+        0.8783784003377997
+      ],
+      "unique_bt_on_fx": 3,
+      "unique_bt_between_fx": 2,
+      "holds_overlapping": 0,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "2254-exh",
+      "song": "// If Summer Ever Comes_",
+      "difficulty": "EXH",
+      "level": 17,
+      "source_url": "https://sdvxindex.com/s/2254/3/",
+      "start": {
+        "id": "chip-full-0128",
+        "kind": "chip",
+        "lane": "BT-A",
+        "measure": 34,
+        "beat_offset": 0,
+        "absolute_beat": 132.0,
+        "source_bbox": [
+          57,
+          14588,
+          64,
+          14591
+        ],
+        "source_event_y": 14591,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-A-14591",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 132.0,
+        "seconds_from_chart_start": 46.11302211
+      },
+      "last": {
+        "id": "chip-full-0150",
+        "kind": "chip",
+        "lane": "BT-B",
+        "measure": 36,
+        "beat_offset": 1.0,
+        "absolute_beat": 141.0,
+        "source_bbox": [
+          66,
+          14156,
+          75,
+          14159
+        ],
+        "source_event_y": 14159,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-B-14159",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 141.0,
+        "seconds_from_chart_start": 49.03194103
+      },
+      "sequence": [
+        "A+L+R",
+        "C",
+        "D+L+R",
+        "B",
+        "A+D+L+R",
+        "B+C",
+        "A+D+L+R",
+        "B+C",
+        "A+D+L+R",
+        "B"
+      ],
+      "onsets": 10,
+      "gap_beats": 1.0,
+      "sixteenth_bpm_range": [
+        46.249999190624564,
+        46.25000061666736
+      ],
+      "rate_vs_9th5in_range": [
+        0.4166666593749961,
+        0.4166666722222285
+      ],
+      "unique_bt_on_fx": 3,
+      "unique_bt_between_fx": 3,
+      "holds_overlapping": 2,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "0348-xcd",
+      "song": "ボルテ体操第一",
+      "difficulty": "XCD",
+      "level": 18,
+      "source_url": "https://sdvxindex.com/s/348/4/",
+      "start": {
+        "id": "chip-full-0392",
+        "kind": "chip",
+        "lane": "BT-C",
+        "measure": 49,
+        "beat_offset": 0,
+        "absolute_beat": 192.0,
+        "source_bbox": [
+          76,
+          9788,
+          85,
+          9791
+        ],
+        "source_event_y": 9791,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-C-9791",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 192.0,
+        "seconds_from_chart_start": 58.20626566
+      },
+      "last": {
+        "id": "chip-full-0402",
+        "kind": "chip",
+        "lane": "BT-A",
+        "measure": 49,
+        "beat_offset": 2.5,
+        "absolute_beat": 194.5,
+        "source_bbox": [
+          56,
+          9668,
+          65,
+          9671
+        ],
+        "source_event_y": 9671,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-A-9671",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 194.5,
+        "seconds_from_chart_start": 58.95626566
+      },
+      "sequence": [
+        "C+D+L+R",
+        "A+B",
+        "C+D+L+R",
+        "A+B",
+        "C+D+L+R",
+        "A+B"
+      ],
+      "onsets": 6,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        99.9999999999962,
+        100.00000000000095
+      ],
+      "rate_vs_9th5in_range": [
+        0.9009009009008668,
+        0.9009009009009095
+      ],
+      "unique_bt_on_fx": 1,
+      "unique_bt_between_fx": 1,
+      "holds_overlapping": 6,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "0348-xcd",
+      "song": "ボルテ体操第一",
+      "difficulty": "XCD",
+      "level": 18,
+      "source_url": "https://sdvxindex.com/s/348/4/",
+      "start": {
+        "id": "chip-full-0427",
+        "kind": "chip",
+        "lane": "BT-C",
+        "measure": 51,
+        "beat_offset": 1.5,
+        "absolute_beat": 201.5,
+        "source_bbox": [
+          76,
+          9332,
+          85,
+          9335
+        ],
+        "source_event_y": 9335,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-C-9335",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 201.5,
+        "seconds_from_chart_start": 61.05626566
+      },
+      "last": {
+        "measure": 52,
+        "beat_offset": 0,
+        "quarter_beat": 204.0,
+        "seconds_from_chart_start": 61.80626566
+      },
+      "sequence": [
+        "C+D+L+R",
+        "A+B",
+        "C+D+L+R",
+        "A+B",
+        "C+D+L+R",
+        "A+B"
+      ],
+      "onsets": 6,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        99.9999999999962,
+        100.00000000000095
+      ],
+      "rate_vs_9th5in_range": [
+        0.9009009009008668,
+        0.9009009009009095
+      ],
+      "unique_bt_on_fx": 1,
+      "unique_bt_between_fx": 1,
+      "holds_overlapping": 8,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "0551-exh",
+      "song": "Firestorm",
+      "difficulty": "EXH",
+      "level": 18,
+      "source_url": "https://sdvxindex.com/s/551/3/",
+      "start": {
+        "id": "chip-full-0053",
+        "kind": "chip",
+        "lane": "BT-A",
+        "measure": 6,
+        "beat_offset": 1.0,
+        "absolute_beat": 21.0,
+        "source_bbox": [
+          56,
+          15692,
+          65,
+          15695
+        ],
+        "source_event_y": 15695,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-A-15695",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 21.0,
+        "seconds_from_chart_start": 7.11864407
+      },
+      "last": {
+        "id": "chip-full-0068",
+        "kind": "chip",
+        "lane": "BT-C",
+        "measure": 9,
+        "beat_offset": 0,
+        "absolute_beat": 32.0,
+        "source_bbox": [
+          76,
+          15164,
+          85,
+          15167
+        ],
+        "source_event_y": 15167,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-C-15167",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 32.0,
+        "seconds_from_chart_start": 10.84745763
+      },
+      "sequence": [
+        "A+D+L+R",
+        "B+C",
+        "A+D+L+R",
+        "B+C",
+        "A+D+L+R",
+        "A",
+        "A+D+L+R",
+        "D",
+        "B+C+L+R",
+        "B",
+        "B+C+L+R",
+        "C"
+      ],
+      "onsets": 12,
+      "gap_beats": 1.0,
+      "sixteenth_bpm_range": [
+        44.24999880524999,
+        44.250000110625066
+      ],
+      "rate_vs_9th5in_range": [
+        0.39864863788513505,
+        0.39864864964527086
+      ],
+      "unique_bt_on_fx": 2,
+      "unique_bt_between_fx": 5,
+      "holds_overlapping": 16,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "0871-xcd",
+      "song": "The star in eclipse",
+      "difficulty": "XCD",
+      "level": 18,
+      "source_url": "https://sdvxindex.com/s/871/4/",
+      "start": {
+        "id": "chip-full-0125",
+        "kind": "chip",
+        "lane": "BT-D",
+        "measure": 26,
+        "beat_offset": 0,
+        "absolute_beat": 75.0,
+        "source_bbox": [
+          87,
+          16700,
+          94,
+          16703
+        ],
+        "source_event_y": 16703,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-D-16703",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 75.0,
+        "seconds_from_chart_start": 20.45454545
+      },
+      "last": {
+        "id": "chip-full-0136",
+        "kind": "chip",
+        "lane": "BT-A",
+        "measure": 26,
+        "beat_offset": 2.5,
+        "absolute_beat": 77.5,
+        "source_bbox": [
+          56,
+          16580,
+          65,
+          16583
+        ],
+        "source_event_y": 16583,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-A-16583",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 77.5,
+        "seconds_from_chart_start": 21.13636364
+      },
+      "sequence": [
+        "D+L+R",
+        "C",
+        "B+L+R",
+        "C",
+        "B+L+R",
+        "A"
+      ],
+      "onsets": 6,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        109.99999706666755,
+        110.00000513333218
+      ],
+      "rate_vs_9th5in_range": [
+        0.9909909645645725,
+        0.9909910372372268
+      ],
+      "unique_bt_on_fx": 2,
+      "unique_bt_between_fx": 2,
+      "holds_overlapping": 0,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "1018-mxm",
+      "song": "準備運動",
+      "difficulty": "MXM",
+      "level": 18,
+      "source_url": "https://sdvxindex.com/s/1018/5/",
+      "start": {
+        "id": "chip-full-0921",
+        "kind": "chip",
+        "lane": "BT-A",
+        "measure": 75,
+        "beat_offset": 2.0,
+        "absolute_beat": 298.0,
+        "source_bbox": [
+          57,
+          3548,
+          64,
+          3551
+        ],
+        "source_event_y": 3551,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-A-3551",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 298.0,
+        "seconds_from_chart_start": 98.24175824
+      },
+      "last": {
+        "id": "chip-full-0935",
+        "kind": "chip",
+        "lane": "BT-B",
+        "measure": 76,
+        "beat_offset": 0.5,
+        "absolute_beat": 300.5,
+        "source_bbox": [
+          66,
+          3428,
+          75,
+          3431
+        ],
+        "source_event_y": 3431,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-B-3431",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 300.5,
+        "seconds_from_chart_start": 99.06593407
+      },
+      "sequence": [
+        "A+D+L+R",
+        "C",
+        "A+D+L+R",
+        "B",
+        "A+C+L+R",
+        "B"
+      ],
+      "onsets": 6,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        90.99999714866483,
+        91.00000266933587
+      ],
+      "rate_vs_9th5in_range": [
+        0.8198197941321157,
+        0.8198198438678908
+      ],
+      "unique_bt_on_fx": 2,
+      "unique_bt_between_fx": 2,
+      "holds_overlapping": 0,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "1199-mxm",
+      "song": "BLAZING_LAZER",
+      "difficulty": "MXM",
+      "level": 18,
+      "source_url": "https://sdvxindex.com/s/1199/5/",
+      "start": {
+        "measure": 57,
+        "beat_offset": 0,
+        "quarter_beat": 224.0,
+        "seconds_from_chart_start": 70.36649215
+      },
+      "last": {
+        "id": "chip-full-0408",
+        "kind": "chip",
+        "lane": "BT-B",
+        "measure": 57,
+        "beat_offset": 3.5,
+        "absolute_beat": 227.5,
+        "source_bbox": [
+          66,
+          7700,
+          75,
+          7703
+        ],
+        "source_event_y": 7703,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-B-7703",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 227.5,
+        "seconds_from_chart_start": 71.46596859
+      },
+      "sequence": [
+        "A+L+R",
+        "C",
+        "B+L+R",
+        "D",
+        "C+L+R",
+        "A",
+        "D+L+R",
+        "B"
+      ],
+      "onsets": 8,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        95.49999563882854,
+        95.50000171899985
+      ],
+      "rate_vs_9th5in_range": [
+        0.8603603210705274,
+        0.8603603758468455
+      ],
+      "unique_bt_on_fx": 4,
+      "unique_bt_between_fx": 4,
+      "holds_overlapping": 12,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "1345-grv",
+      "song": "Barbless Ego",
+      "difficulty": "GRV",
+      "level": 18,
+      "source_url": "https://sdvxindex.com/s/1345/4/",
+      "start": {
+        "id": "chip-full-0025",
+        "kind": "chip",
+        "lane": "BT-D",
+        "measure": 4,
+        "beat_offset": 0,
+        "absolute_beat": 13.0,
+        "source_bbox": [
+          87,
+          14780,
+          94,
+          14783
+        ],
+        "source_event_y": 14783,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-D-14783",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 13.0,
+        "seconds_from_chart_start": 5.2
+      },
+      "last": {
+        "id": "chip-full-0040",
+        "kind": "chip",
+        "lane": "BT-D",
+        "measure": 4,
+        "beat_offset": 3.5,
+        "absolute_beat": 16.5,
+        "source_bbox": [
+          86,
+          14612,
+          95,
+          14615
+        ],
+        "source_event_y": 14615,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-D-14615",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 16.5,
+        "seconds_from_chart_start": 6.6
+      },
+      "sequence": [
+        "D+L+R",
+        "A",
+        "B+L+R",
+        "D",
+        "C+L+R",
+        "A",
+        "B+L+R",
+        "D"
+      ],
+      "onsets": 8,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        74.99999999999993,
+        75.00000000000027
+      ],
+      "rate_vs_9th5in_range": [
+        0.6756756756756751,
+        0.6756756756756781
+      ],
+      "unique_bt_on_fx": 3,
+      "unique_bt_between_fx": 2,
+      "holds_overlapping": 0,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "1345-grv",
+      "song": "Barbless Ego",
+      "difficulty": "GRV",
+      "level": 18,
+      "source_url": "https://sdvxindex.com/s/1345/4/",
+      "start": {
+        "id": "chip-full-0083",
+        "kind": "chip",
+        "lane": "BT-B",
+        "measure": 8,
+        "beat_offset": 0,
+        "absolute_beat": 29.0,
+        "source_bbox": [
+          67,
+          14012,
+          74,
+          14015
+        ],
+        "source_event_y": 14015,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-B-14015",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 29.0,
+        "seconds_from_chart_start": 11.6
+      },
+      "last": {
+        "id": "chip-full-0098",
+        "kind": "chip",
+        "lane": "BT-A",
+        "measure": 8,
+        "beat_offset": 3.5,
+        "absolute_beat": 32.5,
+        "source_bbox": [
+          56,
+          13844,
+          65,
+          13847
+        ],
+        "source_event_y": 13847,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-A-13847",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 32.5,
+        "seconds_from_chart_start": 13.0
+      },
+      "sequence": [
+        "B+L+R",
+        "D",
+        "C+L+R",
+        "A",
+        "B+L+R",
+        "D",
+        "C+L+R",
+        "A"
+      ],
+      "onsets": 8,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        74.9999999999996,
+        75.00000000000027
+      ],
+      "rate_vs_9th5in_range": [
+        0.6756756756756721,
+        0.6756756756756781
+      ],
+      "unique_bt_on_fx": 2,
+      "unique_bt_between_fx": 2,
+      "holds_overlapping": 0,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "1345-grv",
+      "song": "Barbless Ego",
+      "difficulty": "GRV",
+      "level": 18,
+      "source_url": "https://sdvxindex.com/s/1345/4/",
+      "start": {
+        "id": "chip-full-0365",
+        "kind": "chip",
+        "lane": "BT-D",
+        "measure": 39,
+        "beat_offset": 1.0,
+        "absolute_beat": 154.0,
+        "source_bbox": [
+          87,
+          8012,
+          94,
+          8015
+        ],
+        "source_event_y": 8015,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-D-8015",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 154.0,
+        "seconds_from_chart_start": 61.6
+      },
+      "last": {
+        "id": "chip-full-0379",
+        "kind": "chip",
+        "lane": "FX-L",
+        "measure": 40,
+        "beat_offset": 0,
+        "absolute_beat": 157.0,
+        "source_bbox": [
+          56,
+          7868,
+          75,
+          7871
+        ],
+        "source_event_y": 7871,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-FX-L-7871",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 157.0,
+        "seconds_from_chart_start": 62.8
+      },
+      "sequence": [
+        "D+L+R",
+        "B+C",
+        "D+L+R",
+        "A+B",
+        "C+L+R",
+        "B",
+        "A+L+R"
+      ],
+      "onsets": 7,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        74.99999999999893,
+        75.0000000000016
+      ],
+      "rate_vs_9th5in_range": [
+        0.6756756756756661,
+        0.6756756756756901
+      ],
+      "unique_bt_on_fx": 3,
+      "unique_bt_between_fx": 3,
+      "holds_overlapping": 1,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "1345-grv",
+      "song": "Barbless Ego",
+      "difficulty": "GRV",
+      "level": 18,
+      "source_url": "https://sdvxindex.com/s/1345/4/",
+      "start": {
+        "id": "chip-full-0393",
+        "kind": "chip",
+        "lane": "BT-C",
+        "measure": 41,
+        "beat_offset": 1.0,
+        "absolute_beat": 162.0,
+        "source_bbox": [
+          77,
+          7628,
+          84,
+          7631
+        ],
+        "source_event_y": 7631,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-C-7631",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 162.0,
+        "seconds_from_chart_start": 64.8
+      },
+      "last": {
+        "id": "chip-full-0407",
+        "kind": "chip",
+        "lane": "FX-L",
+        "measure": 42,
+        "beat_offset": 0,
+        "absolute_beat": 165.0,
+        "source_bbox": [
+          56,
+          7484,
+          75,
+          7487
+        ],
+        "source_event_y": 7487,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-FX-L-7487",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 165.0,
+        "seconds_from_chart_start": 66.0
+      },
+      "sequence": [
+        "C+L+R",
+        "A+B",
+        "D+L+R",
+        "B+C",
+        "D+L+R",
+        "A",
+        "C+L+R"
+      ],
+      "onsets": 7,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        74.99999999999893,
+        75.00000000000426
+      ],
+      "rate_vs_9th5in_range": [
+        0.6756756756756661,
+        0.6756756756757141
+      ],
+      "unique_bt_on_fx": 2,
+      "unique_bt_between_fx": 3,
+      "holds_overlapping": 1,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "1345-grv",
+      "song": "Barbless Ego",
+      "difficulty": "GRV",
+      "level": 18,
+      "source_url": "https://sdvxindex.com/s/1345/4/",
+      "start": {
+        "id": "chip-full-0421",
+        "kind": "chip",
+        "lane": "BT-A",
+        "measure": 43,
+        "beat_offset": 1.0,
+        "absolute_beat": 170.0,
+        "source_bbox": [
+          57,
+          7244,
+          64,
+          7247
+        ],
+        "source_event_y": 7247,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-A-7247",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 170.0,
+        "seconds_from_chart_start": 68.0
+      },
+      "last": {
+        "id": "chip-full-0435",
+        "kind": "chip",
+        "lane": "FX-L",
+        "measure": 44,
+        "beat_offset": 0,
+        "absolute_beat": 173.0,
+        "source_bbox": [
+          56,
+          7100,
+          75,
+          7103
+        ],
+        "source_event_y": 7103,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-FX-L-7103",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 173.0,
+        "seconds_from_chart_start": 69.2
+      },
+      "sequence": [
+        "A+L+R",
+        "B+C",
+        "D+L+R",
+        "A+B",
+        "C+L+R",
+        "A",
+        "D+L+R"
+      ],
+      "onsets": 7,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        74.99999999999893,
+        75.00000000000426
+      ],
+      "rate_vs_9th5in_range": [
+        0.6756756756756661,
+        0.6756756756757141
+      ],
+      "unique_bt_on_fx": 3,
+      "unique_bt_between_fx": 3,
+      "holds_overlapping": 1,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "1346-grv",
+      "song": "rE:Voltagers",
+      "difficulty": "GRV",
+      "level": 18,
+      "source_url": "https://sdvxindex.com/s/1346/4/",
+      "start": {
+        "id": "chip-full-0601",
+        "kind": "chip",
+        "lane": "BT-B",
+        "measure": 66,
+        "beat_offset": 1.0,
+        "absolute_beat": 261.0,
+        "source_bbox": [
+          67,
+          2060,
+          74,
+          2063
+        ],
+        "source_event_y": 2063,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-B-2063",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 261.0,
+        "seconds_from_chart_start": 102.35294118
+      },
+      "last": {
+        "id": "chip-full-0612",
+        "kind": "chip",
+        "lane": "BT-D",
+        "measure": 66,
+        "beat_offset": 3.5,
+        "absolute_beat": 263.5,
+        "source_bbox": [
+          86,
+          1940,
+          95,
+          1943
+        ],
+        "source_event_y": 1943,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-D-1943",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 263.5,
+        "seconds_from_chart_start": 103.33333333
+      },
+      "sequence": [
+        "B+L+R",
+        "D",
+        "C+L+R",
+        "A",
+        "B+L+R",
+        "D"
+      ],
+      "onsets": 6,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        76.50000053549999,
+        76.50000053549999
+      ],
+      "rate_vs_9th5in_range": [
+        0.6891891940135135,
+        0.6891891940135135
+      ],
+      "unique_bt_on_fx": 2,
+      "unique_bt_between_fx": 2,
+      "holds_overlapping": 0,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "1710-mxm",
+      "song": "The King Of Red",
+      "difficulty": "MXM",
+      "level": 18,
+      "source_url": "https://sdvxindex.com/s/1710/5/",
+      "start": {
+        "id": "chip-full-0330",
+        "kind": "chip",
+        "lane": "BT-B",
+        "measure": 37,
+        "beat_offset": 1.0,
+        "absolute_beat": 147.0,
+        "source_bbox": [
+          67,
+          12236,
+          74,
+          12239
+        ],
+        "source_event_y": 12239,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-B-12239",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 147.0,
+        "seconds_from_chart_start": 45.23076923
+      },
+      "last": {
+        "id": "chip-full-0342",
+        "kind": "chip",
+        "lane": "FX-L",
+        "measure": 38,
+        "beat_offset": 0,
+        "absolute_beat": 150.0,
+        "source_bbox": [
+          56,
+          12092,
+          75,
+          12095
+        ],
+        "source_event_y": 12095,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-FX-L-12095",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 150.0,
+        "seconds_from_chart_start": 46.15384615
+      },
+      "sequence": [
+        "B+L+R",
+        "C",
+        "D+L+R",
+        "C",
+        "B+L+R",
+        "C",
+        "B+D+L+R"
+      ],
+      "onsets": 7,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        97.49999609999983,
+        97.50000243750026
+      ],
+      "rate_vs_9th5in_range": [
+        0.8783783432432418,
+        0.8783784003378402
+      ],
+      "unique_bt_on_fx": 3,
+      "unique_bt_between_fx": 1,
+      "holds_overlapping": 2,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "1809-mxm",
+      "song": "STEEL NEEDLE",
+      "difficulty": "MXM",
+      "level": 18,
+      "source_url": "https://sdvxindex.com/s/1809/5/",
+      "start": {
+        "id": "chip-full-0666",
+        "kind": "chip",
+        "lane": "BT-B",
+        "measure": 83,
+        "beat_offset": 0,
+        "absolute_beat": 328.0,
+        "source_bbox": [
+          67,
+          3644,
+          74,
+          3647
+        ],
+        "source_event_y": 3647,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-B-3647",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 328.0,
+        "seconds_from_chart_start": 96.0
+      },
+      "last": {
+        "id": "chip-full-0678",
+        "kind": "chip",
+        "lane": "BT-D",
+        "measure": 83,
+        "beat_offset": 3.0,
+        "absolute_beat": 331.0,
+        "source_bbox": [
+          87,
+          3500,
+          94,
+          3503
+        ],
+        "source_event_y": 3503,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-D-3503",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 331.0,
+        "seconds_from_chart_start": 96.87804878
+      },
+      "sequence": [
+        "B+L+R",
+        "C",
+        "C+L+R",
+        "A",
+        "D+L+R",
+        "D",
+        "D+L+R"
+      ],
+      "onsets": 7,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        102.4999953875031,
+        102.50000239166522
+      ],
+      "rate_vs_9th5in_range": [
+        0.9234233818693974,
+        0.923423444969957
+      ],
+      "unique_bt_on_fx": 3,
+      "unique_bt_between_fx": 3,
+      "holds_overlapping": 0,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "1822-mxm",
+      "song": "Halloween Is Chaos",
+      "difficulty": "MXM",
+      "level": 18,
+      "source_url": "https://sdvxindex.com/s/1822/5/",
+      "start": {
+        "id": "chip-full-0397",
+        "kind": "chip",
+        "lane": "BT-D",
+        "measure": 71,
+        "beat_offset": 0,
+        "absolute_beat": 280.0,
+        "source_bbox": [
+          87,
+          7676,
+          94,
+          7679
+        ],
+        "source_event_y": 7679,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-D-7679",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 280.0,
+        "seconds_from_chart_start": 85.27918782
+      },
+      "last": {
+        "id": "chip-full-0421",
+        "kind": "chip",
+        "lane": "BT-D",
+        "measure": 72,
+        "beat_offset": 2.0,
+        "absolute_beat": 286.0,
+        "source_bbox": [
+          87,
+          7388,
+          94,
+          7391
+        ],
+        "source_event_y": 7391,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-D-7391",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 286.0,
+        "seconds_from_chart_start": 87.10659898
+      },
+      "sequence": [
+        "D+L+R",
+        "B",
+        "C+L+R",
+        "A",
+        "B+L+R",
+        "D",
+        "A+L+R",
+        "C",
+        "D+L+R",
+        "A",
+        "C+L+R",
+        "B",
+        "D+L+R"
+      ],
+      "onsets": 13,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        98.49999609283635,
+        98.50000256099888
+      ],
+      "rate_vs_9th5in_range": [
+        0.887387352187715,
+        0.8873874104594494
+      ],
+      "unique_bt_on_fx": 4,
+      "unique_bt_between_fx": 4,
+      "holds_overlapping": 1,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "1822-mxm",
+      "song": "Halloween Is Chaos",
+      "difficulty": "MXM",
+      "level": 18,
+      "source_url": "https://sdvxindex.com/s/1822/5/",
+      "start": {
+        "id": "chip-full-0429",
+        "kind": "chip",
+        "lane": "BT-A",
+        "measure": 73,
+        "beat_offset": 0,
+        "absolute_beat": 288.0,
+        "source_bbox": [
+          57,
+          7292,
+          64,
+          7295
+        ],
+        "source_event_y": 7295,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-A-7295",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 288.0,
+        "seconds_from_chart_start": 87.71573604
+      },
+      "last": {
+        "id": "chip-full-0445",
+        "kind": "chip",
+        "lane": "BT-A",
+        "measure": 74,
+        "beat_offset": 0,
+        "absolute_beat": 292.0,
+        "source_bbox": [
+          57,
+          7100,
+          64,
+          7103
+        ],
+        "source_event_y": 7103,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-A-7103",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 292.0,
+        "seconds_from_chart_start": 88.93401015
+      },
+      "sequence": [
+        "A+L+R",
+        "C",
+        "B+L+R",
+        "D",
+        "C+L+R",
+        "A",
+        "D+L+R",
+        "B",
+        "A+L+R"
+      ],
+      "onsets": 9,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        98.49999609282717,
+        98.50000256100807
+      ],
+      "rate_vs_9th5in_range": [
+        0.8873873521876322,
+        0.8873874104595322
+      ],
+      "unique_bt_on_fx": 4,
+      "unique_bt_between_fx": 4,
+      "holds_overlapping": 0,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "1822-mxm",
+      "song": "Halloween Is Chaos",
+      "difficulty": "MXM",
+      "level": 18,
+      "source_url": "https://sdvxindex.com/s/1822/5/",
+      "start": {
+        "id": "chip-full-0457",
+        "kind": "chip",
+        "lane": "BT-D",
+        "measure": 75,
+        "beat_offset": 0,
+        "absolute_beat": 296.0,
+        "source_bbox": [
+          87,
+          6908,
+          94,
+          6911
+        ],
+        "source_event_y": 6911,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-D-6911",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 296.0,
+        "seconds_from_chart_start": 90.15228426
+      },
+      "last": {
+        "id": "chip-full-0473",
+        "kind": "chip",
+        "lane": "BT-D",
+        "measure": 76,
+        "beat_offset": 0,
+        "absolute_beat": 300.0,
+        "source_bbox": [
+          87,
+          6716,
+          94,
+          6719
+        ],
+        "source_event_y": 6719,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-D-6719",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 300.0,
+        "seconds_from_chart_start": 91.37055838
+      },
+      "sequence": [
+        "D+L+R",
+        "B",
+        "C+L+R",
+        "A",
+        "B+L+R",
+        "D",
+        "A+L+R",
+        "C",
+        "D+L+R"
+      ],
+      "onsets": 9,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        98.49999609282717,
+        98.50000256099888
+      ],
+      "rate_vs_9th5in_range": [
+        0.8873873521876322,
+        0.8873874104594494
+      ],
+      "unique_bt_on_fx": 4,
+      "unique_bt_between_fx": 4,
+      "holds_overlapping": 1,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "1829-mxm",
+      "song": "Refrain",
+      "difficulty": "MXM",
+      "level": 18,
+      "source_url": "https://sdvxindex.com/s/1829/5/",
+      "start": {
+        "id": "chip-full-0410",
+        "kind": "chip",
+        "lane": "BT-C",
+        "measure": 38,
+        "beat_offset": 0,
+        "absolute_beat": 154.0,
+        "source_bbox": [
+          77,
+          8252,
+          84,
+          8255
+        ],
+        "source_event_y": 8255,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-C-8255",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 154.0,
+        "seconds_from_chart_start": 56.68711656
+      },
+      "last": {
+        "id": "chip-full-0421",
+        "kind": "chip",
+        "lane": "BT-C",
+        "measure": 38,
+        "beat_offset": 2.5,
+        "absolute_beat": 156.5,
+        "source_bbox": [
+          76,
+          8132,
+          85,
+          8135
+        ],
+        "source_event_y": 8135,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-C-8135",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 156.5,
+        "seconds_from_chart_start": 57.60736196
+      },
+      "sequence": [
+        "C+L+R",
+        "A",
+        "C+L+R",
+        "A",
+        "C+L+R",
+        "C"
+      ],
+      "onsets": 6,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        81.4999998913328,
+        81.49999989133595
+      ],
+      "rate_vs_9th5in_range": [
+        0.7342342332552505,
+        0.7342342332552788
+      ],
+      "unique_bt_on_fx": 1,
+      "unique_bt_between_fx": 2,
+      "holds_overlapping": 0,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "2216-mxm",
+      "song": "テトリス",
+      "difficulty": "MXM",
+      "level": 18,
+      "source_url": "https://sdvxindex.com/s/2216/5/",
+      "start": {
+        "id": "chip-full-0565",
+        "kind": "chip",
+        "lane": "BT-A",
+        "measure": 66,
+        "beat_offset": 1.0,
+        "absolute_beat": 261.0,
+        "source_bbox": [
+          57,
+          7436,
+          64,
+          7439
+        ],
+        "source_event_y": 7439,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-A-7439",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 261.0,
+        "seconds_from_chart_start": 92.11764706
+      },
+      "last": {
+        "id": "chip-full-0600",
+        "kind": "chip",
+        "lane": "BT-B",
+        "measure": 68,
+        "beat_offset": 2.0,
+        "absolute_beat": 270.0,
+        "source_bbox": [
+          67,
+          7004,
+          74,
+          7007
+        ],
+        "source_event_y": 7007,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-B-7007",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 270.0,
+        "seconds_from_chart_start": 95.29411765
+      },
+      "sequence": [
+        "A+L+R",
+        "C",
+        "A+L+R",
+        "C",
+        "D+L+R",
+        "B",
+        "A+D+L+R",
+        "C",
+        "B+L+R",
+        "A+C",
+        "B+D+L+R",
+        "C",
+        "A+L+R",
+        "C",
+        "A+D+L+R",
+        "B",
+        "C+L+R",
+        "D",
+        "B+C+L+R"
+      ],
+      "onsets": 19,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        84.99999914999611,
+        85.00000396666678
+      ],
+      "rate_vs_9th5in_range": [
+        0.7657657581080731,
+        0.7657658015015025
+      ],
+      "unique_bt_on_fx": 7,
+      "unique_bt_between_fx": 4,
+      "holds_overlapping": 5,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "2301-mxm",
+      "song": "マジかる☆doll ユタニケちゃん",
+      "difficulty": "MXM",
+      "level": 18,
+      "source_url": "https://sdvxindex.com/s/2301/5/",
+      "start": {
+        "id": "chip-full-0752",
+        "kind": "chip",
+        "lane": "BT-B",
+        "measure": 68,
+        "beat_offset": 3.5,
+        "absolute_beat": 261.5,
+        "source_bbox": [
+          67,
+          3092,
+          74,
+          3095
+        ],
+        "source_event_y": 3095,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-B-3095",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 261.5,
+        "seconds_from_chart_start": 103.55877558
+      },
+      "last": {
+        "id": "chip-full-0763",
+        "kind": "chip",
+        "lane": "BT-B",
+        "measure": 69,
+        "beat_offset": 2.0,
+        "absolute_beat": 264.0,
+        "source_bbox": [
+          66,
+          2972,
+          75,
+          2975
+        ],
+        "source_event_y": 2975,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-B-2975",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 264.0,
+        "seconds_from_chart_start": 104.2904829
+      },
+      "sequence": [
+        "B+L+R",
+        "C",
+        "B+L+R",
+        "D",
+        "C+L+R",
+        "B+D"
+      ],
+      "onsets": 6,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        102.4999953875031,
+        102.50000239166522
+      ],
+      "rate_vs_9th5in_range": [
+        0.9234233818693974,
+        0.923423444969957
+      ],
+      "unique_bt_on_fx": 2,
+      "unique_bt_between_fx": 3,
+      "holds_overlapping": 1,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "2340-mxm",
+      "song": "Temporal Veil",
+      "difficulty": "MXM",
+      "level": 18,
+      "source_url": "https://sdvxindex.com/s/2340/5/",
+      "start": {
+        "id": "chip-full-0429",
+        "kind": "chip",
+        "lane": "BT-A",
+        "measure": 67,
+        "beat_offset": 1.0,
+        "absolute_beat": 265.0,
+        "source_bbox": [
+          57,
+          8588,
+          64,
+          8591
+        ],
+        "source_event_y": 8591,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-A-8591",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 265.0,
+        "seconds_from_chart_start": 88.33333333
+      },
+      "last": {
+        "id": "chip-full-0443",
+        "kind": "chip",
+        "lane": "BT-C",
+        "measure": 68,
+        "beat_offset": 0.5,
+        "absolute_beat": 268.5,
+        "source_bbox": [
+          76,
+          8420,
+          85,
+          8423
+        ],
+        "source_event_y": 8423,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-C-8423",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 268.5,
+        "seconds_from_chart_start": 89.5
+      },
+      "sequence": [
+        "A+L+R",
+        "B",
+        "C+L+R",
+        "B",
+        "C+L+R",
+        "B",
+        "D+L+R",
+        "C"
+      ],
+      "onsets": 8,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        89.99999820000117,
+        90.00000359999788
+      ],
+      "rate_vs_9th5in_range": [
+        0.8108107945946051,
+        0.8108108432432243
+      ],
+      "unique_bt_on_fx": 3,
+      "unique_bt_between_fx": 2,
+      "holds_overlapping": 1,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "2376-mxm",
+      "song": "Dot to Dot",
+      "difficulty": "MXM",
+      "level": 18,
+      "source_url": "https://sdvxindex.com/s/2376/5/",
+      "start": {
+        "id": "chip-full-0291",
+        "kind": "chip",
+        "lane": "BT-A",
+        "measure": 67,
+        "beat_offset": 3.0,
+        "absolute_beat": 267.0,
+        "source_bbox": [
+          57,
+          5036,
+          64,
+          5039
+        ],
+        "source_event_y": 5039,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-A-5039",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 267.0,
+        "seconds_from_chart_start": 92.06896552
+      },
+      "last": {
+        "id": "chip-full-0303",
+        "kind": "chip",
+        "lane": "BT-A",
+        "measure": 68,
+        "beat_offset": 2.0,
+        "absolute_beat": 270.0,
+        "source_bbox": [
+          57,
+          4892,
+          64,
+          4895
+        ],
+        "source_event_y": 4895,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-A-4895",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 270.0,
+        "seconds_from_chart_start": 93.10344828
+      },
+      "sequence": [
+        "A+L+R",
+        "B",
+        "C+L+R",
+        "D",
+        "C+L+R",
+        "B",
+        "A+D+L+R"
+      ],
+      "onsets": 7,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        86.9999965199996,
+        87.00000156600349
+      ],
+      "rate_vs_9th5in_range": [
+        0.7837837524324289,
+        0.7837837978919234
+      ],
+      "unique_bt_on_fx": 3,
+      "unique_bt_between_fx": 2,
+      "holds_overlapping": 0,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "2386-mxm",
+      "song": "Excelsia",
+      "difficulty": "MXM",
+      "level": 18,
+      "source_url": "https://sdvxindex.com/s/2386/5/",
+      "start": {
+        "id": "chip-full-0901",
+        "kind": "chip",
+        "lane": "BT-C",
+        "measure": 106,
+        "beat_offset": 0,
+        "absolute_beat": 382.0,
+        "source_bbox": [
+          77,
+          4412,
+          84,
+          4415
+        ],
+        "source_event_y": 4415,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-C-4415",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 382.0,
+        "seconds_from_chart_start": 121.91489362
+      },
+      "last": {
+        "id": "chip-full-0912",
+        "kind": "chip",
+        "lane": "BT-B",
+        "measure": 106,
+        "beat_offset": 2.5,
+        "absolute_beat": 384.5,
+        "source_bbox": [
+          66,
+          4292,
+          75,
+          4295
+        ],
+        "source_event_y": 4295,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-B-4295",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 384.5,
+        "seconds_from_chart_start": 122.71276596
+      },
+      "sequence": [
+        "C+L+R",
+        "B",
+        "A+L+R",
+        "B",
+        "C+L+R",
+        "B"
+      ],
+      "onsets": 6,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        93.99999887199431,
+        94.00000476266588
+      ],
+      "rate_vs_9th5in_range": [
+        0.8468468366846335,
+        0.8468468897537467
+      ],
+      "unique_bt_on_fx": 2,
+      "unique_bt_between_fx": 1,
+      "holds_overlapping": 0,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "0220-nabla",
+      "song": "音楽 -壊音楽 mix-",
+      "difficulty": "NABLA",
+      "level": 19,
+      "source_url": "https://sdvxindex.com/s/220/4/",
+      "start": {
+        "id": "chip-full-0699",
+        "kind": "chip",
+        "lane": "BT-A",
+        "measure": 101,
+        "beat_offset": 1.0,
+        "absolute_beat": 401.0,
+        "source_bbox": [
+          57,
+          4893,
+          64,
+          4896
+        ],
+        "source_event_y": 4896,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-A-4896",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 401.0,
+        "seconds_from_chart_start": 89.11111111
+      },
+      "last": {
+        "id": "chip-full-0714",
+        "kind": "chip",
+        "lane": "BT-C",
+        "measure": 102,
+        "beat_offset": 0.5,
+        "absolute_beat": 404.5,
+        "source_bbox": [
+          76,
+          4725,
+          85,
+          4728
+        ],
+        "source_event_y": 4728,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-C-4728",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 404.5,
+        "seconds_from_chart_start": 89.88888889
+      },
+      "sequence": [
+        "A+L+R",
+        "C",
+        "A+L+R",
+        "C",
+        "A+L+R",
+        "C",
+        "A+L+R",
+        "C"
+      ],
+      "onsets": 8,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        134.99998919999612,
+        135.0000013500049
+      ],
+      "rate_vs_9th5in_range": [
+        1.2162161189188843,
+        1.2162162283784228
+      ],
+      "unique_bt_on_fx": 1,
+      "unique_bt_between_fx": 1,
+      "holds_overlapping": 0,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "0220-nabla",
+      "song": "音楽 -壊音楽 mix-",
+      "difficulty": "NABLA",
+      "level": 19,
+      "source_url": "https://sdvxindex.com/s/220/4/",
+      "start": {
+        "id": "chip-full-0760",
+        "kind": "chip",
+        "lane": "BT-D",
+        "measure": 105,
+        "beat_offset": 1.0,
+        "absolute_beat": 417.0,
+        "source_bbox": [
+          87,
+          4125,
+          94,
+          4128
+        ],
+        "source_event_y": 4128,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-D-4128",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 417.0,
+        "seconds_from_chart_start": 92.66666667
+      },
+      "last": {
+        "id": "chip-full-0775",
+        "kind": "chip",
+        "lane": "BT-B",
+        "measure": 106,
+        "beat_offset": 0.5,
+        "absolute_beat": 420.5,
+        "source_bbox": [
+          66,
+          3957,
+          75,
+          3960
+        ],
+        "source_event_y": 3960,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-B-3960",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 420.5,
+        "seconds_from_chart_start": 93.44444444
+      },
+      "sequence": [
+        "D+L+R",
+        "B",
+        "D+L+R",
+        "B",
+        "D+L+R",
+        "B",
+        "D+L+R",
+        "B"
+      ],
+      "onsets": 8,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        135.00000134998766,
+        135.0000013500049
+      ],
+      "rate_vs_9th5in_range": [
+        1.2162162283782672,
+        1.2162162283784228
+      ],
+      "unique_bt_on_fx": 1,
+      "unique_bt_between_fx": 1,
+      "holds_overlapping": 0,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "0610-xcd",
+      "song": "veRtrageS",
+      "difficulty": "XCD",
+      "level": 19,
+      "source_url": "https://sdvxindex.com/s/610/4/",
+      "start": {
+        "measure": 76,
+        "beat_offset": 2.0,
+        "quarter_beat": 302.0,
+        "seconds_from_chart_start": 95.36842105
+      },
+      "last": {
+        "measure": 78,
+        "beat_offset": 1.0,
+        "quarter_beat": 309.0,
+        "seconds_from_chart_start": 97.57894737
+      },
+      "sequence": [
+        "A+D+L+R",
+        "B+C",
+        "C+L+R",
+        "A",
+        "B+L+R",
+        "D",
+        "C+L+R",
+        "B"
+      ],
+      "onsets": 8,
+      "gap_beats": 1.0,
+      "sixteenth_bpm_range": [
+        47.49999904999904,
+        47.50000055416689
+      ],
+      "rate_vs_9th5in_range": [
+        0.42792791936936075,
+        0.4279279329204224
+      ],
+      "unique_bt_on_fx": 3,
+      "unique_bt_between_fx": 4,
+      "holds_overlapping": 14,
+      "knob_connections_overlapping": 5,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "0610-xcd",
+      "song": "veRtrageS",
+      "difficulty": "XCD",
+      "level": 19,
+      "source_url": "https://sdvxindex.com/s/610/4/",
+      "start": {
+        "measure": 79,
+        "beat_offset": 0,
+        "quarter_beat": 312.0,
+        "seconds_from_chart_start": 98.52631579
+      },
+      "last": {
+        "measure": 80,
+        "beat_offset": 1.0,
+        "quarter_beat": 317.0,
+        "seconds_from_chart_start": 100.10526316
+      },
+      "sequence": [
+        "B+L+R",
+        "D",
+        "C+L+R",
+        "A",
+        "B+L+R",
+        "C"
+      ],
+      "onsets": 6,
+      "gap_beats": 1.0,
+      "sixteenth_bpm_range": [
+        47.49999904999904,
+        47.50000055416689
+      ],
+      "rate_vs_9th5in_range": [
+        0.42792791936936075,
+        0.4279279329204224
+      ],
+      "unique_bt_on_fx": 2,
+      "unique_bt_between_fx": 3,
+      "holds_overlapping": 10,
+      "knob_connections_overlapping": 3,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "0709-grv",
+      "song": "月光乱舞",
+      "difficulty": "GRV",
+      "level": 19,
+      "source_url": "https://sdvxindex.com/s/709/4/",
+      "start": {
+        "id": "chip-full-0359",
+        "kind": "chip",
+        "lane": "BT-B",
+        "measure": 56,
+        "beat_offset": 1.0,
+        "absolute_beat": 221.0,
+        "source_bbox": [
+          67,
+          7820,
+          74,
+          7823
+        ],
+        "source_event_y": 7823,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-B-7823",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 221.0,
+        "seconds_from_chart_start": 71.29032258
+      },
+      "last": {
+        "measure": 56,
+        "beat_offset": 3.5,
+        "quarter_beat": 223.5,
+        "seconds_from_chart_start": 72.09677419
+      },
+      "sequence": [
+        "B+L+R",
+        "C",
+        "D+L+R",
+        "C",
+        "B+L+R",
+        "A"
+      ],
+      "onsets": 6,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        92.99999572200024,
+        93.00000148800464
+      ],
+      "rate_vs_9th5in_range": [
+        0.8378377992972995,
+        0.8378378512432851
+      ],
+      "unique_bt_on_fx": 2,
+      "unique_bt_between_fx": 2,
+      "holds_overlapping": 1,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "1496-mxm",
+      "song": "OUTERHEΛVEN",
+      "difficulty": "MXM",
+      "level": 19,
+      "source_url": "https://sdvxindex.com/s/1496/5/",
+      "start": {
+        "id": "chip-full-0364",
+        "kind": "chip",
+        "lane": "BT-C",
+        "measure": 46,
+        "beat_offset": 0,
+        "absolute_beat": 180.0,
+        "source_bbox": [
+          77,
+          13052,
+          84,
+          13055
+        ],
+        "source_event_y": 13055,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-C-13055",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 180.0,
+        "seconds_from_chart_start": 51.42857143
+      },
+      "last": {
+        "id": "chip-full-0411",
+        "kind": "chip",
+        "lane": "BT-A",
+        "measure": 47,
+        "beat_offset": 1.75,
+        "absolute_beat": 185.75,
+        "source_bbox": [
+          56,
+          12776,
+          65,
+          12779
+        ],
+        "source_event_y": 12779,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-A-12779",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 185.75,
+        "seconds_from_chart_start": 53.07142857
+      },
+      "sequence": [
+        "C+L+R",
+        "A",
+        "C+L+R",
+        "A",
+        "C+L+R",
+        "A",
+        "C+L+R",
+        "A",
+        "C+L+R",
+        "A",
+        "C+L+R",
+        "A",
+        "C+L+R",
+        "A",
+        "C+L+R",
+        "A",
+        "C+L+R",
+        "A",
+        "C+L+R",
+        "A",
+        "C+L+R",
+        "A",
+        "C+L+R",
+        "A"
+      ],
+      "onsets": 24,
+      "gap_beats": 0.25,
+      "sixteenth_bpm_range": [
+        209.99997479999496,
+        210.00000420001535
+      ],
+      "rate_vs_9th5in_range": [
+        1.8918916648648196,
+        1.8918919297298682
+      ],
+      "unique_bt_on_fx": 1,
+      "unique_bt_between_fx": 1,
+      "holds_overlapping": 0,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "1496-mxm",
+      "song": "OUTERHEΛVEN",
+      "difficulty": "MXM",
+      "level": 19,
+      "source_url": "https://sdvxindex.com/s/1496/5/",
+      "start": {
+        "id": "chip-full-0419",
+        "kind": "chip",
+        "lane": "BT-B",
+        "measure": 48,
+        "beat_offset": 0,
+        "absolute_beat": 188.0,
+        "source_bbox": [
+          67,
+          12668,
+          74,
+          12671
+        ],
+        "source_event_y": 12671,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-B-12671",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 188.0,
+        "seconds_from_chart_start": 53.71428571
+      },
+      "last": {
+        "id": "chip-full-0466",
+        "kind": "chip",
+        "lane": "BT-D",
+        "measure": 49,
+        "beat_offset": 1.75,
+        "absolute_beat": 193.75,
+        "source_bbox": [
+          86,
+          12392,
+          95,
+          12395
+        ],
+        "source_event_y": 12395,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-D-12395",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 193.75,
+        "seconds_from_chart_start": 55.35714286
+      },
+      "sequence": [
+        "B+L+R",
+        "D",
+        "B+L+R",
+        "D",
+        "B+L+R",
+        "D",
+        "B+L+R",
+        "D",
+        "B+L+R",
+        "D",
+        "B+L+R",
+        "D",
+        "B+L+R",
+        "D",
+        "B+L+R",
+        "D",
+        "B+L+R",
+        "D",
+        "B+L+R",
+        "D",
+        "B+L+R",
+        "D",
+        "B+L+R",
+        "D"
+      ],
+      "onsets": 24,
+      "gap_beats": 0.25,
+      "sixteenth_bpm_range": [
+        209.99997479999496,
+        210.00000420001535
+      ],
+      "rate_vs_9th5in_range": [
+        1.8918916648648196,
+        1.8918919297298682
+      ],
+      "unique_bt_on_fx": 1,
+      "unique_bt_between_fx": 1,
+      "holds_overlapping": 0,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "2010-mxm",
+      "song": "XROSS INFECTION -xiRemix-",
+      "difficulty": "MXM",
+      "level": 19,
+      "source_url": "https://sdvxindex.com/s/2010/5/",
+      "start": {
+        "id": "chip-full-0724",
+        "kind": "chip",
+        "lane": "FX-L",
+        "measure": 92,
+        "beat_offset": 3.0,
+        "absolute_beat": 367.0,
+        "source_bbox": [
+          56,
+          3500,
+          75,
+          3503
+        ],
+        "source_event_y": 3503,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-FX-L-3503",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 367.0,
+        "seconds_from_chart_start": 104.0056918
+      },
+      "last": {
+        "id": "chip-full-0730",
+        "kind": "chip",
+        "lane": "BT-B",
+        "measure": 93,
+        "beat_offset": 2.0,
+        "absolute_beat": 370.0,
+        "source_bbox": [
+          67,
+          3356,
+          74,
+          3359
+        ],
+        "source_event_y": 3359,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-B-3359",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 370.0,
+        "seconds_from_chart_start": 104.8429011
+      },
+      "sequence": [
+        "A+L+R",
+        "C",
+        "B+L+R",
+        "C",
+        "D+L+R",
+        "A",
+        "B+C+L+R"
+      ],
+      "onsets": 7,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        107.4999951624946,
+        107.50000286666723
+      ],
+      "rate_vs_9th5in_range": [
+        0.9684684248873388,
+        0.9684684942942995
+      ],
+      "unique_bt_on_fx": 4,
+      "unique_bt_between_fx": 2,
+      "holds_overlapping": 6,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "2041-mxm",
+      "song": "and After the Merry BADEND",
+      "difficulty": "MXM",
+      "level": 19,
+      "source_url": "https://sdvxindex.com/s/2041/5/",
+      "start": {
+        "id": "chip-full-0431",
+        "kind": "chip",
+        "lane": "BT-C",
+        "measure": 54,
+        "beat_offset": 1.0,
+        "absolute_beat": 178.0,
+        "source_bbox": [
+          77,
+          11131,
+          84,
+          11134
+        ],
+        "source_event_y": 11134,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-C-11134",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 178.0,
+        "seconds_from_chart_start": 65.625
+      },
+      "last": {
+        "id": "chip-full-0447",
+        "kind": "chip",
+        "lane": "BT-C",
+        "measure": 55,
+        "beat_offset": 2.0,
+        "absolute_beat": 182.0,
+        "source_bbox": [
+          77,
+          10939,
+          84,
+          10942
+        ],
+        "source_event_y": 10942,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-C-10942",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 182.0,
+        "seconds_from_chart_start": 66.875
+      },
+      "sequence": [
+        "C+L+R",
+        "B",
+        "C+L+R",
+        "D",
+        "A+L+R",
+        "B",
+        "C+L+R",
+        "B",
+        "C+L+R"
+      ],
+      "onsets": 9,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        96.0,
+        96.0
+      ],
+      "rate_vs_9th5in_range": [
+        0.8648648648648649,
+        0.8648648648648649
+      ],
+      "unique_bt_on_fx": 2,
+      "unique_bt_between_fx": 2,
+      "holds_overlapping": 0,
+      "knob_connections_overlapping": 1,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "2254-mxm",
+      "song": "// If Summer Ever Comes_",
+      "difficulty": "MXM",
+      "level": 19,
+      "source_url": "https://sdvxindex.com/s/2254/5/",
+      "start": {
+        "id": "chip-full-0147",
+        "kind": "chip",
+        "lane": "BT-B",
+        "measure": 34,
+        "beat_offset": 2.0,
+        "absolute_beat": 134.0,
+        "source_bbox": [
+          67,
+          14492,
+          74,
+          14495
+        ],
+        "source_event_y": 14495,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-B-14495",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 134.0,
+        "seconds_from_chart_start": 46.76167076
+      },
+      "last": {
+        "id": "chip-full-0161",
+        "kind": "chip",
+        "lane": "BT-C",
+        "measure": 36,
+        "beat_offset": 1.0,
+        "absolute_beat": 141.0,
+        "source_bbox": [
+          76,
+          14156,
+          85,
+          14159
+        ],
+        "source_event_y": 14159,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-C-14159",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 141.0,
+        "seconds_from_chart_start": 49.03194103
+      },
+      "sequence": [
+        "B+D+L+R",
+        "C",
+        "B+D+L+R",
+        "C",
+        "B+D+L+R",
+        "C",
+        "A+D+L+R",
+        "C"
+      ],
+      "onsets": 8,
+      "gap_beats": 1.0,
+      "sixteenth_bpm_range": [
+        46.249999190624564,
+        46.25000061666736
+      ],
+      "rate_vs_9th5in_range": [
+        0.4166666593749961,
+        0.4166666722222285
+      ],
+      "unique_bt_on_fx": 2,
+      "unique_bt_between_fx": 1,
+      "holds_overlapping": 6,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "2255-mxm",
+      "song": "ØVER《Δ》",
+      "difficulty": "MXM",
+      "level": 19,
+      "source_url": "https://sdvxindex.com/s/2255/5/",
+      "start": {
+        "id": "chip-full-0099",
+        "kind": "chip",
+        "lane": "BT-B",
+        "measure": 9,
+        "beat_offset": 0,
+        "absolute_beat": 32.0,
+        "source_bbox": [
+          67,
+          19243,
+          74,
+          19246
+        ],
+        "source_event_y": 19246,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-B-19246",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 32.0,
+        "seconds_from_chart_start": 17.64879308
+      },
+      "last": {
+        "id": "chip-full-0114",
+        "kind": "chip",
+        "lane": "BT-C",
+        "measure": 9,
+        "beat_offset": 1.75,
+        "absolute_beat": 33.75,
+        "source_bbox": [
+          76,
+          19117,
+          85,
+          19120
+        ],
+        "source_event_y": 19120,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-C-19120",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 33.75,
+        "seconds_from_chart_start": 18.48593593
+      },
+      "sequence": [
+        "B+L+R",
+        "C",
+        "B+L+R",
+        "C",
+        "B+L+R",
+        "C",
+        "B+L+R",
+        "C"
+      ],
+      "onsets": 8,
+      "gap_beats": 0.25,
+      "sixteenth_bpm_range": [
+        124.99999999999896,
+        126.0000095760017
+      ],
+      "rate_vs_9th5in_range": [
+        1.1261261261261168,
+        1.1351352214054207
+      ],
+      "unique_bt_on_fx": 1,
+      "unique_bt_between_fx": 1,
+      "holds_overlapping": 0,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "2255-mxm",
+      "song": "ØVER《Δ》",
+      "difficulty": "MXM",
+      "level": 19,
+      "source_url": "https://sdvxindex.com/s/2255/5/",
+      "start": {
+        "id": "chip-full-0257",
+        "kind": "chip",
+        "lane": "BT-C",
+        "measure": 17,
+        "beat_offset": 0,
+        "absolute_beat": 64.0,
+        "source_bbox": [
+          77,
+          16939,
+          84,
+          16942
+        ],
+        "source_event_y": 16942,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-C-16942",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 64.0,
+        "seconds_from_chart_start": 31.37375151
+      },
+      "last": {
+        "id": "chip-full-0272",
+        "kind": "chip",
+        "lane": "BT-B",
+        "measure": 17,
+        "beat_offset": 1.75,
+        "absolute_beat": 65.75,
+        "source_bbox": [
+          66,
+          16813,
+          75,
+          16816
+        ],
+        "source_event_y": 16816,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-B-16816",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 65.75,
+        "seconds_from_chart_start": 32.04072724
+      },
+      "sequence": [
+        "C+L+R",
+        "B",
+        "C+L+R",
+        "B",
+        "C+L+R",
+        "B",
+        "C+L+R",
+        "B"
+      ],
+      "onsets": 8,
+      "gap_beats": 0.25,
+      "sixteenth_bpm_range": [
+        157.00000209333027,
+        157.9999981040018
+      ],
+      "rate_vs_9th5in_range": [
+        1.4144144332732458,
+        1.4234234063423588
+      ],
+      "unique_bt_on_fx": 1,
+      "unique_bt_between_fx": 1,
+      "holds_overlapping": 0,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "2397-mxm",
+      "song": "ULTRACHARGE",
+      "difficulty": "MXM",
+      "level": 19,
+      "source_url": "https://sdvxindex.com/s/2397/5/",
+      "start": {
+        "id": "chip-full-0251",
+        "kind": "chip",
+        "lane": "BT-D",
+        "measure": 36,
+        "beat_offset": 1.0,
+        "absolute_beat": 141.0,
+        "source_bbox": [
+          87,
+          16268,
+          94,
+          16271
+        ],
+        "source_event_y": 16271,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-D-16271",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 141.0,
+        "seconds_from_chart_start": 38.45454545
+      },
+      "last": {
+        "id": "chip-full-0264",
+        "kind": "chip",
+        "lane": "BT-B",
+        "measure": 36,
+        "beat_offset": 3.5,
+        "absolute_beat": 143.5,
+        "source_bbox": [
+          66,
+          16148,
+          75,
+          16151
+        ],
+        "source_event_y": 16151,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-B-16151",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 143.5,
+        "seconds_from_chart_start": 39.13636364
+      },
+      "sequence": [
+        "D+L+R",
+        "B+C",
+        "A+L+R",
+        "B+C",
+        "D+L+R",
+        "B+C"
+      ],
+      "onsets": 6,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        109.99999706666182,
+        110.00000513333504
+      ],
+      "rate_vs_9th5in_range": [
+        0.9909909645645208,
+        0.9909910372372527
+      ],
+      "unique_bt_on_fx": 2,
+      "unique_bt_between_fx": 1,
+      "holds_overlapping": 0,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "2400-mxm",
+      "song": "Any％",
+      "difficulty": "MXM",
+      "level": 19,
+      "source_url": "https://sdvxindex.com/s/2400/5/",
+      "start": {
+        "id": "chip-full-0582",
+        "kind": "chip",
+        "lane": "BT-D",
+        "measure": 49,
+        "beat_offset": 2.0,
+        "absolute_beat": 194.0,
+        "source_bbox": [
+          87,
+          7004,
+          94,
+          7007
+        ],
+        "source_event_y": 7007,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-D-7007",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 194.0,
+        "seconds_from_chart_start": 74.14012739
+      },
+      "last": {
+        "id": "chip-full-0595",
+        "kind": "chip",
+        "lane": "BT-B",
+        "measure": 49,
+        "beat_offset": 3.666667,
+        "absolute_beat": 195.66666667,
+        "source_bbox": [
+          66,
+          6924,
+          75,
+          6927
+        ],
+        "source_event_y": 6927,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-B-6927",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 195.666667,
+        "seconds_from_chart_start": 74.77707019
+      },
+      "sequence": [
+        "D+L+R",
+        "A+C",
+        "B+L+R",
+        "A+D",
+        "C+L+R",
+        "B"
+      ],
+      "onsets": 6,
+      "gap_beats": 0.3333330000000103,
+      "sixteenth_bpm_range": [
+        117.74976432384884,
+        117.75012481513141
+      ],
+      "rate_vs_9th5in_range": [
+        1.0608086876022418,
+        1.0608119352714542
+      ],
+      "unique_bt_on_fx": 3,
+      "unique_bt_between_fx": 3,
+      "holds_overlapping": 0,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "2407-mxm",
+      "song": "覚帝神刻",
+      "difficulty": "MXM",
+      "level": 19,
+      "source_url": "https://sdvxindex.com/s/2407/5/",
+      "start": {
+        "id": "chip-full-1014",
+        "kind": "chip",
+        "lane": "BT-C",
+        "measure": 118,
+        "beat_offset": 0,
+        "absolute_beat": 462.0,
+        "source_bbox": [
+          77,
+          1340,
+          84,
+          1343
+        ],
+        "source_event_y": 1343,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-C-1343",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 462.0,
+        "seconds_from_chart_start": 115.5
+      },
+      "last": {
+        "measure": 120,
+        "beat_offset": 0,
+        "quarter_beat": 470.0,
+        "seconds_from_chart_start": 117.5
+      },
+      "sequence": [
+        "C+L+R",
+        "B",
+        "C+L+R",
+        "B",
+        "C+L+R",
+        "B",
+        "C+L+R",
+        "B",
+        "C+L+R",
+        "B",
+        "C+L+R",
+        "B",
+        "C+L+R",
+        "B",
+        "C+L+R",
+        "B",
+        "C+L+R",
+        "B",
+        "C+L+R",
+        "B",
+        "C+L+R",
+        "B",
+        "C+L+R",
+        "B",
+        "C+L+R",
+        "B",
+        "C+L+R",
+        "B",
+        "C+L+R",
+        "B",
+        "C+L+R",
+        "B",
+        "B+C+L+R"
+      ],
+      "onsets": 33,
+      "gap_beats": 0.25,
+      "sixteenth_bpm_range": [
+        240.0,
+        240.0
+      ],
+      "rate_vs_9th5in_range": [
+        2.1621621621621623,
+        2.1621621621621623
+      ],
+      "unique_bt_on_fx": 2,
+      "unique_bt_between_fx": 1,
+      "holds_overlapping": 4,
+      "knob_connections_overlapping": 2,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "2415-mxm",
+      "song": "Trinity ∇urst",
+      "difficulty": "MXM",
+      "level": 19,
+      "source_url": "https://sdvxindex.com/s/2415/5/",
+      "start": {
+        "id": "chip-full-0037",
+        "kind": "chip",
+        "lane": "BT-A",
+        "measure": 11,
+        "beat_offset": 1.5,
+        "absolute_beat": 41.5,
+        "source_bbox": [
+          57,
+          18740,
+          64,
+          18743
+        ],
+        "source_event_y": 18743,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-A-18743",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 41.5,
+        "seconds_from_chart_start": 11.85714286
+      },
+      "last": {
+        "id": "chip-full-0048",
+        "kind": "chip",
+        "lane": "BT-B",
+        "measure": 12,
+        "beat_offset": 0,
+        "absolute_beat": 44.0,
+        "source_bbox": [
+          66,
+          18620,
+          75,
+          18623
+        ],
+        "source_event_y": 18623,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-B-18623",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 44.0,
+        "seconds_from_chart_start": 12.57142857
+      },
+      "sequence": [
+        "A+L+R",
+        "B",
+        "C+L+R",
+        "B",
+        "A+L+R",
+        "B+C"
+      ],
+      "onsets": 6,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        104.99999475000077,
+        105.00000209999985
+      ],
+      "rate_vs_9th5in_range": [
+        0.9459458986486555,
+        0.9459459648648635
+      ],
+      "unique_bt_on_fx": 2,
+      "unique_bt_between_fx": 2,
+      "holds_overlapping": 0,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "2415-mxm",
+      "song": "Trinity ∇urst",
+      "difficulty": "MXM",
+      "level": 19,
+      "source_url": "https://sdvxindex.com/s/2415/5/",
+      "start": {
+        "id": "chip-full-0063",
+        "kind": "chip",
+        "lane": "BT-D",
+        "measure": 13,
+        "beat_offset": 1.5,
+        "absolute_beat": 49.5,
+        "source_bbox": [
+          87,
+          18356,
+          94,
+          18359
+        ],
+        "source_event_y": 18359,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-D-18359",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 49.5,
+        "seconds_from_chart_start": 14.14285714
+      },
+      "last": {
+        "id": "chip-full-0074",
+        "kind": "chip",
+        "lane": "BT-B",
+        "measure": 14,
+        "beat_offset": 0,
+        "absolute_beat": 52.0,
+        "source_bbox": [
+          66,
+          18236,
+          75,
+          18239
+        ],
+        "source_event_y": 18239,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-B-18239",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 52.0,
+        "seconds_from_chart_start": 14.85714286
+      },
+      "sequence": [
+        "D+L+R",
+        "C",
+        "B+L+R",
+        "C",
+        "D+L+R",
+        "B+C"
+      ],
+      "onsets": 6,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        104.99999475000077,
+        105.00000209999985
+      ],
+      "rate_vs_9th5in_range": [
+        0.9459458986486555,
+        0.9459459648648635
+      ],
+      "unique_bt_on_fx": 2,
+      "unique_bt_between_fx": 2,
+      "holds_overlapping": 0,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    },
+    {
+      "chart_key": "2406-mxm",
+      "song": "サイハテ",
+      "difficulty": "MXM",
+      "level": 20,
+      "source_url": "https://sdvxindex.com/s/2406/5/",
+      "start": {
+        "id": "chip-full-0776",
+        "kind": "chip",
+        "lane": "BT-C",
+        "measure": 86,
+        "beat_offset": 0,
+        "absolute_beat": 340.0,
+        "source_bbox": [
+          77,
+          5564,
+          84,
+          5567
+        ],
+        "source_event_y": 5567,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-C-5567",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 340.0,
+        "seconds_from_chart_start": 91.89189189
+      },
+      "last": {
+        "id": "chip-full-0787",
+        "kind": "chip",
+        "lane": "BT-D",
+        "measure": 86,
+        "beat_offset": 2.5,
+        "absolute_beat": 342.5,
+        "source_bbox": [
+          86,
+          5444,
+          95,
+          5447
+        ],
+        "source_event_y": 5447,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-D-5447",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 342.5,
+        "seconds_from_chart_start": 92.56756757
+      },
+      "sequence": [
+        "C+L+R",
+        "B",
+        "D+L+R",
+        "C",
+        "B+L+R",
+        "D"
+      ],
+      "onsets": 6,
+      "gap_beats": 0.5,
+      "sixteenth_bpm_range": [
+        110.99999600399792,
+        111.00000421800445
+      ],
+      "rate_vs_9th5in_range": [
+        0.9999999639999814,
+        1.0000000380000402
+      ],
+      "unique_bt_on_fx": 3,
+      "unique_bt_between_fx": 3,
+      "holds_overlapping": 1,
+      "knob_connections_overlapping": 0,
+      "review_status": "pending_user"
+    }
+  ]
+}

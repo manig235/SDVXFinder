@@ -1,0 +1,30 @@
+<div id="sdvxindex-native-simplification">
+  <style>
+    #sdvxindex-native-simplification .comparison {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:16px;}
+    #sdvxindex-native-simplification .comparison img {display:block;width:100%;max-width:220px;height:auto;margin-inline:auto;}
+    #sdvxindex-native-simplification .caption {min-height:44px;}
+    #sdvxindex-native-simplification .source-label {margin-top:12px;overflow-wrap:anywhere;}
+    @media(max-width:420px){#sdvxindex-native-simplification .comparison{gap:8px;}}
+  </style>
+  <h3 class="heading">DaisyCutter · 사이트 간략화</h3>
+  <div class="text-small">SDVX INDEX 제공 레이어 · 아래 → 위</div>
+  <div class="viz-controls"><label class="form-label">비교 구간<select class="form-select window-select" aria-label="비교할 마디"></select></label></div>
+  <div class="comparison">
+    <div><div class="caption">일반 노브</div><img class="normal-image" alt="일반 노브 채보"></div>
+    <div><div class="caption">사이트 간략화 노브</div><img class="simplified-image" alt="사이트가 제공한 간략화 노브 채보"></div>
+  </div>
+  <div class="text-small source-label" aria-live="polite"></div>
+  <script type="application/json" class="site-data">__SITE_DATA__</script>
+  <script>
+  (()=>{
+    const root=document.getElementById('sdvxindex-native-simplification'),data=JSON.parse(root.querySelector('.site-data').textContent),select=root.querySelector('.window-select');
+    let index=Math.max(0,data.windows.findIndex(w=>w.first===37)),lastLocalChange=0;
+    root.querySelector('.heading').textContent=`${data.song} · 사이트 간략화`;
+    for(const [i,w] of data.windows.entries()){const o=document.createElement('option');o.value=i;o.textContent=w.first===w.last?`${w.first}마디`:`${w.first}–${w.last}마디`;select.appendChild(o);}
+    function draw(){const w=data.windows[index];select.value=String(index);for(const mode of ['normal','simplified']){const img=root.querySelector(`.${mode}-image`);img.src=w[mode];img.alt=`${data.song} ${w.first}–${w.last}마디 ${mode==='normal'?'일반':'사이트 간략화'} 채보`;}root.querySelector('.source-label').textContent=`${w.first}–${w.last}마디 · 전곡 ${data.source_measure_count}마디 비교 가능`;}
+    function save(){const w=data.windows[index];lastLocalChange=Date.now();window.openai?.setWidgetState?.({modelContent:{song:data.song,analysis:'SDVX INDEX native simplified PNG comparison',measures:[w.first,w.last],source_mode:'simplified.normal'},privateContent:{index,savedAt:lastLocalChange}})?.catch(()=>{});}
+    function restore(state){const p=state?.privateContent;if(p&&lastLocalChange&&(p.savedAt||0)<lastLocalChange)return;if(p&&Number.isInteger(p.index)&&p.index>=0&&p.index<data.windows.length)index=p.index;draw();}
+    select.addEventListener('change',()=>{index=Number(select.value);draw();save();});window.addEventListener('openai:set_globals',e=>{if(e.detail?.globals?.widgetState)restore(e.detail.globals.widgetState);});restore(window.openai?.widgetState);
+  })();
+  </script>
+</div>

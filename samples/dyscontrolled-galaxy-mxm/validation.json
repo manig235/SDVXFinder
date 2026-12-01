@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0",
+  "status": "automatically_validated_pending_human_review",
+  "source_coverage": "entire_rendered_chart",
+  "source_chip_count": 1118,
+  "extracted_chip_count": 1118,
+  "source_chip_count_matches": true,
+  "calibration": {
+    "printed_measure_labels_exactly_decoded": 112,
+    "all_complete_measures_regular_quarter_spacing": true,
+    "consecutive_measure_labels_verified": true,
+    "beat_point_roundtrips": 1519,
+    "maximum_absolute_beat_roundtrip_error": 0.0,
+    "tempo_labels_exactly_decoded": 1
+  },
+  "button_checks": {
+    "chip_template_scan_matches": true,
+    "hold_template_scan_matches": true,
+    "unassigned_chip_pixels": 0,
+    "unassigned_hold_pixels": 0,
+    "excluded_source_runs_without_owned_event_match": []
+  },
+  "knob_checks": {
+    "columns": 23,
+    "counts": {
+      "slams": 194,
+      "paths": 144,
+      "moves": 65,
+      "connections": 50
+    },
+    "issues_by_kind": {
+      "post_slam_motion_onset_ambiguous": 2
+    },
+    "unresolved_slam_directions": 0,
+    "maximum_simplification_residual_px": 1.1875,
+    "maximum_raw_rendered_center_residual_px": 1.1875,
+    "extrapolated_post_slam_paths": 1,
+    "ambiguous_post_slam_motion_onsets": 2,
+    "unrepresented_source_rows": 0,
+    "source_nonempty_rows": 9888,
+    "range_slam_counts": {
+      "35-40": 6,
+      "55-60": 1,
+      "91-100": 0,
+      "116-120": 0
+    },
+    "independent_icon_coverage": {
+      "owned_icons": 93,
+      "matched_path_start": 20,
+      "matched_slam": 73
+    },
+    "all_pending_user_review": true
+  },
+  "structural_errors": [],
+  "summary": {
+    "chips": 1118,
+    "holds": 90,
+    "slams": 194,
+    "knob_paths": 144,
+    "knob_moves": 65,
+    "knob_connections": 50,
+    "rendered_measures": 90,
+    "rendered_timeline_seconds": 133.136646,
+    "last_observed_action_seconds": 129.689441
+  },
+  "human_review_required": [
+    {
+      "kind": "post_slam_motion_onset_ambiguous",
+      "measure": 39,
+      "beat_offset": 0.0,
+      "knob": "right",
+      "detail": {
+        "slam_time": {
+          "measure": 39,
+          "beat_offset": 0.0
+        },
+        "interior_fit": {
+          "slope_position_per_pixel_y": -0.00527882797731569,
+          "through_y": 168,
+          "fit_residual_px": 0.44108695652174046,
+          "extrapolated_endpoint_error_px": 1.390326086956525,
+          "basis": "straight_interior_trace_extrapolated_to_slam_time"
+        },
+        "decision": "Measured geometry retained; actual pause versus renderer end-cap timing needs user review."
+      }
+    },
+    {
+      "kind": "post_slam_motion_onset_ambiguous",
+      "measure": 55,
+      "beat_offset": 0.0,
+      "knob": "left",
+      "detail": {
+        "slam_time": {
+          "measure": 55,
+          "beat_offset": 0.0
+        },
+        "interior_fit": {
+          "slope_position_per_pixel_y": 0.006129489603024576,
+          "through_y": 360,
+          "fit_residual_px": 0.38673913043478914,
+          "extrapolated_endpoint_error_px": 1.7044565217391394,
+          "basis": "straight_interior_trace_extrapolated_to_slam_time"
+        },
+        "decision": "Measured geometry retained; actual pause versus renderer end-cap timing needs user review."
+      }
+    }
+  ],
+  "limitations": [
+    "No official playable chart file was obtained; this is a complete transcription of the retrieved PNG layers.",
+    "Final empty tail full meter and audio synchronization are unconfirmed.",
+    "Source chain count differs from physical hold/path object counts.",
+    "No hand assignment, numerical difficulty weight, or universal chart ranking was inferred.",
+    "Only listed pattern observations have concrete event evidence; automated detections may not capture musical phrase boundaries."
+  ],
+  "source_files": [
+    {
+      "path": "source/buttons_normal.png",
+      "sha256": "9606b12001895ef56544e62f47b031adf6fd1d1dac91d3bf8236d9849cef43df",
+      "bytes": 27147
+    },
+    {
+      "path": "source/holds_normal.png",
+      "sha256": "56736377198babef98e3047c2469452ac30bebdbbf447f834362638a61bbbaf8",
+      "bytes": 17078
+    },
+    {
+      "path": "source/inspect-first.png",
+      "sha256": "15a457226ca2c365b0b99badefed6ef197ab828da0757329edc87ecc7701db9d",
+      "bytes": 63854
+    },
+    {
+      "path": "source/inspect-tail-text.png",
+      "sha256": "ef0e61a555ba2d3b4fde1ba829fc5caf9147cac6fc5103ea94120e98a1037bf1",
+      "bytes": 2754
+    },
+    {
+      "path": "source/lane.png",
+      "sha256": "baa25935a6b358e932f51d4183e9121090b36b5fb51d62b71e35dcd1f7321778",
+      "bytes": 16416
+    },
+    {
+      "path": "source/laser_left_icon_normal.png",
+      "sha256": "56c99170cefe442994b7ee9feb8ddd265a186c02531f214133925436b9073705",
+      "bytes": 23695
+    },
+    {
+      "path": "source/laser_left_normal.png",
+      "sha256": "530b63276f0ef57a1111ca0be9c8012dbc16ab95b016b0d21bb5058d21bd4b81",
+      "bytes": 109933
+    },
+    {
+      "path": "source/laser_right_icon_normal.png",
+      "sha256": "4de7d2e30825cdc2db961da6caf344104082871947ffcd0448bf46ce62a03ffb",
+      "bytes": 22850
+    },
+    {
+      "path": "source/laser_right_normal.png",
+      "sha256": "60210096d1497d7ddb039b7b47714f177cdd1623cb353efb2d1fc4e52c676276",
+      "bytes": 104305
+    },
+    {
+      "path": "source/text_normal.png",
+      "sha256": "9e7ba801ca379f517c7e79bdcf0f918b0c424d0381463e0c82b0af79f060b29c",
+      "bytes": 16944
+    }
+  ]
+}

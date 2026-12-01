@@ -1,0 +1,10 @@
+28개 일치 / 후보 28개 / 0.3963초 / 색인 세대 2291
+凌天滅狐 MXM 101:0–101:2 | 입력속도비 0.995~0.995 | exact_structure | pending_user
+  BPM 285.0의 16분 간격으로 환산
+  실제 입력 간격 52.631~52.632 ms
+  2395-mxm | https://sdvxindex.com/s/2395/5/ | corpus\charts\2395-mxm\full\chart-full.json
+凌天滅狐 MXM 101:2–102:0 | 입력속도비 0.995~0.995 | exact_structure | pending_user
+  BPM 285.0의 16분 간격으로 환산
+  실제 입력 간격 52.631~52.632 ms
+  2395-mxm | https://sdvxindex.com/s/2395/5/ | corpus\charts\2395-mxm\full\chart-full.json
+마디 뒤 숫자는 0부터 세는 4분음표 오프셋. 느린 입력만으로 난도·연습 효과를 확정하지 않습니다.

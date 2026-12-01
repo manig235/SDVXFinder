@@ -1,0 +1,288 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-10-24",
+  "timezone": "Asia/Seoul",
+  "scope": "Independent normalized/raw preservation, time, metrics, SQL and actual report interaction QA; this does not validate difficulty or raster interpretation.",
+  "reproduce": "node tools/check_db_report.cjs",
+  "started_utc": "2026-10-23T17:18:11.945Z",
+  "input_sha256": {
+    "db/sdvx-patterns.sqlite": "a2118b59382a1e471b9166074232999e86c2e516e0c4fccec4dac621e958e59d",
+    "db/report.html": "65db653481364c366c8419b8da7681c0ec84d93c2cf26907d1f663f1a60ea136",
+    "db/queries.sql": "9aec4065a2b1853c9f9fdbd2116b79f48e15cf46dd04b153cfa51a3bad726545",
+    "tools/build_chart_db.py": "454e6facdb85acb069bd19e97511c961ad7586f086e0f287bc03fce71c8483f3",
+    "tools/chart_metrics.py": "76e5760695cf28ded758e27357b4e871eedbad29817d502233d949627a3d7384",
+    "tools/db-report-template.html": "e2027f99505c230bdc6c0f9e0689eba4b402210f4a15c6b7033bc091d853fb1f",
+    "samples/daisycutter-mxm/full/chart-full.json": "45ced4d7b08c10dbdf6fc87fa4ef734bacb24dc4994c87ac052cef5b73fec72a",
+    "samples/daisycutter-mxm/song.json": "6d63897d64d2f9b384fbf4def15e6eb622b7e5be370472de98b8d52d194c346a",
+    "samples/daisycutter-mxm/analysis.json": "de6869989745b434b61d1ffb3e4189459e81abd3a5d87e1fd107805d22a21610",
+    "samples/daisycutter-mxm/metrics.json": "c6e5954deb55215af1f5d07c56caaa6043b266bf06aecddfea177b52e291f6a8",
+    "samples/dyscontrolled-galaxy-mxm/full/chart-full.json": "417d8022df575e6f9adc0d54e5fa26baeca24874c4c2530fcafccc109a956acf",
+    "samples/dyscontrolled-galaxy-mxm/song.json": "a8aaf6bc3e2ea1d89253524c1ceeff9ca32748f22546a2412b0981aefd74a29e",
+    "samples/dyscontrolled-galaxy-mxm/analysis.json": "98379405db04eacd3d5a2e0d16000dbd2a1a581a9da2de49296e667484505463",
+    "samples/dyscontrolled-galaxy-mxm/metrics.json": "909703d67824f1f0d1649eded204574b7054f0a1f0c62fd3f8173b906cb7113d",
+    "samples/bi-mxm/full/chart-full.json": "2e34d46131b2e47d796bb05086ef09edd21c1c62b4d7c351c595ca9b5cb12ab8",
+    "samples/bi-mxm/song.json": "0a7bdf1632a1d263d5145354318f0c7dddc11ebb5bca2f78386d489fe7e5c748",
+    "samples/bi-mxm/analysis.json": "f236453d7f2c5f4517ea7be7b433268bf83d624c2115b9ba07f61576121581cb",
+    "samples/bi-mxm/metrics.json": "16fcdfc0718b8ac1dabddfe3ea07e90a5409135c6aa4de8617ce47195c7d8a29",
+    "samples/chrono-diver-pendulums-mxm/full/chart-full.json": "811a139a191793bc86101acf836b1c84b315f390b9a737c3f498a644b207ea1c",
+    "samples/chrono-diver-pendulums-mxm/song.json": "462efd0ed0da14faead5f531420f0e4e6791549bedcd5975c8ed25f8c7026264",
+    "samples/chrono-diver-pendulums-mxm/analysis.json": "48e834cd1a50153d6801a6cbe1094e4ea822949e4eebf407e2e7178f8c353c9a",
+    "samples/chrono-diver-pendulums-mxm/metrics.json": "9c4d567d1a1274019efb20c93e1a44465390f570792fba2839545f651227be86"
+  },
+  "database": {
+    "status": "pass",
+    "sqlite_integrity": "ok",
+    "foreign_key_errors": [],
+    "table_counts": {
+      "charts": 4,
+      "events": 6032,
+      "knob_points": 2293,
+      "measure_features": 379,
+      "measures": 379,
+      "patterns": 28,
+      "sources": 52,
+      "tempo_events": 4
+    },
+    "charts": [
+      {
+        "key": "daisycutter-mxm",
+        "event_counts": {
+          "knob_path": 381,
+          "knob_move": 279,
+          "knob_connection": 66,
+          "slam": 442,
+          "chip": 253,
+          "hold": 59
+        },
+        "measures": 96,
+        "knob_points": 1220,
+        "sources": 14,
+        "button_starts": 312
+      },
+      {
+        "key": "dyscontrolled-galaxy-mxm",
+        "event_counts": {
+          "knob_path": 144,
+          "knob_move": 65,
+          "knob_connection": 50,
+          "slam": 194,
+          "chip": 1118,
+          "hold": 90
+        },
+        "measures": 90,
+        "knob_points": 387,
+        "sources": 10,
+        "button_starts": 1208
+      },
+      {
+        "key": "bi-mxm",
+        "event_counts": {
+          "slam": 289,
+          "knob_path": 212,
+          "knob_connection": 83,
+          "knob_move": 32,
+          "chip": 769,
+          "hold": 62
+        },
+        "measures": 89,
+        "knob_points": 482,
+        "sources": 11,
+        "button_starts": 831
+      },
+      {
+        "key": "chrono-diver-pendulums-mxm",
+        "event_counts": {
+          "knob_path": 76,
+          "knob_move": 26,
+          "knob_connection": 27,
+          "slam": 106,
+          "chip": 1100,
+          "hold": 109
+        },
+        "measures": 104,
+        "knob_points": 204,
+        "sources": 17,
+        "button_starts": 1209
+      }
+    ],
+    "checks": {
+      "sqlite_integrity": 1,
+      "sqlite_foreign_keys": 1,
+      "chart_keys": 1,
+      "whole_chart_lossless": 4,
+      "metadata_lossless": 4,
+      "analysis_lossless": 4,
+      "metrics_file_reproducible": 4,
+      "measure_count": 4,
+      "measure_lossless": 379,
+      "measure_columns": 379,
+      "tempo_lossless": 4,
+      "unique_event_ids": 4,
+      "event_count": 4,
+      "event_id_exists": 6032,
+      "event_geometry_quality_provenance_lossless": 6032,
+      "event_columns": 6032,
+      "point_measure_exists": 8460,
+      "point_finite_time": 8460,
+      "point_measure_bounds": 8460,
+      "point_measure_time": 8460,
+      "point_tempo_integral": 8460,
+      "event_positive_duration": 1761,
+      "knob_points_lossless": 813,
+      "knob_points_sequence": 813,
+      "knob_points_time_order": 813,
+      "knob_point_columns": 2293,
+      "move_path_reference": 402,
+      "connection_reference": 1447,
+      "knob_point_count": 4,
+      "feature_lossless": 4,
+      "independent_measure_features": 379,
+      "patterns_labels_evidence_status_lossless": 4,
+      "pattern_range": 28,
+      "source_inventory_complete": 4,
+      "source_sha256_and_bytes": 52,
+      "sql_queries_complete": 1,
+      "sql_example_count": 1
+    },
+    "query_examples": [
+      {
+        "index": 1,
+        "row_count": 24,
+        "columns": [
+          "chart_key",
+          "title",
+          "source_level",
+          "kind",
+          "object_count"
+        ]
+      },
+      {
+        "index": 2,
+        "row_count": 4,
+        "columns": [
+          "title",
+          "measure",
+          "button_start_count",
+          "button_start_rate"
+        ]
+      },
+      {
+        "index": 3,
+        "row_count": 118,
+        "columns": [
+          "id",
+          "kind",
+          "lane",
+          "start_measure",
+          "start_beat",
+          "end_measure",
+          "end_beat",
+          "raw_json"
+        ]
+      },
+      {
+        "index": 4,
+        "row_count": 13,
+        "columns": [
+          "title",
+          "start_measure",
+          "end_measure",
+          "primary_label",
+          "secondary_json"
+        ]
+      },
+      {
+        "index": 5,
+        "row_count": 204,
+        "columns": [
+          "title",
+          "path_id",
+          "seq",
+          "measure",
+          "beat_offset",
+          "position"
+        ]
+      }
+    ],
+    "error_count": 0,
+    "errors": []
+  },
+  "viewer": {
+    "status": "pass",
+    "browser": "155.0.8059.85",
+    "headless": true,
+    "source": "local file URL",
+    "chart_interactions": [
+      {
+        "key": "daisycutter-mxm",
+        "selection": true,
+        "metric_axes": [
+          "button_start_rate",
+          "slam_count",
+          "button_move_count",
+          "button_slam_count"
+        ],
+        "hover": true,
+        "row_selection": true,
+        "rows": 96,
+        "embedded_data_matches_source": true,
+        "screenshot": "report-qa-daisycutter-mxm.png"
+      },
+      {
+        "key": "dyscontrolled-galaxy-mxm",
+        "selection": true,
+        "metric_axes": [
+          "button_start_rate",
+          "slam_count",
+          "button_move_count",
+          "button_slam_count"
+        ],
+        "hover": true,
+        "row_selection": true,
+        "rows": 90,
+        "embedded_data_matches_source": true,
+        "screenshot": "report-qa-dyscontrolled-galaxy-mxm.png"
+      },
+      {
+        "key": "bi-mxm",
+        "selection": true,
+        "metric_axes": [
+          "button_start_rate",
+          "slam_count",
+          "button_move_count",
+          "button_slam_count"
+        ],
+        "hover": true,
+        "row_selection": true,
+        "rows": 89,
+        "embedded_data_matches_source": true,
+        "screenshot": "report-qa-bi-mxm.png"
+      },
+      {
+        "key": "chrono-diver-pendulums-mxm",
+        "selection": true,
+        "metric_axes": [
+          "button_start_rate",
+          "slam_count",
+          "button_move_count",
+          "button_slam_count"
+        ],
+        "hover": true,
+        "row_selection": true,
+        "rows": 104,
+        "embedded_data_matches_source": true,
+        "screenshot": "report-qa-chrono-diver-pendulums-mxm.png"
+      }
+    ],
+    "javascript_errors": [],
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "horizontal_document_overflow": false,
+      "screenshot": "report-qa-mobile.png"
+    }
+  },
+  "changed_during_audit": [],
+  "status": "pass",
+  "completed_utc": "2026-10-23T17:18:15.162Z"
+}

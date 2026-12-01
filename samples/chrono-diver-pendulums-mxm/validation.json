@@ -1,0 +1,73 @@
+{
+  "review_status": "pending_user",
+  "source_chip_count": 1100,
+  "extracted_chips": 1100,
+  "chip_count_matches_source": true,
+  "pixel_audit": {
+    "chip": {
+      "qualified_pixels": 36213,
+      "assigned_pixels": 36213,
+      "unassigned_pixels": 0
+    },
+    "hold": {
+      "qualified_pixels": 70704,
+      "assigned_pixels": 70704,
+      "unassigned_pixels": 0
+    }
+  },
+  "printed_measure_labels_verified": 104,
+  "grid_interval_histogram": {
+    "48": 415
+  },
+  "bpm_labels_verified": [
+    {
+      "measure": 1,
+      "beat_offset": 0.0,
+      "quarter_beat": 0,
+      "seconds_from_chart_start": 0.0,
+      "bpm": 196,
+      "source_y": 19967,
+      "evidence": "printed_color_glyph_exact_match"
+    }
+  ],
+  "summary": {
+    "chips": 1100,
+    "holds": 109,
+    "slams": 106,
+    "knob_paths": 76,
+    "knob_moves": 26,
+    "knob_connections": 27,
+    "rendered_measures": 104
+  },
+  "knob_validation": {
+    "columns": 1,
+    "counts": {
+      "slams": 106,
+      "paths": 76,
+      "moves": 26,
+      "connections": 27
+    },
+    "issues_by_kind": {
+      "post_slam_motion_onset_ambiguous": 2
+    },
+    "unresolved_slam_directions": 0,
+    "maximum_simplification_residual_px": 1.0,
+    "maximum_raw_rendered_center_residual_px": 1.0,
+    "extrapolated_post_slam_paths": 0,
+    "ambiguous_post_slam_motion_onsets": 2,
+    "unrepresented_source_rows": 0,
+    "source_nonempty_rows": 11460,
+    "range_slam_counts": {
+      "35-40": 6,
+      "55-60": 2,
+      "91-100": 1,
+      "116-120": 0
+    },
+    "independent_icon_coverage": {
+      "owned_icons": 43,
+      "matched_slam": 38,
+      "matched_path_start": 5
+    },
+    "all_pending_user_review": true
+  }
+}

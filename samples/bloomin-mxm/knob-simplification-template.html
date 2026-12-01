@@ -1,0 +1,112 @@
+<div id="bloomin-knob-simplification">
+  <style>
+    #bloomin-knob-simplification .compare {display:grid;grid-template-columns:126px minmax(0,1fr);gap:12px;margin-top:16px;}
+    #bloomin-knob-simplification .source,#bloomin-knob-simplification .directions {display:block;width:100%;height:454px;}
+    #bloomin-knob-simplification .directions text {fill:var(--foreground);font-size:12px;}
+    #bloomin-knob-simplification .legend {display:flex;flex-wrap:wrap;gap:12px;margin:12px 0;}
+    #bloomin-knob-simplification .caption {min-height:44px;}
+    #bloomin-knob-simplification .readout {min-height:44px;overflow-wrap:anywhere;}
+    #bloomin-knob-simplification .motion-line {fill:none;stroke-width:3;stroke-linejoin:round;stroke-linecap:round;}
+    @media(max-width:480px){#bloomin-knob-simplification .compare{grid-template-columns:92px minmax(0,1fr);gap:8px;}}
+  </style>
+  <h3>노브 간략화 · 사선 흐름</h3>
+  <div class="text-small">같은 방향 사선 사이의 반대 직각만 유지 · 아래 → 위</div>
+  <div class="viz-controls">
+    <label class="form-label">예시<select class="form-select example-select" aria-label="노브 예시"></select></label>
+  </div>
+  <div class="legend text-small"><span>사선 · 돌리는 방향</span><span>가로 꺾임 · 역방향 직각 끼움</span></div>
+  <div class="compare">
+    <div><div class="text-small caption">원본</div><svg class="source" role="img" aria-label="선택 구간의 원본 노브 모양"></svg></div>
+    <div><div class="text-small caption">간략화 · 방향을 표현한 선</div><svg class="directions" role="img" aria-label="방향이 맞는 직각을 흡수한 왼쪽과 오른쪽 노브의 사선 흐름"></svg></div>
+  </div>
+  <label class="form-label">시점 <span class="time-value tabular-nums"></span><input type="range" class="form-range time-select" min="0" max="1" step="1" value="0" aria-label="확인할 시점"></label>
+  <div class="readout text-small" aria-live="polite"></div>
+  <script type="application/json" class="knob-data">__KNOB_DATA__</script>
+  <script>
+  (()=>{
+    const root=document.getElementById('bloomin-knob-simplification');
+    const data=JSON.parse(root.querySelector('.knob-data').textContent),select=root.querySelector('.example-select'),slider=root.querySelector('.time-select');
+    const chart=root.querySelector('.directions'),source=root.querySelector('.source'),NS='http://www.w3.org/2000/svg';
+    let exampleIndex=0,momentIndex=0,lastLocalChange=0;
+    const fmt=n=>Number(n.toFixed(3)).toString();
+    const sign=s=>s==='left'?-1:s==='right'?1:0;
+    function el(svg,tag,attrs,text){const n=document.createElementNS(NS,tag);for(const[k,v]of Object.entries(attrs))n.setAttribute(k,v);if(text!==undefined)n.textContent=text;svg.appendChild(n);return n;}
+    for(const [i,e] of data.examples.entries()){const o=document.createElement('option');o.value=i;o.textContent=`${e.first_measure}${e.last_measure===e.first_measure?'':`–${e.last_measure}`}마디 · ${e.label}`;select.appendChild(o);}
+    function setup(preferredBeat){
+      const e=data.examples[exampleIndex];select.value=String(exampleIndex);
+      if(Number.isFinite(preferredBeat))momentIndex=e.moments.reduce((best,t,i)=>Math.abs(t-preferredBeat)<Math.abs(e.moments[best]-preferredBeat)?i:best,0);
+      momentIndex=Math.min(momentIndex,e.moments.length-1);slider.max=String(e.moments.length-1);slider.value=String(momentIndex);
+    }
+    function traceModel(e,knob){
+      const states=e.states[knob],events=e.slams.filter(s=>s.knob===knob&&s.disposition!=='absorb_into_diagonal');
+      // The ramp's 8 screen pixels are a glyph, not a musical duration.
+      const rampLength=e.duration_beats*8/400,jump=Math.max(.25,Math.min(1,e.duration_beats*.15));
+      const ramps=events.filter(s=>s.disposition==='short_diagonal').map(s=>({...s,end:Math.min(e.duration_beats,s.time+rampLength)}));
+      const times=[...new Set([0,e.duration_beats,...states.flatMap(s=>[s.start,s.end]),...events.map(s=>s.time),...ramps.map(s=>s.end)])].sort((a,b)=>a-b);
+      const paths=[],corners=[];let path=null,z=0;
+      function begin(t){if(!path){z=0;path=[[t,z]];paths.push(path);}}
+      for(let i=0;i<times.length-1;i++){
+        const a=times[i],b=times[i+1],mid=(a+b)/2;
+        for(const event of events.filter(s=>Math.abs(s.time-a)<1e-7&&s.disposition==='retain_counter_slam')){
+          begin(a);const from=[a,z];z+=sign(event.direction)*jump;const to=[a,z];path.push(to);corners.push({from,to,id:event.id});
+        }
+        const ramp=ramps.find(s=>s.time<=mid&&mid<s.end),state=states.find(s=>s.start<=mid&&mid<s.end);
+        if(!ramp&&(!state||state.state==='inactive')){path=null;continue;}
+        begin(a);
+        z+=ramp?sign(ramp.direction)*jump*(b-a)/(ramp.end-ramp.time):sign(state?.state)*(b-a);
+        path.push([b,z]);
+      }
+      const positions=paths.flat().map(p=>p[1]);let low=Math.min(0,...positions),high=Math.max(0,...positions);
+      if(high-low<.2){low-=.5;high+=.5;}
+      const padding=(high-low)*.1;return {paths,corners,low:low-padding,high:high+padding};
+    }
+    function positionAt(model,t){
+      for(const path of model.paths){
+        if(t<path[0][0]-1e-7||t>path[path.length-1][0]+1e-7)continue;
+        let z=null;
+        for(let i=0;i<path.length-1;i++){
+          const a=path[i],b=path[i+1];
+          if(t>=a[0]-1e-7&&t<=b[0]+1e-7)z=b[0]-a[0]<1e-7?b[1]:a[1]+(b[1]-a[1])*(t-a[0])/(b[0]-a[0]);
+        }
+        return z;
+      }
+      return null;
+    }
+    function draw(){
+      const e=data.examples[exampleIndex],w=chart.getBoundingClientRect().width,sw=source.getBoundingClientRect().width;if(w<1)return;
+      const top=32,bottom=432,height=454,axis=64,usable=w-axis-6,t=e.moments[momentIndex],y=b=>bottom-b/e.duration_beats*(bottom-top);
+      chart.setAttribute('viewBox',`0 0 ${w} ${height}`);chart.replaceChildren();
+      el(chart,'title',{},`${e.first_measure}마디부터의 노브 사선 간략화`);
+      el(chart,'desc',{},'각 노브를 사선으로 이어 그립니다. 방향이 앞뒤 사선과 맞는 직각은 흡수하고, 같은 방향 사선 사이의 반대 직각만 가로 꺾임으로 남깁니다. 가로 위치와 짧은 사선 높이는 도식용입니다.');
+      const tickStep=e.duration_beats>8?4:1;
+      for(let b=0;b<=e.duration_beats;b+=tickStep){el(chart,'line',{x1:axis,x2:w-2,y1:y(b),y2:y(b),stroke:'var(--border)','stroke-width':.6});el(chart,'text',{x:2,y:y(b)+4},`${fmt(b)}박`);}
+      el(chart,'text',{x:2,y:16},'시작 후');
+      for(const [i,knob] of ['left','right'].entries()){
+        const columnLeft=axis+i*usable/2,columnRight=axis+(i+1)*usable/2,model=traceModel(e,knob),pad=Math.min(16,usable*.05);
+        const x=p=>columnLeft+pad+(p-model.low)/(model.high-model.low)*(columnRight-columnLeft-2*pad),color=knob==='left'?'var(--viz-series-1)':'var(--viz-series-2)';
+        el(chart,'text',{x:(columnLeft+columnRight)/2,y:18,'text-anchor':'middle'},knob==='left'?'L 노브':'R 노브');
+        el(chart,'line',{x1:columnLeft,x2:columnLeft,y1:top,y2:bottom,stroke:'var(--border)','stroke-width':.6});
+        for(const points of model.paths)if(points.length>1)el(chart,'path',{class:'motion-line','data-knob':knob,d:points.map((p,j)=>`${j?'L':'M'}${x(p[1])} ${y(p[0])}`).join(' '),stroke:color});
+        for(const corner of model.corners)el(chart,'line',{'data-counter-slam':corner.id,'data-knob':knob,x1:x(corner.from[1]),x2:x(corner.to[1]),y1:y(corner.from[0]),y2:y(corner.to[0]),stroke:color,'stroke-width':4.5});
+        const pos=positionAt(model,t);if(pos!==null&&t<e.duration_beats)el(chart,'circle',{cx:x(pos),cy:y(t),r:3.5,fill:'var(--background)',stroke:color,'stroke-width':2});
+      }
+      el(chart,'line',{x1:axis,x2:w-2,y1:y(t),y2:y(t),stroke:'var(--foreground)','stroke-width':1});
+      source.setAttribute('viewBox',`0 0 ${sw} ${height}`);source.replaceChildren();el(source,'image',{href:e.source_image,x:0,y:top,width:sw,height:bottom-top,preserveAspectRatio:'none'});el(source,'rect',{x:.5,y:y(t)-3,width:sw-1,height:6,fill:'none',stroke:'var(--foreground)'});
+      root.querySelector('.time-value').textContent=`구간 시작 후 ${fmt(t)}박`;
+      const treatment={retain_counter_slam:'역방향 직각 끼움 유지',absorb_into_diagonal:'직각을 사선에 흡수',short_diagonal:'짧은 사선으로 표시',unresolved:'방향 확인 필요'};
+      root.querySelector('.readout').textContent=t>=e.duration_beats?'표시 구간 끝':['left','right'].map(k=>{const event=e.slams.find(s=>s.knob===k&&Math.abs(s.time-t)<1e-5),state=e.states[k].find(s=>s.start<=t&&t<s.end);return `${k==='left'?'L':'R'}: ${event?treatment[event.disposition]:state?.state==='left'?'왼쪽 사선':state?.state==='right'?'오른쪽 사선':state?.state==='connected'?'연결 유지':'연결 없음'}`;}).join(' / ');
+    }
+    function save(){
+      const e=data.examples[exampleIndex];lastLocalChange=Date.now();
+      window.openai?.setWidgetState?.({modelContent:{song:'Bl∞min MXM',analysis:'direction-compatible slams absorbed into diagonal flow',representation_version:2,measures:[e.first_measure,e.last_measure],relative_beat:e.moments[momentIndex]},privateContent:{representationVersion:2,exampleIndex,relativeBeat:e.moments[momentIndex],savedAt:lastLocalChange}})?.catch(()=>{});
+    }
+    function restore(state){
+      const p=state?.privateContent;if(p&&lastLocalChange&&(p.savedAt||0)<lastLocalChange)return;
+      if(p&&Number.isInteger(p.exampleIndex)&&p.exampleIndex>=0&&p.exampleIndex<data.examples.length){exampleIndex=p.exampleIndex;setup(p.representationVersion===2?p.relativeBeat:exampleIndex===0?1.25:0);}else setup(1.25);
+      draw();
+    }
+    select.addEventListener('change',()=>{exampleIndex=Number(select.value);setup(exampleIndex===0?1.25:0);draw();save();});slider.addEventListener('input',()=>{momentIndex=Number(slider.value);lastLocalChange=Date.now();draw();});slider.addEventListener('change',save);
+    window.addEventListener('openai:set_globals',e=>{if(e.detail?.globals?.widgetState)restore(e.detail.globals.widgetState);});new ResizeObserver(draw).observe(chart);restore(window.openai?.widgetState);
+  })();
+  </script>
+</div>

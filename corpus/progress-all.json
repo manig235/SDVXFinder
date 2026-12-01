@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.0.0",
+  "status": "complete",
+  "pid": 63252,
+  "started_at_kst": "2026-10-25T09:37:34.733013+09:00",
+  "python": "C:\\Users\\Manig\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+  "scope": "all levels 1..20",
+  "manifest_sha256": "5e9737fdb15fa01b4bcadb7c3c403c8dbd42133f5eff0cd916d92bf96ec39557",
+  "total_charts": 8658,
+  "human_review_completed": false,
+  "difficulty_prediction_validated": false,
+  "workers": [
+    {
+      "pass": 1,
+      "shard": 0,
+      "pid": 37488,
+      "stdout": "corpus/logs/all-levels/pass-1-worker-0.out.log",
+      "stderr": "corpus/logs/all-levels/pass-1-worker-0.err.log",
+      "exit_code": 0
+    },
+    {
+      "pass": 1,
+      "shard": 1,
+      "pid": 18076,
+      "stdout": "corpus/logs/all-levels/pass-1-worker-1.out.log",
+      "stderr": "corpus/logs/all-levels/pass-1-worker-1.err.log",
+      "exit_code": 0
+    },
+    {
+      "pass": 1,
+      "shard": 2,
+      "pid": 44936,
+      "stdout": "corpus/logs/all-levels/pass-1-worker-2.out.log",
+      "stderr": "corpus/logs/all-levels/pass-1-worker-2.err.log",
+      "exit_code": 0
+    }
+  ],
+  "stages": [
+    {
+      "name": "merge_database",
+      "command": [
+        "tools/merge_corpus_db.py"
+      ],
+      "log": "corpus/logs/all-levels/merge_database.log",
+      "started_at_kst": "2026-10-25T09:37:59.515382+09:00",
+      "status": "passed",
+      "pid": 41760,
+      "exit_code": 0,
+      "finished_at_kst": "2026-10-25T09:51:23.608486+09:00"
+    },
+    {
+      "name": "verify_sources_and_transcription",
+      "command": [
+        "tools/verify_corpus.py",
+        "--deep",
+        "--verify-source-hashes",
+        "--require-complete"
+      ],
+      "log": "corpus/logs/all-levels/verify_sources_and_transcription.log",
+      "started_at_kst": "2026-10-25T09:51:25.137574+09:00",
+      "status": "passed",
+      "pid": 58384,
+      "exit_code": 0,
+      "finished_at_kst": "2026-10-25T09:59:41.354605+09:00"
+    },
+    {
+      "name": "update_search_index",
+      "command": [
+        "-m",
+        "search_index",
+        "update",
+        "--report",
+        "corpus/search-index-all-levels.json"
+      ],
+      "log": "corpus/logs/all-levels/update_search_index.log",
+      "started_at_kst": "2026-10-25T09:59:42.828845+09:00",
+      "status": "passed",
+      "pid": 62568,
+      "exit_code": 0,
+      "finished_at_kst": "2026-10-25T10:01:53.500361+09:00"
+    },
+    {
+      "name": "optimize_search_index",
+      "command": [
+        "-m",
+        "search_index",
+        "optimize",
+        "--report",
+        "corpus/search-optimization-all-levels.json"
+      ],
+      "log": "corpus/logs/all-levels/optimize_search_index.log",
+      "started_at_kst": "2026-10-25T10:01:54.965997+09:00",
+      "status": "passed",
+      "pid": 39776,
+      "exit_code": 0,
+      "finished_at_kst": "2026-10-25T10:02:17.937132+09:00"
+    },
+    {
+      "name": "cache_song_jackets",
+      "command": [
+        "-m",
+        "tools.cache_song_jackets"
+      ],
+      "log": "corpus/logs/all-levels/cache_song_jackets.log",
+      "started_at_kst": "2026-10-25T10:02:19.411191+09:00",
+      "status": "passed",
+      "pid": 45504,
+      "exit_code": 0,
+      "finished_at_kst": "2026-10-25T10:02:42.523324+09:00"
+    }
+  ],
+  "retry_policy": "One initial resume pass plus one retry pass; success SHA256 is checked before skipping.",
+  "phase": "finished",
+  "counts": {
+    "success": 8658
+  },
+  "counts_by_level": {
+    "17": {
+      "success": 859
+    },
+    "18": {
+      "success": 793
+    },
+    "19": {
+      "success": 234
+    },
+    "20": {
+      "success": 36
+    },
+    "1": {
+      "success": 25
+    },
+    "2": {
+      "success": 102
+    },
+    "3": {
+      "success": 268
+    },
+    "4": {
+      "success": 413
+    },
+    "5": {
+      "success": 619
+    },
+    "6": {
+      "success": 697
+    },
+    "7": {
+      "success": 253
+    },
+    "8": {
+      "success": 171
+    },
+    "9": {
+      "success": 200
+    },
+    "10": {
+      "success": 354
+    },
+    "11": {
+      "success": 431
+    },
+    "12": {
+      "success": 608
+    },
+    "13": {
+      "success": 713
+    },
+    "14": {
+      "success": 563
+    },
+    "15": {
+      "success": 567
+    },
+    "16": {
+      "success": 752
+    }
+  },
+  "recorded_success": 8658,
+  "recorded_incomplete": 0,
+  "updated_at_kst": "2026-10-25T10:02:54.389404+09:00",
+  "elapsed_seconds": 1519.67,
+  "counts_are_recorded_status_not_deep_verification": true,
+  "search_audit": {
+    "checked_at_kst": "2026-10-25T10:02:51.438728+09:00",
+    "manifest_sha256": "5e9737fdb15fa01b4bcadb7c3c403c8dbd42133f5eff0cd916d92bf96ec39557",
+    "expected_manifest_charts": 8658,
+    "indexed_charts": 8659,
+    "missing_keys": [],
+    "sha256_mismatch_keys": [],
+    "sqlite_quick_check": [
+      [
+        "ok"
+      ]
+    ],
+    "complete": true
+  },
+  "finished_at_kst": "2026-10-25T10:02:52.923668+09:00",
+  "verification": "corpus/verification.json",
+  "database": "corpus/corpus.sqlite",
+  "search_database": "search_index/index.sqlite"
+}

@@ -1,0 +1,75 @@
+<div id="compound-trill-review">
+  <style>
+    #compound-trill-review{display:flex;flex-direction:column;gap:16px;color:var(--foreground)}
+    #compound-trill-review h3{padding-right:96px;margin:0}
+    #compound-trill-review .review-fields{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+    #compound-trill-review .review-fields label{display:flex;flex-direction:column;gap:4px;max-width:100%}
+    #compound-trill-review .review-panels{display:grid;grid-template-columns:130px minmax(0,1fr);gap:16px;align-items:center}
+    #compound-trill-review .source-picture{display:block;width:130px;max-width:100%;height:auto;margin:auto}
+    #compound-trill-review figure{margin:0;min-width:0}
+    #compound-trill-review .lane-plot{width:100%;display:block;overflow:visible}
+    #compound-trill-review .lane-plot text{fill:var(--foreground);font-size:12px;font-weight:400}
+    #compound-trill-review .plot-holder{min-width:0}
+    #compound-trill-review .state-readout{overflow-wrap:anywhere}
+    @media(max-width:500px){#compound-trill-review .review-panels{grid-template-columns:minmax(0,1fr)}}
+  </style>
+  <h3>복합 패턴의 입력 상태</h3>
+  <div class="review-fields">
+    <label class="form-label">비교 구간<select class="form-select case-select"></select></label>
+    <label class="form-label">마디<select class="form-select measure-select"></select></label>
+  </div>
+  <div class="viz-row text-small"><span class="pattern-label"></span><span class="tempo-label tabular-nums"></span><a class="source-link" target="_blank" rel="noopener noreferrer">출처</a></div>
+  <div class="review-panels">
+    <figure><figcaption class="text-small">원본 채보</figcaption><img class="source-picture" alt="선택한 마디의 원본 채보"></figure>
+    <figure class="plot-holder"><figcaption class="text-small">버튼 입력 · 시간 →</figcaption><svg class="lane-plot" role="img" aria-label="여섯 버튼의 단타와 롱노트 유지 구간"></svg></figure>
+  </div>
+  <div class="viz-row text-small"><span>■ 단타</span><span>● 롱 시작</span><span>━ 롱 유지</span><span>BT / FX</span></div>
+  <label class="form-label">선택 시점 <span class="time-label tabular-nums"></span><input class="form-range state-select" type="range" min="0" step="1" aria-label="선택 마디의 입력·해제 시점"></label>
+  <div class="state-readout text-small" aria-live="polite"></div>
+  <script type="application/json" class="comparison-data">__COMPOUND_DATA__</script>
+  <script>
+  (()=>{
+    const root=document.getElementById('compound-trill-review');
+    const query=s=>root.querySelector(s);
+    const data=JSON.parse(query('.comparison-data').textContent);
+    const chooseCase=query('.case-select'),chooseMeasure=query('.measure-select'),slider=query('.state-select');
+    const plot=query('.lane-plot'),holder=query('.plot-holder');
+    const names=['A','B','C','D','FX-L','FX-R'];
+    const laneName=s=>s.replace('BT-','');
+    let selectedCase=0,selectedMeasure=0,selectedState=0;
+    const svg=(name,attrs={},content)=>{const e=document.createElementNS('http://www.w3.org/2000/svg',name);for(const[k,v]of Object.entries(attrs))e.setAttribute(k,v);if(content!==undefined)e.textContent=content;return e;};
+    function option(parent,value,label){const e=document.createElement('option');e.value=String(value);e.textContent=label;parent.appendChild(e);}
+    data.cases.forEach((c,i)=>option(chooseCase,i,c.label));
+    function snapshot(){if(window.openai?.setWidgetState)window.openai.setWidgetState({modelContent:{comparison:'compound-trill-review',chart:data.cases[selectedCase].key,measure:current().measure,beat_offset:current().states[selectedState].beat_offset},privateContent:{caseIndex:selectedCase,measureIndex:selectedMeasure,stateIndex:selectedState}}).catch(()=>{});}
+    function current(){return data.cases[selectedCase].measures[selectedMeasure];}
+    function draw(){
+      const m=current(),width=Math.max(260,Math.round(holder.getBoundingClientRect().width||440)),height=264;
+      const left=48,right=16,top=24,bottom=222;
+      const x=t=>left+(width-left-right)*t/m.beats;
+      const y=i=>top+i*30;
+      plot.setAttribute('viewBox',`0 0 ${width} ${height}`);plot.replaceChildren();
+      plot.appendChild(svg('title',{},`${data.cases[selectedCase].label} 중 ${m.measure}마디`));
+      plot.appendChild(svg('desc',{},'단타는 사각형, 롱노트 시작은 원, 유지 구간은 가로 막대입니다. 세로선은 선택한 입력 시점입니다. 운지를 지정하지 않습니다.'));
+      const ticks=width<400?[0,m.beats/2,m.beats]:Array.from({length:Math.floor(m.beats)+1},(_,i)=>i);
+      for(const t of ticks){plot.appendChild(svg('line',{x1:x(t),x2:x(t),y1:top-12,y2:bottom-12,stroke:'var(--border)','stroke-width':1}));plot.appendChild(svg('text',{x:x(t),y:bottom+10,'text-anchor':t===0?'start':t===m.beats?'end':'middle'},`${Number(t.toFixed(2))}`));}
+      names.forEach((name,i)=>{plot.appendChild(svg('line',{x1:left,x2:width-right,y1:y(i),y2:y(i),stroke:'var(--border)','stroke-width':1}));plot.appendChild(svg('text',{x:left-8,y:y(i)+4,'text-anchor':'end'},name));});
+      for(const h of m.holds){const i=names.indexOf(laneName(h.lane)),color=i<4?'var(--viz-series-1)':'var(--viz-series-2)';plot.appendChild(svg('rect',{x:x(h.start),y:y(i)-7,width:Math.max(1,x(h.end)-x(h.start)),height:14,fill:color,opacity:.28}));if(h.head)plot.appendChild(svg('circle',{cx:x(h.start),cy:y(i),r:4,fill:color}));}
+      for(const c of m.chips){const i=names.indexOf(laneName(c.lane));plot.appendChild(svg('rect',{x:x(c.beat)-4,y:y(i)-4,width:8,height:8,fill:i<4?'var(--viz-series-1)':'var(--viz-series-2)'}));}
+      const t=m.states[selectedState].beat_offset;
+      plot.appendChild(svg('line',{x1:x(t),x2:x(t),y1:top-12,y2:bottom-12,stroke:'var(--foreground)','stroke-width':1,'stroke-dasharray':'4 3'}));
+      plot.appendChild(svg('text',{x:(left+width-right)/2,y:height-7,'text-anchor':'middle','data-axis':'x',class:'axis-title'},'마디 시작부터의 박 (4분음표 = 1박)'));
+    }
+    function updateState(){const m=current();selectedState=Math.max(0,Math.min(selectedState,m.states.length-1));slider.value=String(selectedState);const s=m.states[selectedState];query('.time-label').textContent=`${m.measure}마디 · ${Number(s.beat_offset.toFixed(3))}박`;
+      const list=a=>a.length?a.map(laneName).join('·'):'없음';query('.state-readout').textContent=`새 입력 ${list(s.pressed)} / 유지 ${list(s.held)} / 끝난 롱 ${list(s.released)}`;draw();}
+    function updateMeasure(){const m=current();chooseMeasure.value=String(selectedMeasure);const image=query('.source-picture');image.setAttribute('src',m.image);image.setAttribute('alt',`${data.cases[selectedCase].label}, ${m.measure}마디 원본 채보`);slider.max=String(m.states.length-1);updateState();}
+    function updateCase(){const c=data.cases[selectedCase];chooseCase.value=String(selectedCase);chooseMeasure.replaceChildren();c.measures.forEach((m,i)=>option(chooseMeasure,i,String(m.measure)));selectedMeasure=Math.max(0,Math.min(selectedMeasure,c.measures.length-1));query('.pattern-label').textContent=c.pattern;query('.tempo-label').textContent=`BPM ${c.bpm}`;query('.source-link').setAttribute('href',c.source);updateMeasure();}
+    function restore(state){const p=state?.privateContent;if(!p||!Number.isInteger(p.caseIndex)||p.caseIndex<0||p.caseIndex>=data.cases.length)return;selectedCase=p.caseIndex;selectedMeasure=Number.isInteger(p.measureIndex)?p.measureIndex:0;selectedState=Number.isInteger(p.stateIndex)?p.stateIndex:0;updateCase();}
+    chooseCase.addEventListener('change',()=>{selectedCase=Number(chooseCase.value);selectedMeasure=0;selectedState=0;updateCase();snapshot();});
+    chooseMeasure.addEventListener('change',()=>{selectedMeasure=Number(chooseMeasure.value);selectedState=0;updateMeasure();snapshot();});
+    slider.addEventListener('input',()=>{selectedState=Number(slider.value);updateState();snapshot();});
+    if(typeof ResizeObserver!=='undefined')new ResizeObserver(draw).observe(holder);
+    updateCase();restore(window.openai?.widgetState);
+    window.addEventListener('openai:set_globals',e=>restore(e.detail?.globals?.widgetState));
+  })();
+  </script>
+</div>

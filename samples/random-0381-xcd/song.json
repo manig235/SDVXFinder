@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "id": "random-0381-xcd",
+  "title": "HYENA",
+  "artist": "Hommarju",
+  "difficulty": "XCD",
+  "difficulty_type": "exceed",
+  "level": 19.6,
+  "integer_part_of_source_level": 19,
+  "bpm": "178",
+  "source_url": "https://sdvxindex.com/s/381/4/",
+  "metadata_url": "https://sdvxindex.com/song-data/0381xa.json",
+  "retrieved_date": "2026-10-24",
+  "review_status": "pending_user",
+  "source_reported_counts": {
+    "chip_count": 654,
+    "hold_count": 466,
+    "tsumami_count": 1414,
+    "max_chain": 2534
+  },
+  "count_semantics": "hold_count and tsumami_count are chain contributions, not physical objects."
+}

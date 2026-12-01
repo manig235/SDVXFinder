@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "checks": {
+    "sqlite_integrity": 1,
+    "pattern_count": 1,
+    "chart_count": 1,
+    "distinct_songs_per_category": 12,
+    "source_success_sha": 42,
+    "song_difficulty": 42,
+    "point_count": 42,
+    "exact_source_times": 418,
+    "button_state": 2090,
+    "source_refs": 418,
+    "actual_input_gaps": 42,
+    "positive_duration_held_context": 42,
+    "measure_location": 42,
+    "fx_physical_inputs": 42,
+    "fx_onsets": 42,
+    "sixteenth_equivalent_speed": 41,
+    "display_context_source_times": 42,
+    "speed_ratio_all_gaps": 8,
+    "signed_boundary_offset": 3,
+    "boundary_has_identified_long_note": 3,
+    "boundary_hold_body_visible": 3,
+    "hold_full_start_end_preserved": 4
+  },
+  "errors": [],
+  "unique_source_charts": 36,
+  "scope": "Independent Chart reconstruction of displayed examples; this does not validate player-perceived similarity, fingering or difficulty."
+}

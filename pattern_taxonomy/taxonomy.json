@@ -1,0 +1,233 @@
+{
+  "version": "0.3.0",
+  "recorded_date": "2026-10-25",
+  "author": "assistant_proposal_requested_by_user",
+  "status": "structural_tags_pending_user_review",
+  "principle": "플레이 주분류와 반복·배치·시간 관계 태그를 분리한다. 태그는 중복될 수 있으며 난도나 강제 운지를 뜻하지 않는다.",
+  "detector_policy": {
+    "timing_comparison_epsilon_quarter_beats": 2e-05,
+    "epsilon_meaning": "저장된 시점의 소수점 표현 오차를 비교하기 위한 값. 서로 다른 시점을 합치거나 작은 시차의 체감 임계값으로 사용하지 않는다.",
+    "maximum_motif_step_quarter_beats": 1,
+    "minimum_lengths": "아래 길이 조건은 검출기의 실험적 선택이며 사람의 패턴 명칭 정의가 아니다.",
+    "similar_speed_example_ratio": [
+      0.8,
+      1.25
+    ],
+    "speed_ratio_meaning": "균등 박 간격 예시끼리 대응하는 실제 입력 간격을 모두 비교한다. 기준 예시 간격 / 후보 간격. 검색 UI용 실험 범위이며 난도 가중치가 아니다.",
+    "timing_offset_threshold": null,
+    "difficulty_weights": null,
+    "default_hand_layout": {
+      "left": [
+        "BT-A",
+        "BT-B",
+        "FX-L"
+      ],
+      "right": [
+        "BT-C",
+        "BT-D",
+        "FX-R"
+      ],
+      "provenance": "BT sides explicitly approved by user; FX same-side assignment stated default assumption",
+      "actual_fingering_confirmed": false
+    }
+  },
+  "categories": [
+    {
+      "id": "period_two",
+      "label": "한손·양손·상하트릴",
+      "definition": "서로 겹치지 않는 두 새 입력 집합의 반복을 기본 손 배치와 BT·FX 관계로 세분화한다. FX-R–D는 상하트릴이며 FX-L–A는 좌우대칭 확장이다. 한손형·양손형은 실제 운지 확정이 아니다.",
+      "subtypes": [
+        "상하트릴",
+        "한손 BT 트릴",
+        "양손 BT 트릴",
+        "양 FX 트릴",
+        "BT·FX 트릴(기타)",
+        "동시입력 조합 트릴"
+      ],
+      "preserve": [
+        "레인 집합",
+        "같은 레인 재입력 간격",
+        "홀드 상태",
+        "반복 길이"
+      ]
+    },
+    {
+      "id": "overlap_trill",
+      "label": "겹트릴",
+      "definition": "12↔23 또는 23↔34처럼 인접한 두 BT 동시치기 조합이 공통 버튼을 공유하며 4타점 이상 반복된다. 공통 버튼은 매 타점 다시 누른다. FX 입력은 별도로 보존한다.",
+      "subtypes": [
+        "겹트릴"
+      ],
+      "user_reference": {
+        "chart_key": "0107-vvd",
+        "measure": 41
+      },
+      "preserve": [
+        "공통 버튼 재입력 간격",
+        "실제 조합",
+        "통합 FX"
+      ]
+    },
+    {
+      "id": "overlap_staircase",
+      "label": "겹계단",
+      "definition": "12→23→34 또는 역방향처럼 인접 BT 두 버튼 묶음이 한 레인씩 이동한다. 3타점 이상 단방향, 5타점 이상 왕복을 검출한다.",
+      "subtypes": [
+        "단방향 겹계단",
+        "왕복 겹계단"
+      ],
+      "user_reference": {
+        "chart_key": "1580-mxm",
+        "measure": 36
+      },
+      "preserve": [
+        "조합 이동 방향",
+        "왕복 여부",
+        "BT 진행 속도",
+        "FX 입력 개수"
+      ]
+    },
+    {
+      "id": "hand_moving_trill",
+      "label": "손이동 트릴",
+      "definition": "Xepher GRV 58마디의 CD–A–BC–A처럼 고정 입력 사이에서 조합이 이동하는 기준형과, FX를 넣은 반복구절·변형 후보를 구별한다. 현재 검출 규칙은 손이동 트릴 전체의 정의가 아니며 실제 운지를 확정하지 않는다.",
+      "subtypes": [
+        "고정 입력 사이 조합 이동",
+        "FX가 낀 반복구절",
+        "FX 혼합 변형 후보"
+      ],
+      "user_reference": {
+        "chart_key": "0030-grv",
+        "measure": 58
+      },
+      "pending_user_references": [
+        "ΣgØ・ΣmbryØ의 정확한 위치"
+      ],
+      "preserve": [
+        "고정 입력",
+        "이동하는 조합",
+        "실제 입력 간격",
+        "정확한 운지 미확정"
+      ],
+      "candidate_references": [
+        {
+          "chart_key": "1362-mxm",
+          "measure": 92,
+          "source": "user_late_section_FX_hint_then_assistant_transcription_match"
+        },
+        {
+          "chart_key": "1462-mxm",
+          "measure": 88,
+          "source": "user_late_section_FX_hint_then_assistant_structural_candidate"
+        }
+      ]
+    },
+    {
+      "id": "staircase",
+      "label": "방향 진행·왕복계단",
+      "definition": "BT 새 입력만 투영했을 때 인접 버튼으로 4타점 이상 진행한다. 왕복형은 7타점 이상이며 양 끝 A·D를 방문하고 끝점에서만 방향이 바뀐다. 사이 FX 입력과 유지 조건도 함께 보존한다.",
+      "subtypes": [
+        "단방향 계단",
+        "왕복계단"
+      ],
+      "preserve": [
+        "BT 투영과 전체 입력의 구분",
+        "방향 전환 위치",
+        "통합 FX 입력",
+        "홀드·노브 문맥",
+        "BT 타점 대비 FX 입력 개수",
+        "동시 FX/사이 FX/FX 유지",
+        "반복단위별 FX 개수"
+      ]
+    },
+    {
+      "id": "anchor_variable",
+      "label": "고정 축＋사이 입력 변화",
+      "definition": "같은 박 간격의 단일 BT 입력 7타점에서 한쪽 짝수/홀수 위치는 같은 버튼이고 다른 쪽은 3개 이상의 서로 다른 버튼을 방문한다.",
+      "preserve": [
+        "고정 버튼",
+        "사이 입력 순서",
+        "고정 버튼 재입력 간격"
+      ]
+    },
+    {
+      "id": "motif",
+      "label": "짧은 묶음 반복·이동",
+      "definition": "3·4타점의 최소 반복 묶음이 2회 이어지거나, 3타점 BT 묶음이 한 레인씩 같은 방향으로 이동한다. 내부 간격과 묶음 사이 간격을 따로 보존한다. 손이동 트릴과 중복되는 구간은 해당 세부 태그도 함께 표시한다.",
+      "subtypes": [
+        "동일 묶음 반복",
+        "묶음 이동"
+      ],
+      "preserve": [
+        "최소 반복 주기",
+        "묶음 경계",
+        "이동량",
+        "실제 간격"
+      ]
+    },
+    {
+      "id": "chord_relation",
+      "label": "동시치기 추가 관계",
+      "definition": "4타점 이상의 서로 다른 동시입력 조합에서 모든 조합에 공통 버튼이 있거나, 인접 조합이 매번 서로 겹치지 않는다. 공통 버튼은 매 타점 재입력하며 홀드 유지와 구별한다.",
+      "subtypes": [
+        "공통 버튼 반복",
+        "조합 전체 전환"
+      ],
+      "preserve": [
+        "조합 사이 교집합",
+        "공통 버튼 재입력",
+        "칩과 홀드 구분"
+      ]
+    },
+    {
+      "id": "fx_compound_chord",
+      "label": "FX 복합 동타",
+      "definition": "FX와 BT를 함께 누르는 타점과 BT 전용 타점이 번갈아 이어지며 BT 조합이 변하는 구조. 현재 검출은 같은 박 간격의 4타점 이상, 같은 FX 레인 집합의 반복을 찾는다. 고정된 두 조합만 반복하는 트릴은 별도 분류로 둔다. 최소 길이는 자동 검출 기준이며 패턴 명칭의 정의가 아니다.",
+      "subtypes": ["FX 복합 동타"],
+      "name_provenance": "2026-10-25 사용자 명명; 9TH5IN 및 비교 후보의 양 FX 복합 구조",
+      "detector_extension": "한 FX와 BT의 동시입력도 같은 구조로 검출하되 FX 레인·개수를 보존하고 구조 검색에서 양 FX와 구별한다. 이 확장은 assistant의 검출 범위 설정이다.",
+      "user_reference": {"chart_key": "1583-mxm", "measure": 101},
+      "preserve": ["FX와 BT의 실제 동시입력", "사이 BT 조합 변화", "FX 레인과 타점별 입력 개수", "단타·홀드 시작·유지·종료 구분", "실제 간격과 노브 문맥" ]
+    },
+    {
+      "id": "bt_fx_weave",
+      "label": "BT·FX 순차 혼합",
+      "definition": "같은 박 간격의 6타점 이상에서 BT 전용 입력과 FX 전용 입력이 번갈아 나온다. BT 또는 FX 중 적어도 한쪽의 조합이 변화한다.",
+      "preserve": [
+        "BT/FX 입력 순서",
+        "실제 레인",
+        "동시입력 수",
+        "유지 조건"
+      ]
+    },
+    {
+      "id": "hold_state",
+      "label": "고정 유지·유지 대상 전환",
+      "definition": "동일한 비어 있지 않은 홀드 상태에서 6타점 이상 입력하거나, 8타점 창 안에서 3회 이상 상태가 바뀌고 서로 다른 2개 이상의 레인에서 시작과 종료가 관측된다.",
+      "subtypes": [
+        "고정 유지 위 입력",
+        "유지 대상 전환"
+      ],
+      "preserve": [
+        "시작 전 유지 상태",
+        "입력 사이 홀드 경계",
+        "시작·종료 레인",
+        "움직이는 입력 순서"
+      ]
+    },
+    {
+      "id": "boundary_offset",
+      "label": "홀드 경계와 다른 입력의 시차",
+      "kind": "continuous_observation_not_difficulty_class",
+      "definition": "홀드 시작·종료와 가장 가까운 다른 시점의 새 입력 사이 부호 있는 시차와 주변 입력 간격 대비 비율을 기록한다. 작은 시차의 임계값을 정하지 않으며 한 채보당 비율이 작은 4개를 예시 후보로 보관한다.",
+      "preserve": [
+        "원본 박·초",
+        "시차 부호",
+        "사건 종류",
+        "주변 간격",
+        "원본 픽셀 불확실성"
+      ],
+      "small_offset_threshold": null
+    }
+  ]
+}

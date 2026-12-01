@@ -1,0 +1,370 @@
+{
+  "created_at_kst": "2026-10-24T02:46:19.259325+09:00",
+  "seed": 20261024,
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "executable": "C:\\Users\\Manig\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "numpy": "2.3.5",
+    "Pillow": "12.3.0"
+  },
+  "scope": "One first-pass local full raster transcription, automatic validation and measured features per chart; no human review, audio sync or similarity search.",
+  "results": [
+    {
+      "songid": "2060",
+      "title": "累乗のカルマ",
+      "type": "maximum",
+      "difficulty": "MXM",
+      "level": 18.3,
+      "integer_level": 18,
+      "source_url": "https://sdvxindex.com/s/2060/5/",
+      "key": "random-2060-mxm",
+      "download_seconds": 1.858245,
+      "status": "passed",
+      "timings": {
+        "calibration_and_composite_seconds": 0.566774,
+        "button_extract_seconds": 0.182779,
+        "button_validation_seconds": 0.058659,
+        "button_timing_and_save_seconds": 0.047535,
+        "knob_transcription_and_validation_seconds": 1.044167,
+        "assembly_and_validation_seconds": 0.081367,
+        "total_seconds": 1.981288,
+        "feature_extraction_seconds": 0.030103,
+        "analysis_seconds": 2.011548
+      },
+      "summary": {
+        "chips": 697,
+        "holds": 159,
+        "slams": 136,
+        "knob_paths": 89,
+        "knob_moves": 48,
+        "knob_connections": 48,
+        "rendered_measures": 91
+      },
+      "source_chip_count_matches": true,
+      "button_backend_comparison": {
+        "outputs_identical": true,
+        "pillow_seconds": 1.912016,
+        "numpy_seconds": 0.081766,
+        "speedup": 23.384,
+        "scope": "raw extraction, source reads and JSON serialization; output writes suppressed"
+      },
+      "download_and_analysis_seconds": 3.869793,
+      "quality": {
+        "human_review": "pending",
+        "knob_issue_counts": {
+          "post_slam_motion_onset_ambiguous": 16
+        },
+        "knob_unrepresented_source_rows": 0,
+        "unmatched_knob_icons": 0,
+        "button_unassigned_pixels": {
+          "chips": 0,
+          "holds": 0
+        }
+      }
+    },
+    {
+      "songid": "1043",
+      "title": "Legendary Road",
+      "type": "maximum",
+      "difficulty": "MXM",
+      "level": 18.8,
+      "integer_level": 18,
+      "source_url": "https://sdvxindex.com/s/1043/5/",
+      "key": "random-1043-mxm",
+      "download_seconds": 1.989795,
+      "status": "passed",
+      "timings": {
+        "calibration_and_composite_seconds": 0.790303,
+        "button_extract_seconds": 0.119706,
+        "button_validation_seconds": 0.08135,
+        "button_timing_and_save_seconds": 0.056883,
+        "knob_transcription_and_validation_seconds": 1.83255,
+        "assembly_and_validation_seconds": 0.088443,
+        "total_seconds": 2.969244,
+        "feature_extraction_seconds": 0.04362,
+        "analysis_seconds": 3.014212
+      },
+      "summary": {
+        "chips": 996,
+        "holds": 113,
+        "slams": 136,
+        "knob_paths": 91,
+        "knob_moves": 25,
+        "knob_connections": 44,
+        "rendered_measures": 125
+      },
+      "source_chip_count_matches": true,
+      "button_backend_comparison": {
+        "outputs_identical": true,
+        "pillow_seconds": 2.626497,
+        "numpy_seconds": 0.121943,
+        "speedup": 21.539,
+        "scope": "raw extraction, source reads and JSON serialization; output writes suppressed"
+      },
+      "download_and_analysis_seconds": 5.004007,
+      "quality": {
+        "human_review": "pending",
+        "knob_issue_counts": {
+          "post_slam_motion_onset_ambiguous": 2
+        },
+        "knob_unrepresented_source_rows": 0,
+        "unmatched_knob_icons": 0,
+        "button_unassigned_pixels": {
+          "chips": 0,
+          "holds": 0
+        }
+      }
+    },
+    {
+      "songid": "2316",
+      "title": "Blessed Horizon",
+      "type": "maximum",
+      "difficulty": "MXM",
+      "level": 18.6,
+      "integer_level": 18,
+      "source_url": "https://sdvxindex.com/s/2316/5/",
+      "key": "random-2316-mxm",
+      "download_seconds": 2.024241,
+      "status": "passed",
+      "timings": {
+        "calibration_and_composite_seconds": 0.655744,
+        "button_extract_seconds": 0.097415,
+        "button_validation_seconds": 0.067606,
+        "button_timing_and_save_seconds": 0.064852,
+        "knob_transcription_and_validation_seconds": 1.322225,
+        "assembly_and_validation_seconds": 0.092586,
+        "total_seconds": 2.300438,
+        "feature_extraction_seconds": 0.039427,
+        "analysis_seconds": 2.341782
+      },
+      "summary": {
+        "chips": 933,
+        "holds": 105,
+        "slams": 141,
+        "knob_paths": 114,
+        "knob_moves": 68,
+        "knob_connections": 51,
+        "rendered_measures": 103
+      },
+      "source_chip_count_matches": true,
+      "button_backend_comparison": {
+        "outputs_identical": true,
+        "pillow_seconds": 2.162786,
+        "numpy_seconds": 0.095439,
+        "speedup": 22.662,
+        "scope": "raw extraction, source reads and JSON serialization; output writes suppressed"
+      },
+      "download_and_analysis_seconds": 4.366023,
+      "quality": {
+        "human_review": "pending",
+        "knob_issue_counts": {
+          "post_slam_motion_onset_ambiguous": 9,
+          "unexplained_adjacent_path_discontinuity": 3
+        },
+        "knob_unrepresented_source_rows": 0,
+        "unmatched_knob_icons": 0,
+        "button_unassigned_pixels": {
+          "chips": 0,
+          "holds": 0
+        }
+      }
+    },
+    {
+      "songid": "0381",
+      "title": "HYENA",
+      "type": "exceed",
+      "difficulty": "XCD",
+      "level": 19.6,
+      "integer_level": 19,
+      "source_url": "https://sdvxindex.com/s/381/4/",
+      "key": "random-0381-xcd",
+      "download_seconds": 1.602903,
+      "status": "passed",
+      "timings": {
+        "calibration_and_composite_seconds": 0.593456,
+        "button_extract_seconds": 0.094977,
+        "button_validation_seconds": 0.059534,
+        "button_timing_and_save_seconds": 0.038213,
+        "knob_transcription_and_validation_seconds": 1.621005,
+        "assembly_and_validation_seconds": 0.110195,
+        "total_seconds": 2.517393,
+        "feature_extraction_seconds": 0.077737,
+        "analysis_seconds": 2.597034
+      },
+      "summary": {
+        "chips": 654,
+        "holds": 94,
+        "slams": 453,
+        "knob_paths": 409,
+        "knob_moves": 85,
+        "knob_connections": 46,
+        "rendered_measures": 91
+      },
+      "source_chip_count_matches": true,
+      "button_backend_comparison": {
+        "outputs_identical": true,
+        "pillow_seconds": 1.953944,
+        "numpy_seconds": 0.082253,
+        "speedup": 23.755,
+        "scope": "raw extraction, source reads and JSON serialization; output writes suppressed"
+      },
+      "download_and_analysis_seconds": 4.199937,
+      "quality": {
+        "human_review": "pending",
+        "knob_issue_counts": {
+          "post_slam_motion_onset_ambiguous": 15
+        },
+        "knob_unrepresented_source_rows": 0,
+        "unmatched_knob_icons": 0,
+        "button_unassigned_pixels": {
+          "chips": 0,
+          "holds": 0
+        }
+      }
+    },
+    {
+      "songid": "1364",
+      "title": "GODHEART",
+      "type": "maximum",
+      "difficulty": "MXM",
+      "level": 19.2,
+      "integer_level": 19,
+      "source_url": "https://sdvxindex.com/s/1364/5/",
+      "key": "random-1364-mxm",
+      "download_seconds": 2.302486,
+      "status": "passed",
+      "timings": {
+        "calibration_and_composite_seconds": 0.741383,
+        "button_extract_seconds": 0.095126,
+        "button_validation_seconds": 0.063329,
+        "button_timing_and_save_seconds": 0.043637,
+        "knob_transcription_and_validation_seconds": 1.750609,
+        "assembly_and_validation_seconds": 0.095818,
+        "total_seconds": 2.78991,
+        "feature_extraction_seconds": 0.044868,
+        "analysis_seconds": 2.836627
+      },
+      "summary": {
+        "chips": 634,
+        "holds": 125,
+        "slams": 292,
+        "knob_paths": 243,
+        "knob_moves": 99,
+        "knob_connections": 39,
+        "rendered_measures": 97
+      },
+      "source_chip_count_matches": true,
+      "button_backend_comparison": {
+        "outputs_identical": true,
+        "pillow_seconds": 2.000779,
+        "numpy_seconds": 0.092899,
+        "speedup": 21.537,
+        "scope": "raw extraction, source reads and JSON serialization; output writes suppressed"
+      },
+      "download_and_analysis_seconds": 5.139113,
+      "quality": {
+        "human_review": "pending",
+        "knob_issue_counts": {
+          "post_slam_motion_onset_ambiguous": 15,
+          "unmatched_knob_icon": 1
+        },
+        "knob_unrepresented_source_rows": 0,
+        "unmatched_knob_icons": 1,
+        "button_unassigned_pixels": {
+          "chips": 0,
+          "holds": 0
+        }
+      }
+    },
+    {
+      "songid": "2157",
+      "title": "SAD1STIC Я04D",
+      "type": "maximum",
+      "difficulty": "MXM",
+      "level": 19.3,
+      "integer_level": 19,
+      "source_url": "https://sdvxindex.com/s/2157/5/",
+      "key": "random-2157-mxm",
+      "download_seconds": 2.001733,
+      "status": "passed",
+      "timings": {
+        "calibration_and_composite_seconds": 0.750125,
+        "button_extract_seconds": 0.112996,
+        "button_validation_seconds": 0.073636,
+        "button_timing_and_save_seconds": 0.058841,
+        "knob_transcription_and_validation_seconds": 2.06232,
+        "assembly_and_validation_seconds": 0.107947,
+        "total_seconds": 3.165873,
+        "feature_extraction_seconds": 0.063044,
+        "analysis_seconds": 3.230813
+      },
+      "summary": {
+        "chips": 1047,
+        "holds": 97,
+        "slams": 223,
+        "knob_paths": 159,
+        "knob_moves": 76,
+        "knob_connections": 71,
+        "rendered_measures": 167
+      },
+      "source_chip_count_matches": true,
+      "button_backend_comparison": {
+        "outputs_identical": true,
+        "pillow_seconds": 2.342371,
+        "numpy_seconds": 0.108503,
+        "speedup": 21.588,
+        "scope": "raw extraction, source reads and JSON serialization; output writes suppressed"
+      },
+      "download_and_analysis_seconds": 5.232546,
+      "quality": {
+        "human_review": "pending",
+        "knob_issue_counts": {
+          "post_slam_motion_onset_ambiguous": 15,
+          "unexplained_adjacent_path_discontinuity": 1
+        },
+        "knob_unrepresented_source_rows": 0,
+        "unmatched_knob_icons": 0,
+        "button_unassigned_pixels": {
+          "chips": 0,
+          "holds": 0
+        }
+      }
+    }
+  ],
+  "batch_wall_seconds_so_far": 29.78161,
+  "summary": {
+    "selected": 6,
+    "passed": 6,
+    "failed": 0,
+    "median_analysis_seconds": 2.7168305,
+    "mean_analysis_seconds": 2.6720026666666667,
+    "mean_download_seconds": 1.9632338333333332,
+    "mean_download_and_analysis_seconds": 4.6352365,
+    "sum_analysis_seconds": 16.032016,
+    "mean_stage_seconds": {
+      "calibration_and_composite_seconds": 0.6829641666666667,
+      "button_extract_seconds": 0.1171665,
+      "button_validation_seconds": 0.06735233333333333,
+      "button_timing_and_save_seconds": 0.05166016666666667,
+      "knob_transcription_and_validation_seconds": 1.6054793333333333,
+      "assembly_and_validation_seconds": 0.09605933333333333,
+      "total_seconds": 2.620691,
+      "feature_extraction_seconds": 0.049799833333333335,
+      "analysis_seconds": 2.6720026666666667
+    },
+    "extra_geometry_review_charts": [
+      "random-2316-mxm",
+      "random-1364-mxm",
+      "random-2157-mxm"
+    ]
+  },
+  "code_sha256": {
+    "tools/benchmark_random_charts.py": "82888f06b6baa3a593c8b458dbac576f921a341dfc05982f90da722139e2319b",
+    "tools/transcribe_continuous_chart.py": "af560aafeb180c07030aec1241f47f105e81fdcaf3b2d5217e00dddede412400",
+    "tools/fast_button_raster.py": "79982c0329da018581dca80c42d64e0c9bae27c8633bb6588fcf010fb691518d",
+    "tools/chart_metrics.py": "76e5760695cf28ded758e27357b4e871eedbad29817d502233d949627a3d7384",
+    "samples/daisycutter-mxm/full/extract_buttons_full.py": "47b6a1df5bf8b1be1e6c02e1f851d1f22ba193a149686a0c4208a5c08fbf32d3",
+    "samples/bloomin-mxm/full/extract_knobs_full.py": "16800c57f5a900e104ba1dcdafba100f2aef3e1faf22d8f1f8357cac0c307d3e"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "status": "finished",
+  "started_at_kst": "2026-10-24T04:16:13.641284+09:00",
+  "manifest_sha256": "71ba5f4706c112494112bfdd0553ed1cc46630ba05eeca2bc4ec1f8e2e8a0bf7",
+  "workers": [
+    {
+      "shard": 0,
+      "status": "exited",
+      "started_at_kst": "2026-10-24T04:16:13.643285+09:00",
+      "pid": 40500,
+      "stdout": "C:\\Users\\Manig\\SDVX_HELPER\\corpus\\logs\\retry-worker-0.out.log",
+      "stderr": "C:\\Users\\Manig\\SDVX_HELPER\\corpus\\logs\\retry-worker-0.err.log",
+      "command": [
+        "C:\\Users\\Manig\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-u",
+        "C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py",
+        "worker",
+        "--shard",
+        "0"
+      ],
+      "exit_code": 1,
+      "finished_at_kst": "2026-10-24T04:17:55.930571+09:00"
+    },
+    {
+      "shard": 1,
+      "status": "exited",
+      "started_at_kst": "2026-10-24T04:16:13.664286+09:00",
+      "pid": 49216,
+      "stdout": "C:\\Users\\Manig\\SDVX_HELPER\\corpus\\logs\\retry-worker-1.out.log",
+      "stderr": "C:\\Users\\Manig\\SDVX_HELPER\\corpus\\logs\\retry-worker-1.err.log",
+      "command": [
+        "C:\\Users\\Manig\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-u",
+        "C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py",
+        "worker",
+        "--shard",
+        "1"
+      ],
+      "exit_code": 1,
+      "finished_at_kst": "2026-10-24T04:17:30.341488+09:00"
+    },
+    {
+      "shard": 2,
+      "status": "exited",
+      "started_at_kst": "2026-10-24T04:16:13.689036+09:00",
+      "pid": 42664,
+      "stdout": "C:\\Users\\Manig\\SDVX_HELPER\\corpus\\logs\\retry-worker-2.out.log",
+      "stderr": "C:\\Users\\Manig\\SDVX_HELPER\\corpus\\logs\\retry-worker-2.err.log",
+      "command": [
+        "C:\\Users\\Manig\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-u",
+        "C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py",
+        "worker",
+        "--shard",
+        "2"
+      ],
+      "exit_code": 1,
+      "finished_at_kst": "2026-10-24T04:17:55.930571+09:00"
+    }
+  ],
+  "updated_at_kst": "2026-10-24T04:17:55.930571+09:00",
+  "finished_at_kst": "2026-10-24T04:17:56.337093+09:00"
+}

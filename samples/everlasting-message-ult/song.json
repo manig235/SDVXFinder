@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "id": "everlasting-message-ult",
+  "title": "Everlasting Message",
+  "artist": "ぺのれり",
+  "difficulty": "ULT",
+  "difficulty_type": "ultimate",
+  "level": 20.9,
+  "displayed_level": 20.9,
+  "bpm": "230",
+  "source_url": "https://sdvxindex.com/s/636/6/",
+  "metadata_url": "https://sdvxindex.com/song-data/0636xa.json",
+  "retrieved_date": "2026-10-24",
+  "review_status": "pending_user",
+  "source_reported_counts": {
+    "chip_count": 1088,
+    "hold_count": 1303,
+    "tsumami_count": 1609,
+    "max_chain": 4000
+  },
+  "count_semantics": "hold_count and tsumami_count are chain contributions, not physical object counts."
+}

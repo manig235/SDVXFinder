@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "review_status": "pending_user",
+  "summary": {
+    "chips": 1166,
+    "holds": 253,
+    "slams": 138,
+    "knob_paths": 131,
+    "knob_moves": 178,
+    "knob_connections": 65,
+    "rendered_measures": 134
+  },
+  "structural_errors": [],
+  "calibration": {
+    "printed_measure_labels_exactly_decoded": 134,
+    "quarter_grid_intervals_px": {
+      "48": 535
+    },
+    "tempo_labels_exactly_decoded": 1
+  },
+  "source_chip_count": 1166,
+  "chip_count_matches_source": true,
+  "buttons": {
+    "chips": {
+      "independent_template_runs": 1166,
+      "band_scan_runs": 1166,
+      "missing_from_band_scan": [],
+      "extra_in_band_scan": [],
+      "pixel_audit": {
+        "raw_runs": 1166,
+        "qualified_pixels": 37998,
+        "assigned_pixels": 37998,
+        "unassigned_pixel_count": 0,
+        "unassigned_bounds": null
+      }
+    },
+    "holds": {
+      "independent_template_runs": 253,
+      "band_scan_runs": 253,
+      "missing_from_band_scan": [],
+      "extra_in_band_scan": [],
+      "pixel_audit": {
+        "raw_runs": 253,
+        "qualified_pixels": 117000,
+        "assigned_pixels": 117000,
+        "unassigned_pixel_count": 0,
+        "unassigned_bounds": null
+      }
+    }
+  },
+  "endcap_chip_duplicates_removed": [],
+  "knobs": {
+    "columns": 1,
+    "counts": {
+      "slams": 138,
+      "paths": 131,
+      "moves": 178,
+      "connections": 65
+    },
+    "issues_by_kind": {
+      "post_slam_motion_onset_ambiguous": 6
+    },
+    "unresolved_slam_directions": 0,
+    "maximum_simplification_residual_px": 1.2,
+    "maximum_raw_rendered_center_residual_px": 1.2,
+    "extrapolated_post_slam_paths": 0,
+    "ambiguous_post_slam_motion_onsets": 6,
+    "unrepresented_source_rows": 0,
+    "source_nonempty_rows": 14463,
+    "range_slam_counts": {
+      "35-40": 2,
+      "55-60": 7,
+      "91-100": 11,
+      "116-120": 1
+    },
+    "independent_icon_coverage": {
+      "owned_icons": 67,
+      "matched_path_start": 24,
+      "matched_slam": 43
+    },
+    "all_pending_user_review": true
+  },
+  "difficulty_prediction_validated": false
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SDVX Helper image-derived chart",
+  "type": "object",
+  "required": ["schema_version", "song", "difficulty", "review_status", "measures", "tempo_events", "chips", "holds", "slams", "knob_paths", "knob_moves", "knob_connections", "provenance", "annotations"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "review_status": {"type": "string"},
+    "measures": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["measure", "beats_per_measure", "quarter_beat_start"]}},
+    "tempo_events": {"type": "array", "minItems": 1, "items": {"allOf": [{"$ref": "#/$defs/time"}, {"required": ["bpm"]}]}},
+    "chips": {"type": "array", "items": {"allOf": [{"$ref": "#/$defs/time"}, {"required": ["id", "lane"], "properties": {"lane": {"$ref": "#/$defs/lane"}}}]}},
+    "holds": {"type": "array", "items": {"allOf": [{"$ref": "#/$defs/interval"}, {"required": ["lane"], "properties": {"lane": {"$ref": "#/$defs/lane"}}}]}},
+    "slams": {"type": "array", "items": {"allOf": [{"$ref": "#/$defs/time"}, {"required": ["id", "knob", "direction", "from_position", "to_position"], "properties": {"knob": {"$ref": "#/$defs/knob"}, "direction": {"enum": ["left", "right", "unknown"]}}}]}},
+    "knob_paths": {"type": "array", "items": {"type": "object", "required": ["id", "knob", "points"], "properties": {"knob": {"$ref": "#/$defs/knob"}, "points": {"type": "array", "minItems": 2, "items": {"allOf": [{"$ref": "#/$defs/time"}, {"required": ["position"]}]}}}}},
+    "knob_moves": {"type": "array", "items": {"allOf": [{"$ref": "#/$defs/interval"}, {"required": ["knob", "direction"], "properties": {"knob": {"$ref": "#/$defs/knob"}, "direction": {"enum": ["left", "right"]}}}]}},
+    "knob_connections": {"type": "array", "items": {"allOf": [{"$ref": "#/$defs/interval"}, {"required": ["knob"], "properties": {"knob": {"$ref": "#/$defs/knob"}}}]}},
+    "annotations": {"type": "object", "required": ["pattern_labels", "fingering_hypotheses", "human_difficulty_labels"]}
+  },
+  "$defs": {
+    "lane": {"enum": ["BT-A", "BT-B", "BT-C", "BT-D", "FX-L", "FX-R"]},
+    "knob": {"enum": ["left", "right"]},
+    "time": {"type": "object", "required": ["measure", "beat_offset", "quarter_beat", "seconds_from_chart_start"], "properties": {"measure": {"type": "integer", "minimum": 1}, "beat_offset": {"type": "number", "minimum": 0}, "quarter_beat": {"type": "number", "minimum": 0}, "seconds_from_chart_start": {"type": "number", "minimum": 0}}},
+    "interval": {"type": "object", "required": ["id", "start", "end"], "properties": {"start": {"$ref": "#/$defs/time"}, "end": {"$ref": "#/$defs/time"}}}
+  }
+}

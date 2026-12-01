@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.0.0",
+  "status": "finished_with_failures",
+  "phase": "finished",
+  "pid": 41820,
+  "started_at_kst": "2026-10-24T03:15:28.645391+09:00",
+  "python": "C:\\Users\\Manig\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+  "scope": "All manifest chart difficulties with integer source levels 17, 18, 19 or 20",
+  "retry_policy": "One additional common-worker pass over the expanded manifest; existing successful hashes are skipped; common fetch retries are bounded to four attempts per URL.",
+  "human_review_completed": false,
+  "difficulty_prediction_validated": false,
+  "manifest_sha256": "71ba5f4706c112494112bfdd0553ed1cc46630ba05eeca2bc4ec1f8e2e8a0bf7",
+  "total_charts": 1922,
+  "counts": {
+    "success": 1897,
+    "failed": 25
+  },
+  "counts_by_level": {
+    "17": {
+      "success": 852,
+      "failed": 7
+    },
+    "18": {
+      "success": 783,
+      "failed": 10
+    },
+    "19": {
+      "success": 228,
+      "failed": 6
+    },
+    "20": {
+      "success": 34,
+      "failed": 2
+    }
+  },
+  "recorded_success": 1897,
+  "recorded_incomplete": 25,
+  "counts_are_recorded_status_not_deep_verification": true,
+  "updated_at_kst": "2026-10-24T04:22:38.160885+09:00",
+  "elapsed_seconds": 4029.531,
+  "initial_jobs": {
+    "main_supervisor": {
+      "pid": 39532,
+      "alive": false,
+      "exit_code": 0,
+      "method": "Windows GetExitCodeProcess"
+    },
+    "main_summary_status": "finished_with_failures",
+    "main_lock_free": true,
+    "original_workers": [
+      {
+        "pid": 47060,
+        "alive": false,
+        "winerror": 87
+      },
+      {
+        "pid": 22188,
+        "alive": false,
+        "winerror": 87
+      },
+      {
+        "pid": 45860,
+        "alive": false,
+        "winerror": 87
+      }
+    ],
+    "worker_locks_free": true,
+    "level20_status": "complete_with_failures",
+    "level20_process": {
+      "pid": 39796,
+      "alive": false,
+      "winerror": 87
+    },
+    "level20_workers": [],
+    "level20_lock_free": true
+  },
+  "retry_pass": {
+    "schema_version": "1.0.0",
+    "status": "finished",
+    "started_at_kst": "2026-10-24T04:16:13.641284+09:00",
+    "manifest_sha256": "71ba5f4706c112494112bfdd0553ed1cc46630ba05eeca2bc4ec1f8e2e8a0bf7",
+    "workers": [
+      {
+        "shard": 0,
+        "status": "exited",
+        "started_at_kst": "2026-10-24T04:16:13.643285+09:00",
+        "pid": 40500,
+        "stdout": "C:\\Users\\Manig\\SDVX_HELPER\\corpus\\logs\\retry-worker-0.out.log",
+        "stderr": "C:\\Users\\Manig\\SDVX_HELPER\\corpus\\logs\\retry-worker-0.err.log",
+        "command": [
+          "C:\\Users\\Manig\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+          "-u",
+          "C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py",
+          "worker",
+          "--shard",
+          "0"
+        ],
+        "exit_code": 1,
+        "finished_at_kst": "2026-10-24T04:17:55.930571+09:00"
+      },
+      {
+        "shard": 1,
+        "status": "exited",
+        "started_at_kst": "2026-10-24T04:16:13.664286+09:00",
+        "pid": 49216,
+        "stdout": "C:\\Users\\Manig\\SDVX_HELPER\\corpus\\logs\\retry-worker-1.out.log",
+        "stderr": "C:\\Users\\Manig\\SDVX_HELPER\\corpus\\logs\\retry-worker-1.err.log",
+        "command": [
+          "C:\\Users\\Manig\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+          "-u",
+          "C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py",
+          "worker",
+          "--shard",
+          "1"
+        ],
+        "exit_code": 1,
+        "finished_at_kst": "2026-10-24T04:17:30.341488+09:00"
+      },
+      {
+        "shard": 2,
+        "status": "exited",
+        "started_at_kst": "2026-10-24T04:16:13.689036+09:00",
+        "pid": 42664,
+        "stdout": "C:\\Users\\Manig\\SDVX_HELPER\\corpus\\logs\\retry-worker-2.out.log",
+        "stderr": "C:\\Users\\Manig\\SDVX_HELPER\\corpus\\logs\\retry-worker-2.err.log",
+        "command": [
+          "C:\\Users\\Manig\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+          "-u",
+          "C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py",
+          "worker",
+          "--shard",
+          "2"
+        ],
+        "exit_code": 1,
+        "finished_at_kst": "2026-10-24T04:17:55.930571+09:00"
+      }
+    ],
+    "updated_at_kst": "2026-10-24T04:17:55.930571+09:00",
+    "finished_at_kst": "2026-10-24T04:17:56.337093+09:00"
+  },
+  "finalization": {
+    "merge_corpus_db.py": {
+      "status": "passed",
+      "started_at_kst": "2026-10-24T04:17:56.340091+09:00",
+      "command": [
+        "C:\\Users\\Manig\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-u",
+        "C:\\Users\\Manig\\SDVX_HELPER\\tools\\merge_corpus_db.py"
+      ],
+      "log": "C:\\Users\\Manig\\SDVX_HELPER\\corpus\\logs\\all-merge_corpus_db.py.log",
+      "pid": 17320,
+      "exit_code": 0,
+      "finished_at_kst": "2026-10-24T04:21:20.738716+09:00"
+    },
+    "verify_corpus.py": {
+      "status": "failed",
+      "started_at_kst": "2026-10-24T04:21:20.738716+09:00",
+      "command": [
+        "C:\\Users\\Manig\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-u",
+        "C:\\Users\\Manig\\SDVX_HELPER\\tools\\verify_corpus.py",
+        "--deep",
+        "--verify-source-hashes",
+        "--require-complete"
+      ],
+      "log": "C:\\Users\\Manig\\SDVX_HELPER\\corpus\\logs\\all-verify_corpus.py.log",
+      "pid": 49560,
+      "exit_code": 2,
+      "finished_at_kst": "2026-10-24T04:22:37.433759+09:00"
+    }
+  },
+  "verification": {
+    "fresh_manifest": true,
+    "summary": {
+      "selected": 1922,
+      "verified": 1897,
+      "invalid": 0,
+      "incomplete": 25,
+      "by_verification_status": {
+        "verified": 1897,
+        "incomplete": 25
+      },
+      "by_recorded_status": {
+        "success": 1897,
+        "failed": 25
+      },
+      "by_shard": {
+        "0": 641,
+        "1": 641,
+        "2": 640
+      },
+      "by_integer_level": {
+        "17": 859,
+        "18": 793,
+        "19": 234,
+        "20": 36
+      },
+      "complete": false
+    },
+    "manifest_error_count": 0,
+    "path": "corpus/verification.json"
+  },
+  "database": {
+    "fresh_manifest": true,
+    "included": 1897,
+    "rejected": [],
+    "sqlite_integrity": "ok",
+    "path": "corpus/corpus.sqlite"
+  },
+  "finished_at_kst": "2026-10-24T04:22:37.817892+09:00",
+  "unresolved_count": 25,
+  "failure_queue": "corpus/failure-queue.json"
+}

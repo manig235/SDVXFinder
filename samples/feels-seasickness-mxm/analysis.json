@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0.0",
+  "song": "*Feels Seasickness...*",
+  "difficulty": "MXM",
+  "source_url": "https://sdvxindex.com/s/1361/5/",
+  "review_status": "assistant_hypotheses_pending_user_review",
+  "primary_classification": "저속 인식·양노브 직각 연쇄",
+  "user_hint_seen_before_analysis": true,
+  "summary_ko": "사용자가 전해 준 저속 판독의 어려움을 기록한다. 전반 직각은 약 81ms 간격이며, 낮은 BPM만으로 입력 부담이 작다고 판단할 수 없다. 표시 속도와 실제 입력 간격을 별도 축으로 다룬다.",
+  "sections": [
+    {
+      "id": "feels-seasickness-mxm-user-reference",
+      "measures": [
+        42,
+        42
+      ],
+      "primary": "저속 인식·양노브 직각 연쇄",
+      "secondary": [
+        "전반 24분 직각 12개",
+        "후반 BT 롱·FX 복합",
+        "43마디 시작 248 BPM 복귀"
+      ],
+      "description": "사용자가 전해 준 저속 판독의 어려움을 기록한다. 전반 직각은 약 81ms 간격이며, 낮은 BPM만으로 입력 부담이 작다고 판단할 수 없다. 표시 속도와 실제 입력 간격을 별도 축으로 다룬다.",
+      "evidence": {
+        "bpm": 124,
+        "low_tempo_region": [
+          40,
+          42
+        ],
+        "return_to_248": {
+          "measure": 43,
+          "beat_offset": 0
+        },
+        "slam_count": 12,
+        "slam_offsets": [
+          0.0,
+          0.166667,
+          0.333333,
+          0.5,
+          0.666667,
+          0.833333,
+          1.0,
+          1.166667,
+          1.333333,
+          1.5,
+          1.666667,
+          1.833333
+        ],
+        "slam_interval_quarter_beats": 0.16666666666666666,
+        "slam_interval_ms": 80.645161,
+        "slam_ids": [
+          "slam-0051",
+          "slam-0052",
+          "slam-0053",
+          "slam-0054",
+          "slam-0055",
+          "slam-0056",
+          "slam-0057",
+          "slam-0058",
+          "slam-0059",
+          "slam-0060",
+          "slam-0061",
+          "slam-0062"
+        ],
+        "BT_hold_starts": [
+          "hold-full-0060",
+          "hold-full-0061",
+          "hold-full-0062",
+          "hold-full-0063"
+        ]
+      },
+      "status": "reading_difficulty_reported_by_user_motor_and_display_mechanisms_pending_review"
+    }
+  ],
+  "human_difficulty_labels": [],
+  "difficulty_ranking": null,
+  "limits": [
+    "No numerical difficulty score or player-wide agreement was inferred.",
+    "The user relayed opinions; neither example is a newly reported personal weakness.",
+    "Actual visual spacing cannot be inferred from BPM or SDVX INDEX raster spacing alone.",
+    "Source-transcribed knob continuity and post-slam onset uncertainties remain documented in each validation file."
+  ]
+}

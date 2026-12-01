@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "checks": [
+    "pattern name and compound filters",
+    "pagination",
+    "classification to chart",
+    "click, forward/reverse drag and cross-column selection",
+    "favorite/practice deduplication",
+    "memo/completion persistence after reload",
+    "backup export and merge import",
+    "result save",
+    "real-chart and direct-sequence comparison",
+    "390px mobile layout"
+  ],
+  "page_errors": []
+}

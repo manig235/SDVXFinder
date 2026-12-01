@@ -1,0 +1,87 @@
+{
+  "retrieved_date": "2026-10-24",
+  "metadata_url": "https://sdvxindex.com/song-data/2229xa.json",
+  "chart_url": "https://sdvxindex.com/s/2229/5/",
+  "files": [
+    {
+      "file": "lane.png",
+      "url": "https://sdvxindexasset.com/img/2229_kamui_tjhangneil/2229_kamui_tjhangneil_5m_xl_layers/lane.png",
+      "bytes": 77344,
+      "size": [
+        151,
+        25739
+      ],
+      "sha256": "2146aabb2a3c1310f1e613ed0a470b757ef444f61c2e81fb5e57f6267f648c1d"
+    },
+    {
+      "file": "holds_normal.png",
+      "url": "https://sdvxindexasset.com/img/2229_kamui_tjhangneil/2229_kamui_tjhangneil_5m_xl_layers/holds_normal.png",
+      "bytes": 74311,
+      "size": [
+        151,
+        25739
+      ],
+      "sha256": "eee10c93109aad5c4116ee86e21b228b47822aeaa5f7eee60d7b45f024aeb0b5"
+    },
+    {
+      "file": "laser_left_normal.png",
+      "url": "https://sdvxindexasset.com/img/2229_kamui_tjhangneil/2229_kamui_tjhangneil_5m_xl_layers/laser_left_normal.png",
+      "bytes": 226423,
+      "size": [
+        151,
+        25739
+      ],
+      "sha256": "64406d76cf120fc999580499457d6426b4ddc7973c6c85df9c02cfecdc15070b"
+    },
+    {
+      "file": "laser_left_icon_normal.png",
+      "url": "https://sdvxindexasset.com/img/2229_kamui_tjhangneil/2229_kamui_tjhangneil_5m_xl_layers/laser_left_icon_normal.png",
+      "bytes": 75743,
+      "size": [
+        151,
+        25739
+      ],
+      "sha256": "b92a81d8ab0eb2bd9fa4a1a56dfcb7b6d4fb8dddc737e45c9eb2ed7dcb33d10f"
+    },
+    {
+      "file": "laser_right_normal.png",
+      "url": "https://sdvxindexasset.com/img/2229_kamui_tjhangneil/2229_kamui_tjhangneil_5m_xl_layers/laser_right_normal.png",
+      "bytes": 221010,
+      "size": [
+        151,
+        25739
+      ],
+      "sha256": "78c2c4ffae1b1023175bd6c821b86534bb5f76b294f3be752fcd2a7c5b1eb3fb"
+    },
+    {
+      "file": "laser_right_icon_normal.png",
+      "url": "https://sdvxindexasset.com/img/2229_kamui_tjhangneil/2229_kamui_tjhangneil_5m_xl_layers/laser_right_icon_normal.png",
+      "bytes": 74542,
+      "size": [
+        151,
+        25739
+      ],
+      "sha256": "2f47fddca0e1d52f452bde942e650a8ac23e120604a852ef82f04a981593fc8f"
+    },
+    {
+      "file": "text_normal.png",
+      "url": "https://sdvxindexasset.com/img/2229_kamui_tjhangneil/2229_kamui_tjhangneil_5m_xl_layers/text_normal.png",
+      "bytes": 72237,
+      "size": [
+        151,
+        25739
+      ],
+      "sha256": "cc54123c9d62db0f62c1badecbdd6653f964fac29b7c94716e36d6a14c017867"
+    },
+    {
+      "file": "buttons_normal.png",
+      "url": "https://sdvxindexasset.com/img/2229_kamui_tjhangneil/2229_kamui_tjhangneil_5m_xl_layers/buttons_normal.png",
+      "bytes": 80216,
+      "size": [
+        151,
+        25739
+      ],
+      "sha256": "34360a9d2b6c68682af64372b884e9ae967a0bd9a65bee884637ea48e87ea88a"
+    }
+  ]
+}

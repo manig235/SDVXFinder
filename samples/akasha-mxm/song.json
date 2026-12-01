@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "id": "akasha-mxm",
+  "title": "Λkasha",
+  "artist": "BlackY feat. Risa Yuzuki",
+  "difficulty": "MXM",
+  "difficulty_type": "maximum",
+  "level": 20.4,
+  "displayed_level": 20.4,
+  "bpm": "180",
+  "source_url": "https://sdvxindex.com/s/2085/5/",
+  "metadata_url": "https://sdvxindex.com/song-data/2085xa.json",
+  "retrieved_date": "2026-10-24",
+  "review_status": "pending_user",
+  "source_reported_counts": {
+    "chip_count": 913,
+    "hold_count": 807,
+    "tsumami_count": 1435,
+    "max_chain": 3155
+  },
+  "count_semantics": "hold_count and tsumami_count are chain contributions, not physical object counts."
+}

@@ -1,0 +1,129 @@
+{
+  "recorded_date": "2026-10-24",
+  "source": "explicit_user_feedback_and_default_layout_approval",
+  "lessons": [
+    {
+      "id": "refine-stairs-by-fx-integration-count",
+      "recorded_date": "2026-10-24",
+      "source": "explicit_user_feedback",
+      "observation": "사용자는 반복계단에 FX가 몇 개 섞이는지에 따라 구분이 필요하다고 말했다.",
+      "reusable_rule": "같은 국소 구절에서 BT 타점 수와 FX 입력 개수·타점 수·동시/사이 입력·유지 상태를 따로 기록하고 반복단위별 FX 입력 수를 보존한다.",
+      "application_boundary": "서로 다른 구절의 FX를 합치지 않는다. FX 개수만으로 난도 가중치나 순위를 확정하지 않는다."
+    },
+    {
+      "id": "name-overlapping-chord-trills-and-stairs",
+      "recorded_date": "2026-10-24",
+      "source": "explicit_user_feedback_with_named_examples",
+      "observation": "사용자는 인생리셋버튼 VVD의 12·23 반복을 겹트릴, 666 MXM의 12→23→34를 겹계단이라고 명명했다.",
+      "reusable_rule": "겹트릴과 겹계단을 일반 공통 버튼 동시치기에서 세분화하고 공통 버튼이 매 타점 재입력되는 구조를 기록한다.",
+      "application_boundary": "겹트릴·겹계단이라는 이름만으로 난도를 확정하지 않는다. 666과 인생리셋버튼은 사용자 제공 기준곡이며 독립 난점 예측 검증 사례가 아니다.",
+      "reference_cases": [
+        {
+          "song": "人生リセットボタン",
+          "difficulty": "VVD",
+          "shape": "12↔23 및 좌우대칭 겹트릴"
+        },
+        {
+          "song": "666",
+          "difficulty": "MXM",
+          "shape": "12→23→34 겹계단"
+        }
+      ]
+    },
+    {
+      "id": "default-layout-trill-hand-context",
+      "recorded_date": "2026-10-24",
+      "source": "explicit_user_approval_of_assistant_question",
+      "observation": "사용자는 A·B는 왼손, C·D는 오른손이라는 기본 배치를 기준으로 한손형·양손형 트릴을 표시하는 데 동의했다.",
+      "reusable_rule": "기본 배치 기준임을 표시하고 A–B/C–D 한손형과 B–C/A–D 등의 양손형을 구별한다.",
+      "application_boundary": "실제 운지나 강제 손 배치를 확정하지 않는다. FX-L/FX-R의 같은 쪽 기본 손 배치 확장은 가정으로 명시하고 노브 병행 조건을 함께 보존한다."
+    },
+    {
+      "id": "separate-vertical-fx-bt-trill",
+      "recorded_date": "2026-10-24",
+      "source": "explicit_user_feedback",
+      "observation": "사용자는 FX-R–4(BT-D) 반복을 상하트릴이라고 부르며 인체구조상 3–4(BT-C–D) 트릴보다 어려워 구분해야 한다고 설명했다.",
+      "reusable_rule": "FX-R–D 반복은 상하트릴로 구별하고 같은 속도의 C–D 트릴과 자동으로 같은 연습 scope에 묶지 않는다.",
+      "application_boundary": "어려움의 인체구조 설명은 사용자 제공 질적 보정이다. 수치 가중치·정확한 운지·모든 속도에서의 보편적 난도 순위를 확정하지 않는다. FX-L–A는 좌우대칭 확장이라는 출처를 별도 표시한다.",
+      "classification": {
+        "primary": "BT·FX 복합",
+        "secondary": [
+          "상하트릴"
+        ]
+      }
+    },
+    {
+      "id": "name-hand-moving-trill-and-preserve-reference-scope",
+      "recorded_date": "2026-10-24",
+      "source": "explicit_user_feedback",
+      "observation": "사용자는 Xepher Light and Darkness Dragon REMIX GRV 58마디의 CD–A–BC…를 손이동 트릴이라고 명명하고 EGO·Embryo에도 있다고 말했다.",
+      "reusable_rule": "Xepher GRV 58마디는 손이동 트릴로 표시한다. 고정 입력과 이동 조합의 관계를 보존하되 사용자 후반·FX 단서에 따라 FX가 섞인 변형도 별도로 탐색한다. 정확히 같은 버튼열만 해당한다고 한정하지 않는다.",
+      "application_boundary": "사용자가 명명한 기준형과 assistant가 후반·FX 단서로 찾은 변형 후보를 구별한다. 정확한 손 이동·운지·후보 마디의 사용자 확인을 자동 확정하지 않는다.",
+      "reference_cases": [
+        {
+          "song": "Xepher Light and Darkness Dragon REMIX",
+          "difficulty": "GRV",
+          "measure": 58,
+          "shape": "CD–A–BC–A 반복"
+        },
+        {
+          "song": "ΣgØ",
+          "measure": null,
+          "status": "user_named_reference_location_pending"
+        },
+        {
+          "song": "ΣmbryØ",
+          "measure": null,
+          "status": "user_named_reference_location_pending"
+        }
+      ],
+      "clarification": "사용자는 EGO·Embryo의 예시가 후반부에 있고, Xepher와 동일 배치가 아니라 FX가 섞인 형태라고 추가 설명했다.",
+      "assistant_candidate_locations": [
+        {
+          "song": "ΣmbryØ",
+          "difficulty": "MXM",
+          "measures": [
+            92,
+            95
+          ],
+          "status": "candidate_exact_user_location_pending"
+        },
+        {
+          "song": "ΣgØ",
+          "difficulty": "MXM",
+          "measures": [
+            88,
+            89
+          ],
+          "status": "candidate_exact_user_location_pending"
+        }
+      ]
+    },
+    {
+      "id": "show-hold-bodies-and-boundary-context",
+      "recorded_date": "2026-10-24",
+      "source": "explicit_user_feedback_on_report_readability",
+      "observation": "사용자는 홀드 경계 그림에서 어떤 것이 롱노트인지 구별하기 어렵다고 말했다.",
+      "reusable_rule": "롱노트 몸통과 시작·끝을 명확한 도형·문자로 표시하고 경계 전후 구간 및 해당 롱노트의 시작·종료 위치를 함께 보여준다.",
+      "application_boundary": "표시용 확대 범위와 원본 시간·기하를 구별하고 실제 게임 스크롤 속도처럼 표현하지 않는다."
+    }
+  ],
+  "human_difficulty_weights": null,
+  "later_user_clarifications": [
+    {
+      "statement": "후반부에 있어",
+      "applies_to": [
+        "ΣgØ",
+        "ΣmbryØ"
+      ]
+    },
+    {
+      "statement": "동일한 배치는 아니고 FX이 섞인 형태야",
+      "applies_to": [
+        "ΣgØ",
+        "ΣmbryØ"
+      ],
+      "meaning": "Do not require exact Xepher lane sequence to investigate these references."
+    }
+  ]
+}

@@ -1,0 +1,7657 @@
+{
+  "schema_version": "1.0.0",
+  "status": "measured_raster_features_pending_human_review",
+  "definitions": {
+    "button_start": "chip or hold head, excluding hold ticks and releases",
+    "button_start_rate": "per printed measure, divided by tempo-integrated seconds",
+    "repeat": "at least 4 equal-interval starts in the same lane, other lanes allowed",
+    "trill": "at least 6 equal-interval global singleton starts on two lanes",
+    "slam_coincidence": "within 1/24 quarter beat (2 source pixels at 48px/quarter)",
+    "motion_overlap": "geometric moving intervals, independent of hand use",
+    "source_level": "unmodified source catalog value, never an inferred difficulty"
+  },
+  "totals": {
+    "button_starts": 831,
+    "BT_starts": 639,
+    "FX_starts": 192,
+    "button_move_count": 30,
+    "button_slam_count": 123,
+    "last_observed_action_quarter_beat": 322.75,
+    "last_observed_action_seconds": 114.585799
+  },
+  "per_measure": [
+    {
+      "measure": 1,
+      "duration_seconds": 1.420118,
+      "chip_count": 0,
+      "hold_start_count": 0,
+      "button_start_count": 0,
+      "onset_count": 0,
+      "slam_count": 0,
+      "max_chord": 0,
+      "button_start_rate": 0.0,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 0,
+      "FX_starts": 0,
+      "lane_counts": {},
+      "inter_onset_gaps_quarter_beats": {},
+      "event_ids": [],
+      "slam_ids": [],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 2,
+      "duration_seconds": 1.420118,
+      "chip_count": 0,
+      "hold_start_count": 2,
+      "button_start_count": 2,
+      "onset_count": 2,
+      "slam_count": 1,
+      "max_chord": 1,
+      "button_start_rate": 1.408333,
+      "button_move_count": 1,
+      "button_slam_count": 1,
+      "BT_starts": 1,
+      "FX_starts": 1,
+      "lane_counts": {
+        "BT-B": 1,
+        "FX-L": 1
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "2": 1
+      },
+      "event_ids": [
+        "hold-full-0001",
+        "hold-full-0002"
+      ],
+      "slam_ids": [
+        "slam-0001"
+      ],
+      "movement_evidence": [
+        {
+          "input_id": "hold-full-0002",
+          "move_ids": [
+            "move-0001"
+          ]
+        }
+      ],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "hold-full-0001",
+          "slam_ids": [
+            "slam-0001"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 3,
+      "duration_seconds": 1.420118,
+      "chip_count": 2,
+      "hold_start_count": 0,
+      "button_start_count": 2,
+      "onset_count": 2,
+      "slam_count": 4,
+      "max_chord": 1,
+      "button_start_rate": 1.408333,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 2,
+      "FX_starts": 0,
+      "lane_counts": {
+        "BT-B": 2
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/2": 1
+      },
+      "event_ids": [
+        "chip-full-0001",
+        "chip-full-0002"
+      ],
+      "slam_ids": [
+        "slam-0002",
+        "slam-0003",
+        "slam-0004",
+        "slam-0005"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 4,
+      "duration_seconds": 1.420118,
+      "chip_count": 10,
+      "hold_start_count": 0,
+      "button_start_count": 10,
+      "onset_count": 10,
+      "slam_count": 8,
+      "max_chord": 1,
+      "button_start_rate": 7.041667,
+      "button_move_count": 0,
+      "button_slam_count": 6,
+      "BT_starts": 8,
+      "FX_starts": 2,
+      "lane_counts": {
+        "BT-A": 3,
+        "FX-L": 2,
+        "BT-B": 3,
+        "BT-C": 2
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/2": 6,
+        "1/4": 3
+      },
+      "event_ids": [
+        "chip-full-0003",
+        "chip-full-0004",
+        "chip-full-0005",
+        "chip-full-0006",
+        "chip-full-0007",
+        "chip-full-0008",
+        "chip-full-0009",
+        "chip-full-0010",
+        "chip-full-0011",
+        "chip-full-0012"
+      ],
+      "slam_ids": [
+        "slam-0006",
+        "slam-0007",
+        "slam-0008",
+        "slam-0009",
+        "slam-0010",
+        "slam-0011",
+        "slam-0012",
+        "slam-0013"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "chip-full-0003",
+          "slam_ids": [
+            "slam-0006"
+          ]
+        },
+        {
+          "input_id": "chip-full-0004",
+          "slam_ids": [
+            "slam-0007"
+          ]
+        },
+        {
+          "input_id": "chip-full-0005",
+          "slam_ids": [
+            "slam-0008"
+          ]
+        },
+        {
+          "input_id": "chip-full-0006",
+          "slam_ids": [
+            "slam-0009"
+          ]
+        },
+        {
+          "input_id": "chip-full-0007",
+          "slam_ids": [
+            "slam-0010"
+          ]
+        },
+        {
+          "input_id": "chip-full-0011",
+          "slam_ids": [
+            "slam-0013"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 5,
+      "duration_seconds": 1.065089,
+      "chip_count": 6,
+      "hold_start_count": 1,
+      "button_start_count": 7,
+      "onset_count": 7,
+      "slam_count": 5,
+      "max_chord": 1,
+      "button_start_rate": 6.572222,
+      "button_move_count": 0,
+      "button_slam_count": 5,
+      "BT_starts": 4,
+      "FX_starts": 3,
+      "lane_counts": {
+        "BT-A": 2,
+        "FX-L": 2,
+        "BT-B": 1,
+        "BT-C": 1,
+        "FX-R": 1
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/2": 4,
+        "1/4": 2
+      },
+      "event_ids": [
+        "chip-full-0013",
+        "chip-full-0014",
+        "chip-full-0015",
+        "chip-full-0016",
+        "chip-full-0017",
+        "chip-full-0018",
+        "hold-full-0003"
+      ],
+      "slam_ids": [
+        "slam-0014",
+        "slam-0015",
+        "slam-0016",
+        "slam-0017",
+        "slam-0018"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "chip-full-0013",
+          "slam_ids": [
+            "slam-0014"
+          ]
+        },
+        {
+          "input_id": "chip-full-0014",
+          "slam_ids": [
+            "slam-0015"
+          ]
+        },
+        {
+          "input_id": "chip-full-0015",
+          "slam_ids": [
+            "slam-0016"
+          ]
+        },
+        {
+          "input_id": "chip-full-0016",
+          "slam_ids": [
+            "slam-0017"
+          ]
+        },
+        {
+          "input_id": "chip-full-0017",
+          "slam_ids": [
+            "slam-0018"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 6,
+      "duration_seconds": 1.420118,
+      "chip_count": 9,
+      "hold_start_count": 0,
+      "button_start_count": 9,
+      "onset_count": 9,
+      "slam_count": 8,
+      "max_chord": 1,
+      "button_start_rate": 6.3375,
+      "button_move_count": 0,
+      "button_slam_count": 7,
+      "BT_starts": 7,
+      "FX_starts": 2,
+      "lane_counts": {
+        "BT-D": 5,
+        "FX-R": 2,
+        "BT-C": 2
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/2": 6,
+        "1/4": 2
+      },
+      "event_ids": [
+        "chip-full-0019",
+        "chip-full-0020",
+        "chip-full-0021",
+        "chip-full-0022",
+        "chip-full-0023",
+        "chip-full-0024",
+        "chip-full-0025",
+        "chip-full-0026",
+        "chip-full-0027"
+      ],
+      "slam_ids": [
+        "slam-0019",
+        "slam-0020",
+        "slam-0021",
+        "slam-0022",
+        "slam-0023",
+        "slam-0024",
+        "slam-0025",
+        "slam-0026"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "chip-full-0019",
+          "slam_ids": [
+            "slam-0019"
+          ]
+        },
+        {
+          "input_id": "chip-full-0020",
+          "slam_ids": [
+            "slam-0020"
+          ]
+        },
+        {
+          "input_id": "chip-full-0021",
+          "slam_ids": [
+            "slam-0021"
+          ]
+        },
+        {
+          "input_id": "chip-full-0022",
+          "slam_ids": [
+            "slam-0022"
+          ]
+        },
+        {
+          "input_id": "chip-full-0023",
+          "slam_ids": [
+            "slam-0023"
+          ]
+        },
+        {
+          "input_id": "chip-full-0026",
+          "slam_ids": [
+            "slam-0025"
+          ]
+        },
+        {
+          "input_id": "chip-full-0027",
+          "slam_ids": [
+            "slam-0026"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 7,
+      "duration_seconds": 1.242604,
+      "chip_count": 7,
+      "hold_start_count": 1,
+      "button_start_count": 8,
+      "onset_count": 8,
+      "slam_count": 6,
+      "max_chord": 1,
+      "button_start_rate": 6.438095,
+      "button_move_count": 0,
+      "button_slam_count": 5,
+      "BT_starts": 5,
+      "FX_starts": 3,
+      "lane_counts": {
+        "BT-C": 4,
+        "FX-R": 2,
+        "BT-B": 1,
+        "FX-L": 1
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/2": 5,
+        "1/4": 2
+      },
+      "event_ids": [
+        "chip-full-0028",
+        "chip-full-0029",
+        "chip-full-0030",
+        "chip-full-0031",
+        "chip-full-0032",
+        "chip-full-0033",
+        "chip-full-0034",
+        "hold-full-0004"
+      ],
+      "slam_ids": [
+        "slam-0027",
+        "slam-0028",
+        "slam-0029",
+        "slam-0030",
+        "slam-0031",
+        "slam-0032"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "chip-full-0028",
+          "slam_ids": [
+            "slam-0027"
+          ]
+        },
+        {
+          "input_id": "chip-full-0029",
+          "slam_ids": [
+            "slam-0028"
+          ]
+        },
+        {
+          "input_id": "chip-full-0030",
+          "slam_ids": [
+            "slam-0029"
+          ]
+        },
+        {
+          "input_id": "chip-full-0031",
+          "slam_ids": [
+            "slam-0030"
+          ]
+        },
+        {
+          "input_id": "chip-full-0032",
+          "slam_ids": [
+            "slam-0031"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 8,
+      "duration_seconds": 1.420118,
+      "chip_count": 17,
+      "hold_start_count": 0,
+      "button_start_count": 17,
+      "onset_count": 10,
+      "slam_count": 2,
+      "max_chord": 2,
+      "button_start_rate": 11.970833,
+      "button_move_count": 0,
+      "button_slam_count": 4,
+      "BT_starts": 14,
+      "FX_starts": 3,
+      "lane_counts": {
+        "BT-A": 3,
+        "BT-B": 7,
+        "BT-C": 4,
+        "FX-L": 1,
+        "FX-R": 2
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/2": 6,
+        "1/4": 3
+      },
+      "event_ids": [
+        "chip-full-0035",
+        "chip-full-0036",
+        "chip-full-0037",
+        "chip-full-0038",
+        "chip-full-0039",
+        "chip-full-0040",
+        "chip-full-0041",
+        "chip-full-0042",
+        "chip-full-0043",
+        "chip-full-0044",
+        "chip-full-0045",
+        "chip-full-0046",
+        "chip-full-0047",
+        "chip-full-0048",
+        "chip-full-0049",
+        "chip-full-0050",
+        "chip-full-0051"
+      ],
+      "slam_ids": [
+        "slam-0033",
+        "slam-0034"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "chip-full-0035",
+          "slam_ids": [
+            "slam-0033"
+          ]
+        },
+        {
+          "input_id": "chip-full-0036",
+          "slam_ids": [
+            "slam-0033"
+          ]
+        },
+        {
+          "input_id": "chip-full-0037",
+          "slam_ids": [
+            "slam-0034"
+          ]
+        },
+        {
+          "input_id": "chip-full-0038",
+          "slam_ids": [
+            "slam-0034"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 9,
+      "duration_seconds": 1.065089,
+      "chip_count": 12,
+      "hold_start_count": 1,
+      "button_start_count": 13,
+      "onset_count": 7,
+      "slam_count": 2,
+      "max_chord": 2,
+      "button_start_rate": 12.205556,
+      "button_move_count": 0,
+      "button_slam_count": 4,
+      "BT_starts": 12,
+      "FX_starts": 1,
+      "lane_counts": {
+        "BT-C": 6,
+        "BT-D": 3,
+        "BT-B": 3,
+        "FX-L": 1
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/2": 4,
+        "1/4": 2
+      },
+      "event_ids": [
+        "chip-full-0052",
+        "chip-full-0053",
+        "chip-full-0054",
+        "chip-full-0055",
+        "chip-full-0056",
+        "chip-full-0057",
+        "chip-full-0058",
+        "chip-full-0059",
+        "chip-full-0060",
+        "chip-full-0061",
+        "chip-full-0062",
+        "chip-full-0063",
+        "hold-full-0005"
+      ],
+      "slam_ids": [
+        "slam-0035",
+        "slam-0036"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "chip-full-0052",
+          "slam_ids": [
+            "slam-0035"
+          ]
+        },
+        {
+          "input_id": "chip-full-0053",
+          "slam_ids": [
+            "slam-0035"
+          ]
+        },
+        {
+          "input_id": "chip-full-0054",
+          "slam_ids": [
+            "slam-0036"
+          ]
+        },
+        {
+          "input_id": "chip-full-0055",
+          "slam_ids": [
+            "slam-0036"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 10,
+      "duration_seconds": 1.420118,
+      "chip_count": 14,
+      "hold_start_count": 0,
+      "button_start_count": 14,
+      "onset_count": 9,
+      "slam_count": 4,
+      "max_chord": 2,
+      "button_start_rate": 9.858333,
+      "button_move_count": 0,
+      "button_slam_count": 4,
+      "BT_starts": 10,
+      "FX_starts": 4,
+      "lane_counts": {
+        "BT-A": 2,
+        "BT-D": 2,
+        "BT-B": 3,
+        "BT-C": 3,
+        "FX-L": 2,
+        "FX-R": 2
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/2": 6,
+        "1/4": 2
+      },
+      "event_ids": [
+        "chip-full-0064",
+        "chip-full-0065",
+        "chip-full-0066",
+        "chip-full-0067",
+        "chip-full-0068",
+        "chip-full-0069",
+        "chip-full-0070",
+        "chip-full-0071",
+        "chip-full-0072",
+        "chip-full-0073",
+        "chip-full-0074",
+        "chip-full-0075",
+        "chip-full-0076",
+        "chip-full-0077"
+      ],
+      "slam_ids": [
+        "slam-0037",
+        "slam-0038",
+        "slam-0039",
+        "slam-0040"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "chip-full-0064",
+          "slam_ids": [
+            "slam-0037"
+          ]
+        },
+        {
+          "input_id": "chip-full-0065",
+          "slam_ids": [
+            "slam-0038"
+          ]
+        },
+        {
+          "input_id": "chip-full-0066",
+          "slam_ids": [
+            "slam-0039"
+          ]
+        },
+        {
+          "input_id": "chip-full-0067",
+          "slam_ids": [
+            "slam-0040"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 11,
+      "duration_seconds": 1.420118,
+      "chip_count": 10,
+      "hold_start_count": 2,
+      "button_start_count": 12,
+      "onset_count": 9,
+      "slam_count": 4,
+      "max_chord": 2,
+      "button_start_rate": 8.45,
+      "button_move_count": 0,
+      "button_slam_count": 4,
+      "BT_starts": 10,
+      "FX_starts": 2,
+      "lane_counts": {
+        "BT-D": 2,
+        "BT-A": 2,
+        "BT-B": 3,
+        "BT-C": 3,
+        "FX-R": 1,
+        "FX-L": 1
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/2": 6,
+        "1/4": 2
+      },
+      "event_ids": [
+        "chip-full-0078",
+        "chip-full-0079",
+        "chip-full-0080",
+        "chip-full-0081",
+        "chip-full-0082",
+        "chip-full-0083",
+        "chip-full-0084",
+        "chip-full-0085",
+        "chip-full-0086",
+        "chip-full-0087",
+        "hold-full-0006",
+        "hold-full-0007"
+      ],
+      "slam_ids": [
+        "slam-0041",
+        "slam-0042",
+        "slam-0043",
+        "slam-0044"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "chip-full-0078",
+          "slam_ids": [
+            "slam-0041"
+          ]
+        },
+        {
+          "input_id": "chip-full-0079",
+          "slam_ids": [
+            "slam-0042"
+          ]
+        },
+        {
+          "input_id": "chip-full-0080",
+          "slam_ids": [
+            "slam-0043"
+          ]
+        },
+        {
+          "input_id": "chip-full-0081",
+          "slam_ids": [
+            "slam-0044"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 12,
+      "duration_seconds": 1.420118,
+      "chip_count": 5,
+      "hold_start_count": 2,
+      "button_start_count": 7,
+      "onset_count": 7,
+      "slam_count": 0,
+      "max_chord": 1,
+      "button_start_rate": 4.929167,
+      "button_move_count": 7,
+      "button_slam_count": 0,
+      "BT_starts": 5,
+      "FX_starts": 2,
+      "lane_counts": {
+        "BT-A": 2,
+        "FX-L": 2,
+        "BT-B": 3
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1": 1,
+        "3/4": 2,
+        "1/4": 1,
+        "1/2": 2
+      },
+      "event_ids": [
+        "chip-full-0088",
+        "hold-full-0008",
+        "chip-full-0089",
+        "chip-full-0090",
+        "chip-full-0091",
+        "hold-full-0009",
+        "chip-full-0092"
+      ],
+      "slam_ids": [],
+      "movement_evidence": [
+        {
+          "input_id": "chip-full-0088",
+          "move_ids": [
+            "move-0003"
+          ]
+        },
+        {
+          "input_id": "hold-full-0008",
+          "move_ids": [
+            "move-0004"
+          ]
+        },
+        {
+          "input_id": "chip-full-0089",
+          "move_ids": [
+            "move-0004"
+          ]
+        },
+        {
+          "input_id": "chip-full-0090",
+          "move_ids": [
+            "move-0005"
+          ]
+        },
+        {
+          "input_id": "chip-full-0091",
+          "move_ids": [
+            "move-0005"
+          ]
+        },
+        {
+          "input_id": "hold-full-0009",
+          "move_ids": [
+            "move-0006"
+          ]
+        },
+        {
+          "input_id": "chip-full-0092",
+          "move_ids": [
+            "move-0006"
+          ]
+        }
+      ],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 13,
+      "duration_seconds": 1.420118,
+      "chip_count": 7,
+      "hold_start_count": 1,
+      "button_start_count": 8,
+      "onset_count": 8,
+      "slam_count": 0,
+      "max_chord": 1,
+      "button_start_rate": 5.633333,
+      "button_move_count": 7,
+      "button_slam_count": 0,
+      "BT_starts": 7,
+      "FX_starts": 1,
+      "lane_counts": {
+        "BT-A": 2,
+        "BT-B": 3,
+        "FX-L": 1,
+        "BT-C": 1,
+        "BT-D": 1
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/2": 5,
+        "3/4": 1,
+        "1/4": 1
+      },
+      "event_ids": [
+        "chip-full-0093",
+        "chip-full-0094",
+        "hold-full-0010",
+        "chip-full-0095",
+        "chip-full-0096",
+        "chip-full-0097",
+        "chip-full-0098",
+        "chip-full-0099"
+      ],
+      "slam_ids": [],
+      "movement_evidence": [
+        {
+          "input_id": "chip-full-0093",
+          "move_ids": [
+            "move-0007"
+          ]
+        },
+        {
+          "input_id": "chip-full-0094",
+          "move_ids": [
+            "move-0007"
+          ]
+        },
+        {
+          "input_id": "hold-full-0010",
+          "move_ids": [
+            "move-0008"
+          ]
+        },
+        {
+          "input_id": "chip-full-0095",
+          "move_ids": [
+            "move-0008"
+          ]
+        },
+        {
+          "input_id": "chip-full-0096",
+          "move_ids": [
+            "move-0009"
+          ]
+        },
+        {
+          "input_id": "chip-full-0097",
+          "move_ids": [
+            "move-0009"
+          ]
+        },
+        {
+          "input_id": "chip-full-0098",
+          "move_ids": [
+            "move-0009"
+          ]
+        }
+      ],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 14,
+      "duration_seconds": 1.420118,
+      "chip_count": 8,
+      "hold_start_count": 3,
+      "button_start_count": 11,
+      "onset_count": 9,
+      "slam_count": 2,
+      "max_chord": 2,
+      "button_start_rate": 7.745833,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 8,
+      "FX_starts": 3,
+      "lane_counts": {
+        "BT-A": 2,
+        "FX-R": 2,
+        "BT-B": 2,
+        "BT-D": 2,
+        "FX-L": 1,
+        "BT-C": 2
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/4": 8
+      },
+      "event_ids": [
+        "chip-full-0100",
+        "hold-full-0011",
+        "chip-full-0101",
+        "chip-full-0102",
+        "chip-full-0103",
+        "chip-full-0104",
+        "hold-full-0012",
+        "chip-full-0105",
+        "chip-full-0106",
+        "chip-full-0107",
+        "hold-full-0013"
+      ],
+      "slam_ids": [
+        "slam-0045",
+        "slam-0046"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 15,
+      "duration_seconds": 1.420118,
+      "chip_count": 12,
+      "hold_start_count": 2,
+      "button_start_count": 14,
+      "onset_count": 5,
+      "slam_count": 0,
+      "max_chord": 4,
+      "button_start_rate": 9.858333,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 6,
+      "FX_starts": 8,
+      "lane_counts": {
+        "FX-L": 4,
+        "FX-R": 4,
+        "BT-B": 2,
+        "BT-D": 1,
+        "BT-A": 2,
+        "BT-C": 1
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/2": 2,
+        "1": 2
+      },
+      "event_ids": [
+        "chip-full-0108",
+        "chip-full-0109",
+        "chip-full-0110",
+        "chip-full-0111",
+        "chip-full-0112",
+        "chip-full-0113",
+        "chip-full-0114",
+        "chip-full-0115",
+        "hold-full-0014",
+        "chip-full-0116",
+        "chip-full-0117",
+        "hold-full-0015",
+        "chip-full-0118",
+        "chip-full-0119"
+      ],
+      "slam_ids": [],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 16,
+      "duration_seconds": 1.420118,
+      "chip_count": 13,
+      "hold_start_count": 2,
+      "button_start_count": 15,
+      "onset_count": 7,
+      "slam_count": 0,
+      "max_chord": 3,
+      "button_start_rate": 10.5625,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 7,
+      "FX_starts": 8,
+      "lane_counts": {
+        "BT-C": 2,
+        "FX-L": 4,
+        "FX-R": 4,
+        "BT-D": 2,
+        "BT-B": 2,
+        "BT-A": 1
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1": 1,
+        "3/4": 1,
+        "1/4": 1,
+        "1/2": 3
+      },
+      "event_ids": [
+        "hold-full-0016",
+        "chip-full-0120",
+        "chip-full-0121",
+        "hold-full-0017",
+        "chip-full-0122",
+        "chip-full-0123",
+        "chip-full-0124",
+        "chip-full-0125",
+        "chip-full-0126",
+        "chip-full-0127",
+        "chip-full-0128",
+        "chip-full-0129",
+        "chip-full-0130",
+        "chip-full-0131",
+        "chip-full-0132"
+      ],
+      "slam_ids": [],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 17,
+      "duration_seconds": 1.420118,
+      "chip_count": 8,
+      "hold_start_count": 1,
+      "button_start_count": 9,
+      "onset_count": 6,
+      "slam_count": 2,
+      "max_chord": 3,
+      "button_start_rate": 6.3375,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 5,
+      "FX_starts": 4,
+      "lane_counts": {
+        "BT-B": 3,
+        "FX-L": 2,
+        "FX-R": 2,
+        "BT-C": 2
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/4": 2,
+        "1/2": 2,
+        "2": 1
+      },
+      "event_ids": [
+        "chip-full-0133",
+        "chip-full-0134",
+        "chip-full-0135",
+        "chip-full-0136",
+        "hold-full-0018",
+        "chip-full-0137",
+        "chip-full-0138",
+        "chip-full-0139",
+        "chip-full-0140"
+      ],
+      "slam_ids": [
+        "slam-0047",
+        "slam-0048"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 18,
+      "duration_seconds": 1.420118,
+      "chip_count": 4,
+      "hold_start_count": 2,
+      "button_start_count": 6,
+      "onset_count": 6,
+      "slam_count": 1,
+      "max_chord": 1,
+      "button_start_rate": 4.225,
+      "button_move_count": 4,
+      "button_slam_count": 0,
+      "BT_starts": 5,
+      "FX_starts": 1,
+      "lane_counts": {
+        "FX-R": 1,
+        "BT-D": 2,
+        "BT-C": 2,
+        "BT-B": 1
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/2": 3,
+        "1": 2
+      },
+      "event_ids": [
+        "chip-full-0141",
+        "hold-full-0019",
+        "hold-full-0020",
+        "chip-full-0142",
+        "chip-full-0143",
+        "chip-full-0144"
+      ],
+      "slam_ids": [
+        "slam-0049"
+      ],
+      "movement_evidence": [
+        {
+          "input_id": "chip-full-0141",
+          "move_ids": [
+            "move-0010"
+          ]
+        },
+        {
+          "input_id": "hold-full-0019",
+          "move_ids": [
+            "move-0010"
+          ]
+        },
+        {
+          "input_id": "hold-full-0020",
+          "move_ids": [
+            "move-0010"
+          ]
+        },
+        {
+          "input_id": "chip-full-0142",
+          "move_ids": [
+            "move-0011"
+          ]
+        }
+      ],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 19,
+      "duration_seconds": 1.420118,
+      "chip_count": 8,
+      "hold_start_count": 0,
+      "button_start_count": 8,
+      "onset_count": 8,
+      "slam_count": 1,
+      "max_chord": 1,
+      "button_start_rate": 5.633333,
+      "button_move_count": 6,
+      "button_slam_count": 1,
+      "BT_starts": 7,
+      "FX_starts": 1,
+      "lane_counts": {
+        "FX-L": 1,
+        "BT-A": 3,
+        "BT-B": 3,
+        "BT-C": 1
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/2": 7
+      },
+      "event_ids": [
+        "chip-full-0145",
+        "chip-full-0146",
+        "chip-full-0147",
+        "chip-full-0148",
+        "chip-full-0149",
+        "chip-full-0150",
+        "chip-full-0151",
+        "chip-full-0152"
+      ],
+      "slam_ids": [
+        "slam-0050"
+      ],
+      "movement_evidence": [
+        {
+          "input_id": "chip-full-0145",
+          "move_ids": [
+            "move-0012"
+          ]
+        },
+        {
+          "input_id": "chip-full-0146",
+          "move_ids": [
+            "move-0012"
+          ]
+        },
+        {
+          "input_id": "chip-full-0147",
+          "move_ids": [
+            "move-0012"
+          ]
+        },
+        {
+          "input_id": "chip-full-0148",
+          "move_ids": [
+            "move-0012"
+          ]
+        },
+        {
+          "input_id": "chip-full-0149",
+          "move_ids": [
+            "move-0012"
+          ]
+        },
+        {
+          "input_id": "chip-full-0150",
+          "move_ids": [
+            "move-0013"
+          ]
+        }
+      ],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "chip-full-0149",
+          "slam_ids": [
+            "slam-0050"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 20,
+      "duration_seconds": 1.420118,
+      "chip_count": 7,
+      "hold_start_count": 0,
+      "button_start_count": 7,
+      "onset_count": 6,
+      "slam_count": 3,
+      "max_chord": 2,
+      "button_start_rate": 4.929167,
+      "button_move_count": 5,
+      "button_slam_count": 3,
+      "BT_starts": 5,
+      "FX_starts": 2,
+      "lane_counts": {
+        "BT-C": 3,
+        "FX-L": 1,
+        "FX-R": 1,
+        "BT-B": 2
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/2": 2,
+        "1": 1,
+        "3/4": 2
+      },
+      "event_ids": [
+        "chip-full-0153",
+        "chip-full-0154",
+        "chip-full-0155",
+        "chip-full-0156",
+        "chip-full-0157",
+        "chip-full-0158",
+        "chip-full-0159"
+      ],
+      "slam_ids": [
+        "slam-0051",
+        "slam-0052",
+        "slam-0053"
+      ],
+      "movement_evidence": [
+        {
+          "input_id": "chip-full-0153",
+          "move_ids": [
+            "move-0014"
+          ]
+        },
+        {
+          "input_id": "chip-full-0154",
+          "move_ids": [
+            "move-0014"
+          ]
+        },
+        {
+          "input_id": "chip-full-0155",
+          "move_ids": [
+            "move-0014"
+          ]
+        },
+        {
+          "input_id": "chip-full-0156",
+          "move_ids": [
+            "move-0014"
+          ]
+        },
+        {
+          "input_id": "chip-full-0157",
+          "move_ids": [
+            "move-0014"
+          ]
+        }
+      ],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "chip-full-0157",
+          "slam_ids": [
+            "slam-0051"
+          ]
+        },
+        {
+          "input_id": "chip-full-0158",
+          "slam_ids": [
+            "slam-0052"
+          ]
+        },
+        {
+          "input_id": "chip-full-0159",
+          "slam_ids": [
+            "slam-0053"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 21,
+      "duration_seconds": 1.420118,
+      "chip_count": 16,
+      "hold_start_count": 0,
+      "button_start_count": 16,
+      "onset_count": 15,
+      "slam_count": 0,
+      "max_chord": 2,
+      "button_start_rate": 11.266667,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 16,
+      "FX_starts": 0,
+      "lane_counts": {
+        "BT-A": 3,
+        "BT-D": 4,
+        "BT-B": 6,
+        "BT-C": 3
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/2": 1,
+        "1/4": 13
+      },
+      "event_ids": [
+        "chip-full-0160",
+        "chip-full-0161",
+        "chip-full-0162",
+        "chip-full-0163",
+        "chip-full-0164",
+        "chip-full-0165",
+        "chip-full-0166",
+        "chip-full-0167",
+        "chip-full-0168",
+        "chip-full-0169",
+        "chip-full-0170",
+        "chip-full-0171",
+        "chip-full-0172",
+        "chip-full-0173",
+        "chip-full-0174",
+        "chip-full-0175"
+      ],
+      "slam_ids": [],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 22,
+      "duration_seconds": 1.420118,
+      "chip_count": 13,
+      "hold_start_count": 0,
+      "button_start_count": 13,
+      "onset_count": 12,
+      "slam_count": 2,
+      "max_chord": 2,
+      "button_start_rate": 9.154167,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 11,
+      "FX_starts": 2,
+      "lane_counts": {
+        "BT-B": 4,
+        "BT-C": 4,
+        "BT-D": 3,
+        "FX-L": 1,
+        "FX-R": 1
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/4": 10,
+        "1/2": 1
+      },
+      "event_ids": [
+        "chip-full-0176",
+        "chip-full-0177",
+        "chip-full-0178",
+        "chip-full-0179",
+        "chip-full-0180",
+        "chip-full-0181",
+        "chip-full-0182",
+        "chip-full-0183",
+        "chip-full-0184",
+        "chip-full-0185",
+        "chip-full-0186",
+        "chip-full-0187",
+        "chip-full-0188"
+      ],
+      "slam_ids": [
+        "slam-0054",
+        "slam-0055"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 23,
+      "duration_seconds": 1.420118,
+      "chip_count": 15,
+      "hold_start_count": 0,
+      "button_start_count": 15,
+      "onset_count": 15,
+      "slam_count": 0,
+      "max_chord": 1,
+      "button_start_rate": 10.5625,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 15,
+      "FX_starts": 0,
+      "lane_counts": {
+        "BT-C": 7,
+        "BT-A": 3,
+        "BT-B": 3,
+        "BT-D": 2
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/2": 1,
+        "1/4": 13
+      },
+      "event_ids": [
+        "chip-full-0189",
+        "chip-full-0190",
+        "chip-full-0191",
+        "chip-full-0192",
+        "chip-full-0193",
+        "chip-full-0194",
+        "chip-full-0195",
+        "chip-full-0196",
+        "chip-full-0197",
+        "chip-full-0198",
+        "chip-full-0199",
+        "chip-full-0200",
+        "chip-full-0201",
+        "chip-full-0202",
+        "chip-full-0203"
+      ],
+      "slam_ids": [],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 24,
+      "duration_seconds": 1.420118,
+      "chip_count": 15,
+      "hold_start_count": 0,
+      "button_start_count": 15,
+      "onset_count": 13,
+      "slam_count": 0,
+      "max_chord": 2,
+      "button_start_rate": 10.5625,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 11,
+      "FX_starts": 4,
+      "lane_counts": {
+        "BT-C": 4,
+        "BT-B": 4,
+        "BT-A": 3,
+        "FX-L": 2,
+        "FX-R": 2
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/4": 10,
+        "1/2": 2
+      },
+      "event_ids": [
+        "chip-full-0204",
+        "chip-full-0205",
+        "chip-full-0206",
+        "chip-full-0207",
+        "chip-full-0208",
+        "chip-full-0209",
+        "chip-full-0210",
+        "chip-full-0211",
+        "chip-full-0212",
+        "chip-full-0213",
+        "chip-full-0214",
+        "chip-full-0215",
+        "chip-full-0216",
+        "chip-full-0217",
+        "chip-full-0218"
+      ],
+      "slam_ids": [],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 25,
+      "duration_seconds": 1.242604,
+      "chip_count": 11,
+      "hold_start_count": 3,
+      "button_start_count": 14,
+      "onset_count": 11,
+      "slam_count": 0,
+      "max_chord": 2,
+      "button_start_rate": 11.266667,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 8,
+      "FX_starts": 6,
+      "lane_counts": {
+        "BT-D": 2,
+        "FX-L": 5,
+        "BT-C": 4,
+        "BT-B": 2,
+        "FX-R": 1
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/2": 2,
+        "1/4": 8
+      },
+      "event_ids": [
+        "hold-full-0021",
+        "chip-full-0219",
+        "chip-full-0220",
+        "chip-full-0221",
+        "chip-full-0222",
+        "chip-full-0223",
+        "chip-full-0224",
+        "chip-full-0225",
+        "chip-full-0226",
+        "chip-full-0227",
+        "chip-full-0228",
+        "chip-full-0229",
+        "hold-full-0022",
+        "hold-full-0023"
+      ],
+      "slam_ids": [],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 26,
+      "duration_seconds": 1.242604,
+      "chip_count": 12,
+      "hold_start_count": 2,
+      "button_start_count": 14,
+      "onset_count": 11,
+      "slam_count": 0,
+      "max_chord": 2,
+      "button_start_rate": 11.266667,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 8,
+      "FX_starts": 6,
+      "lane_counts": {
+        "BT-A": 2,
+        "FX-R": 5,
+        "BT-B": 4,
+        "BT-C": 2,
+        "FX-L": 1
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/4": 8,
+        "1/2": 2
+      },
+      "event_ids": [
+        "chip-full-0230",
+        "chip-full-0231",
+        "chip-full-0232",
+        "chip-full-0233",
+        "chip-full-0234",
+        "chip-full-0235",
+        "chip-full-0236",
+        "chip-full-0237",
+        "chip-full-0238",
+        "chip-full-0239",
+        "chip-full-0240",
+        "chip-full-0241",
+        "hold-full-0024",
+        "hold-full-0025"
+      ],
+      "slam_ids": [],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 27,
+      "duration_seconds": 1.242604,
+      "chip_count": 12,
+      "hold_start_count": 2,
+      "button_start_count": 14,
+      "onset_count": 10,
+      "slam_count": 0,
+      "max_chord": 2,
+      "button_start_rate": 11.266667,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 8,
+      "FX_starts": 6,
+      "lane_counts": {
+        "BT-C": 5,
+        "FX-L": 5,
+        "BT-D": 2,
+        "BT-B": 1,
+        "FX-R": 1
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/4": 6,
+        "1/2": 3
+      },
+      "event_ids": [
+        "chip-full-0242",
+        "chip-full-0243",
+        "chip-full-0244",
+        "chip-full-0245",
+        "chip-full-0246",
+        "chip-full-0247",
+        "chip-full-0248",
+        "chip-full-0249",
+        "chip-full-0250",
+        "chip-full-0251",
+        "chip-full-0252",
+        "chip-full-0253",
+        "hold-full-0026",
+        "hold-full-0027"
+      ],
+      "slam_ids": [],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 28,
+      "duration_seconds": 1.420118,
+      "chip_count": 6,
+      "hold_start_count": 5,
+      "button_start_count": 11,
+      "onset_count": 8,
+      "slam_count": 0,
+      "max_chord": 2,
+      "button_start_rate": 7.745833,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 5,
+      "FX_starts": 6,
+      "lane_counts": {
+        "BT-A": 2,
+        "FX-R": 5,
+        "BT-B": 3,
+        "FX-L": 1
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/4": 5,
+        "3/4": 1,
+        "1": 1
+      },
+      "event_ids": [
+        "chip-full-0254",
+        "chip-full-0255",
+        "chip-full-0256",
+        "hold-full-0028",
+        "chip-full-0257",
+        "chip-full-0258",
+        "chip-full-0259",
+        "hold-full-0029",
+        "hold-full-0030",
+        "hold-full-0031",
+        "hold-full-0032"
+      ],
+      "slam_ids": [],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 29,
+      "duration_seconds": 1.065089,
+      "chip_count": 0,
+      "hold_start_count": 2,
+      "button_start_count": 2,
+      "onset_count": 1,
+      "slam_count": 1,
+      "max_chord": 2,
+      "button_start_rate": 1.877778,
+      "button_move_count": 0,
+      "button_slam_count": 2,
+      "BT_starts": 1,
+      "FX_starts": 1,
+      "lane_counts": {
+        "BT-B": 1,
+        "FX-R": 1
+      },
+      "inter_onset_gaps_quarter_beats": {},
+      "event_ids": [
+        "hold-full-0033",
+        "hold-full-0034"
+      ],
+      "slam_ids": [
+        "slam-0056"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "hold-full-0033",
+          "slam_ids": [
+            "slam-0056"
+          ]
+        },
+        {
+          "input_id": "hold-full-0034",
+          "slam_ids": [
+            "slam-0056"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 30,
+      "duration_seconds": 1.420118,
+      "chip_count": 16,
+      "hold_start_count": 0,
+      "button_start_count": 16,
+      "onset_count": 6,
+      "slam_count": 0,
+      "max_chord": 3,
+      "button_start_rate": 11.266667,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 10,
+      "FX_starts": 6,
+      "lane_counts": {
+        "BT-A": 3,
+        "BT-C": 2,
+        "BT-D": 3,
+        "BT-B": 2,
+        "FX-L": 3,
+        "FX-R": 3
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "3/4": 4,
+        "1/2": 1
+      },
+      "event_ids": [
+        "chip-full-0260",
+        "chip-full-0261",
+        "chip-full-0262",
+        "chip-full-0263",
+        "chip-full-0264",
+        "chip-full-0265",
+        "chip-full-0266",
+        "chip-full-0267",
+        "chip-full-0268",
+        "chip-full-0269",
+        "chip-full-0270",
+        "chip-full-0271",
+        "chip-full-0272",
+        "chip-full-0273",
+        "chip-full-0274",
+        "chip-full-0275"
+      ],
+      "slam_ids": [],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 31,
+      "duration_seconds": 1.420118,
+      "chip_count": 11,
+      "hold_start_count": 0,
+      "button_start_count": 11,
+      "onset_count": 11,
+      "slam_count": 6,
+      "max_chord": 1,
+      "button_start_rate": 7.745833,
+      "button_move_count": 0,
+      "button_slam_count": 6,
+      "BT_starts": 11,
+      "FX_starts": 0,
+      "lane_counts": {
+        "BT-A": 4,
+        "BT-C": 3,
+        "BT-B": 2,
+        "BT-D": 2
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/4": 5,
+        "1/2": 5
+      },
+      "event_ids": [
+        "chip-full-0276",
+        "chip-full-0277",
+        "chip-full-0278",
+        "chip-full-0279",
+        "chip-full-0280",
+        "chip-full-0281",
+        "chip-full-0282",
+        "chip-full-0283",
+        "chip-full-0284",
+        "chip-full-0285",
+        "chip-full-0286"
+      ],
+      "slam_ids": [
+        "slam-0057",
+        "slam-0058",
+        "slam-0059",
+        "slam-0060",
+        "slam-0061",
+        "slam-0062"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "chip-full-0276",
+          "slam_ids": [
+            "slam-0057"
+          ]
+        },
+        {
+          "input_id": "chip-full-0278",
+          "slam_ids": [
+            "slam-0058"
+          ]
+        },
+        {
+          "input_id": "chip-full-0280",
+          "slam_ids": [
+            "slam-0059"
+          ]
+        },
+        {
+          "input_id": "chip-full-0282",
+          "slam_ids": [
+            "slam-0060"
+          ]
+        },
+        {
+          "input_id": "chip-full-0284",
+          "slam_ids": [
+            "slam-0061"
+          ]
+        },
+        {
+          "input_id": "chip-full-0286",
+          "slam_ids": [
+            "slam-0062"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 32,
+      "duration_seconds": 1.420118,
+      "chip_count": 5,
+      "hold_start_count": 0,
+      "button_start_count": 5,
+      "onset_count": 5,
+      "slam_count": 9,
+      "max_chord": 1,
+      "button_start_rate": 3.520833,
+      "button_move_count": 0,
+      "button_slam_count": 2,
+      "BT_starts": 5,
+      "FX_starts": 0,
+      "lane_counts": {
+        "BT-C": 1,
+        "BT-B": 2,
+        "BT-D": 2
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/2": 2,
+        "1/4": 2
+      },
+      "event_ids": [
+        "chip-full-0287",
+        "chip-full-0288",
+        "chip-full-0289",
+        "chip-full-0290",
+        "chip-full-0291"
+      ],
+      "slam_ids": [
+        "slam-0063",
+        "slam-0064",
+        "slam-0065",
+        "slam-0066",
+        "slam-0067",
+        "slam-0068",
+        "slam-0069",
+        "slam-0070",
+        "slam-0071"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "chip-full-0288",
+          "slam_ids": [
+            "slam-0063"
+          ]
+        },
+        {
+          "input_id": "chip-full-0290",
+          "slam_ids": [
+            "slam-0064"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 33,
+      "duration_seconds": 1.420118,
+      "chip_count": 11,
+      "hold_start_count": 0,
+      "button_start_count": 11,
+      "onset_count": 11,
+      "slam_count": 6,
+      "max_chord": 1,
+      "button_start_rate": 7.745833,
+      "button_move_count": 0,
+      "button_slam_count": 6,
+      "BT_starts": 11,
+      "FX_starts": 0,
+      "lane_counts": {
+        "BT-D": 4,
+        "BT-B": 3,
+        "BT-C": 2,
+        "BT-A": 2
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/4": 5,
+        "1/2": 5
+      },
+      "event_ids": [
+        "chip-full-0292",
+        "chip-full-0293",
+        "chip-full-0294",
+        "chip-full-0295",
+        "chip-full-0296",
+        "chip-full-0297",
+        "chip-full-0298",
+        "chip-full-0299",
+        "chip-full-0300",
+        "chip-full-0301",
+        "chip-full-0302"
+      ],
+      "slam_ids": [
+        "slam-0072",
+        "slam-0073",
+        "slam-0074",
+        "slam-0075",
+        "slam-0076",
+        "slam-0077"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "chip-full-0292",
+          "slam_ids": [
+            "slam-0072"
+          ]
+        },
+        {
+          "input_id": "chip-full-0294",
+          "slam_ids": [
+            "slam-0073"
+          ]
+        },
+        {
+          "input_id": "chip-full-0296",
+          "slam_ids": [
+            "slam-0074"
+          ]
+        },
+        {
+          "input_id": "chip-full-0298",
+          "slam_ids": [
+            "slam-0075"
+          ]
+        },
+        {
+          "input_id": "chip-full-0300",
+          "slam_ids": [
+            "slam-0076"
+          ]
+        },
+        {
+          "input_id": "chip-full-0302",
+          "slam_ids": [
+            "slam-0077"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 34,
+      "duration_seconds": 1.420118,
+      "chip_count": 5,
+      "hold_start_count": 0,
+      "button_start_count": 5,
+      "onset_count": 5,
+      "slam_count": 9,
+      "max_chord": 1,
+      "button_start_rate": 3.520833,
+      "button_move_count": 0,
+      "button_slam_count": 2,
+      "BT_starts": 5,
+      "FX_starts": 0,
+      "lane_counts": {
+        "BT-B": 1,
+        "BT-C": 2,
+        "BT-A": 2
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/2": 2,
+        "1/4": 2
+      },
+      "event_ids": [
+        "chip-full-0303",
+        "chip-full-0304",
+        "chip-full-0305",
+        "chip-full-0306",
+        "chip-full-0307"
+      ],
+      "slam_ids": [
+        "slam-0078",
+        "slam-0079",
+        "slam-0080",
+        "slam-0081",
+        "slam-0082",
+        "slam-0083",
+        "slam-0084",
+        "slam-0085",
+        "slam-0086"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "chip-full-0304",
+          "slam_ids": [
+            "slam-0078"
+          ]
+        },
+        {
+          "input_id": "chip-full-0306",
+          "slam_ids": [
+            "slam-0079"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 35,
+      "duration_seconds": 1.420118,
+      "chip_count": 11,
+      "hold_start_count": 0,
+      "button_start_count": 11,
+      "onset_count": 11,
+      "slam_count": 6,
+      "max_chord": 1,
+      "button_start_rate": 7.745833,
+      "button_move_count": 0,
+      "button_slam_count": 6,
+      "BT_starts": 11,
+      "FX_starts": 0,
+      "lane_counts": {
+        "BT-A": 4,
+        "BT-B": 3,
+        "BT-C": 2,
+        "BT-D": 2
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/4": 5,
+        "1/2": 5
+      },
+      "event_ids": [
+        "chip-full-0308",
+        "chip-full-0309",
+        "chip-full-0310",
+        "chip-full-0311",
+        "chip-full-0312",
+        "chip-full-0313",
+        "chip-full-0314",
+        "chip-full-0315",
+        "chip-full-0316",
+        "chip-full-0317",
+        "chip-full-0318"
+      ],
+      "slam_ids": [
+        "slam-0087",
+        "slam-0088",
+        "slam-0089",
+        "slam-0090",
+        "slam-0091",
+        "slam-0092"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "chip-full-0308",
+          "slam_ids": [
+            "slam-0087"
+          ]
+        },
+        {
+          "input_id": "chip-full-0310",
+          "slam_ids": [
+            "slam-0088"
+          ]
+        },
+        {
+          "input_id": "chip-full-0312",
+          "slam_ids": [
+            "slam-0089"
+          ]
+        },
+        {
+          "input_id": "chip-full-0314",
+          "slam_ids": [
+            "slam-0090"
+          ]
+        },
+        {
+          "input_id": "chip-full-0316",
+          "slam_ids": [
+            "slam-0091"
+          ]
+        },
+        {
+          "input_id": "chip-full-0318",
+          "slam_ids": [
+            "slam-0092"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 36,
+      "duration_seconds": 1.420118,
+      "chip_count": 5,
+      "hold_start_count": 0,
+      "button_start_count": 5,
+      "onset_count": 5,
+      "slam_count": 10,
+      "max_chord": 1,
+      "button_start_rate": 3.520833,
+      "button_move_count": 0,
+      "button_slam_count": 2,
+      "BT_starts": 5,
+      "FX_starts": 0,
+      "lane_counts": {
+        "BT-B": 1,
+        "BT-C": 2,
+        "BT-D": 2
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/2": 2,
+        "1/4": 2
+      },
+      "event_ids": [
+        "chip-full-0319",
+        "chip-full-0320",
+        "chip-full-0321",
+        "chip-full-0322",
+        "chip-full-0323"
+      ],
+      "slam_ids": [
+        "slam-0093",
+        "slam-0094",
+        "slam-0095",
+        "slam-0096",
+        "slam-0097",
+        "slam-0098",
+        "slam-0099",
+        "slam-0100",
+        "slam-0101",
+        "slam-0102"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "chip-full-0320",
+          "slam_ids": [
+            "slam-0093"
+          ]
+        },
+        {
+          "input_id": "chip-full-0322",
+          "slam_ids": [
+            "slam-0094"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 37,
+      "duration_seconds": 1.420118,
+      "chip_count": 11,
+      "hold_start_count": 0,
+      "button_start_count": 11,
+      "onset_count": 11,
+      "slam_count": 6,
+      "max_chord": 1,
+      "button_start_rate": 7.745833,
+      "button_move_count": 0,
+      "button_slam_count": 6,
+      "BT_starts": 11,
+      "FX_starts": 0,
+      "lane_counts": {
+        "BT-D": 4,
+        "BT-C": 3,
+        "BT-B": 2,
+        "BT-A": 2
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/4": 5,
+        "1/2": 5
+      },
+      "event_ids": [
+        "chip-full-0324",
+        "chip-full-0325",
+        "chip-full-0326",
+        "chip-full-0327",
+        "chip-full-0328",
+        "chip-full-0329",
+        "chip-full-0330",
+        "chip-full-0331",
+        "chip-full-0332",
+        "chip-full-0333",
+        "chip-full-0334"
+      ],
+      "slam_ids": [
+        "slam-0103",
+        "slam-0104",
+        "slam-0105",
+        "slam-0106",
+        "slam-0107",
+        "slam-0108"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "chip-full-0324",
+          "slam_ids": [
+            "slam-0103"
+          ]
+        },
+        {
+          "input_id": "chip-full-0326",
+          "slam_ids": [
+            "slam-0104"
+          ]
+        },
+        {
+          "input_id": "chip-full-0328",
+          "slam_ids": [
+            "slam-0105"
+          ]
+        },
+        {
+          "input_id": "chip-full-0330",
+          "slam_ids": [
+            "slam-0106"
+          ]
+        },
+        {
+          "input_id": "chip-full-0332",
+          "slam_ids": [
+            "slam-0107"
+          ]
+        },
+        {
+          "input_id": "chip-full-0334",
+          "slam_ids": [
+            "slam-0108"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 38,
+      "duration_seconds": 1.065089,
+      "chip_count": 7,
+      "hold_start_count": 1,
+      "button_start_count": 8,
+      "onset_count": 6,
+      "slam_count": 0,
+      "max_chord": 2,
+      "button_start_rate": 7.511111,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 6,
+      "FX_starts": 2,
+      "lane_counts": {
+        "BT-C": 2,
+        "BT-B": 2,
+        "BT-A": 1,
+        "FX-R": 1,
+        "BT-D": 1,
+        "FX-L": 1
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/4": 2,
+        "1/2": 3
+      },
+      "event_ids": [
+        "chip-full-0335",
+        "chip-full-0336",
+        "chip-full-0337",
+        "hold-full-0035",
+        "chip-full-0338",
+        "chip-full-0339",
+        "chip-full-0340",
+        "chip-full-0341"
+      ],
+      "slam_ids": [],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 39,
+      "duration_seconds": 1.420118,
+      "chip_count": 0,
+      "hold_start_count": 0,
+      "button_start_count": 0,
+      "onset_count": 0,
+      "slam_count": 11,
+      "max_chord": 0,
+      "button_start_rate": 0.0,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 0,
+      "FX_starts": 0,
+      "lane_counts": {},
+      "inter_onset_gaps_quarter_beats": {},
+      "event_ids": [],
+      "slam_ids": [
+        "slam-0109",
+        "slam-0110",
+        "slam-0111",
+        "slam-0112",
+        "slam-0113",
+        "slam-0114",
+        "slam-0115",
+        "slam-0116",
+        "slam-0117",
+        "slam-0118",
+        "slam-0119"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 40,
+      "duration_seconds": 1.420118,
+      "chip_count": 0,
+      "hold_start_count": 0,
+      "button_start_count": 0,
+      "onset_count": 0,
+      "slam_count": 11,
+      "max_chord": 0,
+      "button_start_rate": 0.0,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 0,
+      "FX_starts": 0,
+      "lane_counts": {},
+      "inter_onset_gaps_quarter_beats": {},
+      "event_ids": [],
+      "slam_ids": [
+        "slam-0120",
+        "slam-0121",
+        "slam-0122",
+        "slam-0123",
+        "slam-0124",
+        "slam-0125",
+        "slam-0126",
+        "slam-0127",
+        "slam-0128",
+        "slam-0129",
+        "slam-0130"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 41,
+      "duration_seconds": 1.420118,
+      "chip_count": 0,
+      "hold_start_count": 0,
+      "button_start_count": 0,
+      "onset_count": 0,
+      "slam_count": 11,
+      "max_chord": 0,
+      "button_start_rate": 0.0,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 0,
+      "FX_starts": 0,
+      "lane_counts": {},
+      "inter_onset_gaps_quarter_beats": {},
+      "event_ids": [],
+      "slam_ids": [
+        "slam-0131",
+        "slam-0132",
+        "slam-0133",
+        "slam-0134",
+        "slam-0135",
+        "slam-0136",
+        "slam-0137",
+        "slam-0138",
+        "slam-0139",
+        "slam-0140",
+        "slam-0141"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 42,
+      "duration_seconds": 1.420118,
+      "chip_count": 0,
+      "hold_start_count": 0,
+      "button_start_count": 0,
+      "onset_count": 0,
+      "slam_count": 11,
+      "max_chord": 0,
+      "button_start_rate": 0.0,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 0,
+      "FX_starts": 0,
+      "lane_counts": {},
+      "inter_onset_gaps_quarter_beats": {},
+      "event_ids": [],
+      "slam_ids": [
+        "slam-0142",
+        "slam-0143",
+        "slam-0144",
+        "slam-0145",
+        "slam-0146",
+        "slam-0147",
+        "slam-0148",
+        "slam-0149",
+        "slam-0150",
+        "slam-0151",
+        "slam-0152"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 43,
+      "duration_seconds": 1.420118,
+      "chip_count": 0,
+      "hold_start_count": 3,
+      "button_start_count": 3,
+      "onset_count": 3,
+      "slam_count": 1,
+      "max_chord": 1,
+      "button_start_rate": 2.1125,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 0,
+      "FX_starts": 3,
+      "lane_counts": {
+        "FX-L": 2,
+        "FX-R": 1
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "3/4": 1,
+        "1/2": 1
+      },
+      "event_ids": [
+        "hold-full-0036",
+        "hold-full-0037",
+        "hold-full-0038"
+      ],
+      "slam_ids": [
+        "slam-0153"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 44,
+      "duration_seconds": 1.420118,
+      "chip_count": 13,
+      "hold_start_count": 1,
+      "button_start_count": 14,
+      "onset_count": 11,
+      "slam_count": 0,
+      "max_chord": 2,
+      "button_start_rate": 9.858333,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 9,
+      "FX_starts": 5,
+      "lane_counts": {
+        "BT-B": 9,
+        "FX-R": 5
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/2": 4,
+        "1/4": 6
+      },
+      "event_ids": [
+        "chip-full-0342",
+        "chip-full-0343",
+        "chip-full-0344",
+        "chip-full-0345",
+        "chip-full-0346",
+        "chip-full-0347",
+        "chip-full-0348",
+        "chip-full-0349",
+        "chip-full-0350",
+        "chip-full-0351",
+        "chip-full-0352",
+        "chip-full-0353",
+        "chip-full-0354",
+        "hold-full-0039"
+      ],
+      "slam_ids": [],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 45,
+      "duration_seconds": 1.420118,
+      "chip_count": 12,
+      "hold_start_count": 0,
+      "button_start_count": 12,
+      "onset_count": 12,
+      "slam_count": 4,
+      "max_chord": 1,
+      "button_start_rate": 8.45,
+      "button_move_count": 0,
+      "button_slam_count": 4,
+      "BT_starts": 12,
+      "FX_starts": 0,
+      "lane_counts": {
+        "BT-D": 2,
+        "BT-C": 4,
+        "BT-A": 2,
+        "BT-B": 4
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/4": 7,
+        "1/2": 4
+      },
+      "event_ids": [
+        "chip-full-0355",
+        "chip-full-0356",
+        "chip-full-0357",
+        "chip-full-0358",
+        "chip-full-0359",
+        "chip-full-0360",
+        "chip-full-0361",
+        "chip-full-0362",
+        "chip-full-0363",
+        "chip-full-0364",
+        "chip-full-0365",
+        "chip-full-0366"
+      ],
+      "slam_ids": [
+        "slam-0154",
+        "slam-0155",
+        "slam-0156",
+        "slam-0157"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "chip-full-0355",
+          "slam_ids": [
+            "slam-0154"
+          ]
+        },
+        {
+          "input_id": "chip-full-0357",
+          "slam_ids": [
+            "slam-0155"
+          ]
+        },
+        {
+          "input_id": "chip-full-0359",
+          "slam_ids": [
+            "slam-0156"
+          ]
+        },
+        {
+          "input_id": "chip-full-0361",
+          "slam_ids": [
+            "slam-0157"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 46,
+      "duration_seconds": 1.420118,
+      "chip_count": 15,
+      "hold_start_count": 2,
+      "button_start_count": 17,
+      "onset_count": 11,
+      "slam_count": 0,
+      "max_chord": 2,
+      "button_start_rate": 11.970833,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 9,
+      "FX_starts": 8,
+      "lane_counts": {
+        "BT-A": 1,
+        "FX-R": 4,
+        "BT-B": 3,
+        "BT-C": 4,
+        "FX-L": 4,
+        "BT-D": 1
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/3": 6,
+        "1/2": 3,
+        "1/4": 1
+      },
+      "event_ids": [
+        "chip-full-0367",
+        "chip-full-0368",
+        "chip-full-0369",
+        "chip-full-0370",
+        "chip-full-0371",
+        "chip-full-0372",
+        "chip-full-0373",
+        "chip-full-0374",
+        "chip-full-0375",
+        "chip-full-0376",
+        "chip-full-0377",
+        "chip-full-0378",
+        "hold-full-0040",
+        "hold-full-0041",
+        "chip-full-0379",
+        "chip-full-0380",
+        "chip-full-0381"
+      ],
+      "slam_ids": [],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 47,
+      "duration_seconds": 1.420118,
+      "chip_count": 12,
+      "hold_start_count": 1,
+      "button_start_count": 13,
+      "onset_count": 12,
+      "slam_count": 1,
+      "max_chord": 2,
+      "button_start_rate": 9.154167,
+      "button_move_count": 0,
+      "button_slam_count": 1,
+      "BT_starts": 12,
+      "FX_starts": 1,
+      "lane_counts": {
+        "BT-D": 4,
+        "BT-C": 4,
+        "BT-B": 2,
+        "BT-A": 2,
+        "FX-L": 1
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/2": 3,
+        "1/4": 8
+      },
+      "event_ids": [
+        "chip-full-0382",
+        "chip-full-0383",
+        "chip-full-0384",
+        "chip-full-0385",
+        "chip-full-0386",
+        "chip-full-0387",
+        "chip-full-0388",
+        "hold-full-0042",
+        "chip-full-0389",
+        "chip-full-0390",
+        "chip-full-0391",
+        "chip-full-0392",
+        "chip-full-0393"
+      ],
+      "slam_ids": [
+        "slam-0158"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "chip-full-0382",
+          "slam_ids": [
+            "slam-0158"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 48,
+      "duration_seconds": 1.420118,
+      "chip_count": 13,
+      "hold_start_count": 2,
+      "button_start_count": 15,
+      "onset_count": 13,
+      "slam_count": 0,
+      "max_chord": 2,
+      "button_start_rate": 10.5625,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 13,
+      "FX_starts": 2,
+      "lane_counts": {
+        "BT-A": 2,
+        "FX-R": 1,
+        "BT-B": 5,
+        "BT-C": 4,
+        "BT-D": 2,
+        "FX-L": 1
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/4": 10,
+        "1/2": 2
+      },
+      "event_ids": [
+        "chip-full-0394",
+        "hold-full-0043",
+        "chip-full-0395",
+        "chip-full-0396",
+        "chip-full-0397",
+        "chip-full-0398",
+        "chip-full-0399",
+        "chip-full-0400",
+        "chip-full-0401",
+        "hold-full-0044",
+        "chip-full-0402",
+        "chip-full-0403",
+        "chip-full-0404",
+        "chip-full-0405",
+        "chip-full-0406"
+      ],
+      "slam_ids": [],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 49,
+      "duration_seconds": 1.420118,
+      "chip_count": 14,
+      "hold_start_count": 1,
+      "button_start_count": 15,
+      "onset_count": 12,
+      "slam_count": 2,
+      "max_chord": 2,
+      "button_start_rate": 10.5625,
+      "button_move_count": 0,
+      "button_slam_count": 2,
+      "BT_starts": 12,
+      "FX_starts": 3,
+      "lane_counts": {
+        "BT-A": 3,
+        "BT-B": 3,
+        "BT-C": 3,
+        "BT-D": 3,
+        "FX-L": 2,
+        "FX-R": 1
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/4": 8,
+        "1/2": 3
+      },
+      "event_ids": [
+        "chip-full-0407",
+        "chip-full-0408",
+        "chip-full-0409",
+        "chip-full-0410",
+        "chip-full-0411",
+        "chip-full-0412",
+        "chip-full-0413",
+        "chip-full-0414",
+        "chip-full-0415",
+        "chip-full-0416",
+        "chip-full-0417",
+        "chip-full-0418",
+        "chip-full-0419",
+        "hold-full-0045",
+        "chip-full-0420"
+      ],
+      "slam_ids": [
+        "slam-0159",
+        "slam-0160"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "chip-full-0407",
+          "slam_ids": [
+            "slam-0159"
+          ]
+        },
+        {
+          "input_id": "chip-full-0409",
+          "slam_ids": [
+            "slam-0160"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 50,
+      "duration_seconds": 1.065089,
+      "chip_count": 18,
+      "hold_start_count": 0,
+      "button_start_count": 18,
+      "onset_count": 10,
+      "slam_count": 2,
+      "max_chord": 2,
+      "button_start_rate": 16.9,
+      "button_move_count": 0,
+      "button_slam_count": 2,
+      "BT_starts": 10,
+      "FX_starts": 8,
+      "lane_counts": {
+        "BT-C": 4,
+        "FX-R": 4,
+        "BT-B": 4,
+        "FX-L": 4,
+        "BT-A": 2
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/4": 8,
+        "1/2": 1
+      },
+      "event_ids": [
+        "chip-full-0421",
+        "chip-full-0422",
+        "chip-full-0423",
+        "chip-full-0424",
+        "chip-full-0425",
+        "chip-full-0426",
+        "chip-full-0427",
+        "chip-full-0428",
+        "chip-full-0429",
+        "chip-full-0430",
+        "chip-full-0431",
+        "chip-full-0432",
+        "chip-full-0433",
+        "chip-full-0434",
+        "chip-full-0435",
+        "chip-full-0436",
+        "chip-full-0437",
+        "chip-full-0438"
+      ],
+      "slam_ids": [
+        "slam-0161",
+        "slam-0162"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "chip-full-0437",
+          "slam_ids": [
+            "slam-0161"
+          ]
+        },
+        {
+          "input_id": "chip-full-0438",
+          "slam_ids": [
+            "slam-0162"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 51,
+      "duration_seconds": 1.242604,
+      "chip_count": 14,
+      "hold_start_count": 0,
+      "button_start_count": 14,
+      "onset_count": 13,
+      "slam_count": 1,
+      "max_chord": 2,
+      "button_start_rate": 11.266667,
+      "button_move_count": 0,
+      "button_slam_count": 1,
+      "BT_starts": 12,
+      "FX_starts": 2,
+      "lane_counts": {
+        "BT-D": 4,
+        "BT-C": 4,
+        "BT-B": 4,
+        "FX-L": 1,
+        "FX-R": 1
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/4": 12
+      },
+      "event_ids": [
+        "chip-full-0439",
+        "chip-full-0440",
+        "chip-full-0441",
+        "chip-full-0442",
+        "chip-full-0443",
+        "chip-full-0444",
+        "chip-full-0445",
+        "chip-full-0446",
+        "chip-full-0447",
+        "chip-full-0448",
+        "chip-full-0449",
+        "chip-full-0450",
+        "chip-full-0451",
+        "chip-full-0452"
+      ],
+      "slam_ids": [
+        "slam-0163"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "chip-full-0439",
+          "slam_ids": [
+            "slam-0163"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 52,
+      "duration_seconds": 1.065089,
+      "chip_count": 9,
+      "hold_start_count": 1,
+      "button_start_count": 10,
+      "onset_count": 9,
+      "slam_count": 1,
+      "max_chord": 2,
+      "button_start_rate": 9.388889,
+      "button_move_count": 0,
+      "button_slam_count": 1,
+      "BT_starts": 8,
+      "FX_starts": 2,
+      "lane_counts": {
+        "BT-A": 1,
+        "BT-B": 3,
+        "BT-C": 4,
+        "FX-L": 1,
+        "FX-R": 1
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/2": 2,
+        "1/4": 6
+      },
+      "event_ids": [
+        "hold-full-0046",
+        "chip-full-0453",
+        "chip-full-0454",
+        "chip-full-0455",
+        "chip-full-0456",
+        "chip-full-0457",
+        "chip-full-0458",
+        "chip-full-0459",
+        "chip-full-0460",
+        "chip-full-0461"
+      ],
+      "slam_ids": [
+        "slam-0164"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "hold-full-0046",
+          "slam_ids": [
+            "slam-0164"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 53,
+      "duration_seconds": 0.887574,
+      "chip_count": 6,
+      "hold_start_count": 2,
+      "button_start_count": 8,
+      "onset_count": 7,
+      "slam_count": 1,
+      "max_chord": 2,
+      "button_start_rate": 9.013333,
+      "button_move_count": 0,
+      "button_slam_count": 1,
+      "BT_starts": 6,
+      "FX_starts": 2,
+      "lane_counts": {
+        "BT-C": 2,
+        "BT-B": 2,
+        "BT-D": 1,
+        "BT-A": 1,
+        "FX-L": 1,
+        "FX-R": 1
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/2": 2,
+        "1/4": 4
+      },
+      "event_ids": [
+        "hold-full-0047",
+        "hold-full-0048",
+        "chip-full-0462",
+        "chip-full-0463",
+        "chip-full-0464",
+        "chip-full-0465",
+        "chip-full-0466",
+        "chip-full-0467"
+      ],
+      "slam_ids": [
+        "slam-0165"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "hold-full-0047",
+          "slam_ids": [
+            "slam-0165"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 54,
+      "duration_seconds": 0.710059,
+      "chip_count": 4,
+      "hold_start_count": 2,
+      "button_start_count": 6,
+      "onset_count": 5,
+      "slam_count": 1,
+      "max_chord": 2,
+      "button_start_rate": 8.45,
+      "button_move_count": 0,
+      "button_slam_count": 1,
+      "BT_starts": 4,
+      "FX_starts": 2,
+      "lane_counts": {
+        "BT-A": 1,
+        "BT-D": 1,
+        "BT-B": 1,
+        "BT-C": 1,
+        "FX-L": 1,
+        "FX-R": 1
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/2": 2,
+        "1/4": 2
+      },
+      "event_ids": [
+        "hold-full-0049",
+        "hold-full-0050",
+        "chip-full-0468",
+        "chip-full-0469",
+        "chip-full-0470",
+        "chip-full-0471"
+      ],
+      "slam_ids": [
+        "slam-0166"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "hold-full-0049",
+          "slam_ids": [
+            "slam-0166"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 55,
+      "duration_seconds": 0.532544,
+      "chip_count": 3,
+      "hold_start_count": 1,
+      "button_start_count": 4,
+      "onset_count": 4,
+      "slam_count": 1,
+      "max_chord": 1,
+      "button_start_rate": 7.511111,
+      "button_move_count": 0,
+      "button_slam_count": 1,
+      "BT_starts": 2,
+      "FX_starts": 2,
+      "lane_counts": {
+        "FX-R": 1,
+        "BT-D": 1,
+        "BT-C": 1,
+        "FX-L": 1
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/2": 1,
+        "1/4": 2
+      },
+      "event_ids": [
+        "hold-full-0051",
+        "chip-full-0472",
+        "chip-full-0473",
+        "chip-full-0474"
+      ],
+      "slam_ids": [
+        "slam-0167"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "hold-full-0051",
+          "slam_ids": [
+            "slam-0167"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 56,
+      "duration_seconds": 0.35503,
+      "chip_count": 3,
+      "hold_start_count": 0,
+      "button_start_count": 3,
+      "onset_count": 3,
+      "slam_count": 1,
+      "max_chord": 1,
+      "button_start_rate": 8.45,
+      "button_move_count": 0,
+      "button_slam_count": 1,
+      "BT_starts": 2,
+      "FX_starts": 1,
+      "lane_counts": {
+        "BT-A": 1,
+        "BT-B": 1,
+        "FX-R": 1
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/4": 2
+      },
+      "event_ids": [
+        "chip-full-0475",
+        "chip-full-0476",
+        "chip-full-0477"
+      ],
+      "slam_ids": [
+        "slam-0168"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "chip-full-0475",
+          "slam_ids": [
+            "slam-0168"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 57,
+      "duration_seconds": 0.177515,
+      "chip_count": 0,
+      "hold_start_count": 0,
+      "button_start_count": 0,
+      "onset_count": 0,
+      "slam_count": 2,
+      "max_chord": 0,
+      "button_start_rate": 0.0,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 0,
+      "FX_starts": 0,
+      "lane_counts": {},
+      "inter_onset_gaps_quarter_beats": {},
+      "event_ids": [],
+      "slam_ids": [
+        "slam-0169",
+        "slam-0170"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 58,
+      "duration_seconds": 1.420118,
+      "chip_count": 24,
+      "hold_start_count": 0,
+      "button_start_count": 24,
+      "onset_count": 12,
+      "slam_count": 0,
+      "max_chord": 2,
+      "button_start_rate": 16.9,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 16,
+      "FX_starts": 8,
+      "lane_counts": {
+        "BT-D": 3,
+        "FX-R": 4,
+        "BT-A": 3,
+        "FX-L": 4,
+        "BT-C": 5,
+        "BT-B": 5
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/3": 11
+      },
+      "event_ids": [
+        "chip-full-0478",
+        "chip-full-0479",
+        "chip-full-0480",
+        "chip-full-0481",
+        "chip-full-0482",
+        "chip-full-0483",
+        "chip-full-0484",
+        "chip-full-0485",
+        "chip-full-0486",
+        "chip-full-0487",
+        "chip-full-0488",
+        "chip-full-0489",
+        "chip-full-0490",
+        "chip-full-0491",
+        "chip-full-0492",
+        "chip-full-0493",
+        "chip-full-0494",
+        "chip-full-0495",
+        "chip-full-0496",
+        "chip-full-0497",
+        "chip-full-0498",
+        "chip-full-0499",
+        "chip-full-0500",
+        "chip-full-0501"
+      ],
+      "slam_ids": [],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 59,
+      "duration_seconds": 1.065089,
+      "chip_count": 0,
+      "hold_start_count": 2,
+      "button_start_count": 2,
+      "onset_count": 1,
+      "slam_count": 1,
+      "max_chord": 2,
+      "button_start_rate": 1.877778,
+      "button_move_count": 0,
+      "button_slam_count": 2,
+      "BT_starts": 2,
+      "FX_starts": 0,
+      "lane_counts": {
+        "BT-C": 1,
+        "BT-D": 1
+      },
+      "inter_onset_gaps_quarter_beats": {},
+      "event_ids": [
+        "hold-full-0052",
+        "hold-full-0053"
+      ],
+      "slam_ids": [
+        "slam-0171"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "hold-full-0052",
+          "slam_ids": [
+            "slam-0171"
+          ]
+        },
+        {
+          "input_id": "hold-full-0053",
+          "slam_ids": [
+            "slam-0171"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 60,
+      "duration_seconds": 1.420118,
+      "chip_count": 4,
+      "hold_start_count": 0,
+      "button_start_count": 4,
+      "onset_count": 4,
+      "slam_count": 0,
+      "max_chord": 1,
+      "button_start_rate": 2.816667,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 4,
+      "FX_starts": 0,
+      "lane_counts": {
+        "BT-B": 4
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "3/4": 3
+      },
+      "event_ids": [
+        "chip-full-0502",
+        "chip-full-0503",
+        "chip-full-0504",
+        "chip-full-0505"
+      ],
+      "slam_ids": [],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 61,
+      "duration_seconds": 1.420118,
+      "chip_count": 16,
+      "hold_start_count": 0,
+      "button_start_count": 16,
+      "onset_count": 16,
+      "slam_count": 0,
+      "max_chord": 1,
+      "button_start_rate": 11.266667,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 16,
+      "FX_starts": 0,
+      "lane_counts": {
+        "BT-B": 16
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/4": 15
+      },
+      "event_ids": [
+        "chip-full-0506",
+        "chip-full-0507",
+        "chip-full-0508",
+        "chip-full-0509",
+        "chip-full-0510",
+        "chip-full-0511",
+        "chip-full-0512",
+        "chip-full-0513",
+        "chip-full-0514",
+        "chip-full-0515",
+        "chip-full-0516",
+        "chip-full-0517",
+        "chip-full-0518",
+        "chip-full-0519",
+        "chip-full-0520",
+        "chip-full-0521"
+      ],
+      "slam_ids": [],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 62,
+      "duration_seconds": 1.420118,
+      "chip_count": 16,
+      "hold_start_count": 0,
+      "button_start_count": 16,
+      "onset_count": 16,
+      "slam_count": 0,
+      "max_chord": 1,
+      "button_start_rate": 11.266667,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 16,
+      "FX_starts": 0,
+      "lane_counts": {
+        "BT-B": 16
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/4": 15
+      },
+      "event_ids": [
+        "chip-full-0522",
+        "chip-full-0523",
+        "chip-full-0524",
+        "chip-full-0525",
+        "chip-full-0526",
+        "chip-full-0527",
+        "chip-full-0528",
+        "chip-full-0529",
+        "chip-full-0530",
+        "chip-full-0531",
+        "chip-full-0532",
+        "chip-full-0533",
+        "chip-full-0534",
+        "chip-full-0535",
+        "chip-full-0536",
+        "chip-full-0537"
+      ],
+      "slam_ids": [],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 63,
+      "duration_seconds": 1.420118,
+      "chip_count": 16,
+      "hold_start_count": 0,
+      "button_start_count": 16,
+      "onset_count": 16,
+      "slam_count": 0,
+      "max_chord": 1,
+      "button_start_rate": 11.266667,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 16,
+      "FX_starts": 0,
+      "lane_counts": {
+        "BT-B": 16
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/4": 15
+      },
+      "event_ids": [
+        "chip-full-0538",
+        "chip-full-0539",
+        "chip-full-0540",
+        "chip-full-0541",
+        "chip-full-0542",
+        "chip-full-0543",
+        "chip-full-0544",
+        "chip-full-0545",
+        "chip-full-0546",
+        "chip-full-0547",
+        "chip-full-0548",
+        "chip-full-0549",
+        "chip-full-0550",
+        "chip-full-0551",
+        "chip-full-0552",
+        "chip-full-0553"
+      ],
+      "slam_ids": [],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 64,
+      "duration_seconds": 1.420118,
+      "chip_count": 16,
+      "hold_start_count": 0,
+      "button_start_count": 16,
+      "onset_count": 16,
+      "slam_count": 0,
+      "max_chord": 1,
+      "button_start_rate": 11.266667,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 16,
+      "FX_starts": 0,
+      "lane_counts": {
+        "BT-B": 16
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/4": 15
+      },
+      "event_ids": [
+        "chip-full-0554",
+        "chip-full-0555",
+        "chip-full-0556",
+        "chip-full-0557",
+        "chip-full-0558",
+        "chip-full-0559",
+        "chip-full-0560",
+        "chip-full-0561",
+        "chip-full-0562",
+        "chip-full-0563",
+        "chip-full-0564",
+        "chip-full-0565",
+        "chip-full-0566",
+        "chip-full-0567",
+        "chip-full-0568",
+        "chip-full-0569"
+      ],
+      "slam_ids": [],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 65,
+      "duration_seconds": 1.420118,
+      "chip_count": 16,
+      "hold_start_count": 0,
+      "button_start_count": 16,
+      "onset_count": 16,
+      "slam_count": 0,
+      "max_chord": 1,
+      "button_start_rate": 11.266667,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 16,
+      "FX_starts": 0,
+      "lane_counts": {
+        "BT-B": 16
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/4": 15
+      },
+      "event_ids": [
+        "chip-full-0570",
+        "chip-full-0571",
+        "chip-full-0572",
+        "chip-full-0573",
+        "chip-full-0574",
+        "chip-full-0575",
+        "chip-full-0576",
+        "chip-full-0577",
+        "chip-full-0578",
+        "chip-full-0579",
+        "chip-full-0580",
+        "chip-full-0581",
+        "chip-full-0582",
+        "chip-full-0583",
+        "chip-full-0584",
+        "chip-full-0585"
+      ],
+      "slam_ids": [],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 66,
+      "duration_seconds": 1.420118,
+      "chip_count": 16,
+      "hold_start_count": 0,
+      "button_start_count": 16,
+      "onset_count": 16,
+      "slam_count": 0,
+      "max_chord": 1,
+      "button_start_rate": 11.266667,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 16,
+      "FX_starts": 0,
+      "lane_counts": {
+        "BT-B": 16
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/4": 15
+      },
+      "event_ids": [
+        "chip-full-0586",
+        "chip-full-0587",
+        "chip-full-0588",
+        "chip-full-0589",
+        "chip-full-0590",
+        "chip-full-0591",
+        "chip-full-0592",
+        "chip-full-0593",
+        "chip-full-0594",
+        "chip-full-0595",
+        "chip-full-0596",
+        "chip-full-0597",
+        "chip-full-0598",
+        "chip-full-0599",
+        "chip-full-0600",
+        "chip-full-0601"
+      ],
+      "slam_ids": [],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 67,
+      "duration_seconds": 1.420118,
+      "chip_count": 16,
+      "hold_start_count": 0,
+      "button_start_count": 16,
+      "onset_count": 16,
+      "slam_count": 0,
+      "max_chord": 1,
+      "button_start_rate": 11.266667,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 16,
+      "FX_starts": 0,
+      "lane_counts": {
+        "BT-B": 16
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/4": 15
+      },
+      "event_ids": [
+        "chip-full-0602",
+        "chip-full-0603",
+        "chip-full-0604",
+        "chip-full-0605",
+        "chip-full-0606",
+        "chip-full-0607",
+        "chip-full-0608",
+        "chip-full-0609",
+        "chip-full-0610",
+        "chip-full-0611",
+        "chip-full-0612",
+        "chip-full-0613",
+        "chip-full-0614",
+        "chip-full-0615",
+        "chip-full-0616",
+        "chip-full-0617"
+      ],
+      "slam_ids": [],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 68,
+      "duration_seconds": 1.420118,
+      "chip_count": 6,
+      "hold_start_count": 3,
+      "button_start_count": 9,
+      "onset_count": 9,
+      "slam_count": 3,
+      "max_chord": 1,
+      "button_start_rate": 6.3375,
+      "button_move_count": 0,
+      "button_slam_count": 1,
+      "BT_starts": 6,
+      "FX_starts": 3,
+      "lane_counts": {
+        "BT-B": 6,
+        "FX-R": 1,
+        "FX-L": 2
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/4": 5,
+        "3/2": 1,
+        "1/2": 2
+      },
+      "event_ids": [
+        "chip-full-0618",
+        "chip-full-0619",
+        "chip-full-0620",
+        "hold-full-0054",
+        "hold-full-0055",
+        "chip-full-0621",
+        "chip-full-0622",
+        "chip-full-0623",
+        "hold-full-0056"
+      ],
+      "slam_ids": [
+        "slam-0172",
+        "slam-0173",
+        "slam-0174"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "hold-full-0056",
+          "slam_ids": [
+            "slam-0174"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 69,
+      "duration_seconds": 1.420118,
+      "chip_count": 3,
+      "hold_start_count": 0,
+      "button_start_count": 3,
+      "onset_count": 3,
+      "slam_count": 11,
+      "max_chord": 1,
+      "button_start_rate": 2.1125,
+      "button_move_count": 0,
+      "button_slam_count": 2,
+      "BT_starts": 0,
+      "FX_starts": 3,
+      "lane_counts": {
+        "FX-L": 3
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1": 2
+      },
+      "event_ids": [
+        "chip-full-0624",
+        "chip-full-0625",
+        "chip-full-0626"
+      ],
+      "slam_ids": [
+        "slam-0175",
+        "slam-0176",
+        "slam-0177",
+        "slam-0178",
+        "slam-0179",
+        "slam-0180",
+        "slam-0181",
+        "slam-0182",
+        "slam-0183",
+        "slam-0184",
+        "slam-0185"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "chip-full-0625",
+          "slam_ids": [
+            "slam-0180"
+          ]
+        },
+        {
+          "input_id": "chip-full-0626",
+          "slam_ids": [
+            "slam-0183"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 70,
+      "duration_seconds": 1.420118,
+      "chip_count": 4,
+      "hold_start_count": 0,
+      "button_start_count": 4,
+      "onset_count": 4,
+      "slam_count": 11,
+      "max_chord": 1,
+      "button_start_rate": 2.816667,
+      "button_move_count": 0,
+      "button_slam_count": 2,
+      "BT_starts": 0,
+      "FX_starts": 4,
+      "lane_counts": {
+        "FX-L": 4
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1": 3
+      },
+      "event_ids": [
+        "chip-full-0627",
+        "chip-full-0628",
+        "chip-full-0629",
+        "chip-full-0630"
+      ],
+      "slam_ids": [
+        "slam-0186",
+        "slam-0187",
+        "slam-0188",
+        "slam-0189",
+        "slam-0190",
+        "slam-0191",
+        "slam-0192",
+        "slam-0193",
+        "slam-0194",
+        "slam-0195",
+        "slam-0196"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "chip-full-0628",
+          "slam_ids": [
+            "slam-0188"
+          ]
+        },
+        {
+          "input_id": "chip-full-0629",
+          "slam_ids": [
+            "slam-0191"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 71,
+      "duration_seconds": 1.420118,
+      "chip_count": 4,
+      "hold_start_count": 0,
+      "button_start_count": 4,
+      "onset_count": 4,
+      "slam_count": 11,
+      "max_chord": 1,
+      "button_start_rate": 2.816667,
+      "button_move_count": 0,
+      "button_slam_count": 3,
+      "BT_starts": 0,
+      "FX_starts": 4,
+      "lane_counts": {
+        "FX-R": 4
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1": 3
+      },
+      "event_ids": [
+        "chip-full-0631",
+        "chip-full-0632",
+        "chip-full-0633",
+        "chip-full-0634"
+      ],
+      "slam_ids": [
+        "slam-0197",
+        "slam-0198",
+        "slam-0199",
+        "slam-0200",
+        "slam-0201",
+        "slam-0202",
+        "slam-0203",
+        "slam-0204",
+        "slam-0205",
+        "slam-0206",
+        "slam-0207"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "chip-full-0631",
+          "slam_ids": [
+            "slam-0197"
+          ]
+        },
+        {
+          "input_id": "chip-full-0633",
+          "slam_ids": [
+            "slam-0202"
+          ]
+        },
+        {
+          "input_id": "chip-full-0634",
+          "slam_ids": [
+            "slam-0205"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 72,
+      "duration_seconds": 1.420118,
+      "chip_count": 4,
+      "hold_start_count": 0,
+      "button_start_count": 4,
+      "onset_count": 4,
+      "slam_count": 11,
+      "max_chord": 1,
+      "button_start_rate": 2.816667,
+      "button_move_count": 0,
+      "button_slam_count": 2,
+      "BT_starts": 0,
+      "FX_starts": 4,
+      "lane_counts": {
+        "FX-R": 4
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1": 3
+      },
+      "event_ids": [
+        "chip-full-0635",
+        "chip-full-0636",
+        "chip-full-0637",
+        "chip-full-0638"
+      ],
+      "slam_ids": [
+        "slam-0208",
+        "slam-0209",
+        "slam-0210",
+        "slam-0211",
+        "slam-0212",
+        "slam-0213",
+        "slam-0214",
+        "slam-0215",
+        "slam-0216",
+        "slam-0217",
+        "slam-0218"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "chip-full-0636",
+          "slam_ids": [
+            "slam-0210"
+          ]
+        },
+        {
+          "input_id": "chip-full-0637",
+          "slam_ids": [
+            "slam-0213"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 73,
+      "duration_seconds": 1.420118,
+      "chip_count": 0,
+      "hold_start_count": 0,
+      "button_start_count": 0,
+      "onset_count": 0,
+      "slam_count": 11,
+      "max_chord": 0,
+      "button_start_rate": 0.0,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 0,
+      "FX_starts": 0,
+      "lane_counts": {},
+      "inter_onset_gaps_quarter_beats": {},
+      "event_ids": [],
+      "slam_ids": [
+        "slam-0219",
+        "slam-0220",
+        "slam-0221",
+        "slam-0222",
+        "slam-0223",
+        "slam-0224",
+        "slam-0225",
+        "slam-0226",
+        "slam-0227",
+        "slam-0228",
+        "slam-0229"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 74,
+      "duration_seconds": 1.420118,
+      "chip_count": 0,
+      "hold_start_count": 0,
+      "button_start_count": 0,
+      "onset_count": 0,
+      "slam_count": 11,
+      "max_chord": 0,
+      "button_start_rate": 0.0,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 0,
+      "FX_starts": 0,
+      "lane_counts": {},
+      "inter_onset_gaps_quarter_beats": {},
+      "event_ids": [],
+      "slam_ids": [
+        "slam-0230",
+        "slam-0231",
+        "slam-0232",
+        "slam-0233",
+        "slam-0234",
+        "slam-0235",
+        "slam-0236",
+        "slam-0237",
+        "slam-0238",
+        "slam-0239",
+        "slam-0240"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 75,
+      "duration_seconds": 1.420118,
+      "chip_count": 0,
+      "hold_start_count": 0,
+      "button_start_count": 0,
+      "onset_count": 0,
+      "slam_count": 10,
+      "max_chord": 0,
+      "button_start_rate": 0.0,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 0,
+      "FX_starts": 0,
+      "lane_counts": {},
+      "inter_onset_gaps_quarter_beats": {},
+      "event_ids": [],
+      "slam_ids": [
+        "slam-0241",
+        "slam-0242",
+        "slam-0243",
+        "slam-0244",
+        "slam-0245",
+        "slam-0246",
+        "slam-0247",
+        "slam-0248",
+        "slam-0249",
+        "slam-0250"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 76,
+      "duration_seconds": 1.420118,
+      "chip_count": 9,
+      "hold_start_count": 0,
+      "button_start_count": 9,
+      "onset_count": 9,
+      "slam_count": 4,
+      "max_chord": 1,
+      "button_start_rate": 6.3375,
+      "button_move_count": 0,
+      "button_slam_count": 1,
+      "BT_starts": 9,
+      "FX_starts": 0,
+      "lane_counts": {
+        "BT-B": 2,
+        "BT-C": 2,
+        "BT-A": 3,
+        "BT-D": 2
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/4": 7,
+        "2": 1
+      },
+      "event_ids": [
+        "chip-full-0639",
+        "chip-full-0640",
+        "chip-full-0641",
+        "chip-full-0642",
+        "chip-full-0643",
+        "chip-full-0644",
+        "chip-full-0645",
+        "chip-full-0646",
+        "chip-full-0647"
+      ],
+      "slam_ids": [
+        "slam-0251",
+        "slam-0252",
+        "slam-0253",
+        "slam-0254"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "chip-full-0647",
+          "slam_ids": [
+            "slam-0254"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 77,
+      "duration_seconds": 1.420118,
+      "chip_count": 11,
+      "hold_start_count": 0,
+      "button_start_count": 11,
+      "onset_count": 11,
+      "slam_count": 5,
+      "max_chord": 1,
+      "button_start_rate": 7.745833,
+      "button_move_count": 0,
+      "button_slam_count": 5,
+      "BT_starts": 7,
+      "FX_starts": 4,
+      "lane_counts": {
+        "BT-A": 1,
+        "BT-D": 2,
+        "BT-B": 2,
+        "BT-C": 2,
+        "FX-L": 2,
+        "FX-R": 2
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/2": 5,
+        "1/4": 5
+      },
+      "event_ids": [
+        "chip-full-0648",
+        "chip-full-0649",
+        "chip-full-0650",
+        "chip-full-0651",
+        "chip-full-0652",
+        "chip-full-0653",
+        "chip-full-0654",
+        "chip-full-0655",
+        "chip-full-0656",
+        "chip-full-0657",
+        "chip-full-0658"
+      ],
+      "slam_ids": [
+        "slam-0255",
+        "slam-0256",
+        "slam-0257",
+        "slam-0258",
+        "slam-0259"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "chip-full-0649",
+          "slam_ids": [
+            "slam-0255"
+          ]
+        },
+        {
+          "input_id": "chip-full-0651",
+          "slam_ids": [
+            "slam-0256"
+          ]
+        },
+        {
+          "input_id": "chip-full-0653",
+          "slam_ids": [
+            "slam-0257"
+          ]
+        },
+        {
+          "input_id": "chip-full-0655",
+          "slam_ids": [
+            "slam-0258"
+          ]
+        },
+        {
+          "input_id": "chip-full-0657",
+          "slam_ids": [
+            "slam-0259"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 78,
+      "duration_seconds": 1.420118,
+      "chip_count": 8,
+      "hold_start_count": 0,
+      "button_start_count": 8,
+      "onset_count": 8,
+      "slam_count": 7,
+      "max_chord": 1,
+      "button_start_rate": 5.633333,
+      "button_move_count": 0,
+      "button_slam_count": 4,
+      "BT_starts": 8,
+      "FX_starts": 0,
+      "lane_counts": {
+        "BT-B": 2,
+        "BT-C": 2,
+        "BT-A": 2,
+        "BT-D": 2
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/4": 4,
+        "1/2": 3
+      },
+      "event_ids": [
+        "chip-full-0659",
+        "chip-full-0660",
+        "chip-full-0661",
+        "chip-full-0662",
+        "chip-full-0663",
+        "chip-full-0664",
+        "chip-full-0665",
+        "chip-full-0666"
+      ],
+      "slam_ids": [
+        "slam-0260",
+        "slam-0261",
+        "slam-0262",
+        "slam-0263",
+        "slam-0264",
+        "slam-0265",
+        "slam-0266"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "chip-full-0659",
+          "slam_ids": [
+            "slam-0260"
+          ]
+        },
+        {
+          "input_id": "chip-full-0661",
+          "slam_ids": [
+            "slam-0261"
+          ]
+        },
+        {
+          "input_id": "chip-full-0663",
+          "slam_ids": [
+            "slam-0262"
+          ]
+        },
+        {
+          "input_id": "chip-full-0665",
+          "slam_ids": [
+            "slam-0263"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 79,
+      "duration_seconds": 1.420118,
+      "chip_count": 10,
+      "hold_start_count": 0,
+      "button_start_count": 10,
+      "onset_count": 10,
+      "slam_count": 6,
+      "max_chord": 1,
+      "button_start_rate": 7.041667,
+      "button_move_count": 0,
+      "button_slam_count": 5,
+      "BT_starts": 8,
+      "FX_starts": 2,
+      "lane_counts": {
+        "BT-D": 2,
+        "BT-A": 2,
+        "BT-C": 2,
+        "BT-B": 2,
+        "FX-R": 2
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/4": 5,
+        "1/2": 4
+      },
+      "event_ids": [
+        "chip-full-0667",
+        "chip-full-0668",
+        "chip-full-0669",
+        "chip-full-0670",
+        "chip-full-0671",
+        "chip-full-0672",
+        "chip-full-0673",
+        "chip-full-0674",
+        "chip-full-0675",
+        "chip-full-0676"
+      ],
+      "slam_ids": [
+        "slam-0267",
+        "slam-0268",
+        "slam-0269",
+        "slam-0270",
+        "slam-0271",
+        "slam-0272"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "chip-full-0667",
+          "slam_ids": [
+            "slam-0268"
+          ]
+        },
+        {
+          "input_id": "chip-full-0669",
+          "slam_ids": [
+            "slam-0269"
+          ]
+        },
+        {
+          "input_id": "chip-full-0671",
+          "slam_ids": [
+            "slam-0270"
+          ]
+        },
+        {
+          "input_id": "chip-full-0673",
+          "slam_ids": [
+            "slam-0271"
+          ]
+        },
+        {
+          "input_id": "chip-full-0675",
+          "slam_ids": [
+            "slam-0272"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 80,
+      "duration_seconds": 1.420118,
+      "chip_count": 16,
+      "hold_start_count": 0,
+      "button_start_count": 16,
+      "onset_count": 16,
+      "slam_count": 4,
+      "max_chord": 1,
+      "button_start_rate": 11.266667,
+      "button_move_count": 0,
+      "button_slam_count": 4,
+      "BT_starts": 14,
+      "FX_starts": 2,
+      "lane_counts": {
+        "FX-L": 2,
+        "BT-C": 6,
+        "BT-B": 4,
+        "BT-A": 2,
+        "BT-D": 2
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/4": 5,
+        "1/2": 3,
+        "1/8": 7
+      },
+      "event_ids": [
+        "chip-full-0677",
+        "chip-full-0678",
+        "chip-full-0679",
+        "chip-full-0680",
+        "chip-full-0681",
+        "chip-full-0682",
+        "chip-full-0683",
+        "chip-full-0684",
+        "chip-full-0685",
+        "chip-full-0686",
+        "chip-full-0687",
+        "chip-full-0688",
+        "chip-full-0689",
+        "chip-full-0690",
+        "chip-full-0691",
+        "chip-full-0692"
+      ],
+      "slam_ids": [
+        "slam-0273",
+        "slam-0274",
+        "slam-0275",
+        "slam-0276"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "chip-full-0677",
+          "slam_ids": [
+            "slam-0273"
+          ]
+        },
+        {
+          "input_id": "chip-full-0679",
+          "slam_ids": [
+            "slam-0274"
+          ]
+        },
+        {
+          "input_id": "chip-full-0681",
+          "slam_ids": [
+            "slam-0275"
+          ]
+        },
+        {
+          "input_id": "chip-full-0683",
+          "slam_ids": [
+            "slam-0276"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 81,
+      "duration_seconds": 1.420118,
+      "chip_count": 3,
+      "hold_start_count": 3,
+      "button_start_count": 6,
+      "onset_count": 5,
+      "slam_count": 1,
+      "max_chord": 2,
+      "button_start_rate": 4.225,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 3,
+      "FX_starts": 3,
+      "lane_counts": {
+        "BT-B": 3,
+        "FX-R": 2,
+        "FX-L": 1
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/4": 3,
+        "1/2": 1
+      },
+      "event_ids": [
+        "chip-full-0693",
+        "hold-full-0057",
+        "chip-full-0694",
+        "chip-full-0695",
+        "hold-full-0058",
+        "hold-full-0059"
+      ],
+      "slam_ids": [
+        "slam-0277"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 82,
+      "duration_seconds": 1.420118,
+      "chip_count": 16,
+      "hold_start_count": 2,
+      "button_start_count": 18,
+      "onset_count": 10,
+      "slam_count": 1,
+      "max_chord": 2,
+      "button_start_rate": 12.675,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 12,
+      "FX_starts": 6,
+      "lane_counts": {
+        "BT-B": 4,
+        "BT-C": 4,
+        "BT-A": 2,
+        "BT-D": 2,
+        "FX-L": 3,
+        "FX-R": 3
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/4": 6,
+        "1/2": 3
+      },
+      "event_ids": [
+        "chip-full-0696",
+        "chip-full-0697",
+        "chip-full-0698",
+        "chip-full-0699",
+        "chip-full-0700",
+        "chip-full-0701",
+        "chip-full-0702",
+        "chip-full-0703",
+        "chip-full-0704",
+        "chip-full-0705",
+        "chip-full-0706",
+        "chip-full-0707",
+        "chip-full-0708",
+        "chip-full-0709",
+        "chip-full-0710",
+        "chip-full-0711",
+        "hold-full-0060",
+        "hold-full-0061"
+      ],
+      "slam_ids": [
+        "slam-0278"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 83,
+      "duration_seconds": 1.420118,
+      "chip_count": 30,
+      "hold_start_count": 0,
+      "button_start_count": 30,
+      "onset_count": 10,
+      "slam_count": 0,
+      "max_chord": 3,
+      "button_start_rate": 21.125,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 28,
+      "FX_starts": 2,
+      "lane_counts": {
+        "BT-B": 9,
+        "BT-C": 9,
+        "BT-D": 5,
+        "BT-A": 5,
+        "FX-L": 1,
+        "FX-R": 1
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/4": 4,
+        "1/2": 5
+      },
+      "event_ids": [
+        "chip-full-0712",
+        "chip-full-0713",
+        "chip-full-0714",
+        "chip-full-0715",
+        "chip-full-0716",
+        "chip-full-0717",
+        "chip-full-0718",
+        "chip-full-0719",
+        "chip-full-0720",
+        "chip-full-0721",
+        "chip-full-0722",
+        "chip-full-0723",
+        "chip-full-0724",
+        "chip-full-0725",
+        "chip-full-0726",
+        "chip-full-0727",
+        "chip-full-0728",
+        "chip-full-0729",
+        "chip-full-0730",
+        "chip-full-0731",
+        "chip-full-0732",
+        "chip-full-0733",
+        "chip-full-0734",
+        "chip-full-0735",
+        "chip-full-0736",
+        "chip-full-0737",
+        "chip-full-0738",
+        "chip-full-0739",
+        "chip-full-0740",
+        "chip-full-0741"
+      ],
+      "slam_ids": [],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 84,
+      "duration_seconds": 1.420118,
+      "chip_count": 26,
+      "hold_start_count": 1,
+      "button_start_count": 27,
+      "onset_count": 11,
+      "slam_count": 1,
+      "max_chord": 3,
+      "button_start_rate": 19.0125,
+      "button_move_count": 0,
+      "button_slam_count": 1,
+      "BT_starts": 13,
+      "FX_starts": 14,
+      "lane_counts": {
+        "BT-A": 2,
+        "FX-L": 7,
+        "FX-R": 7,
+        "BT-B": 5,
+        "BT-C": 4,
+        "BT-D": 2
+      },
+      "inter_onset_gaps_quarter_beats": {
+        "1/3": 6,
+        "1/2": 3,
+        "1/4": 1
+      },
+      "event_ids": [
+        "chip-full-0742",
+        "chip-full-0743",
+        "chip-full-0744",
+        "chip-full-0745",
+        "chip-full-0746",
+        "chip-full-0747",
+        "chip-full-0748",
+        "chip-full-0749",
+        "chip-full-0750",
+        "chip-full-0751",
+        "chip-full-0752",
+        "chip-full-0753",
+        "chip-full-0754",
+        "chip-full-0755",
+        "chip-full-0756",
+        "chip-full-0757",
+        "chip-full-0758",
+        "chip-full-0759",
+        "chip-full-0760",
+        "chip-full-0761",
+        "chip-full-0762",
+        "chip-full-0763",
+        "chip-full-0764",
+        "chip-full-0765",
+        "chip-full-0766",
+        "chip-full-0767",
+        "hold-full-0062"
+      ],
+      "slam_ids": [
+        "slam-0279"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": [
+        {
+          "input_id": "hold-full-0062",
+          "slam_ids": [
+            "slam-0279"
+          ]
+        }
+      ]
+    },
+    {
+      "measure": 85,
+      "duration_seconds": 1.242604,
+      "chip_count": 0,
+      "hold_start_count": 0,
+      "button_start_count": 0,
+      "onset_count": 0,
+      "slam_count": 6,
+      "max_chord": 0,
+      "button_start_rate": 0.0,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 0,
+      "FX_starts": 0,
+      "lane_counts": {},
+      "inter_onset_gaps_quarter_beats": {},
+      "event_ids": [],
+      "slam_ids": [
+        "slam-0280",
+        "slam-0281",
+        "slam-0282",
+        "slam-0283",
+        "slam-0284",
+        "slam-0285"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 86,
+      "duration_seconds": 1.863905,
+      "chip_count": 0,
+      "hold_start_count": 0,
+      "button_start_count": 0,
+      "onset_count": 0,
+      "slam_count": 4,
+      "max_chord": 0,
+      "button_start_rate": 0.0,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 0,
+      "FX_starts": 0,
+      "lane_counts": {},
+      "inter_onset_gaps_quarter_beats": {},
+      "event_ids": [],
+      "slam_ids": [
+        "slam-0286",
+        "slam-0287",
+        "slam-0288",
+        "slam-0289"
+      ],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 87,
+      "duration_seconds": 1.420118,
+      "chip_count": 2,
+      "hold_start_count": 0,
+      "button_start_count": 2,
+      "onset_count": 1,
+      "slam_count": 0,
+      "max_chord": 2,
+      "button_start_rate": 1.408333,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 0,
+      "FX_starts": 2,
+      "lane_counts": {
+        "FX-L": 1,
+        "FX-R": 1
+      },
+      "inter_onset_gaps_quarter_beats": {},
+      "event_ids": [
+        "chip-full-0768",
+        "chip-full-0769"
+      ],
+      "slam_ids": [],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 88,
+      "duration_seconds": 1.420118,
+      "chip_count": 0,
+      "hold_start_count": 0,
+      "button_start_count": 0,
+      "onset_count": 0,
+      "slam_count": 0,
+      "max_chord": 0,
+      "button_start_rate": 0.0,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 0,
+      "FX_starts": 0,
+      "lane_counts": {},
+      "inter_onset_gaps_quarter_beats": {},
+      "event_ids": [],
+      "slam_ids": [],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    },
+    {
+      "measure": 89,
+      "duration_seconds": 0.710059,
+      "chip_count": 0,
+      "hold_start_count": 0,
+      "button_start_count": 0,
+      "onset_count": 0,
+      "slam_count": 0,
+      "max_chord": 0,
+      "button_start_rate": 0.0,
+      "button_move_count": 0,
+      "button_slam_count": 0,
+      "BT_starts": 0,
+      "FX_starts": 0,
+      "lane_counts": {},
+      "inter_onset_gaps_quarter_beats": {},
+      "event_ids": [],
+      "slam_ids": [],
+      "movement_evidence": [],
+      "slam_coincidence_evidence": []
+    }
+  ],
+  "same_lane_repetitions": [
+    {
+      "primary": "동일 레인 반복",
+      "secondary": [
+        "BT-B"
+      ],
+      "lane": "BT-B",
+      "count": 115,
+      "start": {
+        "measure": 61,
+        "beat_offset": 0,
+        "quarter_beat": 218.0,
+        "seconds_from_chart_start": 77.3964497
+      },
+      "end": {
+        "measure": 68,
+        "beat_offset": 0.5,
+        "quarter_beat": 246.5,
+        "seconds_from_chart_start": 87.5147929
+      },
+      "interval_quarter_beats": 0.25,
+      "interval_notation": "1/4",
+      "observed_repeats_per_second": 11.266667,
+      "event_ids": [
+        "chip-full-0506",
+        "chip-full-0507",
+        "chip-full-0508",
+        "chip-full-0509",
+        "chip-full-0510",
+        "chip-full-0511",
+        "chip-full-0512",
+        "chip-full-0513",
+        "chip-full-0514",
+        "chip-full-0515",
+        "chip-full-0516",
+        "chip-full-0517",
+        "chip-full-0518",
+        "chip-full-0519",
+        "chip-full-0520",
+        "chip-full-0521",
+        "chip-full-0522",
+        "chip-full-0523",
+        "chip-full-0524",
+        "chip-full-0525",
+        "chip-full-0526",
+        "chip-full-0527",
+        "chip-full-0528",
+        "chip-full-0529",
+        "chip-full-0530",
+        "chip-full-0531",
+        "chip-full-0532",
+        "chip-full-0533",
+        "chip-full-0534",
+        "chip-full-0535",
+        "chip-full-0536",
+        "chip-full-0537",
+        "chip-full-0538",
+        "chip-full-0539",
+        "chip-full-0540",
+        "chip-full-0541",
+        "chip-full-0542",
+        "chip-full-0543",
+        "chip-full-0544",
+        "chip-full-0545",
+        "chip-full-0546",
+        "chip-full-0547",
+        "chip-full-0548",
+        "chip-full-0549",
+        "chip-full-0550",
+        "chip-full-0551",
+        "chip-full-0552",
+        "chip-full-0553",
+        "chip-full-0554",
+        "chip-full-0555",
+        "chip-full-0556",
+        "chip-full-0557",
+        "chip-full-0558",
+        "chip-full-0559",
+        "chip-full-0560",
+        "chip-full-0561",
+        "chip-full-0562",
+        "chip-full-0563",
+        "chip-full-0564",
+        "chip-full-0565",
+        "chip-full-0566",
+        "chip-full-0567",
+        "chip-full-0568",
+        "chip-full-0569",
+        "chip-full-0570",
+        "chip-full-0571",
+        "chip-full-0572",
+        "chip-full-0573",
+        "chip-full-0574",
+        "chip-full-0575",
+        "chip-full-0576",
+        "chip-full-0577",
+        "chip-full-0578",
+        "chip-full-0579",
+        "chip-full-0580",
+        "chip-full-0581",
+        "chip-full-0582",
+        "chip-full-0583",
+        "chip-full-0584",
+        "chip-full-0585",
+        "chip-full-0586",
+        "chip-full-0587",
+        "chip-full-0588",
+        "chip-full-0589",
+        "chip-full-0590",
+        "chip-full-0591",
+        "chip-full-0592",
+        "chip-full-0593",
+        "chip-full-0594",
+        "chip-full-0595",
+        "chip-full-0596",
+        "chip-full-0597",
+        "chip-full-0598",
+        "chip-full-0599",
+        "chip-full-0600",
+        "chip-full-0601",
+        "chip-full-0602",
+        "chip-full-0603",
+        "chip-full-0604",
+        "chip-full-0605",
+        "chip-full-0606",
+        "chip-full-0607",
+        "chip-full-0608",
+        "chip-full-0609",
+        "chip-full-0610",
+        "chip-full-0611",
+        "chip-full-0612",
+        "chip-full-0613",
+        "chip-full-0614",
+        "chip-full-0615",
+        "chip-full-0616",
+        "chip-full-0617",
+        "chip-full-0618",
+        "chip-full-0619",
+        "chip-full-0620"
+      ],
+      "interpretation": "Other lanes may have concurrent or intervening inputs; this does not select a hand."
+    },
+    {
+      "primary": "동일 레인 반복",
+      "secondary": [
+        "FX-L"
+      ],
+      "lane": "FX-L",
+      "count": 10,
+      "start": {
+        "measure": 15,
+        "beat_offset": 0,
+        "quarter_beat": 53.5,
+        "seconds_from_chart_start": 18.99408284
+      },
+      "end": {
+        "measure": 17,
+        "beat_offset": 1.0,
+        "quarter_beat": 62.5,
+        "seconds_from_chart_start": 22.18934911
+      },
+      "interval_quarter_beats": 1.0,
+      "interval_notation": "1",
+      "observed_repeats_per_second": 2.816667,
+      "event_ids": [
+        "chip-full-0108",
+        "chip-full-0114",
+        "chip-full-0116",
+        "chip-full-0118",
+        "chip-full-0120",
+        "chip-full-0122",
+        "chip-full-0126",
+        "chip-full-0130",
+        "chip-full-0134",
+        "chip-full-0137"
+      ],
+      "interpretation": "Other lanes may have concurrent or intervening inputs; this does not select a hand."
+    },
+    {
+      "primary": "동일 레인 반복",
+      "secondary": [
+        "FX-R"
+      ],
+      "lane": "FX-R",
+      "count": 10,
+      "start": {
+        "measure": 15,
+        "beat_offset": 0,
+        "quarter_beat": 53.5,
+        "seconds_from_chart_start": 18.99408284
+      },
+      "end": {
+        "measure": 17,
+        "beat_offset": 1.0,
+        "quarter_beat": 62.5,
+        "seconds_from_chart_start": 22.18934911
+      },
+      "interval_quarter_beats": 1.0,
+      "interval_notation": "1",
+      "observed_repeats_per_second": 2.816667,
+      "event_ids": [
+        "chip-full-0109",
+        "chip-full-0115",
+        "chip-full-0117",
+        "chip-full-0119",
+        "chip-full-0121",
+        "chip-full-0123",
+        "chip-full-0127",
+        "chip-full-0131",
+        "chip-full-0135",
+        "chip-full-0138"
+      ],
+      "interpretation": "Other lanes may have concurrent or intervening inputs; this does not select a hand."
+    },
+    {
+      "primary": "동일 레인 반복",
+      "secondary": [
+        "FX-R"
+      ],
+      "lane": "FX-R",
+      "count": 8,
+      "start": {
+        "measure": 71,
+        "beat_offset": 0,
+        "quarter_beat": 258.0,
+        "seconds_from_chart_start": 91.59763314
+      },
+      "end": {
+        "measure": 72,
+        "beat_offset": 3.0,
+        "quarter_beat": 265.0,
+        "seconds_from_chart_start": 94.08284024
+      },
+      "interval_quarter_beats": 1.0,
+      "interval_notation": "1",
+      "observed_repeats_per_second": 2.816667,
+      "event_ids": [
+        "chip-full-0631",
+        "chip-full-0632",
+        "chip-full-0633",
+        "chip-full-0634",
+        "chip-full-0635",
+        "chip-full-0636",
+        "chip-full-0637",
+        "chip-full-0638"
+      ],
+      "interpretation": "Other lanes may have concurrent or intervening inputs; this does not select a hand."
+    },
+    {
+      "primary": "동일 레인 반복",
+      "secondary": [
+        "FX-L"
+      ],
+      "lane": "FX-L",
+      "count": 7,
+      "start": {
+        "measure": 69,
+        "beat_offset": 1.0,
+        "quarter_beat": 251.0,
+        "seconds_from_chart_start": 89.11242604
+      },
+      "end": {
+        "measure": 70,
+        "beat_offset": 3.0,
+        "quarter_beat": 257.0,
+        "seconds_from_chart_start": 91.24260355
+      },
+      "interval_quarter_beats": 1.0,
+      "interval_notation": "1",
+      "observed_repeats_per_second": 2.816667,
+      "event_ids": [
+        "chip-full-0624",
+        "chip-full-0625",
+        "chip-full-0626",
+        "chip-full-0627",
+        "chip-full-0628",
+        "chip-full-0629",
+        "chip-full-0630"
+      ],
+      "interpretation": "Other lanes may have concurrent or intervening inputs; this does not select a hand."
+    },
+    {
+      "primary": "동일 레인 반복",
+      "secondary": [
+        "FX-L"
+      ],
+      "lane": "FX-L",
+      "count": 6,
+      "start": {
+        "measure": 84,
+        "beat_offset": 0,
+        "quarter_beat": 310.0,
+        "seconds_from_chart_start": 110.0591716
+      },
+      "end": {
+        "measure": 84,
+        "beat_offset": 1.666667,
+        "quarter_beat": 311.666667,
+        "seconds_from_chart_start": 110.65088769
+      },
+      "interval_quarter_beats": 0.333333,
+      "interval_notation": "1/3",
+      "observed_repeats_per_second": 8.449998,
+      "event_ids": [
+        "chip-full-0743",
+        "chip-full-0746",
+        "chip-full-0749",
+        "chip-full-0752",
+        "chip-full-0755",
+        "chip-full-0758"
+      ],
+      "interpretation": "Other lanes may have concurrent or intervening inputs; this does not select a hand."
+    },
+    {
+      "primary": "동일 레인 반복",
+      "secondary": [
+        "FX-R"
+      ],
+      "lane": "FX-R",
+      "count": 6,
+      "start": {
+        "measure": 84,
+        "beat_offset": 0,
+        "quarter_beat": 310.0,
+        "seconds_from_chart_start": 110.0591716
+      },
+      "end": {
+        "measure": 84,
+        "beat_offset": 1.666667,
+        "quarter_beat": 311.666667,
+        "seconds_from_chart_start": 110.65088769
+      },
+      "interval_quarter_beats": 0.333333,
+      "interval_notation": "1/3",
+      "observed_repeats_per_second": 8.449998,
+      "event_ids": [
+        "chip-full-0744",
+        "chip-full-0747",
+        "chip-full-0750",
+        "chip-full-0753",
+        "chip-full-0756",
+        "chip-full-0759"
+      ],
+      "interpretation": "Other lanes may have concurrent or intervening inputs; this does not select a hand."
+    },
+    {
+      "primary": "동일 레인 반복",
+      "secondary": [
+        "BT-B"
+      ],
+      "lane": "BT-B",
+      "count": 5,
+      "start": {
+        "measure": 8,
+        "beat_offset": 0,
+        "quarter_beat": 26.5,
+        "seconds_from_chart_start": 9.40828402
+      },
+      "end": {
+        "measure": 8,
+        "beat_offset": 2.0,
+        "quarter_beat": 28.5,
+        "seconds_from_chart_start": 10.1183432
+      },
+      "interval_quarter_beats": 0.5,
+      "interval_notation": "1/2",
+      "observed_repeats_per_second": 5.633333,
+      "event_ids": [
+        "chip-full-0036",
+        "chip-full-0038",
+        "chip-full-0039",
+        "chip-full-0041",
+        "chip-full-0044"
+      ],
+      "interpretation": "Other lanes may have concurrent or intervening inputs; this does not select a hand."
+    },
+    {
+      "primary": "동일 레인 반복",
+      "secondary": [
+        "BT-C"
+      ],
+      "lane": "BT-C",
+      "count": 5,
+      "start": {
+        "measure": 9,
+        "beat_offset": 0,
+        "quarter_beat": 30.5,
+        "seconds_from_chart_start": 10.82840237
+      },
+      "end": {
+        "measure": 9,
+        "beat_offset": 2.0,
+        "quarter_beat": 32.5,
+        "seconds_from_chart_start": 11.53846154
+      },
+      "interval_quarter_beats": 0.5,
+      "interval_notation": "1/2",
+      "observed_repeats_per_second": 5.633333,
+      "event_ids": [
+        "chip-full-0052",
+        "chip-full-0054",
+        "chip-full-0057",
+        "chip-full-0059",
+        "chip-full-0060"
+      ],
+      "interpretation": "Other lanes may have concurrent or intervening inputs; this does not select a hand."
+    },
+    {
+      "primary": "동일 레인 반복",
+      "secondary": [
+        "FX-L"
+      ],
+      "lane": "FX-L",
+      "count": 5,
+      "start": {
+        "measure": 25,
+        "beat_offset": 0,
+        "quarter_beat": 93.5,
+        "seconds_from_chart_start": 33.19526627
+      },
+      "end": {
+        "measure": 25,
+        "beat_offset": 3.0,
+        "quarter_beat": 96.5,
+        "seconds_from_chart_start": 34.26035503
+      },
+      "interval_quarter_beats": 0.75,
+      "interval_notation": "3/4",
+      "observed_repeats_per_second": 3.755556,
+      "event_ids": [
+        "chip-full-0219",
+        "chip-full-0222",
+        "chip-full-0226",
+        "chip-full-0229",
+        "hold-full-0023"
+      ],
+      "interpretation": "Other lanes may have concurrent or intervening inputs; this does not select a hand."
+    },
+    {
+      "primary": "동일 레인 반복",
+      "secondary": [
+        "FX-R"
+      ],
+      "lane": "FX-R",
+      "count": 5,
+      "start": {
+        "measure": 26,
+        "beat_offset": 0,
+        "quarter_beat": 97.0,
+        "seconds_from_chart_start": 34.43786982
+      },
+      "end": {
+        "measure": 26,
+        "beat_offset": 3.0,
+        "quarter_beat": 100.0,
+        "seconds_from_chart_start": 35.50295858
+      },
+      "interval_quarter_beats": 0.75,
+      "interval_notation": "3/4",
+      "observed_repeats_per_second": 3.755556,
+      "event_ids": [
+        "chip-full-0231",
+        "chip-full-0235",
+        "chip-full-0238",
+        "chip-full-0241",
+        "hold-full-0025"
+      ],
+      "interpretation": "Other lanes may have concurrent or intervening inputs; this does not select a hand."
+    },
+    {
+      "primary": "동일 레인 반복",
+      "secondary": [
+        "FX-L"
+      ],
+      "lane": "FX-L",
+      "count": 5,
+      "start": {
+        "measure": 27,
+        "beat_offset": 0,
+        "quarter_beat": 100.5,
+        "seconds_from_chart_start": 35.68047337
+      },
+      "end": {
+        "measure": 27,
+        "beat_offset": 3.0,
+        "quarter_beat": 103.5,
+        "seconds_from_chart_start": 36.74556213
+      },
+      "interval_quarter_beats": 0.75,
+      "interval_notation": "3/4",
+      "observed_repeats_per_second": 3.755556,
+      "event_ids": [
+        "chip-full-0243",
+        "chip-full-0247",
+        "chip-full-0250",
+        "chip-full-0253",
+        "hold-full-0027"
+      ],
+      "interpretation": "Other lanes may have concurrent or intervening inputs; this does not select a hand."
+    },
+    {
+      "primary": "동일 레인 반복",
+      "secondary": [
+        "FX-R"
+      ],
+      "lane": "FX-R",
+      "count": 5,
+      "start": {
+        "measure": 43,
+        "beat_offset": 3.0,
+        "quarter_beat": 165.0,
+        "seconds_from_chart_start": 58.57988166
+      },
+      "end": {
+        "measure": 44,
+        "beat_offset": 3.0,
+        "quarter_beat": 169.0,
+        "seconds_from_chart_start": 60.0
+      },
+      "interval_quarter_beats": 1.0,
+      "interval_notation": "1",
+      "observed_repeats_per_second": 2.816667,
+      "event_ids": [
+        "hold-full-0037",
+        "chip-full-0343",
+        "chip-full-0346",
+        "chip-full-0350",
+        "chip-full-0354"
+      ],
+      "interpretation": "Other lanes may have concurrent or intervening inputs; this does not select a hand."
+    },
+    {
+      "primary": "동일 레인 반복",
+      "secondary": [
+        "BT-D"
+      ],
+      "lane": "BT-D",
+      "count": 4,
+      "start": {
+        "measure": 21,
+        "beat_offset": 0,
+        "quarter_beat": 77.5,
+        "seconds_from_chart_start": 27.5147929
+      },
+      "end": {
+        "measure": 21,
+        "beat_offset": 3.0,
+        "quarter_beat": 80.5,
+        "seconds_from_chart_start": 28.57988166
+      },
+      "interval_quarter_beats": 1.0,
+      "interval_notation": "1",
+      "observed_repeats_per_second": 2.816667,
+      "event_ids": [
+        "chip-full-0161",
+        "chip-full-0164",
+        "chip-full-0168",
+        "chip-full-0172"
+      ],
+      "interpretation": "Other lanes may have concurrent or intervening inputs; this does not select a hand."
+    },
+    {
+      "primary": "동일 레인 반복",
+      "secondary": [
+        "BT-B"
+      ],
+      "lane": "BT-B",
+      "count": 4,
+      "start": {
+        "measure": 22,
+        "beat_offset": 0,
+        "quarter_beat": 81.5,
+        "seconds_from_chart_start": 28.93491124
+      },
+      "end": {
+        "measure": 22,
+        "beat_offset": 0.75,
+        "quarter_beat": 82.25,
+        "seconds_from_chart_start": 29.20118343
+      },
+      "interval_quarter_beats": 0.25,
+      "interval_notation": "1/4",
+      "observed_repeats_per_second": 11.266667,
+      "event_ids": [
+        "chip-full-0176",
+        "chip-full-0177",
+        "chip-full-0178",
+        "chip-full-0179"
+      ],
+      "interpretation": "Other lanes may have concurrent or intervening inputs; this does not select a hand."
+    },
+    {
+      "primary": "동일 레인 반복",
+      "secondary": [
+        "BT-C"
+      ],
+      "lane": "BT-C",
+      "count": 4,
+      "start": {
+        "measure": 22,
+        "beat_offset": 1.0,
+        "quarter_beat": 82.5,
+        "seconds_from_chart_start": 29.28994083
+      },
+      "end": {
+        "measure": 22,
+        "beat_offset": 1.75,
+        "quarter_beat": 83.25,
+        "seconds_from_chart_start": 29.55621302
+      },
+      "interval_quarter_beats": 0.25,
+      "interval_notation": "1/4",
+      "observed_repeats_per_second": 11.266667,
+      "event_ids": [
+        "chip-full-0180",
+        "chip-full-0181",
+        "chip-full-0182",
+        "chip-full-0183"
+      ],
+      "interpretation": "Other lanes may have concurrent or intervening inputs; this does not select a hand."
+    },
+    {
+      "primary": "동일 레인 반복",
+      "secondary": [
+        "BT-C"
+      ],
+      "lane": "BT-C",
+      "count": 4,
+      "start": {
+        "measure": 24,
+        "beat_offset": 0,
+        "quarter_beat": 89.5,
+        "seconds_from_chart_start": 31.77514793
+      },
+      "end": {
+        "measure": 24,
+        "beat_offset": 0.75,
+        "quarter_beat": 90.25,
+        "seconds_from_chart_start": 32.04142012
+      },
+      "interval_quarter_beats": 0.25,
+      "interval_notation": "1/4",
+      "observed_repeats_per_second": 11.266667,
+      "event_ids": [
+        "chip-full-0204",
+        "chip-full-0205",
+        "chip-full-0206",
+        "chip-full-0207"
+      ],
+      "interpretation": "Other lanes may have concurrent or intervening inputs; this does not select a hand."
+    },
+    {
+      "primary": "동일 레인 반복",
+      "secondary": [
+        "BT-B"
+      ],
+      "lane": "BT-B",
+      "count": 4,
+      "start": {
+        "measure": 24,
+        "beat_offset": 1.0,
+        "quarter_beat": 90.5,
+        "seconds_from_chart_start": 32.13017751
+      },
+      "end": {
+        "measure": 24,
+        "beat_offset": 1.75,
+        "quarter_beat": 91.25,
+        "seconds_from_chart_start": 32.3964497
+      },
+      "interval_quarter_beats": 0.25,
+      "interval_notation": "1/4",
+      "observed_repeats_per_second": 11.266667,
+      "event_ids": [
+        "chip-full-0208",
+        "chip-full-0209",
+        "chip-full-0210",
+        "chip-full-0211"
+      ],
+      "interpretation": "Other lanes may have concurrent or intervening inputs; this does not select a hand."
+    },
+    {
+      "primary": "동일 레인 반복",
+      "secondary": [
+        "BT-C"
+      ],
+      "lane": "BT-C",
+      "count": 4,
+      "start": {
+        "measure": 27,
+        "beat_offset": 0,
+        "quarter_beat": 100.5,
+        "seconds_from_chart_start": 35.68047337
+      },
+      "end": {
+        "measure": 27,
+        "beat_offset": 1.5,
+        "quarter_beat": 102.0,
+        "seconds_from_chart_start": 36.21301775
+      },
+      "interval_quarter_beats": 0.5,
+      "interval_notation": "1/2",
+      "observed_repeats_per_second": 5.633333,
+      "event_ids": [
+        "chip-full-0242",
+        "chip-full-0245",
+        "chip-full-0248",
+        "chip-full-0249"
+      ],
+      "interpretation": "Other lanes may have concurrent or intervening inputs; this does not select a hand."
+    },
+    {
+      "primary": "동일 레인 반복",
+      "secondary": [
+        "BT-C"
+      ],
+      "lane": "BT-C",
+      "count": 4,
+      "start": {
+        "measure": 50,
+        "beat_offset": 0,
+        "quarter_beat": 190.0,
+        "seconds_from_chart_start": 67.4556213
+      },
+      "end": {
+        "measure": 50,
+        "beat_offset": 1.5,
+        "quarter_beat": 191.5,
+        "seconds_from_chart_start": 67.98816568
+      },
+      "interval_quarter_beats": 0.5,
+      "interval_notation": "1/2",
+      "observed_repeats_per_second": 5.633333,
+      "event_ids": [
+        "chip-full-0421",
+        "chip-full-0425",
+        "chip-full-0429",
+        "chip-full-0433"
+      ],
+      "interpretation": "Other lanes may have concurrent or intervening inputs; this does not select a hand."
+    },
+    {
+      "primary": "동일 레인 반복",
+      "secondary": [
+        "FX-R"
+      ],
+      "lane": "FX-R",
+      "count": 4,
+      "start": {
+        "measure": 50,
+        "beat_offset": 0,
+        "quarter_beat": 190.0,
+        "seconds_from_chart_start": 67.4556213
+      },
+      "end": {
+        "measure": 50,
+        "beat_offset": 1.5,
+        "quarter_beat": 191.5,
+        "seconds_from_chart_start": 67.98816568
+      },
+      "interval_quarter_beats": 0.5,
+      "interval_notation": "1/2",
+      "observed_repeats_per_second": 5.633333,
+      "event_ids": [
+        "chip-full-0422",
+        "chip-full-0426",
+        "chip-full-0430",
+        "chip-full-0434"
+      ],
+      "interpretation": "Other lanes may have concurrent or intervening inputs; this does not select a hand."
+    },
+    {
+      "primary": "동일 레인 반복",
+      "secondary": [
+        "BT-B"
+      ],
+      "lane": "BT-B",
+      "count": 4,
+      "start": {
+        "measure": 50,
+        "beat_offset": 0.25,
+        "quarter_beat": 190.25,
+        "seconds_from_chart_start": 67.5443787
+      },
+      "end": {
+        "measure": 50,
+        "beat_offset": 1.75,
+        "quarter_beat": 191.75,
+        "seconds_from_chart_start": 68.07692308
+      },
+      "interval_quarter_beats": 0.5,
+      "interval_notation": "1/2",
+      "observed_repeats_per_second": 5.633333,
+      "event_ids": [
+        "chip-full-0423",
+        "chip-full-0427",
+        "chip-full-0431",
+        "chip-full-0435"
+      ],
+      "interpretation": "Other lanes may have concurrent or intervening inputs; this does not select a hand."
+    },
+    {
+      "primary": "동일 레인 반복",
+      "secondary": [
+        "FX-L"
+      ],
+      "lane": "FX-L",
+      "count": 4,
+      "start": {
+        "measure": 50,
+        "beat_offset": 0.25,
+        "quarter_beat": 190.25,
+        "seconds_from_chart_start": 67.5443787
+      },
+      "end": {
+        "measure": 50,
+        "beat_offset": 1.75,
+        "quarter_beat": 191.75,
+        "seconds_from_chart_start": 68.07692308
+      },
+      "interval_quarter_beats": 0.5,
+      "interval_notation": "1/2",
+      "observed_repeats_per_second": 5.633333,
+      "event_ids": [
+        "chip-full-0424",
+        "chip-full-0428",
+        "chip-full-0432",
+        "chip-full-0436"
+      ],
+      "interpretation": "Other lanes may have concurrent or intervening inputs; this does not select a hand."
+    },
+    {
+      "primary": "동일 레인 반복",
+      "secondary": [
+        "BT-C"
+      ],
+      "lane": "BT-C",
+      "count": 4,
+      "start": {
+        "measure": 51,
+        "beat_offset": 0.25,
+        "quarter_beat": 193.25,
+        "seconds_from_chart_start": 68.60946746
+      },
+      "end": {
+        "measure": 51,
+        "beat_offset": 2.5,
+        "quarter_beat": 195.5,
+        "seconds_from_chart_start": 69.40828402
+      },
+      "interval_quarter_beats": 0.75,
+      "interval_notation": "3/4",
+      "observed_repeats_per_second": 3.755556,
+      "event_ids": [
+        "chip-full-0440",
+        "chip-full-0443",
+        "chip-full-0446",
+        "chip-full-0449"
+      ],
+      "interpretation": "Other lanes may have concurrent or intervening inputs; this does not select a hand."
+    },
+    {
+      "primary": "동일 레인 반복",
+      "secondary": [
+        "BT-C"
+      ],
+      "lane": "BT-C",
+      "count": 4,
+      "start": {
+        "measure": 52,
+        "beat_offset": 0.75,
+        "quarter_beat": 197.25,
+        "seconds_from_chart_start": 70.0295858
+      },
+      "end": {
+        "measure": 52,
+        "beat_offset": 2.25,
+        "quarter_beat": 198.75,
+        "seconds_from_chart_start": 70.56213018
+      },
+      "interval_quarter_beats": 0.5,
+      "interval_notation": "1/2",
+      "observed_repeats_per_second": 5.633333,
+      "event_ids": [
+        "chip-full-0454",
+        "chip-full-0455",
+        "chip-full-0457",
+        "chip-full-0459"
+      ],
+      "interpretation": "Other lanes may have concurrent or intervening inputs; this does not select a hand."
+    },
+    {
+      "primary": "동일 레인 반복",
+      "secondary": [
+        "BT-B"
+      ],
+      "lane": "BT-B",
+      "count": 4,
+      "start": {
+        "measure": 60,
+        "beat_offset": 0,
+        "quarter_beat": 214.0,
+        "seconds_from_chart_start": 75.97633136
+      },
+      "end": {
+        "measure": 60,
+        "beat_offset": 2.25,
+        "quarter_beat": 216.25,
+        "seconds_from_chart_start": 76.77514793
+      },
+      "interval_quarter_beats": 0.75,
+      "interval_notation": "3/4",
+      "observed_repeats_per_second": 3.755556,
+      "event_ids": [
+        "chip-full-0502",
+        "chip-full-0503",
+        "chip-full-0504",
+        "chip-full-0505"
+      ],
+      "interpretation": "Other lanes may have concurrent or intervening inputs; this does not select a hand."
+    }
+  ],
+  "singleton_trills": [],
+  "peaks": {
+    "button_start_rate": [
+      {
+        "measure": 83,
+        "duration_seconds": 1.420118,
+        "chip_count": 30,
+        "hold_start_count": 0,
+        "button_start_count": 30,
+        "onset_count": 10,
+        "slam_count": 0,
+        "max_chord": 3,
+        "button_start_rate": 21.125,
+        "button_move_count": 0,
+        "button_slam_count": 0,
+        "BT_starts": 28,
+        "FX_starts": 2,
+        "lane_counts": {
+          "BT-B": 9,
+          "BT-C": 9,
+          "BT-D": 5,
+          "BT-A": 5,
+          "FX-L": 1,
+          "FX-R": 1
+        },
+        "inter_onset_gaps_quarter_beats": {
+          "1/4": 4,
+          "1/2": 5
+        },
+        "event_ids": [
+          "chip-full-0712",
+          "chip-full-0713",
+          "chip-full-0714",
+          "chip-full-0715",
+          "chip-full-0716",
+          "chip-full-0717",
+          "chip-full-0718",
+          "chip-full-0719",
+          "chip-full-0720",
+          "chip-full-0721",
+          "chip-full-0722",
+          "chip-full-0723",
+          "chip-full-0724",
+          "chip-full-0725",
+          "chip-full-0726",
+          "chip-full-0727",
+          "chip-full-0728",
+          "chip-full-0729",
+          "chip-full-0730",
+          "chip-full-0731",
+          "chip-full-0732",
+          "chip-full-0733",
+          "chip-full-0734",
+          "chip-full-0735",
+          "chip-full-0736",
+          "chip-full-0737",
+          "chip-full-0738",
+          "chip-full-0739",
+          "chip-full-0740",
+          "chip-full-0741"
+        ],
+        "slam_ids": [],
+        "movement_evidence": [],
+        "slam_coincidence_evidence": []
+      },
+      {
+        "measure": 84,
+        "duration_seconds": 1.420118,
+        "chip_count": 26,
+        "hold_start_count": 1,
+        "button_start_count": 27,
+        "onset_count": 11,
+        "slam_count": 1,
+        "max_chord": 3,
+        "button_start_rate": 19.0125,
+        "button_move_count": 0,
+        "button_slam_count": 1,
+        "BT_starts": 13,
+        "FX_starts": 14,
+        "lane_counts": {
+          "BT-A": 2,
+          "FX-L": 7,
+          "FX-R": 7,
+          "BT-B": 5,
+          "BT-C": 4,
+          "BT-D": 2
+        },
+        "inter_onset_gaps_quarter_beats": {
+          "1/3": 6,
+          "1/2": 3,
+          "1/4": 1
+        },
+        "event_ids": [
+          "chip-full-0742",
+          "chip-full-0743",
+          "chip-full-0744",
+          "chip-full-0745",
+          "chip-full-0746",
+          "chip-full-0747",
+          "chip-full-0748",
+          "chip-full-0749",
+          "chip-full-0750",
+          "chip-full-0751",
+          "chip-full-0752",
+          "chip-full-0753",
+          "chip-full-0754",
+          "chip-full-0755",
+          "chip-full-0756",
+          "chip-full-0757",
+          "chip-full-0758",
+          "chip-full-0759",
+          "chip-full-0760",
+          "chip-full-0761",
+          "chip-full-0762",
+          "chip-full-0763",
+          "chip-full-0764",
+          "chip-full-0765",
+          "chip-full-0766",
+          "chip-full-0767",
+          "hold-full-0062"
+        ],
+        "slam_ids": [
+          "slam-0279"
+        ],
+        "movement_evidence": [],
+        "slam_coincidence_evidence": [
+          {
+            "input_id": "hold-full-0062",
+            "slam_ids": [
+              "slam-0279"
+            ]
+          }
+        ]
+      },
+      {
+        "measure": 50,
+        "duration_seconds": 1.065089,
+        "chip_count": 18,
+        "hold_start_count": 0,
+        "button_start_count": 18,
+        "onset_count": 10,
+        "slam_count": 2,
+        "max_chord": 2,
+        "button_start_rate": 16.9,
+        "button_move_count": 0,
+        "button_slam_count": 2,
+        "BT_starts": 10,
+        "FX_starts": 8,
+        "lane_counts": {
+          "BT-C": 4,
+          "FX-R": 4,
+          "BT-B": 4,
+          "FX-L": 4,
+          "BT-A": 2
+        },
+        "inter_onset_gaps_quarter_beats": {
+          "1/4": 8,
+          "1/2": 1
+        },
+        "event_ids": [
+          "chip-full-0421",
+          "chip-full-0422",
+          "chip-full-0423",
+          "chip-full-0424",
+          "chip-full-0425",
+          "chip-full-0426",
+          "chip-full-0427",
+          "chip-full-0428",
+          "chip-full-0429",
+          "chip-full-0430",
+          "chip-full-0431",
+          "chip-full-0432",
+          "chip-full-0433",
+          "chip-full-0434",
+          "chip-full-0435",
+          "chip-full-0436",
+          "chip-full-0437",
+          "chip-full-0438"
+        ],
+        "slam_ids": [
+          "slam-0161",
+          "slam-0162"
+        ],
+        "movement_evidence": [],
+        "slam_coincidence_evidence": [
+          {
+            "input_id": "chip-full-0437",
+            "slam_ids": [
+              "slam-0161"
+            ]
+          },
+          {
+            "input_id": "chip-full-0438",
+            "slam_ids": [
+              "slam-0162"
+            ]
+          }
+        ]
+      },
+      {
+        "measure": 58,
+        "duration_seconds": 1.420118,
+        "chip_count": 24,
+        "hold_start_count": 0,
+        "button_start_count": 24,
+        "onset_count": 12,
+        "slam_count": 0,
+        "max_chord": 2,
+        "button_start_rate": 16.9,
+        "button_move_count": 0,
+        "button_slam_count": 0,
+        "BT_starts": 16,
+        "FX_starts": 8,
+        "lane_counts": {
+          "BT-D": 3,
+          "FX-R": 4,
+          "BT-A": 3,
+          "FX-L": 4,
+          "BT-C": 5,
+          "BT-B": 5
+        },
+        "inter_onset_gaps_quarter_beats": {
+          "1/3": 11
+        },
+        "event_ids": [
+          "chip-full-0478",
+          "chip-full-0479",
+          "chip-full-0480",
+          "chip-full-0481",
+          "chip-full-0482",
+          "chip-full-0483",
+          "chip-full-0484",
+          "chip-full-0485",
+          "chip-full-0486",
+          "chip-full-0487",
+          "chip-full-0488",
+          "chip-full-0489",
+          "chip-full-0490",
+          "chip-full-0491",
+          "chip-full-0492",
+          "chip-full-0493",
+          "chip-full-0494",
+          "chip-full-0495",
+          "chip-full-0496",
+          "chip-full-0497",
+          "chip-full-0498",
+          "chip-full-0499",
+          "chip-full-0500",
+          "chip-full-0501"
+        ],
+        "slam_ids": [],
+        "movement_evidence": [],
+        "slam_coincidence_evidence": []
+      },
+      {
+        "measure": 82,
+        "duration_seconds": 1.420118,
+        "chip_count": 16,
+        "hold_start_count": 2,
+        "button_start_count": 18,
+        "onset_count": 10,
+        "slam_count": 1,
+        "max_chord": 2,
+        "button_start_rate": 12.675,
+        "button_move_count": 0,
+        "button_slam_count": 0,
+        "BT_starts": 12,
+        "FX_starts": 6,
+        "lane_counts": {
+          "BT-B": 4,
+          "BT-C": 4,
+          "BT-A": 2,
+          "BT-D": 2,
+          "FX-L": 3,
+          "FX-R": 3
+        },
+        "inter_onset_gaps_quarter_beats": {
+          "1/4": 6,
+          "1/2": 3
+        },
+        "event_ids": [
+          "chip-full-0696",
+          "chip-full-0697",
+          "chip-full-0698",
+          "chip-full-0699",
+          "chip-full-0700",
+          "chip-full-0701",
+          "chip-full-0702",
+          "chip-full-0703",
+          "chip-full-0704",
+          "chip-full-0705",
+          "chip-full-0706",
+          "chip-full-0707",
+          "chip-full-0708",
+          "chip-full-0709",
+          "chip-full-0710",
+          "chip-full-0711",
+          "hold-full-0060",
+          "hold-full-0061"
+        ],
+        "slam_ids": [
+          "slam-0278"
+        ],
+        "movement_evidence": [],
+        "slam_coincidence_evidence": []
+      },
+      {
+        "measure": 9,
+        "duration_seconds": 1.065089,
+        "chip_count": 12,
+        "hold_start_count": 1,
+        "button_start_count": 13,
+        "onset_count": 7,
+        "slam_count": 2,
+        "max_chord": 2,
+        "button_start_rate": 12.205556,
+        "button_move_count": 0,
+        "button_slam_count": 4,
+        "BT_starts": 12,
+        "FX_starts": 1,
+        "lane_counts": {
+          "BT-C": 6,
+          "BT-D": 3,
+          "BT-B": 3,
+          "FX-L": 1
+        },
+        "inter_onset_gaps_quarter_beats": {
+          "1/2": 4,
+          "1/4": 2
+        },
+        "event_ids": [
+          "chip-full-0052",
+          "chip-full-0053",
+          "chip-full-0054",
+          "chip-full-0055",
+          "chip-full-0056",
+          "chip-full-0057",
+          "chip-full-0058",
+          "chip-full-0059",
+          "chip-full-0060",
+          "chip-full-0061",
+          "chip-full-0062",
+          "chip-full-0063",
+          "hold-full-0005"
+        ],
+        "slam_ids": [
+          "slam-0035",
+          "slam-0036"
+        ],
+        "movement_evidence": [],
+        "slam_coincidence_evidence": [
+          {
+            "input_id": "chip-full-0052",
+            "slam_ids": [
+              "slam-0035"
+            ]
+          },
+          {
+            "input_id": "chip-full-0053",
+            "slam_ids": [
+              "slam-0035"
+            ]
+          },
+          {
+            "input_id": "chip-full-0054",
+            "slam_ids": [
+              "slam-0036"
+            ]
+          },
+          {
+            "input_id": "chip-full-0055",
+            "slam_ids": [
+              "slam-0036"
+            ]
+          }
+        ]
+      },
+      {
+        "measure": 8,
+        "duration_seconds": 1.420118,
+        "chip_count": 17,
+        "hold_start_count": 0,
+        "button_start_count": 17,
+        "onset_count": 10,
+        "slam_count": 2,
+        "max_chord": 2,
+        "button_start_rate": 11.970833,
+        "button_move_count": 0,
+        "button_slam_count": 4,
+        "BT_starts": 14,
+        "FX_starts": 3,
+        "lane_counts": {
+          "BT-A": 3,
+          "BT-B": 7,
+          "BT-C": 4,
+          "FX-L": 1,
+          "FX-R": 2
+        },
+        "inter_onset_gaps_quarter_beats": {
+          "1/2": 6,
+          "1/4": 3
+        },
+        "event_ids": [
+          "chip-full-0035",
+          "chip-full-0036",
+          "chip-full-0037",
+          "chip-full-0038",
+          "chip-full-0039",
+          "chip-full-0040",
+          "chip-full-0041",
+          "chip-full-0042",
+          "chip-full-0043",
+          "chip-full-0044",
+          "chip-full-0045",
+          "chip-full-0046",
+          "chip-full-0047",
+          "chip-full-0048",
+          "chip-full-0049",
+          "chip-full-0050",
+          "chip-full-0051"
+        ],
+        "slam_ids": [
+          "slam-0033",
+          "slam-0034"
+        ],
+        "movement_evidence": [],
+        "slam_coincidence_evidence": [
+          {
+            "input_id": "chip-full-0035",
+            "slam_ids": [
+              "slam-0033"
+            ]
+          },
+          {
+            "input_id": "chip-full-0036",
+            "slam_ids": [
+              "slam-0033"
+            ]
+          },
+          {
+            "input_id": "chip-full-0037",
+            "slam_ids": [
+              "slam-0034"
+            ]
+          },
+          {
+            "input_id": "chip-full-0038",
+            "slam_ids": [
+              "slam-0034"
+            ]
+          }
+        ]
+      },
+      {
+        "measure": 46,
+        "duration_seconds": 1.420118,
+        "chip_count": 15,
+        "hold_start_count": 2,
+        "button_start_count": 17,
+        "onset_count": 11,
+        "slam_count": 0,
+        "max_chord": 2,
+        "button_start_rate": 11.970833,
+        "button_move_count": 0,
+        "button_slam_count": 0,
+        "BT_starts": 9,
+        "FX_starts": 8,
+        "lane_counts": {
+          "BT-A": 1,
+          "FX-R": 4,
+          "BT-B": 3,
+          "BT-C": 4,
+          "FX-L": 4,
+          "BT-D": 1
+        },
+        "inter_onset_gaps_quarter_beats": {
+          "1/3": 6,
+          "1/2": 3,
+          "1/4": 1
+        },
+        "event_ids": [
+          "chip-full-0367",
+          "chip-full-0368",
+          "chip-full-0369",
+          "chip-full-0370",
+          "chip-full-0371",
+          "chip-full-0372",
+          "chip-full-0373",
+          "chip-full-0374",
+          "chip-full-0375",
+          "chip-full-0376",
+          "chip-full-0377",
+          "chip-full-0378",
+          "hold-full-0040",
+          "hold-full-0041",
+          "chip-full-0379",
+          "chip-full-0380",
+          "chip-full-0381"
+        ],
+        "slam_ids": [],
+        "movement_evidence": [],
+        "slam_coincidence_evidence": []
+      }
+    ],
+    "slam_count": [
+      {
+        "measure": 39,
+        "duration_seconds": 1.420118,
+        "chip_count": 0,
+        "hold_start_count": 0,
+        "button_start_count": 0,
+        "onset_count": 0,
+        "slam_count": 11,
+        "max_chord": 0,
+        "button_start_rate": 0.0,
+        "button_move_count": 0,
+        "button_slam_count": 0,
+        "BT_starts": 0,
+        "FX_starts": 0,
+        "lane_counts": {},
+        "inter_onset_gaps_quarter_beats": {},
+        "event_ids": [],
+        "slam_ids": [
+          "slam-0109",
+          "slam-0110",
+          "slam-0111",
+          "slam-0112",
+          "slam-0113",
+          "slam-0114",
+          "slam-0115",
+          "slam-0116",
+          "slam-0117",
+          "slam-0118",
+          "slam-0119"
+        ],
+        "movement_evidence": [],
+        "slam_coincidence_evidence": []
+      },
+      {
+        "measure": 40,
+        "duration_seconds": 1.420118,
+        "chip_count": 0,
+        "hold_start_count": 0,
+        "button_start_count": 0,
+        "onset_count": 0,
+        "slam_count": 11,
+        "max_chord": 0,
+        "button_start_rate": 0.0,
+        "button_move_count": 0,
+        "button_slam_count": 0,
+        "BT_starts": 0,
+        "FX_starts": 0,
+        "lane_counts": {},
+        "inter_onset_gaps_quarter_beats": {},
+        "event_ids": [],
+        "slam_ids": [
+          "slam-0120",
+          "slam-0121",
+          "slam-0122",
+          "slam-0123",
+          "slam-0124",
+          "slam-0125",
+          "slam-0126",
+          "slam-0127",
+          "slam-0128",
+          "slam-0129",
+          "slam-0130"
+        ],
+        "movement_evidence": [],
+        "slam_coincidence_evidence": []
+      },
+      {
+        "measure": 41,
+        "duration_seconds": 1.420118,
+        "chip_count": 0,
+        "hold_start_count": 0,
+        "button_start_count": 0,
+        "onset_count": 0,
+        "slam_count": 11,
+        "max_chord": 0,
+        "button_start_rate": 0.0,
+        "button_move_count": 0,
+        "button_slam_count": 0,
+        "BT_starts": 0,
+        "FX_starts": 0,
+        "lane_counts": {},
+        "inter_onset_gaps_quarter_beats": {},
+        "event_ids": [],
+        "slam_ids": [
+          "slam-0131",
+          "slam-0132",
+          "slam-0133",
+          "slam-0134",
+          "slam-0135",
+          "slam-0136",
+          "slam-0137",
+          "slam-0138",
+          "slam-0139",
+          "slam-0140",
+          "slam-0141"
+        ],
+        "movement_evidence": [],
+        "slam_coincidence_evidence": []
+      },
+      {
+        "measure": 42,
+        "duration_seconds": 1.420118,
+        "chip_count": 0,
+        "hold_start_count": 0,
+        "button_start_count": 0,
+        "onset_count": 0,
+        "slam_count": 11,
+        "max_chord": 0,
+        "button_start_rate": 0.0,
+        "button_move_count": 0,
+        "button_slam_count": 0,
+        "BT_starts": 0,
+        "FX_starts": 0,
+        "lane_counts": {},
+        "inter_onset_gaps_quarter_beats": {},
+        "event_ids": [],
+        "slam_ids": [
+          "slam-0142",
+          "slam-0143",
+          "slam-0144",
+          "slam-0145",
+          "slam-0146",
+          "slam-0147",
+          "slam-0148",
+          "slam-0149",
+          "slam-0150",
+          "slam-0151",
+          "slam-0152"
+        ],
+        "movement_evidence": [],
+        "slam_coincidence_evidence": []
+      },
+      {
+        "measure": 69,
+        "duration_seconds": 1.420118,
+        "chip_count": 3,
+        "hold_start_count": 0,
+        "button_start_count": 3,
+        "onset_count": 3,
+        "slam_count": 11,
+        "max_chord": 1,
+        "button_start_rate": 2.1125,
+        "button_move_count": 0,
+        "button_slam_count": 2,
+        "BT_starts": 0,
+        "FX_starts": 3,
+        "lane_counts": {
+          "FX-L": 3
+        },
+        "inter_onset_gaps_quarter_beats": {
+          "1": 2
+        },
+        "event_ids": [
+          "chip-full-0624",
+          "chip-full-0625",
+          "chip-full-0626"
+        ],
+        "slam_ids": [
+          "slam-0175",
+          "slam-0176",
+          "slam-0177",
+          "slam-0178",
+          "slam-0179",
+          "slam-0180",
+          "slam-0181",
+          "slam-0182",
+          "slam-0183",
+          "slam-0184",
+          "slam-0185"
+        ],
+        "movement_evidence": [],
+        "slam_coincidence_evidence": [
+          {
+            "input_id": "chip-full-0625",
+            "slam_ids": [
+              "slam-0180"
+            ]
+          },
+          {
+            "input_id": "chip-full-0626",
+            "slam_ids": [
+              "slam-0183"
+            ]
+          }
+        ]
+      },
+      {
+        "measure": 70,
+        "duration_seconds": 1.420118,
+        "chip_count": 4,
+        "hold_start_count": 0,
+        "button_start_count": 4,
+        "onset_count": 4,
+        "slam_count": 11,
+        "max_chord": 1,
+        "button_start_rate": 2.816667,
+        "button_move_count": 0,
+        "button_slam_count": 2,
+        "BT_starts": 0,
+        "FX_starts": 4,
+        "lane_counts": {
+          "FX-L": 4
+        },
+        "inter_onset_gaps_quarter_beats": {
+          "1": 3
+        },
+        "event_ids": [
+          "chip-full-0627",
+          "chip-full-0628",
+          "chip-full-0629",
+          "chip-full-0630"
+        ],
+        "slam_ids": [
+          "slam-0186",
+          "slam-0187",
+          "slam-0188",
+          "slam-0189",
+          "slam-0190",
+          "slam-0191",
+          "slam-0192",
+          "slam-0193",
+          "slam-0194",
+          "slam-0195",
+          "slam-0196"
+        ],
+        "movement_evidence": [],
+        "slam_coincidence_evidence": [
+          {
+            "input_id": "chip-full-0628",
+            "slam_ids": [
+              "slam-0188"
+            ]
+          },
+          {
+            "input_id": "chip-full-0629",
+            "slam_ids": [
+              "slam-0191"
+            ]
+          }
+        ]
+      },
+      {
+        "measure": 71,
+        "duration_seconds": 1.420118,
+        "chip_count": 4,
+        "hold_start_count": 0,
+        "button_start_count": 4,
+        "onset_count": 4,
+        "slam_count": 11,
+        "max_chord": 1,
+        "button_start_rate": 2.816667,
+        "button_move_count": 0,
+        "button_slam_count": 3,
+        "BT_starts": 0,
+        "FX_starts": 4,
+        "lane_counts": {
+          "FX-R": 4
+        },
+        "inter_onset_gaps_quarter_beats": {
+          "1": 3
+        },
+        "event_ids": [
+          "chip-full-0631",
+          "chip-full-0632",
+          "chip-full-0633",
+          "chip-full-0634"
+        ],
+        "slam_ids": [
+          "slam-0197",
+          "slam-0198",
+          "slam-0199",
+          "slam-0200",
+          "slam-0201",
+          "slam-0202",
+          "slam-0203",
+          "slam-0204",
+          "slam-0205",
+          "slam-0206",
+          "slam-0207"
+        ],
+        "movement_evidence": [],
+        "slam_coincidence_evidence": [
+          {
+            "input_id": "chip-full-0631",
+            "slam_ids": [
+              "slam-0197"
+            ]
+          },
+          {
+            "input_id": "chip-full-0633",
+            "slam_ids": [
+              "slam-0202"
+            ]
+          },
+          {
+            "input_id": "chip-full-0634",
+            "slam_ids": [
+              "slam-0205"
+            ]
+          }
+        ]
+      },
+      {
+        "measure": 72,
+        "duration_seconds": 1.420118,
+        "chip_count": 4,
+        "hold_start_count": 0,
+        "button_start_count": 4,
+        "onset_count": 4,
+        "slam_count": 11,
+        "max_chord": 1,
+        "button_start_rate": 2.816667,
+        "button_move_count": 0,
+        "button_slam_count": 2,
+        "BT_starts": 0,
+        "FX_starts": 4,
+        "lane_counts": {
+          "FX-R": 4
+        },
+        "inter_onset_gaps_quarter_beats": {
+          "1": 3
+        },
+        "event_ids": [
+          "chip-full-0635",
+          "chip-full-0636",
+          "chip-full-0637",
+          "chip-full-0638"
+        ],
+        "slam_ids": [
+          "slam-0208",
+          "slam-0209",
+          "slam-0210",
+          "slam-0211",
+          "slam-0212",
+          "slam-0213",
+          "slam-0214",
+          "slam-0215",
+          "slam-0216",
+          "slam-0217",
+          "slam-0218"
+        ],
+        "movement_evidence": [],
+        "slam_coincidence_evidence": [
+          {
+            "input_id": "chip-full-0636",
+            "slam_ids": [
+              "slam-0210"
+            ]
+          },
+          {
+            "input_id": "chip-full-0637",
+            "slam_ids": [
+              "slam-0213"
+            ]
+          }
+        ]
+      }
+    ],
+    "button_move_count": [
+      {
+        "measure": 12,
+        "duration_seconds": 1.420118,
+        "chip_count": 5,
+        "hold_start_count": 2,
+        "button_start_count": 7,
+        "onset_count": 7,
+        "slam_count": 0,
+        "max_chord": 1,
+        "button_start_rate": 4.929167,
+        "button_move_count": 7,
+        "button_slam_count": 0,
+        "BT_starts": 5,
+        "FX_starts": 2,
+        "lane_counts": {
+          "BT-A": 2,
+          "FX-L": 2,
+          "BT-B": 3
+        },
+        "inter_onset_gaps_quarter_beats": {
+          "1": 1,
+          "3/4": 2,
+          "1/4": 1,
+          "1/2": 2
+        },
+        "event_ids": [
+          "chip-full-0088",
+          "hold-full-0008",
+          "chip-full-0089",
+          "chip-full-0090",
+          "chip-full-0091",
+          "hold-full-0009",
+          "chip-full-0092"
+        ],
+        "slam_ids": [],
+        "movement_evidence": [
+          {
+            "input_id": "chip-full-0088",
+            "move_ids": [
+              "move-0003"
+            ]
+          },
+          {
+            "input_id": "hold-full-0008",
+            "move_ids": [
+              "move-0004"
+            ]
+          },
+          {
+            "input_id": "chip-full-0089",
+            "move_ids": [
+              "move-0004"
+            ]
+          },
+          {
+            "input_id": "chip-full-0090",
+            "move_ids": [
+              "move-0005"
+            ]
+          },
+          {
+            "input_id": "chip-full-0091",
+            "move_ids": [
+              "move-0005"
+            ]
+          },
+          {
+            "input_id": "hold-full-0009",
+            "move_ids": [
+              "move-0006"
+            ]
+          },
+          {
+            "input_id": "chip-full-0092",
+            "move_ids": [
+              "move-0006"
+            ]
+          }
+        ],
+        "slam_coincidence_evidence": []
+      },
+      {
+        "measure": 13,
+        "duration_seconds": 1.420118,
+        "chip_count": 7,
+        "hold_start_count": 1,
+        "button_start_count": 8,
+        "onset_count": 8,
+        "slam_count": 0,
+        "max_chord": 1,
+        "button_start_rate": 5.633333,
+        "button_move_count": 7,
+        "button_slam_count": 0,
+        "BT_starts": 7,
+        "FX_starts": 1,
+        "lane_counts": {
+          "BT-A": 2,
+          "BT-B": 3,
+          "FX-L": 1,
+          "BT-C": 1,
+          "BT-D": 1
+        },
+        "inter_onset_gaps_quarter_beats": {
+          "1/2": 5,
+          "3/4": 1,
+          "1/4": 1
+        },
+        "event_ids": [
+          "chip-full-0093",
+          "chip-full-0094",
+          "hold-full-0010",
+          "chip-full-0095",
+          "chip-full-0096",
+          "chip-full-0097",
+          "chip-full-0098",
+          "chip-full-0099"
+        ],
+        "slam_ids": [],
+        "movement_evidence": [
+          {
+            "input_id": "chip-full-0093",
+            "move_ids": [
+              "move-0007"
+            ]
+          },
+          {
+            "input_id": "chip-full-0094",
+            "move_ids": [
+              "move-0007"
+            ]
+          },
+          {
+            "input_id": "hold-full-0010",
+            "move_ids": [
+              "move-0008"
+            ]
+          },
+          {
+            "input_id": "chip-full-0095",
+            "move_ids": [
+              "move-0008"
+            ]
+          },
+          {
+            "input_id": "chip-full-0096",
+            "move_ids": [
+              "move-0009"
+            ]
+          },
+          {
+            "input_id": "chip-full-0097",
+            "move_ids": [
+              "move-0009"
+            ]
+          },
+          {
+            "input_id": "chip-full-0098",
+            "move_ids": [
+              "move-0009"
+            ]
+          }
+        ],
+        "slam_coincidence_evidence": []
+      },
+      {
+        "measure": 19,
+        "duration_seconds": 1.420118,
+        "chip_count": 8,
+        "hold_start_count": 0,
+        "button_start_count": 8,
+        "onset_count": 8,
+        "slam_count": 1,
+        "max_chord": 1,
+        "button_start_rate": 5.633333,
+        "button_move_count": 6,
+        "button_slam_count": 1,
+        "BT_starts": 7,
+        "FX_starts": 1,
+        "lane_counts": {
+          "FX-L": 1,
+          "BT-A": 3,
+          "BT-B": 3,
+          "BT-C": 1
+        },
+        "inter_onset_gaps_quarter_beats": {
+          "1/2": 7
+        },
+        "event_ids": [
+          "chip-full-0145",
+          "chip-full-0146",
+          "chip-full-0147",
+          "chip-full-0148",
+          "chip-full-0149",
+          "chip-full-0150",
+          "chip-full-0151",
+          "chip-full-0152"
+        ],
+        "slam_ids": [
+          "slam-0050"
+        ],
+        "movement_evidence": [
+          {
+            "input_id": "chip-full-0145",
+            "move_ids": [
+              "move-0012"
+            ]
+          },
+          {
+            "input_id": "chip-full-0146",
+            "move_ids": [
+              "move-0012"
+            ]
+          },
+          {
+            "input_id": "chip-full-0147",
+            "move_ids": [
+              "move-0012"
+            ]
+          },
+          {
+            "input_id": "chip-full-0148",
+            "move_ids": [
+              "move-0012"
+            ]
+          },
+          {
+            "input_id": "chip-full-0149",
+            "move_ids": [
+              "move-0012"
+            ]
+          },
+          {
+            "input_id": "chip-full-0150",
+            "move_ids": [
+              "move-0013"
+            ]
+          }
+        ],
+        "slam_coincidence_evidence": [
+          {
+            "input_id": "chip-full-0149",
+            "slam_ids": [
+              "slam-0050"
+            ]
+          }
+        ]
+      },
+      {
+        "measure": 20,
+        "duration_seconds": 1.420118,
+        "chip_count": 7,
+        "hold_start_count": 0,
+        "button_start_count": 7,
+        "onset_count": 6,
+        "slam_count": 3,
+        "max_chord": 2,
+        "button_start_rate": 4.929167,
+        "button_move_count": 5,
+        "button_slam_count": 3,
+        "BT_starts": 5,
+        "FX_starts": 2,
+        "lane_counts": {
+          "BT-C": 3,
+          "FX-L": 1,
+          "FX-R": 1,
+          "BT-B": 2
+        },
+        "inter_onset_gaps_quarter_beats": {
+          "1/2": 2,
+          "1": 1,
+          "3/4": 2
+        },
+        "event_ids": [
+          "chip-full-0153",
+          "chip-full-0154",
+          "chip-full-0155",
+          "chip-full-0156",
+          "chip-full-0157",
+          "chip-full-0158",
+          "chip-full-0159"
+        ],
+        "slam_ids": [
+          "slam-0051",
+          "slam-0052",
+          "slam-0053"
+        ],
+        "movement_evidence": [
+          {
+            "input_id": "chip-full-0153",
+            "move_ids": [
+              "move-0014"
+            ]
+          },
+          {
+            "input_id": "chip-full-0154",
+            "move_ids": [
+              "move-0014"
+            ]
+          },
+          {
+            "input_id": "chip-full-0155",
+            "move_ids": [
+              "move-0014"
+            ]
+          },
+          {
+            "input_id": "chip-full-0156",
+            "move_ids": [
+              "move-0014"
+            ]
+          },
+          {
+            "input_id": "chip-full-0157",
+            "move_ids": [
+              "move-0014"
+            ]
+          }
+        ],
+        "slam_coincidence_evidence": [
+          {
+            "input_id": "chip-full-0157",
+            "slam_ids": [
+              "slam-0051"
+            ]
+          },
+          {
+            "input_id": "chip-full-0158",
+            "slam_ids": [
+              "slam-0052"
+            ]
+          },
+          {
+            "input_id": "chip-full-0159",
+            "slam_ids": [
+              "slam-0053"
+            ]
+          }
+        ]
+      },
+      {
+        "measure": 18,
+        "duration_seconds": 1.420118,
+        "chip_count": 4,
+        "hold_start_count": 2,
+        "button_start_count": 6,
+        "onset_count": 6,
+        "slam_count": 1,
+        "max_chord": 1,
+        "button_start_rate": 4.225,
+        "button_move_count": 4,
+        "button_slam_count": 0,
+        "BT_starts": 5,
+        "FX_starts": 1,
+        "lane_counts": {
+          "FX-R": 1,
+          "BT-D": 2,
+          "BT-C": 2,
+          "BT-B": 1
+        },
+        "inter_onset_gaps_quarter_beats": {
+          "1/2": 3,
+          "1": 2
+        },
+        "event_ids": [
+          "chip-full-0141",
+          "hold-full-0019",
+          "hold-full-0020",
+          "chip-full-0142",
+          "chip-full-0143",
+          "chip-full-0144"
+        ],
+        "slam_ids": [
+          "slam-0049"
+        ],
+        "movement_evidence": [
+          {
+            "input_id": "chip-full-0141",
+            "move_ids": [
+              "move-0010"
+            ]
+          },
+          {
+            "input_id": "hold-full-0019",
+            "move_ids": [
+              "move-0010"
+            ]
+          },
+          {
+            "input_id": "hold-full-0020",
+            "move_ids": [
+              "move-0010"
+            ]
+          },
+          {
+            "input_id": "chip-full-0142",
+            "move_ids": [
+              "move-0011"
+            ]
+          }
+        ],
+        "slam_coincidence_evidence": []
+      },
+      {
+        "measure": 2,
+        "duration_seconds": 1.420118,
+        "chip_count": 0,
+        "hold_start_count": 2,
+        "button_start_count": 2,
+        "onset_count": 2,
+        "slam_count": 1,
+        "max_chord": 1,
+        "button_start_rate": 1.408333,
+        "button_move_count": 1,
+        "button_slam_count": 1,
+        "BT_starts": 1,
+        "FX_starts": 1,
+        "lane_counts": {
+          "BT-B": 1,
+          "FX-L": 1
+        },
+        "inter_onset_gaps_quarter_beats": {
+          "2": 1
+        },
+        "event_ids": [
+          "hold-full-0001",
+          "hold-full-0002"
+        ],
+        "slam_ids": [
+          "slam-0001"
+        ],
+        "movement_evidence": [
+          {
+            "input_id": "hold-full-0002",
+            "move_ids": [
+              "move-0001"
+            ]
+          }
+        ],
+        "slam_coincidence_evidence": [
+          {
+            "input_id": "hold-full-0001",
+            "slam_ids": [
+              "slam-0001"
+            ]
+          }
+        ]
+      },
+      {
+        "measure": 1,
+        "duration_seconds": 1.420118,
+        "chip_count": 0,
+        "hold_start_count": 0,
+        "button_start_count": 0,
+        "onset_count": 0,
+        "slam_count": 0,
+        "max_chord": 0,
+        "button_start_rate": 0.0,
+        "button_move_count": 0,
+        "button_slam_count": 0,
+        "BT_starts": 0,
+        "FX_starts": 0,
+        "lane_counts": {},
+        "inter_onset_gaps_quarter_beats": {},
+        "event_ids": [],
+        "slam_ids": [],
+        "movement_evidence": [],
+        "slam_coincidence_evidence": []
+      },
+      {
+        "measure": 3,
+        "duration_seconds": 1.420118,
+        "chip_count": 2,
+        "hold_start_count": 0,
+        "button_start_count": 2,
+        "onset_count": 2,
+        "slam_count": 4,
+        "max_chord": 1,
+        "button_start_rate": 1.408333,
+        "button_move_count": 0,
+        "button_slam_count": 0,
+        "BT_starts": 2,
+        "FX_starts": 0,
+        "lane_counts": {
+          "BT-B": 2
+        },
+        "inter_onset_gaps_quarter_beats": {
+          "1/2": 1
+        },
+        "event_ids": [
+          "chip-full-0001",
+          "chip-full-0002"
+        ],
+        "slam_ids": [
+          "slam-0002",
+          "slam-0003",
+          "slam-0004",
+          "slam-0005"
+        ],
+        "movement_evidence": [],
+        "slam_coincidence_evidence": []
+      }
+    ],
+    "button_slam_count": [
+      {
+        "measure": 6,
+        "duration_seconds": 1.420118,
+        "chip_count": 9,
+        "hold_start_count": 0,
+        "button_start_count": 9,
+        "onset_count": 9,
+        "slam_count": 8,
+        "max_chord": 1,
+        "button_start_rate": 6.3375,
+        "button_move_count": 0,
+        "button_slam_count": 7,
+        "BT_starts": 7,
+        "FX_starts": 2,
+        "lane_counts": {
+          "BT-D": 5,
+          "FX-R": 2,
+          "BT-C": 2
+        },
+        "inter_onset_gaps_quarter_beats": {
+          "1/2": 6,
+          "1/4": 2
+        },
+        "event_ids": [
+          "chip-full-0019",
+          "chip-full-0020",
+          "chip-full-0021",
+          "chip-full-0022",
+          "chip-full-0023",
+          "chip-full-0024",
+          "chip-full-0025",
+          "chip-full-0026",
+          "chip-full-0027"
+        ],
+        "slam_ids": [
+          "slam-0019",
+          "slam-0020",
+          "slam-0021",
+          "slam-0022",
+          "slam-0023",
+          "slam-0024",
+          "slam-0025",
+          "slam-0026"
+        ],
+        "movement_evidence": [],
+        "slam_coincidence_evidence": [
+          {
+            "input_id": "chip-full-0019",
+            "slam_ids": [
+              "slam-0019"
+            ]
+          },
+          {
+            "input_id": "chip-full-0020",
+            "slam_ids": [
+              "slam-0020"
+            ]
+          },
+          {
+            "input_id": "chip-full-0021",
+            "slam_ids": [
+              "slam-0021"
+            ]
+          },
+          {
+            "input_id": "chip-full-0022",
+            "slam_ids": [
+              "slam-0022"
+            ]
+          },
+          {
+            "input_id": "chip-full-0023",
+            "slam_ids": [
+              "slam-0023"
+            ]
+          },
+          {
+            "input_id": "chip-full-0026",
+            "slam_ids": [
+              "slam-0025"
+            ]
+          },
+          {
+            "input_id": "chip-full-0027",
+            "slam_ids": [
+              "slam-0026"
+            ]
+          }
+        ]
+      },
+      {
+        "measure": 4,
+        "duration_seconds": 1.420118,
+        "chip_count": 10,
+        "hold_start_count": 0,
+        "button_start_count": 10,
+        "onset_count": 10,
+        "slam_count": 8,
+        "max_chord": 1,
+        "button_start_rate": 7.041667,
+        "button_move_count": 0,
+        "button_slam_count": 6,
+        "BT_starts": 8,
+        "FX_starts": 2,
+        "lane_counts": {
+          "BT-A": 3,
+          "FX-L": 2,
+          "BT-B": 3,
+          "BT-C": 2
+        },
+        "inter_onset_gaps_quarter_beats": {
+          "1/2": 6,
+          "1/4": 3
+        },
+        "event_ids": [
+          "chip-full-0003",
+          "chip-full-0004",
+          "chip-full-0005",
+          "chip-full-0006",
+          "chip-full-0007",
+          "chip-full-0008",
+          "chip-full-0009",
+          "chip-full-0010",
+          "chip-full-0011",
+          "chip-full-0012"
+        ],
+        "slam_ids": [
+          "slam-0006",
+          "slam-0007",
+          "slam-0008",
+          "slam-0009",
+          "slam-0010",
+          "slam-0011",
+          "slam-0012",
+          "slam-0013"
+        ],
+        "movement_evidence": [],
+        "slam_coincidence_evidence": [
+          {
+            "input_id": "chip-full-0003",
+            "slam_ids": [
+              "slam-0006"
+            ]
+          },
+          {
+            "input_id": "chip-full-0004",
+            "slam_ids": [
+              "slam-0007"
+            ]
+          },
+          {
+            "input_id": "chip-full-0005",
+            "slam_ids": [
+              "slam-0008"
+            ]
+          },
+          {
+            "input_id": "chip-full-0006",
+            "slam_ids": [
+              "slam-0009"
+            ]
+          },
+          {
+            "input_id": "chip-full-0007",
+            "slam_ids": [
+              "slam-0010"
+            ]
+          },
+          {
+            "input_id": "chip-full-0011",
+            "slam_ids": [
+              "slam-0013"
+            ]
+          }
+        ]
+      },
+      {
+        "measure": 31,
+        "duration_seconds": 1.420118,
+        "chip_count": 11,
+        "hold_start_count": 0,
+        "button_start_count": 11,
+        "onset_count": 11,
+        "slam_count": 6,
+        "max_chord": 1,
+        "button_start_rate": 7.745833,
+        "button_move_count": 0,
+        "button_slam_count": 6,
+        "BT_starts": 11,
+        "FX_starts": 0,
+        "lane_counts": {
+          "BT-A": 4,
+          "BT-C": 3,
+          "BT-B": 2,
+          "BT-D": 2
+        },
+        "inter_onset_gaps_quarter_beats": {
+          "1/4": 5,
+          "1/2": 5
+        },
+        "event_ids": [
+          "chip-full-0276",
+          "chip-full-0277",
+          "chip-full-0278",
+          "chip-full-0279",
+          "chip-full-0280",
+          "chip-full-0281",
+          "chip-full-0282",
+          "chip-full-0283",
+          "chip-full-0284",
+          "chip-full-0285",
+          "chip-full-0286"
+        ],
+        "slam_ids": [
+          "slam-0057",
+          "slam-0058",
+          "slam-0059",
+          "slam-0060",
+          "slam-0061",
+          "slam-0062"
+        ],
+        "movement_evidence": [],
+        "slam_coincidence_evidence": [
+          {
+            "input_id": "chip-full-0276",
+            "slam_ids": [
+              "slam-0057"
+            ]
+          },
+          {
+            "input_id": "chip-full-0278",
+            "slam_ids": [
+              "slam-0058"
+            ]
+          },
+          {
+            "input_id": "chip-full-0280",
+            "slam_ids": [
+              "slam-0059"
+            ]
+          },
+          {
+            "input_id": "chip-full-0282",
+            "slam_ids": [
+              "slam-0060"
+            ]
+          },
+          {
+            "input_id": "chip-full-0284",
+            "slam_ids": [
+              "slam-0061"
+            ]
+          },
+          {
+            "input_id": "chip-full-0286",
+            "slam_ids": [
+              "slam-0062"
+            ]
+          }
+        ]
+      },
+      {
+        "measure": 33,
+        "duration_seconds": 1.420118,
+        "chip_count": 11,
+        "hold_start_count": 0,
+        "button_start_count": 11,
+        "onset_count": 11,
+        "slam_count": 6,
+        "max_chord": 1,
+        "button_start_rate": 7.745833,
+        "button_move_count": 0,
+        "button_slam_count": 6,
+        "BT_starts": 11,
+        "FX_starts": 0,
+        "lane_counts": {
+          "BT-D": 4,
+          "BT-B": 3,
+          "BT-C": 2,
+          "BT-A": 2
+        },
+        "inter_onset_gaps_quarter_beats": {
+          "1/4": 5,
+          "1/2": 5
+        },
+        "event_ids": [
+          "chip-full-0292",
+          "chip-full-0293",
+          "chip-full-0294",
+          "chip-full-0295",
+          "chip-full-0296",
+          "chip-full-0297",
+          "chip-full-0298",
+          "chip-full-0299",
+          "chip-full-0300",
+          "chip-full-0301",
+          "chip-full-0302"
+        ],
+        "slam_ids": [
+          "slam-0072",
+          "slam-0073",
+          "slam-0074",
+          "slam-0075",
+          "slam-0076",
+          "slam-0077"
+        ],
+        "movement_evidence": [],
+        "slam_coincidence_evidence": [
+          {
+            "input_id": "chip-full-0292",
+            "slam_ids": [
+              "slam-0072"
+            ]
+          },
+          {
+            "input_id": "chip-full-0294",
+            "slam_ids": [
+              "slam-0073"
+            ]
+          },
+          {
+            "input_id": "chip-full-0296",
+            "slam_ids": [
+              "slam-0074"
+            ]
+          },
+          {
+            "input_id": "chip-full-0298",
+            "slam_ids": [
+              "slam-0075"
+            ]
+          },
+          {
+            "input_id": "chip-full-0300",
+            "slam_ids": [
+              "slam-0076"
+            ]
+          },
+          {
+            "input_id": "chip-full-0302",
+            "slam_ids": [
+              "slam-0077"
+            ]
+          }
+        ]
+      },
+      {
+        "measure": 35,
+        "duration_seconds": 1.420118,
+        "chip_count": 11,
+        "hold_start_count": 0,
+        "button_start_count": 11,
+        "onset_count": 11,
+        "slam_count": 6,
+        "max_chord": 1,
+        "button_start_rate": 7.745833,
+        "button_move_count": 0,
+        "button_slam_count": 6,
+        "BT_starts": 11,
+        "FX_starts": 0,
+        "lane_counts": {
+          "BT-A": 4,
+          "BT-B": 3,
+          "BT-C": 2,
+          "BT-D": 2
+        },
+        "inter_onset_gaps_quarter_beats": {
+          "1/4": 5,
+          "1/2": 5
+        },
+        "event_ids": [
+          "chip-full-0308",
+          "chip-full-0309",
+          "chip-full-0310",
+          "chip-full-0311",
+          "chip-full-0312",
+          "chip-full-0313",
+          "chip-full-0314",
+          "chip-full-0315",
+          "chip-full-0316",
+          "chip-full-0317",
+          "chip-full-0318"
+        ],
+        "slam_ids": [
+          "slam-0087",
+          "slam-0088",
+          "slam-0089",
+          "slam-0090",
+          "slam-0091",
+          "slam-0092"
+        ],
+        "movement_evidence": [],
+        "slam_coincidence_evidence": [
+          {
+            "input_id": "chip-full-0308",
+            "slam_ids": [
+              "slam-0087"
+            ]
+          },
+          {
+            "input_id": "chip-full-0310",
+            "slam_ids": [
+              "slam-0088"
+            ]
+          },
+          {
+            "input_id": "chip-full-0312",
+            "slam_ids": [
+              "slam-0089"
+            ]
+          },
+          {
+            "input_id": "chip-full-0314",
+            "slam_ids": [
+              "slam-0090"
+            ]
+          },
+          {
+            "input_id": "chip-full-0316",
+            "slam_ids": [
+              "slam-0091"
+            ]
+          },
+          {
+            "input_id": "chip-full-0318",
+            "slam_ids": [
+              "slam-0092"
+            ]
+          }
+        ]
+      },
+      {
+        "measure": 37,
+        "duration_seconds": 1.420118,
+        "chip_count": 11,
+        "hold_start_count": 0,
+        "button_start_count": 11,
+        "onset_count": 11,
+        "slam_count": 6,
+        "max_chord": 1,
+        "button_start_rate": 7.745833,
+        "button_move_count": 0,
+        "button_slam_count": 6,
+        "BT_starts": 11,
+        "FX_starts": 0,
+        "lane_counts": {
+          "BT-D": 4,
+          "BT-C": 3,
+          "BT-B": 2,
+          "BT-A": 2
+        },
+        "inter_onset_gaps_quarter_beats": {
+          "1/4": 5,
+          "1/2": 5
+        },
+        "event_ids": [
+          "chip-full-0324",
+          "chip-full-0325",
+          "chip-full-0326",
+          "chip-full-0327",
+          "chip-full-0328",
+          "chip-full-0329",
+          "chip-full-0330",
+          "chip-full-0331",
+          "chip-full-0332",
+          "chip-full-0333",
+          "chip-full-0334"
+        ],
+        "slam_ids": [
+          "slam-0103",
+          "slam-0104",
+          "slam-0105",
+          "slam-0106",
+          "slam-0107",
+          "slam-0108"
+        ],
+        "movement_evidence": [],
+        "slam_coincidence_evidence": [
+          {
+            "input_id": "chip-full-0324",
+            "slam_ids": [
+              "slam-0103"
+            ]
+          },
+          {
+            "input_id": "chip-full-0326",
+            "slam_ids": [
+              "slam-0104"
+            ]
+          },
+          {
+            "input_id": "chip-full-0328",
+            "slam_ids": [
+              "slam-0105"
+            ]
+          },
+          {
+            "input_id": "chip-full-0330",
+            "slam_ids": [
+              "slam-0106"
+            ]
+          },
+          {
+            "input_id": "chip-full-0332",
+            "slam_ids": [
+              "slam-0107"
+            ]
+          },
+          {
+            "input_id": "chip-full-0334",
+            "slam_ids": [
+              "slam-0108"
+            ]
+          }
+        ]
+      },
+      {
+        "measure": 5,
+        "duration_seconds": 1.065089,
+        "chip_count": 6,
+        "hold_start_count": 1,
+        "button_start_count": 7,
+        "onset_count": 7,
+        "slam_count": 5,
+        "max_chord": 1,
+        "button_start_rate": 6.572222,
+        "button_move_count": 0,
+        "button_slam_count": 5,
+        "BT_starts": 4,
+        "FX_starts": 3,
+        "lane_counts": {
+          "BT-A": 2,
+          "FX-L": 2,
+          "BT-B": 1,
+          "BT-C": 1,
+          "FX-R": 1
+        },
+        "inter_onset_gaps_quarter_beats": {
+          "1/2": 4,
+          "1/4": 2
+        },
+        "event_ids": [
+          "chip-full-0013",
+          "chip-full-0014",
+          "chip-full-0015",
+          "chip-full-0016",
+          "chip-full-0017",
+          "chip-full-0018",
+          "hold-full-0003"
+        ],
+        "slam_ids": [
+          "slam-0014",
+          "slam-0015",
+          "slam-0016",
+          "slam-0017",
+          "slam-0018"
+        ],
+        "movement_evidence": [],
+        "slam_coincidence_evidence": [
+          {
+            "input_id": "chip-full-0013",
+            "slam_ids": [
+              "slam-0014"
+            ]
+          },
+          {
+            "input_id": "chip-full-0014",
+            "slam_ids": [
+              "slam-0015"
+            ]
+          },
+          {
+            "input_id": "chip-full-0015",
+            "slam_ids": [
+              "slam-0016"
+            ]
+          },
+          {
+            "input_id": "chip-full-0016",
+            "slam_ids": [
+              "slam-0017"
+            ]
+          },
+          {
+            "input_id": "chip-full-0017",
+            "slam_ids": [
+              "slam-0018"
+            ]
+          }
+        ]
+      },
+      {
+        "measure": 7,
+        "duration_seconds": 1.242604,
+        "chip_count": 7,
+        "hold_start_count": 1,
+        "button_start_count": 8,
+        "onset_count": 8,
+        "slam_count": 6,
+        "max_chord": 1,
+        "button_start_rate": 6.438095,
+        "button_move_count": 0,
+        "button_slam_count": 5,
+        "BT_starts": 5,
+        "FX_starts": 3,
+        "lane_counts": {
+          "BT-C": 4,
+          "FX-R": 2,
+          "BT-B": 1,
+          "FX-L": 1
+        },
+        "inter_onset_gaps_quarter_beats": {
+          "1/2": 5,
+          "1/4": 2
+        },
+        "event_ids": [
+          "chip-full-0028",
+          "chip-full-0029",
+          "chip-full-0030",
+          "chip-full-0031",
+          "chip-full-0032",
+          "chip-full-0033",
+          "chip-full-0034",
+          "hold-full-0004"
+        ],
+        "slam_ids": [
+          "slam-0027",
+          "slam-0028",
+          "slam-0029",
+          "slam-0030",
+          "slam-0031",
+          "slam-0032"
+        ],
+        "movement_evidence": [],
+        "slam_coincidence_evidence": [
+          {
+            "input_id": "chip-full-0028",
+            "slam_ids": [
+              "slam-0027"
+            ]
+          },
+          {
+            "input_id": "chip-full-0029",
+            "slam_ids": [
+              "slam-0028"
+            ]
+          },
+          {
+            "input_id": "chip-full-0030",
+            "slam_ids": [
+              "slam-0029"
+            ]
+          },
+          {
+            "input_id": "chip-full-0031",
+            "slam_ids": [
+              "slam-0030"
+            ]
+          },
+          {
+            "input_id": "chip-full-0032",
+            "slam_ids": [
+              "slam-0031"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "limitations": [
+    "Rates and geometric overlaps are observations, not a difficulty ranking.",
+    "Lane repetition alone does not establish a forced hand or fingering.",
+    "Short local motifs below detector minima remain available in raw events."
+  ]
+}

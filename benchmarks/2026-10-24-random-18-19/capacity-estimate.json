@@ -1,0 +1,86 @@
+{
+  "scope": "Six random level 18/19 charts, source PNGs and generated transcription/audit/preview files; excludes __pycache__, shared runtime and SQLite similarity index. ZIP DEFLATE level 6 measured in memory; source files unchanged.",
+  "unit": "decimal MB=1000000 bytes; GB=1000000000 bytes",
+  "charts": [
+    {
+      "key": "random-2060-mxm",
+      "title": "累乗のカルマ",
+      "full_bytes": 3409626,
+      "full_zip_bytes": 598537,
+      "core_bytes": 1232484,
+      "core_zip_bytes": 73782,
+      "file_count": 25
+    },
+    {
+      "key": "random-1043-mxm",
+      "title": "Legendary Road",
+      "full_bytes": 4017257,
+      "full_zip_bytes": 624057,
+      "core_bytes": 1420043,
+      "core_zip_bytes": 82866,
+      "file_count": 25
+    },
+    {
+      "key": "random-2316-mxm",
+      "title": "Blessed Horizon",
+      "full_bytes": 3946386,
+      "full_zip_bytes": 684861,
+      "core_bytes": 1439069,
+      "core_zip_bytes": 87848,
+      "file_count": 25
+    },
+    {
+      "key": "random-0381-xcd",
+      "title": "HYENA",
+      "full_bytes": 4857051,
+      "full_zip_bytes": 832737,
+      "core_bytes": 1874921,
+      "core_zip_bytes": 101366,
+      "file_count": 25
+    },
+    {
+      "key": "random-1364-mxm",
+      "title": "GODHEART",
+      "full_bytes": 4413583,
+      "full_zip_bytes": 926994,
+      "core_bytes": 1527458,
+      "core_zip_bytes": 86074,
+      "file_count": 25
+    },
+    {
+      "key": "random-2157-mxm",
+      "title": "SAD1STIC Я04D",
+      "full_bytes": 4745431,
+      "full_zip_bytes": 815703,
+      "core_bytes": 1742728,
+      "core_zip_bytes": 104392,
+      "file_count": 25
+    }
+  ],
+  "mean_per_chart": {
+    "full_bytes": 4231555.666666667,
+    "full_zip_bytes": 747148.1666666666,
+    "core_bytes": 1539450.5,
+    "core_zip_bytes": 89388,
+    "file_count": 25
+  },
+  "projection_2000_charts": {
+    "full_bytes": 8463111333,
+    "full_zip_bytes": 1494296333,
+    "core_bytes": 3078901000,
+    "core_zip_bytes": 178776000,
+    "file_count": 50000
+  },
+  "time_projection_2000": {
+    "analysis_hours": 1.484445925925926,
+    "download_and_analysis_hours": 2.575131388888889,
+    "assumptions": "Linear extrapolation of six single-pass measurements, no server throttling, retries, incompatible charts or manual review; not a guaranteed completion time."
+  },
+  "existing_sqlite_reference": {
+    "sqlite_bytes": 9478144,
+    "charts": 4,
+    "bytes_per_chart": 2369536.0,
+    "projection_2000_bytes": 4739072000.0,
+    "scope": "Existing 4-chart database; preserves original chart JSON and normalized rows, not a built similarity index."
+  }
+}

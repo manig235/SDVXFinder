@@ -1,0 +1,598 @@
+{
+  "schema_version": "1.0.0",
+  "song": "Chrono Diver -PENDULUMs-",
+  "difficulty": "MXM",
+  "primary": "BT·FX 복합",
+  "secondary": [
+    "이동 동시치기",
+    "계단 구절",
+    "노브와 12분 트릴의 겹침",
+    "종반 불규칙 리듬"
+  ],
+  "summary": "BPM196에서 BT 동시치기와 FX 입력이 촘촘하게 결합되는 버튼 복합 중심 채보. 중반의 노브+12분 트릴과 종반의 불규칙 간격이 별도 관찰 포인트다.",
+  "observations": [
+    {
+      "id": "chord-fx-42-47",
+      "start_measure": 42,
+      "end_measure": 47,
+      "primary": "BT·FX 복합",
+      "secondary": [
+        "이동하는 BT 2동시치기",
+        "동일 구절의 FX 삽입",
+        "16분 위치의 입력"
+      ],
+      "description": "BT 2동시치기가 이동하는 사이에 FX가 끼며, 46마디는 BT+FX 동시입력과 BT 2동시치기가 이어진다.",
+      "evidence": {
+        "event_ids": [
+          "chip-00456",
+          "chip-00457",
+          "chip-00458",
+          "chip-00459",
+          "chip-00460",
+          "chip-00461",
+          "chip-00462",
+          "chip-00463",
+          "chip-00464",
+          "chip-00465",
+          "chip-00466",
+          "chip-00467",
+          "chip-00468",
+          "chip-00469",
+          "chip-00470",
+          "chip-00471",
+          "chip-00472",
+          "chip-00473",
+          "chip-00474",
+          "chip-00475",
+          "chip-00476",
+          "chip-00477",
+          "chip-00478",
+          "chip-00479",
+          "chip-00480",
+          "chip-00481",
+          "chip-00482",
+          "chip-00483",
+          "chip-00484",
+          "chip-00485",
+          "chip-00486",
+          "chip-00487",
+          "chip-00488",
+          "chip-00489",
+          "chip-00490",
+          "chip-00491",
+          "chip-00492",
+          "chip-00493",
+          "chip-00494",
+          "chip-00495",
+          "chip-00496",
+          "chip-00497",
+          "chip-00498",
+          "chip-00499",
+          "chip-00500",
+          "chip-00501",
+          "chip-00502",
+          "chip-00503",
+          "chip-00504",
+          "chip-00505",
+          "chip-00506",
+          "chip-00507",
+          "chip-00508",
+          "chip-00509",
+          "chip-00510",
+          "chip-00511",
+          "chip-00512",
+          "chip-00513",
+          "chip-00514",
+          "chip-00515",
+          "chip-00516",
+          "chip-00517",
+          "chip-00518",
+          "chip-00519",
+          "chip-00520",
+          "chip-00521",
+          "chip-00522",
+          "chip-00523",
+          "chip-00524",
+          "chip-00525",
+          "chip-00526",
+          "chip-00527",
+          "chip-00528",
+          "chip-00529",
+          "chip-00530",
+          "chip-00531",
+          "chip-00532",
+          "chip-00533",
+          "chip-00534",
+          "chip-00535",
+          "chip-00536",
+          "chip-00537",
+          "chip-00538",
+          "chip-00539",
+          "chip-00540",
+          "chip-00541",
+          "chip-00542",
+          "chip-00543",
+          "chip-00544",
+          "chip-00545",
+          "chip-00546",
+          "chip-00547",
+          "chip-00548",
+          "chip-00549",
+          "chip-00550",
+          "chip-00551",
+          "chip-00552",
+          "chip-00553",
+          "chip-00554",
+          "chip-00555",
+          "chip-00556",
+          "chip-00557",
+          "chip-00558",
+          "chip-00559"
+        ],
+        "measure46_button_starts": 28,
+        "measure46_button_starts_per_second": 22.866667
+      },
+      "status": "raster_supported_analysis_pending_user"
+    },
+    {
+      "id": "trill-motion-53-55",
+      "start_measure": 53,
+      "end_measure": 55,
+      "primary": "노브·버튼 복합",
+      "secondary": [
+        "12분 C–B 트릴 구절",
+        "12분 FX-R–FX-L 트릴 구절",
+        "같은 버튼 반복으로 구절 분리"
+      ],
+      "description": "53~54마디의 C–B, 55마디의 FX-R–FX-L 입력은 1/3박 간격이다. 중간에 같은 버튼 반복이 있어 전 구간을 하나의 연속 트릴로 묶지 않는다. 노브 사선과 버튼 입력이 겹친다.",
+      "evidence": {
+        "event_ids": [
+          "chip-00580",
+          "chip-00581",
+          "chip-00582",
+          "chip-00583",
+          "chip-00584",
+          "chip-00585",
+          "chip-00586",
+          "chip-00587",
+          "chip-00588",
+          "chip-00589",
+          "chip-00590",
+          "chip-00591",
+          "chip-00592",
+          "chip-00593",
+          "chip-00594",
+          "chip-00595",
+          "chip-00596",
+          "chip-00597",
+          "chip-00598",
+          "chip-00599",
+          "chip-00600",
+          "chip-00601",
+          "chip-00602",
+          "chip-00603",
+          "chip-00604",
+          "chip-00605",
+          "chip-00606",
+          "chip-00607",
+          "chip-00608",
+          "chip-00609",
+          "chip-00610",
+          "chip-00611",
+          "chip-00612",
+          "chip-00613",
+          "chip-00614",
+          "chip-00615"
+        ],
+        "moving_button_starts_by_measure": {
+          "53": 11,
+          "54": 12,
+          "55": 12
+        },
+        "detected_trill_runs": [
+          {
+            "primary": "트릴",
+            "secondary": [
+              "BT-C–BT-B"
+            ],
+            "lanes": [
+              "BT-C",
+              "BT-B"
+            ],
+            "count": 8,
+            "start": {
+              "measure": 53,
+              "beat_offset": 3.33333333,
+              "quarter_beat": 211.33333333,
+              "seconds_from_chart_start": 64.69387755
+            },
+            "end": {
+              "measure": 54,
+              "beat_offset": 1.66666667,
+              "quarter_beat": 213.66666667,
+              "seconds_from_chart_start": 65.40816327
+            },
+            "interval_quarter_beats": 0.333334,
+            "event_ids": [
+              "chip-00590",
+              "chip-00591",
+              "chip-00592",
+              "chip-00593",
+              "chip-00594",
+              "chip-00595",
+              "chip-00596",
+              "chip-00597"
+            ]
+          },
+          {
+            "primary": "트릴",
+            "secondary": [
+              "BT-C–BT-B"
+            ],
+            "lanes": [
+              "BT-C",
+              "BT-B"
+            ],
+            "count": 6,
+            "start": {
+              "measure": 53,
+              "beat_offset": 0.0,
+              "quarter_beat": 208.0,
+              "seconds_from_chart_start": 63.67346939
+            },
+            "end": {
+              "measure": 53,
+              "beat_offset": 1.66666667,
+              "quarter_beat": 209.66666667,
+              "seconds_from_chart_start": 64.18367347
+            },
+            "interval_quarter_beats": 0.333333,
+            "event_ids": [
+              "chip-00580",
+              "chip-00581",
+              "chip-00582",
+              "chip-00583",
+              "chip-00584",
+              "chip-00585"
+            ]
+          },
+          {
+            "primary": "트릴",
+            "secondary": [
+              "FX-R–FX-L"
+            ],
+            "lanes": [
+              "FX-R",
+              "FX-L"
+            ],
+            "count": 6,
+            "start": {
+              "measure": 55,
+              "beat_offset": 0.0,
+              "quarter_beat": 216.0,
+              "seconds_from_chart_start": 66.12244898
+            },
+            "end": {
+              "measure": 55,
+              "beat_offset": 1.66666667,
+              "quarter_beat": 217.66666667,
+              "seconds_from_chart_start": 66.63265306
+            },
+            "interval_quarter_beats": 0.333333,
+            "event_ids": [
+              "chip-00604",
+              "chip-00605",
+              "chip-00606",
+              "chip-00607",
+              "chip-00608",
+              "chip-00609"
+            ]
+          }
+        ]
+      },
+      "status": "raster_supported_analysis_pending_user"
+    },
+    {
+      "id": "staircase-fx-85-92",
+      "start_measure": 85,
+      "end_measure": 92,
+      "primary": "BT·FX 복합",
+      "secondary": [
+        "16분 계단·역방향 계단",
+        "BT 동시입력",
+        "구절 안의 FX 동시입력"
+      ],
+      "description": "BT 계단의 진행 안에 FX와 BT 동시입력이 직접 통합된다. 모양인 계단보다 BT·FX 복합을 주분류로 둔다.",
+      "evidence": {
+        "event_ids": [
+          "chip-00957",
+          "chip-00958",
+          "chip-00959",
+          "chip-00960",
+          "chip-00961",
+          "chip-00962",
+          "chip-00963",
+          "chip-00964",
+          "chip-00965",
+          "chip-00966",
+          "chip-00967",
+          "chip-00968",
+          "chip-00969",
+          "chip-00970",
+          "chip-00971",
+          "chip-00972",
+          "chip-00973",
+          "chip-00974",
+          "chip-00975",
+          "chip-00976",
+          "chip-00977",
+          "chip-00978",
+          "chip-00979",
+          "chip-00980",
+          "chip-00981",
+          "chip-00982",
+          "chip-00983",
+          "chip-00984",
+          "chip-00985",
+          "chip-00986",
+          "chip-00987",
+          "chip-00988",
+          "chip-00989",
+          "chip-00990",
+          "chip-00991",
+          "chip-00992",
+          "chip-00993",
+          "chip-00994",
+          "chip-00995",
+          "chip-00996",
+          "chip-00997",
+          "chip-00998",
+          "chip-00999",
+          "chip-01000",
+          "chip-01001",
+          "chip-01002",
+          "chip-01003",
+          "chip-01004",
+          "chip-01005",
+          "chip-01006",
+          "chip-01007",
+          "chip-01008",
+          "chip-01009",
+          "chip-01010",
+          "chip-01011",
+          "chip-01012",
+          "chip-01013",
+          "chip-01014",
+          "chip-01015",
+          "chip-01016",
+          "chip-01017",
+          "chip-01018",
+          "chip-01019",
+          "chip-01020",
+          "chip-01021",
+          "chip-01022",
+          "chip-01023",
+          "chip-01024",
+          "chip-01025",
+          "chip-01026",
+          "chip-01027",
+          "chip-01028",
+          "chip-01029",
+          "chip-01030",
+          "chip-01031",
+          "chip-01032",
+          "chip-01033",
+          "chip-01034",
+          "chip-01035",
+          "chip-01036",
+          "chip-01037",
+          "chip-01038",
+          "chip-01039",
+          "chip-01040",
+          "chip-01041",
+          "chip-01042",
+          "chip-01043",
+          "chip-01044",
+          "chip-01045",
+          "chip-01046",
+          "chip-01047",
+          "chip-01048",
+          "chip-01049",
+          "chip-01050",
+          "chip-01051",
+          "chip-01052",
+          "chip-01053",
+          "chip-01054",
+          "chip-01055",
+          "chip-01056",
+          "chip-01057",
+          "chip-01058",
+          "chip-01059",
+          "chip-01060",
+          "chip-01061",
+          "chip-01062",
+          "chip-01063",
+          "chip-01064",
+          "chip-01065",
+          "chip-01066",
+          "chip-01067",
+          "chip-01068",
+          "chip-01069",
+          "chip-01070",
+          "chip-01071",
+          "chip-01072",
+          "chip-01073",
+          "chip-01074",
+          "chip-01075",
+          "chip-01076",
+          "chip-01077",
+          "chip-01078",
+          "chip-01079",
+          "chip-01080",
+          "hold-00092",
+          "hold-00093",
+          "hold-00094",
+          "hold-00095",
+          "hold-00096",
+          "hold-00097",
+          "hold-00098",
+          "hold-00099",
+          "hold-00100",
+          "hold-00101",
+          "hold-00102",
+          "hold-00103"
+        ],
+        "example_measure": 85,
+        "example_onsets": [
+          {
+            "beat_offset": 0.0,
+            "lane": "BT-A"
+          },
+          {
+            "beat_offset": 0.0,
+            "lane": "FX-R"
+          },
+          {
+            "beat_offset": 0.25,
+            "lane": "BT-C"
+          },
+          {
+            "beat_offset": 0.5,
+            "lane": "BT-B"
+          },
+          {
+            "beat_offset": 0.75,
+            "lane": "BT-A"
+          },
+          {
+            "beat_offset": 0.75,
+            "lane": "BT-D"
+          },
+          {
+            "beat_offset": 1.0,
+            "lane": "BT-B"
+          },
+          {
+            "beat_offset": 1.25,
+            "lane": "BT-C"
+          },
+          {
+            "beat_offset": 1.5,
+            "lane": "BT-D"
+          },
+          {
+            "beat_offset": 1.5,
+            "lane": "FX-L"
+          },
+          {
+            "beat_offset": 1.75,
+            "lane": "BT-B"
+          },
+          {
+            "beat_offset": 2.0,
+            "lane": "BT-C"
+          },
+          {
+            "beat_offset": 2.25,
+            "lane": "BT-A"
+          },
+          {
+            "beat_offset": 2.25,
+            "lane": "BT-D"
+          },
+          {
+            "beat_offset": 2.5,
+            "lane": "BT-C"
+          },
+          {
+            "beat_offset": 2.75,
+            "lane": "BT-B"
+          },
+          {
+            "beat_offset": 3.0,
+            "lane": "BT-A"
+          },
+          {
+            "beat_offset": 3.0,
+            "lane": "FX-R"
+          },
+          {
+            "beat_offset": 3.25,
+            "lane": "BT-C"
+          },
+          {
+            "beat_offset": 3.5,
+            "lane": "BT-B"
+          },
+          {
+            "beat_offset": 3.75,
+            "lane": "BT-A"
+          },
+          {
+            "beat_offset": 3.75,
+            "lane": "BT-D"
+          }
+        ]
+      },
+      "knowledge_rule": "fx-integrated-staircase-is-compound",
+      "status": "raster_supported_analysis_pending_user"
+    },
+    {
+      "id": "ending-interval-95-98",
+      "start_measure": 95,
+      "end_measure": 98,
+      "primary": "불규칙 리듬",
+      "secondary": [
+        "입력 간격 확대",
+        "끝의 압축된 A→B→C→D 계단"
+      ],
+      "description": "95~97마디는 래스터상 입력 간격이 대체로 확대되는 경향이 있고, 98마디의 네 BT는 4픽셀 간격으로 압축된다. 간격이 매번 커지는 것은 아니다. BPM196 표기는 유지되므로 별도 BPM 변화로 기록하지 않는다.",
+      "evidence": {
+        "event_ids": [
+          "chip-01081",
+          "chip-01082",
+          "chip-01083",
+          "chip-01084",
+          "chip-01085",
+          "chip-01086",
+          "chip-01087",
+          "chip-01088",
+          "chip-01089",
+          "chip-01090",
+          "chip-01091",
+          "chip-01092",
+          "chip-01093",
+          "chip-01094",
+          "chip-01095",
+          "chip-01096",
+          "chip-01097",
+          "chip-01098",
+          "chip-01099",
+          "chip-01100"
+        ],
+        "measure98_source_event_y": [
+          1299,
+          1295,
+          1291,
+          1287
+        ],
+        "measure98_interval_quarter_beats": 0.08333333333333333
+      },
+      "status": "raster_supported_timing_needs_human_review"
+    }
+  ],
+  "measured_summary": {
+    "button_starts": 1209,
+    "BT_starts": 876,
+    "FX_starts": 333,
+    "button_move_count": 118,
+    "button_slam_count": 70,
+    "last_observed_action_quarter_beat": 403.5,
+    "last_observed_action_seconds": 123.520408
+  },
+  "limits": [
+    "주분류는 채보 배열 해석이며 검증된 난이도 점수가 아니다.",
+    "특정 손 배치, 강제 한손 여부, 보편적 난도 순위는 확정하지 않았다.",
+    "직각후 사선 시작점 모호성 2건과 끝 빈 마디의 전체 박자는 검토 대기다."
+  ]
+}

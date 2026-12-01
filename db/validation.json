@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-10-24",
+  "sqlite_integrity": "ok",
+  "foreign_key_errors": [],
+  "table_counts": {
+    "charts": 4,
+    "measures": 379,
+    "events": 6032,
+    "knob_points": 2293,
+    "patterns": 28,
+    "sources": 52,
+    "measure_features": 379
+  },
+  "charts": [
+    {
+      "chart": "daisycutter-mxm",
+      "errors": [],
+      "counts": {
+        "chips": 253,
+        "holds": 59,
+        "slams": 442,
+        "knob_paths": 381,
+        "knob_moves": 279,
+        "knob_connections": 66
+      },
+      "measures": 96,
+      "full_chart_schema_compatibility": "time_fields_checked",
+      "feature_partitions_match": true,
+      "source_validation": "../samples/daisycutter-mxm/validation.json"
+    },
+    {
+      "chart": "dyscontrolled-galaxy-mxm",
+      "errors": [],
+      "counts": {
+        "chips": 1118,
+        "holds": 90,
+        "slams": 194,
+        "knob_paths": 144,
+        "knob_moves": 65,
+        "knob_connections": 50
+      },
+      "measures": 90,
+      "full_chart_schema_compatibility": "time_fields_checked",
+      "feature_partitions_match": true,
+      "source_validation": "../samples/dyscontrolled-galaxy-mxm/validation.json"
+    },
+    {
+      "chart": "bi-mxm",
+      "errors": [],
+      "counts": {
+        "chips": 769,
+        "holds": 62,
+        "slams": 289,
+        "knob_paths": 212,
+        "knob_moves": 32,
+        "knob_connections": 83
+      },
+      "measures": 89,
+      "full_chart_schema_compatibility": "time_fields_checked",
+      "feature_partitions_match": true,
+      "source_validation": "../samples/bi-mxm/validation.json"
+    },
+    {
+      "chart": "chrono-diver-pendulums-mxm",
+      "errors": [],
+      "counts": {
+        "chips": 1100,
+        "holds": 109,
+        "slams": 106,
+        "knob_paths": 76,
+        "knob_moves": 26,
+        "knob_connections": 27
+      },
+      "measures": 104,
+      "full_chart_schema_compatibility": "time_fields_checked",
+      "feature_partitions_match": true,
+      "source_validation": "../samples/chrono-diver-pendulums-mxm/validation.json"
+    }
+  ],
+  "difficulty_prediction_validated": false
+}

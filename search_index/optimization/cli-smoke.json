@@ -1,0 +1,93 @@
+{
+  "command": [
+    "C:\\Anaconda\\python.exe",
+    "-m",
+    "search_index",
+    "query",
+    "--chart",
+    "1177-mxm",
+    "--start",
+    "5:0",
+    "--end",
+    "5:3",
+    "--slower",
+    "--beat-tolerance",
+    "0.00001",
+    "--format",
+    "json",
+    "--limit",
+    "0"
+  ],
+  "trials": [
+    {
+      "wall_seconds": 0.4564448,
+      "metrics": {
+        "generation": 2291,
+        "retrieval": "positional_intersection_and_features",
+        "seed_candidate_positions": 3977,
+        "sequence_candidate_positions": 67,
+        "features_used": true,
+        "feature_rows_read": 737,
+        "feature_rejections": {
+          "range": 65,
+          "speed": 1
+        },
+        "retrieval_seconds": 0.04603360000000001,
+        "feature_filter_seconds": 0.14849990000000002,
+        "charts_decoded": 1,
+        "candidate_positions": 1,
+        "phrases_compared": 1,
+        "identity_excluded_positions": 0,
+        "matches_before_limit": 1,
+        "elapsed_seconds": 0.21702320000000003
+      }
+    },
+    {
+      "wall_seconds": 0.2950604,
+      "metrics": {
+        "generation": 2291,
+        "retrieval": "positional_intersection_and_features",
+        "seed_candidate_positions": 3977,
+        "sequence_candidate_positions": 67,
+        "features_used": true,
+        "feature_rows_read": 737,
+        "feature_rejections": {
+          "range": 65,
+          "speed": 1
+        },
+        "retrieval_seconds": 0.023758099999999976,
+        "feature_filter_seconds": 0.014162300000000017,
+        "charts_decoded": 1,
+        "candidate_positions": 1,
+        "phrases_compared": 1,
+        "identity_excluded_positions": 0,
+        "matches_before_limit": 1,
+        "elapsed_seconds": 0.0569885
+      }
+    },
+    {
+      "wall_seconds": 0.2779758000000001,
+      "metrics": {
+        "generation": 2291,
+        "retrieval": "positional_intersection_and_features",
+        "seed_candidate_positions": 3977,
+        "sequence_candidate_positions": 67,
+        "features_used": true,
+        "feature_rows_read": 737,
+        "feature_rejections": {
+          "range": 65,
+          "speed": 1
+        },
+        "retrieval_seconds": 0.022589599999999987,
+        "feature_filter_seconds": 0.01305590000000001,
+        "charts_decoded": 1,
+        "candidate_positions": 1,
+        "phrases_compared": 1,
+        "identity_excluded_positions": 0,
+        "matches_before_limit": 1,
+        "elapsed_seconds": 0.053063799999999994
+      }
+    }
+  ],
+  "result_evidence_equal": true
+}

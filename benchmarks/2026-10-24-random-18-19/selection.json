@@ -1,0 +1,74 @@
+{
+  "selected_at_kst": "2026-10-24T02:45:24.277897+09:00",
+  "seed": 20261024,
+  "sampling": "3 charts without replacement in each integer-level stratum; existing full charts excluded",
+  "catalog_url": "https://sdvxindex.com/songsv1.4.7.json",
+  "catalog_sha256": "e864dcbc7d0c413ba1a572af9fbc98ed176885b5db23be6114d087c6183aab39",
+  "catalog_download_seconds": 3.732744,
+  "pool_sizes": {
+    "18": 792,
+    "19": 230
+  },
+  "selected": [
+    {
+      "songid": "2060",
+      "title": "累乗のカルマ",
+      "type": "maximum",
+      "difficulty": "MXM",
+      "level": 18.3,
+      "integer_level": 18,
+      "source_url": "https://sdvxindex.com/s/2060/5/",
+      "key": "random-2060-mxm"
+    },
+    {
+      "songid": "1043",
+      "title": "Legendary Road",
+      "type": "maximum",
+      "difficulty": "MXM",
+      "level": 18.8,
+      "integer_level": 18,
+      "source_url": "https://sdvxindex.com/s/1043/5/",
+      "key": "random-1043-mxm"
+    },
+    {
+      "songid": "2316",
+      "title": "Blessed Horizon",
+      "type": "maximum",
+      "difficulty": "MXM",
+      "level": 18.6,
+      "integer_level": 18,
+      "source_url": "https://sdvxindex.com/s/2316/5/",
+      "key": "random-2316-mxm"
+    },
+    {
+      "songid": "0381",
+      "title": "HYENA",
+      "type": "exceed",
+      "difficulty": "XCD",
+      "level": 19.6,
+      "integer_level": 19,
+      "source_url": "https://sdvxindex.com/s/381/4/",
+      "key": "random-0381-xcd"
+    },
+    {
+      "songid": "1364",
+      "title": "GODHEART",
+      "type": "maximum",
+      "difficulty": "MXM",
+      "level": 19.2,
+      "integer_level": 19,
+      "source_url": "https://sdvxindex.com/s/1364/5/",
+      "key": "random-1364-mxm"
+    },
+    {
+      "songid": "2157",
+      "title": "SAD1STIC Я04D",
+      "type": "maximum",
+      "difficulty": "MXM",
+      "level": 19.3,
+      "integer_level": 19,
+      "source_url": "https://sdvxindex.com/s/2157/5/",
+      "key": "random-2157-mxm"
+    }
+  ]
+}

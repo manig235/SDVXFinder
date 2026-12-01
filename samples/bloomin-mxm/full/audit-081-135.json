@@ -1,0 +1,377 @@
+{
+  "schema_version": "1.0",
+  "audit_scope_measures": [
+    81,
+    135
+  ],
+  "source_scope": "Source PNG layers, original 4570x978 coordinates; independent logical-time rendering from chart-full.json.",
+  "review_status": "pending_user",
+  "audited_chart_sha256": "5b242a95488247ebe557e405331912db9b92372c160795f0004a92ee753827fc",
+  "audited_summary": {
+    "chips": 1226,
+    "holds": 90,
+    "slams": 175,
+    "knob_paths": 144,
+    "knob_moves": 48,
+    "knob_connections": 34,
+    "rendered_measures": 135,
+    "rendered_timeline_seconds": 141.917243,
+    "last_observed_action_seconds": 138.391602
+  },
+  "difficulty_prediction_evaluated": false,
+  "coverage": {
+    "overview_source_columns": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "overview_is_not_exhaustive_note_by_note_verification": true,
+    "focused_logical_time_reconstructions_columns": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      34
+    ],
+    "reconstruction_images": [
+      "audit-late-compare-1.png",
+      "audit-late-compare-2.png"
+    ],
+    "source_only_images": [
+      "audit-late-overview.png",
+      "audit-late-116-layers.png"
+    ]
+  },
+  "issues": [
+    {
+      "severity": "high",
+      "measure": 93,
+      "event_id": [
+        "slam-0104",
+        "knob-path-0104",
+        "slam-0106",
+        "knob-path-0106",
+        "knob-connection-0026",
+        "knob-connection-0027",
+        "knob-connection-0028"
+      ],
+      "source_coords": {
+        "layer": "laser_right_normal.png",
+        "column_id": 25,
+        "first_slam_bbox": [
+          3195,
+          558,
+          3273,
+          564
+        ],
+        "first_following_slope_rows": [
+          528,
+          558
+        ],
+        "second_slam_bbox": [
+          3195,
+          522,
+          3250,
+          528
+        ]
+      },
+      "observed": "Right-knob slope starts at m93+0.625 after the m93+0.5 slam, then starts again at m93+1.375 after the m93+1.25 slam. This leaves two 0.125-quarter-beat gaps and splits a visually connected pink trace into separate connections.",
+      "expected_or_uncertainty": "Reconstruct each following timed slope back to the slam node at +0.5/p1.5 and +1.25/p0, then preserve continuity through these slams. In the first segment independent center regression over rows528..557 extrapolates to x3267.942 at y564, within0.058px of the expected1.5 node x3268. Excluding the six-pixel ribbon from slope samples does not mean no active knob during that time.",
+      "source_regression": {
+        "alpha_threshold": 80,
+        "row_count": 30,
+        "sample_rows_y_xmin_xmax_center": [
+          [
+            528,
+            3241,
+            3249,
+            3245.0
+          ],
+          [
+            533,
+            3244,
+            3253,
+            3248.5
+          ],
+          [
+            538,
+            3248,
+            3256,
+            3252.0
+          ],
+          [
+            543,
+            3251,
+            3259,
+            3255.0
+          ],
+          [
+            548,
+            3254,
+            3262,
+            3258.0
+          ],
+          [
+            553,
+            3257,
+            3265,
+            3261.0
+          ]
+        ],
+        "fit_center_x_equals_slope_times_y_pixel_center_plus_intercept": {
+          "slope": 0.6369299221357063,
+          "intercept": 2908.713718946978
+        },
+        "center_extrapolated_at_y564": 3267.9421950315163,
+        "center_extrapolated_at_y528": 3245.012717834631
+      },
+      "status": "fixed_in_final_candidate_rechecked",
+      "recheck": {
+        "chart_sha256": "ca12e6e518fde67cd6007df59a44a8a8949593041ea802b6a0cfd874bcbd139e",
+        "right_paths_begin_at_slam_nodes": true,
+        "continuous_connection_id": "knob-connection-0026",
+        "checks": [
+          "Path0104 starts93+.5/p1.5 exactly.",
+          "Path0106 starts93+1.25/p0 exactly.",
+          "One right connection now contains paths0102,0104,0106."
+        ],
+        "raw_source_endpoint_fit_errors_px": [
+          0.14502164502166437,
+          0.031847826086973896
+        ],
+        "verified_current_output_sha256": "ca12e6e518fde67cd6007df59a44a8a8949593041ea802b6a0cfd874bcbd139e"
+      }
+    },
+    {
+      "severity": "uncertainty",
+      "measure": [
+        93,
+        112,
+        128
+      ],
+      "event_id": [
+        "knob-path-0103",
+        "knob-path-0105",
+        "knob-path-0107",
+        "knob-path-0108",
+        "knob-path-0127",
+        "knob-path-0144"
+      ],
+      "source_coords": [
+        {
+          "column_id": 25,
+          "event_y": [
+            564,
+            528,
+            456
+          ]
+        },
+        {
+          "column_id": 30,
+          "event_y": 924
+        },
+        {
+          "column_id": 34,
+          "event_y": 924
+        }
+      ],
+      "observed": "The source itself puts the m112 slope center at the destination around y918, six pixels above the y924 slam baseline. This is not enough evidence to call the short flat reconstructed segment a conversion error. m128 has the same center-line intercept behavior.",
+      "expected_or_uncertainty": "Retain measured geometry and explicitly mark the roughly0.125-quarter-beat onset ambiguity. Do not declare an authored stationary event, nor force all post-slam slopes back to the slam time. Different m93 segments extrapolate to the slam baseline accurately and can be treated separately.",
+      "status": "mitigated_for_storage",
+      "kind": "post_slam_raster_onset_ambiguity",
+      "original_claim": "Several timed paths after slams include flat control points at roughly0.135417beat after the event (m128 roughly0.177083), because node anchors were prepended as the same x as the first available sample. E.g m112 path0127 has +1.0/p0,+1.135417/p0,+1.989583/p0.5.",
+      "quantitative_recheck": {
+        "m112": {
+          "layer": "laser_right_normal.png",
+          "column_id": 30,
+          "source_rows": [
+            876,
+            917
+          ],
+          "alpha_threshold": 80,
+          "center_model": "x=-0.550603678794263*(y+0.5)+4329.391499878454",
+          "max_residual_px": 0.3825459849285835,
+          "x_at_y924": 3820.633700672555,
+          "expected_destination_x": 3824,
+          "endpoint_difference_px": -3.3662993274451765,
+          "zero_position_crossing_y": 917.8861662987492,
+          "onset_offset_from_slam_quarter_beats": 0.12737153544272437
+        },
+        "m128": {
+          "layer": "laser_right_normal.png",
+          "column_id": 34,
+          "source_rows": [
+            650,
+            900
+          ],
+          "alpha_threshold": 80,
+          "center_model": "x=-0.16322860937203568*(y+0.5)+4473.828806488332",
+          "max_residual_px": 0.4324731549986609,
+          "x_at_y924": 4323.005571428571,
+          "expected_destination_x": 4324,
+          "endpoint_difference_px": -0.9944285714291254,
+          "zero_position_crossing_y": 917.9077556608803,
+          "onset_offset_from_slam_quarter_beats": 0.12692175706499378
+        },
+        "interpretation": "Both fits place the observed sloped center at x0 near y918, not y924. A six-pixel rendering convention or genuine brief stationary authored interval are both plausible without source format knowledge."
+      },
+      "final_state": "Final output retains measured source geometry for112/128 and marks post_slam_onset_ambiguity instead of forcing a precise authored onset. This is a documented image-source uncertainty, not an unresolved known conversion bug.",
+      "verified_current_output_sha256": "ca12e6e518fde67cd6007df59a44a8a8949593041ea802b6a0cfd874bcbd139e"
+    },
+    {
+      "severity": "medium",
+      "kind": "conditional_fit_created_tiny_backstep_and_movement_gap",
+      "measure": 128,
+      "event_id": [
+        "knob-path-0144",
+        "move-0047",
+        "move-0048"
+      ],
+      "source_coords": {
+        "layer": "laser_right_normal.png",
+        "column_id": 34,
+        "rows": [
+          870,
+          918
+        ]
+      },
+      "observed": "A conditional regression fit joined back to the unmodified trace with a subpixel backward step. Candidate points128+1.739583/p0.132202 and128+1.947917/p0.130435 differ by-0.081282px. Tiny movement filtering then leaves a0.208334-quarter-beat gap between two right movement events although the source is monotonically rightward in this interval.",
+      "expected_or_uncertainty": "Prefer the original measured trace with onset uncertainty for128. Alternatively require a tighter endpoint fit and continuous monotone join. Do not manufacture a leftward semantic movement or inactive gap from this subpixel residual.",
+      "status": "fixed_in_final_candidate_rechecked",
+      "chart_sha256": "ca12e6e518fde67cd6007df59a44a8a8949593041ea802b6a0cfd874bcbd139e",
+      "final_state": "Endpoint regression gate reduced to0.75px, so128 has no continuation_fit. Source monotone trace restored, no artificial tiny backstep or split rightward move. Onset ambiguity preserved in path quality.",
+      "verified_current_output_sha256": "ca12e6e518fde67cd6007df59a44a8a8949593041ea802b6a0cfd874bcbd139e"
+    }
+  ],
+  "checks": [
+    {
+      "scope": [
+        81,
+        90
+      ],
+      "method": "Source composite overview plus separated layers by color in existing source files.",
+      "result": "No additional obvious lane omission or knob-side reversal found at overview scale. This is weaker coverage than the focused cases below."
+    },
+    {
+      "scope": [
+        91,
+        94
+      ],
+      "method": "Original composite C25 versus full logical-time reconstruction; independent alpha>80 row-center regression on right pink rows528..557.",
+      "result": "All eight m93 slams retained. Out-of-lane positions are intentionally preserved (rightward to1.5, final leftward to about-0.25). Continuous slope gaps and post-slam flat additions are logged as new issues."
+    },
+    {
+      "scope": [
+        96,
+        99
+      ],
+      "method": "C26/C27 original versus logical lane-and-time reconstruction, and direct hold start/end source boxes.",
+      "result": "BT-B m96+0..2 at x3339..3345,y684..779; BT-D m96+0..1 at x3359..3365,y732..779; BT-C m96+1..3 at x3349..3355,y636..731. Later FX-R m98+2..99+0 and BT-D m99+0..1 are separate actions; no spurious merged BT/FX hold observed. All source overlapping bodies reproduced in their own lanes."
+    },
+    {
+      "scope": [
+        103,
+        104
+      ],
+      "method": "Inspect C27 top y12 and C28 bottom y972, data times from measure calibration, independent logical render.",
+      "result": "m104 FX-R chip represented once as chip-full-0904 at C28 bbox3598,969,3617,972; m104+0.25 BT-D and+0.5 BT-C occur after it. No duplicate boundary chip observed. Column-start blue slam retained at+0."
+    },
+    {
+      "scope": [
+        107,
+        108
+      ],
+      "method": "C28 top and C29 bottom source composite plus logical reconstruction.",
+      "result": "m108 FX-L/FX-R chips each represented once at y969..971 in C29; m108+0.5 has BT-B/BT-D. No repeated blue/pink sustained path across the inactive C29 knob region."
+    },
+    {
+      "scope": [
+        112,
+        113
+      ],
+      "method": "C30 original source versus logical control-point reconstruction.",
+      "result": "Pink slam at112+1, rising timed slope toward center by+2, stationary center until+3.5; blue stationary at left112+2.5..3.5. The source has simultaneous terminal slams at112+3.5 and then no continuing knob into113. No false whole-113 continuation; post-slam onset issue logged separately."
+    },
+    {
+      "scope": [
+        116,
+        119
+      ],
+      "method": "C31 source left/right normal and icon layers enlarged independently; compare logical slam rendering and stationary paths.",
+      "result": "27 isolated slams over116..119 have rightward blue and leftward pink directions, with no false timed movement from their short 12px destination tails. Three opposite-side genuine stationary spans are retained as connections: right116+1..2, left116+3..117+0, right117+1..118+0. A decorative tail by itself is not a duration event."
+    },
+    {
+      "scope": [
+        120,
+        127
+      ],
+      "method": "Overview source columns32/33; compare the stored slams and continued stationary tracks with visible horizontal nodes.",
+      "result": "No additional obvious source/action disagreement found at overview scale; exact per-note acceptance remains pending_user."
+    },
+    {
+      "scope": [
+        128,
+        131
+      ],
+      "method": "C34 original versus independent logical-time reconstruction; inspect grid spacing and raw right-knob row extents.",
+      "result": "Five quarter-beat intervals between printed130(y588) and131(y348) support the five-beat130 meter. Final opaque pink row begins at y180 with center4324; BT-D last chip bottom+1 is also y180, mapping to131+3.5. Thin alpha decoration at y177..179 is not a later action. Reversals are preserved approximately near129+3,130+3,131+2 with raster uncertainty; post-slam flat onset needs correction."
+    },
+    {
+      "scope": [
+        132,
+        135
+      ],
+      "method": "Direct crop x4420..4530 of six action layers (buttons,holds,normal/iconleft,normal/iconright) examined for nonempty alpha.",
+      "result": "All six action layers empty in final column35. No chips,holds,slams or connections start at132 or later in candidate. Rendered lane endpoint135+1.25 is explicitly separate from last action131+3.5;135 meter remains unconfirmed partial empty tail."
+    }
+  ],
+  "limits": [
+    "Raster rendering and marker thickness obscure exact original chart nodes. A visual audit cannot prove exact authored timing or fingering.",
+    "Matching total object counts, alpha-row coverage or local samples does not detect continuous paths split by the six-pixel slam ribbon.",
+    "The source copies and reconstruction are image evidence; no difficulty ranking, numeric weights, gameplay hand allocation or user validation is inferred."
+  ],
+  "recheck_summary": {
+    "candidate_counts": {
+      "chips": 1226,
+      "holds": 90,
+      "slams": 175,
+      "knob_paths": 144,
+      "knob_moves": 48,
+      "knob_connections": 32,
+      "rendered_measures": 135,
+      "rendered_timeline_seconds": 141.917243,
+      "last_observed_action_seconds": 138.391602
+    },
+    "m93_high_issue_fixed": true,
+    "m112_m128_source_onset_uncertainty_mitigated_for_storage": true,
+    "m128_fit_join_issue_fixed": true,
+    "comparison_images_represent_initial_candidate_not_current_recheck": true,
+    "all_statuses_rechecked_against_sha256": "ca12e6e518fde67cd6007df59a44a8a8949593041ea802b6a0cfd874bcbd139e"
+  },
+  "verified_current_output_sha256": "ca12e6e518fde67cd6007df59a44a8a8949593041ea802b6a0cfd874bcbd139e",
+  "final_verified_summary": {
+    "chips": 1226,
+    "holds": 90,
+    "slams": 175,
+    "knob_paths": 144,
+    "knob_moves": 48,
+    "knob_connections": 32,
+    "rendered_measures": 135,
+    "rendered_timeline_seconds": 141.917243,
+    "last_observed_action_seconds": 138.391602
+  }
+}

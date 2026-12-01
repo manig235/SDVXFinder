@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0.0",
+  "review_status": "pending_user",
+  "structural_errors": [],
+  "previous_sample_regressions": [],
+  "component_validation_files": [
+    "buttons-validation.json",
+    "knobs-validation.json"
+  ],
+  "summary": {
+    "chips": 1118,
+    "holds": 90,
+    "slams": 194,
+    "knob_paths": 144,
+    "knob_moves": 65,
+    "knob_connections": 50,
+    "rendered_measures": 90,
+    "rendered_timeline_seconds": 133.136646,
+    "last_observed_action_seconds": null
+  },
+  "difficulty_prediction_evaluated": false
+}

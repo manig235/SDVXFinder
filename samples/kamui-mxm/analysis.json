@@ -1,0 +1,4214 @@
+{
+  "schema_version": "1.0.0",
+  "song": "神威",
+  "difficulty": "MXM",
+  "source_url": "https://sdvxindex.com/s/2229/5/",
+  "review_status": "assistant_hypotheses_pending_user_review",
+  "primary_classification": "롱잡·BT·FX 복합",
+  "summary_ko": "고정된 두 조합의 반복과 달리 유지 대상·입력 배열·동일 레인 재입력 속도가 달라지는 구간을 구분했다.",
+  "user_hint_seen_before_analysis": true,
+  "sections": [
+    {
+      "id": "staggered-hold-replacement",
+      "measures": [
+        113,
+        116
+      ],
+      "primary": "롱잡·BT·FX 복합",
+      "secondary": [
+        "8분 간격의 BT 롱노트 교체",
+        "4분 간격 FX-L·R 트릴",
+        "엇갈리는 롱노트 종료"
+      ],
+      "description": "113마디에서 B는 0~1박, D는 0~1.5박이며 A가 1~1.5박에 들어온다. 이후 B·C를 각각 1.5~2.5박, 1.5~3박 유지하고 A를 2.5~3박에 추가한다. FX는 0·1·2·3박 R·L·R·L로 반복된다.",
+      "difficulty_hypothesis": "새로 누르는 키뿐 아니라 유지할 키와 뗄 키를 구별해야 한다. 주로 8분 간격이라는 이유만으로 단순한 두 조합 반복과 같다고 보기는 어렵다.",
+      "status": "assistant_hypothesis_pending_user_review",
+      "features": {
+        "measures": [
+          113,
+          116
+        ],
+        "first_beat_offset": 0,
+        "end_beat_offset_exclusive": null,
+        "input_start_count": 46,
+        "onset_count": 27,
+        "inter_onset_quarter_beats": {
+          "1": 4,
+          "1/2": 22
+        },
+        "distinct_pressed_sets": 17,
+        "two_step_pressed_set_matches": 0,
+        "two_step_comparisons": 25,
+        "two_step_definition": "Compare new chip/hold-head lane sets with the set two onsets earlier; this is descriptive, not a difficulty score.",
+        "overlapping_hold_objects": 30,
+        "hold_boundary_instants": 25,
+        "distinct_held_lane_sets": 6,
+        "maximum_simultaneous_holds": 2,
+        "onsets_with_hold_release": 23,
+        "minimum_same_lane_reinput_ms": {
+          "BT-A": 428.5714,
+          "BT-B": 428.5714,
+          "BT-C": 571.4286,
+          "BT-D": 857.1429,
+          "FX-L": 571.4286,
+          "FX-R": 571.4286
+        },
+        "same_lane_repetitions": [],
+        "onset_states": [
+          {
+            "quarter_beat": 448.0,
+            "measure": 113,
+            "beat_offset": 0,
+            "seconds_from_chart_start": 128.0,
+            "pressed": [
+              "BT-B",
+              "BT-D",
+              "FX-R"
+            ],
+            "chips": [
+              "FX-R"
+            ],
+            "hold_starts": [
+              "BT-B",
+              "BT-D"
+            ],
+            "held_before": [],
+            "held_after": [
+              "BT-B",
+              "BT-D"
+            ],
+            "released": [],
+            "event_ids": [
+              "hold-full-0145",
+              "hold-full-0146",
+              "chip-full-1073"
+            ]
+          },
+          {
+            "quarter_beat": 449.0,
+            "measure": 113,
+            "beat_offset": 1.0,
+            "seconds_from_chart_start": 128.28571429,
+            "pressed": [
+              "BT-A",
+              "FX-L"
+            ],
+            "chips": [
+              "FX-L"
+            ],
+            "hold_starts": [
+              "BT-A"
+            ],
+            "held_before": [
+              "BT-B",
+              "BT-D"
+            ],
+            "held_after": [
+              "BT-A",
+              "BT-D"
+            ],
+            "released": [
+              "BT-B"
+            ],
+            "event_ids": [
+              "hold-full-0147",
+              "chip-full-1074"
+            ]
+          },
+          {
+            "quarter_beat": 449.5,
+            "measure": 113,
+            "beat_offset": 1.5,
+            "seconds_from_chart_start": 128.42857143,
+            "pressed": [
+              "BT-B",
+              "BT-C"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "BT-B",
+              "BT-C"
+            ],
+            "held_before": [
+              "BT-A",
+              "BT-D"
+            ],
+            "held_after": [
+              "BT-B",
+              "BT-C"
+            ],
+            "released": [
+              "BT-A",
+              "BT-D"
+            ],
+            "event_ids": [
+              "hold-full-0148",
+              "hold-full-0149"
+            ]
+          },
+          {
+            "quarter_beat": 450.0,
+            "measure": 113,
+            "beat_offset": 2.0,
+            "seconds_from_chart_start": 128.57142857,
+            "pressed": [
+              "FX-R"
+            ],
+            "chips": [
+              "FX-R"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "BT-B",
+              "BT-C"
+            ],
+            "held_after": [
+              "BT-B",
+              "BT-C"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1075"
+            ]
+          },
+          {
+            "quarter_beat": 450.5,
+            "measure": 113,
+            "beat_offset": 2.5,
+            "seconds_from_chart_start": 128.71428571,
+            "pressed": [
+              "BT-A"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "BT-A"
+            ],
+            "held_before": [
+              "BT-B",
+              "BT-C"
+            ],
+            "held_after": [
+              "BT-A",
+              "BT-C"
+            ],
+            "released": [
+              "BT-B"
+            ],
+            "event_ids": [
+              "hold-full-0150"
+            ]
+          },
+          {
+            "quarter_beat": 451.0,
+            "measure": 113,
+            "beat_offset": 3.0,
+            "seconds_from_chart_start": 128.85714286,
+            "pressed": [
+              "BT-B",
+              "BT-D",
+              "FX-L"
+            ],
+            "chips": [
+              "FX-L"
+            ],
+            "hold_starts": [
+              "BT-B",
+              "BT-D"
+            ],
+            "held_before": [
+              "BT-A",
+              "BT-C"
+            ],
+            "held_after": [
+              "BT-B",
+              "BT-D"
+            ],
+            "released": [
+              "BT-A",
+              "BT-C"
+            ],
+            "event_ids": [
+              "hold-full-0151",
+              "hold-full-0152",
+              "chip-full-1076"
+            ]
+          },
+          {
+            "quarter_beat": 452.0,
+            "measure": 114,
+            "beat_offset": 0,
+            "seconds_from_chart_start": 129.14285714,
+            "pressed": [
+              "BT-A",
+              "FX-R"
+            ],
+            "chips": [
+              "FX-R"
+            ],
+            "hold_starts": [
+              "BT-A"
+            ],
+            "held_before": [
+              "BT-B",
+              "BT-D"
+            ],
+            "held_after": [
+              "BT-A",
+              "BT-D"
+            ],
+            "released": [
+              "BT-B"
+            ],
+            "event_ids": [
+              "hold-full-0153",
+              "chip-full-1077"
+            ]
+          },
+          {
+            "quarter_beat": 452.5,
+            "measure": 114,
+            "beat_offset": 0.5,
+            "seconds_from_chart_start": 129.28571429,
+            "pressed": [
+              "BT-B"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "BT-B"
+            ],
+            "held_before": [
+              "BT-A",
+              "BT-D"
+            ],
+            "held_after": [
+              "BT-B",
+              "BT-D"
+            ],
+            "released": [
+              "BT-A"
+            ],
+            "event_ids": [
+              "hold-full-0154"
+            ]
+          },
+          {
+            "quarter_beat": 453.0,
+            "measure": 114,
+            "beat_offset": 1.0,
+            "seconds_from_chart_start": 129.42857143,
+            "pressed": [
+              "FX-L"
+            ],
+            "chips": [
+              "FX-L"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "BT-B",
+              "BT-D"
+            ],
+            "held_after": [
+              "BT-B",
+              "BT-D"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1078"
+            ]
+          },
+          {
+            "quarter_beat": 453.5,
+            "measure": 114,
+            "beat_offset": 1.5,
+            "seconds_from_chart_start": 129.57142857,
+            "pressed": [
+              "BT-A"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "BT-A"
+            ],
+            "held_before": [
+              "BT-B",
+              "BT-D"
+            ],
+            "held_after": [
+              "BT-A",
+              "BT-D"
+            ],
+            "released": [
+              "BT-B"
+            ],
+            "event_ids": [
+              "hold-full-0155"
+            ]
+          },
+          {
+            "quarter_beat": 454.0,
+            "measure": 114,
+            "beat_offset": 2.0,
+            "seconds_from_chart_start": 129.71428571,
+            "pressed": [
+              "BT-B",
+              "BT-C",
+              "FX-R"
+            ],
+            "chips": [
+              "FX-R"
+            ],
+            "hold_starts": [
+              "BT-B",
+              "BT-C"
+            ],
+            "held_before": [
+              "BT-A",
+              "BT-D"
+            ],
+            "held_after": [
+              "BT-B",
+              "BT-C"
+            ],
+            "released": [
+              "BT-A",
+              "BT-D"
+            ],
+            "event_ids": [
+              "hold-full-0156",
+              "hold-full-0157",
+              "chip-full-1079"
+            ]
+          },
+          {
+            "quarter_beat": 455.0,
+            "measure": 114,
+            "beat_offset": 3.0,
+            "seconds_from_chart_start": 130.0,
+            "pressed": [
+              "BT-A",
+              "FX-L"
+            ],
+            "chips": [
+              "FX-L"
+            ],
+            "hold_starts": [
+              "BT-A"
+            ],
+            "held_before": [
+              "BT-B",
+              "BT-C"
+            ],
+            "held_after": [
+              "BT-A"
+            ],
+            "released": [
+              "BT-B",
+              "BT-C"
+            ],
+            "event_ids": [
+              "hold-full-0158",
+              "chip-full-1080"
+            ]
+          },
+          {
+            "quarter_beat": 455.5,
+            "measure": 114,
+            "beat_offset": 3.5,
+            "seconds_from_chart_start": 130.14285714,
+            "pressed": [
+              "BT-B"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "BT-B"
+            ],
+            "held_before": [
+              "BT-A"
+            ],
+            "held_after": [
+              "BT-B"
+            ],
+            "released": [
+              "BT-A"
+            ],
+            "event_ids": [
+              "hold-full-0159"
+            ]
+          },
+          {
+            "quarter_beat": 456.0,
+            "measure": 115,
+            "beat_offset": 0,
+            "seconds_from_chart_start": 130.28571429,
+            "pressed": [
+              "BT-C",
+              "FX-R"
+            ],
+            "chips": [
+              "FX-R"
+            ],
+            "hold_starts": [
+              "BT-C"
+            ],
+            "held_before": [
+              "BT-B"
+            ],
+            "held_after": [
+              "BT-B",
+              "BT-C"
+            ],
+            "released": [],
+            "event_ids": [
+              "hold-full-0160",
+              "chip-full-1081"
+            ]
+          },
+          {
+            "quarter_beat": 456.5,
+            "measure": 115,
+            "beat_offset": 0.5,
+            "seconds_from_chart_start": 130.42857143,
+            "pressed": [
+              "BT-A"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "BT-A"
+            ],
+            "held_before": [
+              "BT-B",
+              "BT-C"
+            ],
+            "held_after": [
+              "BT-A",
+              "BT-C"
+            ],
+            "released": [
+              "BT-B"
+            ],
+            "event_ids": [
+              "hold-full-0161"
+            ]
+          },
+          {
+            "quarter_beat": 457.0,
+            "measure": 115,
+            "beat_offset": 1.0,
+            "seconds_from_chart_start": 130.57142857,
+            "pressed": [
+              "BT-B",
+              "FX-L"
+            ],
+            "chips": [
+              "FX-L"
+            ],
+            "hold_starts": [
+              "BT-B"
+            ],
+            "held_before": [
+              "BT-A",
+              "BT-C"
+            ],
+            "held_after": [
+              "BT-B",
+              "BT-C"
+            ],
+            "released": [
+              "BT-A"
+            ],
+            "event_ids": [
+              "hold-full-0162",
+              "chip-full-1082"
+            ]
+          },
+          {
+            "quarter_beat": 457.5,
+            "measure": 115,
+            "beat_offset": 1.5,
+            "seconds_from_chart_start": 130.71428571,
+            "pressed": [
+              "BT-D"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "BT-D"
+            ],
+            "held_before": [
+              "BT-B",
+              "BT-C"
+            ],
+            "held_after": [
+              "BT-B",
+              "BT-D"
+            ],
+            "released": [
+              "BT-C"
+            ],
+            "event_ids": [
+              "hold-full-0163"
+            ]
+          },
+          {
+            "quarter_beat": 458.0,
+            "measure": 115,
+            "beat_offset": 2.0,
+            "seconds_from_chart_start": 130.85714286,
+            "pressed": [
+              "BT-A",
+              "FX-R"
+            ],
+            "chips": [
+              "FX-R"
+            ],
+            "hold_starts": [
+              "BT-A"
+            ],
+            "held_before": [
+              "BT-B",
+              "BT-D"
+            ],
+            "held_after": [
+              "BT-A",
+              "BT-D"
+            ],
+            "released": [
+              "BT-B"
+            ],
+            "event_ids": [
+              "hold-full-0164",
+              "chip-full-1083"
+            ]
+          },
+          {
+            "quarter_beat": 458.5,
+            "measure": 115,
+            "beat_offset": 2.5,
+            "seconds_from_chart_start": 131.0,
+            "pressed": [
+              "BT-B"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "BT-B"
+            ],
+            "held_before": [
+              "BT-A",
+              "BT-D"
+            ],
+            "held_after": [
+              "BT-B",
+              "BT-D"
+            ],
+            "released": [
+              "BT-A"
+            ],
+            "event_ids": [
+              "hold-full-0165"
+            ]
+          },
+          {
+            "quarter_beat": 459.0,
+            "measure": 115,
+            "beat_offset": 3.0,
+            "seconds_from_chart_start": 131.14285714,
+            "pressed": [
+              "BT-C",
+              "FX-L"
+            ],
+            "chips": [
+              "FX-L"
+            ],
+            "hold_starts": [
+              "BT-C"
+            ],
+            "held_before": [
+              "BT-B",
+              "BT-D"
+            ],
+            "held_after": [
+              "BT-B",
+              "BT-C"
+            ],
+            "released": [
+              "BT-D"
+            ],
+            "event_ids": [
+              "hold-full-0166",
+              "chip-full-1084"
+            ]
+          },
+          {
+            "quarter_beat": 459.5,
+            "measure": 115,
+            "beat_offset": 3.5,
+            "seconds_from_chart_start": 131.28571429,
+            "pressed": [
+              "BT-A"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "BT-A"
+            ],
+            "held_before": [
+              "BT-B",
+              "BT-C"
+            ],
+            "held_after": [
+              "BT-A",
+              "BT-C"
+            ],
+            "released": [
+              "BT-B"
+            ],
+            "event_ids": [
+              "hold-full-0167"
+            ]
+          },
+          {
+            "quarter_beat": 460.0,
+            "measure": 116,
+            "beat_offset": 0,
+            "seconds_from_chart_start": 131.42857143,
+            "pressed": [
+              "BT-B",
+              "FX-R"
+            ],
+            "chips": [
+              "FX-R"
+            ],
+            "hold_starts": [
+              "BT-B"
+            ],
+            "held_before": [
+              "BT-A",
+              "BT-C"
+            ],
+            "held_after": [
+              "BT-B",
+              "BT-C"
+            ],
+            "released": [
+              "BT-A"
+            ],
+            "event_ids": [
+              "hold-full-0168",
+              "chip-full-1085"
+            ]
+          },
+          {
+            "quarter_beat": 461.0,
+            "measure": 116,
+            "beat_offset": 1.0,
+            "seconds_from_chart_start": 131.71428571,
+            "pressed": [
+              "BT-A",
+              "FX-L"
+            ],
+            "chips": [
+              "FX-L"
+            ],
+            "hold_starts": [
+              "BT-A"
+            ],
+            "held_before": [
+              "BT-B",
+              "BT-C"
+            ],
+            "held_after": [
+              "BT-A",
+              "BT-C"
+            ],
+            "released": [
+              "BT-B"
+            ],
+            "event_ids": [
+              "hold-full-0169",
+              "chip-full-1086"
+            ]
+          },
+          {
+            "quarter_beat": 461.5,
+            "measure": 116,
+            "beat_offset": 1.5,
+            "seconds_from_chart_start": 131.85714286,
+            "pressed": [
+              "BT-B"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "BT-B"
+            ],
+            "held_before": [
+              "BT-A",
+              "BT-C"
+            ],
+            "held_after": [
+              "BT-B",
+              "BT-C"
+            ],
+            "released": [
+              "BT-A"
+            ],
+            "event_ids": [
+              "hold-full-0170"
+            ]
+          },
+          {
+            "quarter_beat": 462.0,
+            "measure": 116,
+            "beat_offset": 2.0,
+            "seconds_from_chart_start": 132.0,
+            "pressed": [
+              "BT-D",
+              "FX-R"
+            ],
+            "chips": [
+              "FX-R"
+            ],
+            "hold_starts": [
+              "BT-D"
+            ],
+            "held_before": [
+              "BT-B",
+              "BT-C"
+            ],
+            "held_after": [
+              "BT-B",
+              "BT-D"
+            ],
+            "released": [
+              "BT-C"
+            ],
+            "event_ids": [
+              "hold-full-0171",
+              "chip-full-1087"
+            ]
+          },
+          {
+            "quarter_beat": 462.5,
+            "measure": 116,
+            "beat_offset": 2.5,
+            "seconds_from_chart_start": 132.14285714,
+            "pressed": [
+              "BT-A"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "BT-A"
+            ],
+            "held_before": [
+              "BT-B",
+              "BT-D"
+            ],
+            "held_after": [
+              "BT-A",
+              "BT-D"
+            ],
+            "released": [
+              "BT-B"
+            ],
+            "event_ids": [
+              "hold-full-0172"
+            ]
+          },
+          {
+            "quarter_beat": 463.0,
+            "measure": 116,
+            "beat_offset": 3.0,
+            "seconds_from_chart_start": 132.28571429,
+            "pressed": [
+              "BT-B",
+              "BT-C",
+              "FX-L"
+            ],
+            "chips": [
+              "FX-L"
+            ],
+            "hold_starts": [
+              "BT-B",
+              "BT-C"
+            ],
+            "held_before": [
+              "BT-A",
+              "BT-D"
+            ],
+            "held_after": [
+              "BT-B",
+              "BT-C"
+            ],
+            "released": [
+              "BT-A",
+              "BT-D"
+            ],
+            "event_ids": [
+              "hold-full-0173",
+              "hold-full-0174",
+              "chip-full-1088"
+            ]
+          }
+        ],
+        "interpretation_limits": [
+          "Release timing denotes raster hold endpoints, not measured player finger releases.",
+          "Pressed-set repetition excludes sustain; keep the held-state series alongside it.",
+          "No hand partition, fingering, failure cause, or difficulty weight has been confirmed."
+        ]
+      }
+    },
+    {
+      "id": "hold-role-reassignment",
+      "measures": [
+        117,
+        120
+      ],
+      "primary": "롱잡·BT·FX 복합",
+      "secondary": [
+        "BT와 FX의 유지 역할 전환",
+        "긴 홀드 위의 다른 홀드 교체"
+      ],
+      "description": "117~118마디는 FX-L 홀드가 BT 롱잡 사이에 들어온다. 119마디부터 FX-R은 120마디 2박까지 유지되며 BT 롱노트 교체와 FX-L 단타가 이어진다.",
+      "difficulty_hypothesis": "구절마다 유지할 버튼의 종류가 바뀌므로 고정된 두 입력 조합만 기억하는 처리로는 부족할 수 있다.",
+      "status": "assistant_hypothesis_pending_user_review",
+      "features": {
+        "measures": [
+          117,
+          120
+        ],
+        "first_beat_offset": 0,
+        "end_beat_offset_exclusive": null,
+        "input_start_count": 47,
+        "onset_count": 28,
+        "inter_onset_quarter_beats": {
+          "1/2": 20,
+          "1": 4,
+          "1/4": 3
+        },
+        "distinct_pressed_sets": 16,
+        "two_step_pressed_set_matches": 0,
+        "two_step_comparisons": 26,
+        "two_step_definition": "Compare new chip/hold-head lane sets with the set two onsets earlier; this is descriptive, not a difficulty score.",
+        "overlapping_hold_objects": 29,
+        "hold_boundary_instants": 22,
+        "distinct_held_lane_sets": 12,
+        "maximum_simultaneous_holds": 3,
+        "onsets_with_hold_release": 21,
+        "minimum_same_lane_reinput_ms": {
+          "BT-A": 357.1429,
+          "BT-B": 428.5714,
+          "BT-C": 571.4286,
+          "BT-D": 714.2857,
+          "FX-L": 285.7143,
+          "FX-R": 285.7143
+        },
+        "same_lane_repetitions": [
+          {
+            "primary": "동일 레인 반복",
+            "secondary": [
+              "FX-R"
+            ],
+            "lane": "FX-R",
+            "count": 9,
+            "start": {
+              "measure": 117,
+              "beat_offset": 0,
+              "quarter_beat": 464.0,
+              "seconds_from_chart_start": 132.57142857
+            },
+            "end": {
+              "measure": 119,
+              "beat_offset": 0,
+              "quarter_beat": 472.0,
+              "seconds_from_chart_start": 134.85714286
+            },
+            "interval_quarter_beats": 1.0,
+            "interval_notation": "1",
+            "observed_repeats_per_second": 3.5,
+            "event_ids": [
+              "chip-full-1089",
+              "chip-full-1090",
+              "chip-full-1091",
+              "chip-full-1092",
+              "chip-full-1093",
+              "chip-full-1094",
+              "chip-full-1095",
+              "chip-full-1096",
+              "hold-full-0193"
+            ],
+            "interpretation": "Other lanes may have concurrent or intervening inputs; this does not select a hand."
+          },
+          {
+            "primary": "동일 레인 반복",
+            "secondary": [
+              "FX-L"
+            ],
+            "lane": "FX-L",
+            "count": 7,
+            "start": {
+              "measure": 119,
+              "beat_offset": 0,
+              "quarter_beat": 472.0,
+              "seconds_from_chart_start": 134.85714286
+            },
+            "end": {
+              "measure": 120,
+              "beat_offset": 2.0,
+              "quarter_beat": 478.0,
+              "seconds_from_chart_start": 136.57142857
+            },
+            "interval_quarter_beats": 1.0,
+            "interval_notation": "1",
+            "observed_repeats_per_second": 3.5,
+            "event_ids": [
+              "chip-full-1097",
+              "chip-full-1098",
+              "chip-full-1099",
+              "chip-full-1100",
+              "chip-full-1101",
+              "chip-full-1102",
+              "hold-full-0203"
+            ],
+            "interpretation": "Other lanes may have concurrent or intervening inputs; this does not select a hand."
+          }
+        ],
+        "onset_states": [
+          {
+            "quarter_beat": 464.0,
+            "measure": 117,
+            "beat_offset": 0,
+            "seconds_from_chart_start": 132.57142857,
+            "pressed": [
+              "BT-A",
+              "BT-D",
+              "FX-R"
+            ],
+            "chips": [
+              "FX-R"
+            ],
+            "hold_starts": [
+              "BT-A",
+              "BT-D"
+            ],
+            "held_before": [
+              "BT-B",
+              "BT-C"
+            ],
+            "held_after": [
+              "BT-A",
+              "BT-D"
+            ],
+            "released": [
+              "BT-B",
+              "BT-C"
+            ],
+            "event_ids": [
+              "hold-full-0175",
+              "hold-full-0176",
+              "chip-full-1089"
+            ]
+          },
+          {
+            "quarter_beat": 464.5,
+            "measure": 117,
+            "beat_offset": 0.5,
+            "seconds_from_chart_start": 132.71428571,
+            "pressed": [
+              "FX-L"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "FX-L"
+            ],
+            "held_before": [
+              "BT-A",
+              "BT-D"
+            ],
+            "held_after": [
+              "BT-D",
+              "FX-L"
+            ],
+            "released": [
+              "BT-A"
+            ],
+            "event_ids": [
+              "hold-full-0177"
+            ]
+          },
+          {
+            "quarter_beat": 465.0,
+            "measure": 117,
+            "beat_offset": 1.0,
+            "seconds_from_chart_start": 132.85714286,
+            "pressed": [
+              "FX-R"
+            ],
+            "chips": [
+              "FX-R"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "BT-D",
+              "FX-L"
+            ],
+            "held_after": [
+              "BT-D",
+              "FX-L"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1090"
+            ]
+          },
+          {
+            "quarter_beat": 465.5,
+            "measure": 117,
+            "beat_offset": 1.5,
+            "seconds_from_chart_start": 133.0,
+            "pressed": [
+              "BT-A",
+              "BT-C"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "BT-A",
+              "BT-C"
+            ],
+            "held_before": [
+              "BT-D",
+              "FX-L"
+            ],
+            "held_after": [
+              "BT-A",
+              "BT-C"
+            ],
+            "released": [
+              "BT-D",
+              "FX-L"
+            ],
+            "event_ids": [
+              "hold-full-0178",
+              "hold-full-0179"
+            ]
+          },
+          {
+            "quarter_beat": 466.0,
+            "measure": 117,
+            "beat_offset": 2.0,
+            "seconds_from_chart_start": 133.14285714,
+            "pressed": [
+              "FX-L",
+              "FX-R"
+            ],
+            "chips": [
+              "FX-R"
+            ],
+            "hold_starts": [
+              "FX-L"
+            ],
+            "held_before": [
+              "BT-A",
+              "BT-C"
+            ],
+            "held_after": [
+              "BT-C",
+              "FX-L"
+            ],
+            "released": [
+              "BT-A"
+            ],
+            "event_ids": [
+              "hold-full-0180",
+              "chip-full-1091"
+            ]
+          },
+          {
+            "quarter_beat": 467.0,
+            "measure": 117,
+            "beat_offset": 3.0,
+            "seconds_from_chart_start": 133.42857143,
+            "pressed": [
+              "BT-A",
+              "BT-B",
+              "FX-R"
+            ],
+            "chips": [
+              "FX-R"
+            ],
+            "hold_starts": [
+              "BT-A",
+              "BT-B"
+            ],
+            "held_before": [
+              "BT-C",
+              "FX-L"
+            ],
+            "held_after": [
+              "BT-A",
+              "BT-B"
+            ],
+            "released": [
+              "BT-C",
+              "FX-L"
+            ],
+            "event_ids": [
+              "hold-full-0181",
+              "hold-full-0182",
+              "chip-full-1092"
+            ]
+          },
+          {
+            "quarter_beat": 467.5,
+            "measure": 117,
+            "beat_offset": 3.5,
+            "seconds_from_chart_start": 133.57142857,
+            "pressed": [
+              "FX-L"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "FX-L"
+            ],
+            "held_before": [
+              "BT-A",
+              "BT-B"
+            ],
+            "held_after": [
+              "BT-B",
+              "FX-L"
+            ],
+            "released": [
+              "BT-A"
+            ],
+            "event_ids": [
+              "hold-full-0183"
+            ]
+          },
+          {
+            "quarter_beat": 468.0,
+            "measure": 118,
+            "beat_offset": 0,
+            "seconds_from_chart_start": 133.71428571,
+            "pressed": [
+              "FX-R"
+            ],
+            "chips": [
+              "FX-R"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "BT-B",
+              "FX-L"
+            ],
+            "held_after": [
+              "BT-B",
+              "FX-L"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1093"
+            ]
+          },
+          {
+            "quarter_beat": 468.5,
+            "measure": 118,
+            "beat_offset": 0.5,
+            "seconds_from_chart_start": 133.85714286,
+            "pressed": [
+              "BT-A"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "BT-A"
+            ],
+            "held_before": [
+              "BT-B",
+              "FX-L"
+            ],
+            "held_after": [
+              "BT-A",
+              "BT-B"
+            ],
+            "released": [
+              "FX-L"
+            ],
+            "event_ids": [
+              "hold-full-0184"
+            ]
+          },
+          {
+            "quarter_beat": 469.0,
+            "measure": 118,
+            "beat_offset": 1.0,
+            "seconds_from_chart_start": 134.0,
+            "pressed": [
+              "FX-L",
+              "FX-R"
+            ],
+            "chips": [
+              "FX-R"
+            ],
+            "hold_starts": [
+              "FX-L"
+            ],
+            "held_before": [
+              "BT-A",
+              "BT-B"
+            ],
+            "held_after": [
+              "BT-B",
+              "FX-L"
+            ],
+            "released": [
+              "BT-A"
+            ],
+            "event_ids": [
+              "hold-full-0185",
+              "chip-full-1094"
+            ]
+          },
+          {
+            "quarter_beat": 470.0,
+            "measure": 118,
+            "beat_offset": 2.0,
+            "seconds_from_chart_start": 134.28571429,
+            "pressed": [
+              "BT-A",
+              "BT-C",
+              "FX-R"
+            ],
+            "chips": [
+              "FX-R"
+            ],
+            "hold_starts": [
+              "BT-A",
+              "BT-C"
+            ],
+            "held_before": [
+              "BT-B",
+              "FX-L"
+            ],
+            "held_after": [
+              "BT-A",
+              "BT-C"
+            ],
+            "released": [
+              "BT-B",
+              "FX-L"
+            ],
+            "event_ids": [
+              "hold-full-0186",
+              "hold-full-0187",
+              "chip-full-1095"
+            ]
+          },
+          {
+            "quarter_beat": 470.5,
+            "measure": 118,
+            "beat_offset": 2.5,
+            "seconds_from_chart_start": 134.42857143,
+            "pressed": [
+              "FX-L"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "FX-L"
+            ],
+            "held_before": [
+              "BT-A",
+              "BT-C"
+            ],
+            "held_after": [
+              "BT-C",
+              "FX-L"
+            ],
+            "released": [
+              "BT-A"
+            ],
+            "event_ids": [
+              "hold-full-0188"
+            ]
+          },
+          {
+            "quarter_beat": 471.0,
+            "measure": 118,
+            "beat_offset": 3.0,
+            "seconds_from_chart_start": 134.57142857,
+            "pressed": [
+              "BT-D",
+              "FX-R"
+            ],
+            "chips": [
+              "FX-R"
+            ],
+            "hold_starts": [
+              "BT-D"
+            ],
+            "held_before": [
+              "BT-C",
+              "FX-L"
+            ],
+            "held_after": [
+              "BT-D",
+              "FX-L"
+            ],
+            "released": [
+              "BT-C"
+            ],
+            "event_ids": [
+              "hold-full-0189",
+              "chip-full-1096"
+            ]
+          },
+          {
+            "quarter_beat": 471.5,
+            "measure": 118,
+            "beat_offset": 3.5,
+            "seconds_from_chart_start": 134.71428571,
+            "pressed": [
+              "BT-A"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "BT-A"
+            ],
+            "held_before": [
+              "BT-D",
+              "FX-L"
+            ],
+            "held_after": [
+              "BT-A",
+              "BT-D"
+            ],
+            "released": [
+              "FX-L"
+            ],
+            "event_ids": [
+              "hold-full-0190"
+            ]
+          },
+          {
+            "quarter_beat": 472.0,
+            "measure": 119,
+            "beat_offset": 0,
+            "seconds_from_chart_start": 134.85714286,
+            "pressed": [
+              "BT-B",
+              "BT-C",
+              "FX-L",
+              "FX-R"
+            ],
+            "chips": [
+              "FX-L"
+            ],
+            "hold_starts": [
+              "BT-B",
+              "BT-C",
+              "FX-R"
+            ],
+            "held_before": [
+              "BT-A",
+              "BT-D"
+            ],
+            "held_after": [
+              "BT-B",
+              "BT-C",
+              "FX-R"
+            ],
+            "released": [
+              "BT-A",
+              "BT-D"
+            ],
+            "event_ids": [
+              "hold-full-0191",
+              "hold-full-0192",
+              "chip-full-1097",
+              "hold-full-0193"
+            ]
+          },
+          {
+            "quarter_beat": 473.0,
+            "measure": 119,
+            "beat_offset": 1.0,
+            "seconds_from_chart_start": 135.14285714,
+            "pressed": [
+              "BT-A",
+              "FX-L"
+            ],
+            "chips": [
+              "FX-L"
+            ],
+            "hold_starts": [
+              "BT-A"
+            ],
+            "held_before": [
+              "BT-B",
+              "BT-C",
+              "FX-R"
+            ],
+            "held_after": [
+              "BT-A",
+              "BT-C",
+              "FX-R"
+            ],
+            "released": [
+              "BT-B"
+            ],
+            "event_ids": [
+              "hold-full-0194",
+              "chip-full-1098"
+            ]
+          },
+          {
+            "quarter_beat": 473.5,
+            "measure": 119,
+            "beat_offset": 1.5,
+            "seconds_from_chart_start": 135.28571429,
+            "pressed": [
+              "BT-B",
+              "BT-D"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "BT-B",
+              "BT-D"
+            ],
+            "held_before": [
+              "BT-A",
+              "BT-C",
+              "FX-R"
+            ],
+            "held_after": [
+              "BT-B",
+              "BT-D",
+              "FX-R"
+            ],
+            "released": [
+              "BT-A",
+              "BT-C"
+            ],
+            "event_ids": [
+              "hold-full-0195",
+              "hold-full-0196"
+            ]
+          },
+          {
+            "quarter_beat": 474.0,
+            "measure": 119,
+            "beat_offset": 2.0,
+            "seconds_from_chart_start": 135.42857143,
+            "pressed": [
+              "FX-L"
+            ],
+            "chips": [
+              "FX-L"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "BT-B",
+              "BT-D",
+              "FX-R"
+            ],
+            "held_after": [
+              "BT-B",
+              "BT-D",
+              "FX-R"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1099"
+            ]
+          },
+          {
+            "quarter_beat": 474.5,
+            "measure": 119,
+            "beat_offset": 2.5,
+            "seconds_from_chart_start": 135.57142857,
+            "pressed": [
+              "BT-A"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "BT-A"
+            ],
+            "held_before": [
+              "BT-B",
+              "BT-D",
+              "FX-R"
+            ],
+            "held_after": [
+              "BT-A",
+              "BT-D",
+              "FX-R"
+            ],
+            "released": [
+              "BT-B"
+            ],
+            "event_ids": [
+              "hold-full-0197"
+            ]
+          },
+          {
+            "quarter_beat": 475.0,
+            "measure": 119,
+            "beat_offset": 3.0,
+            "seconds_from_chart_start": 135.71428571,
+            "pressed": [
+              "BT-B",
+              "BT-C",
+              "FX-L"
+            ],
+            "chips": [
+              "FX-L"
+            ],
+            "hold_starts": [
+              "BT-B",
+              "BT-C"
+            ],
+            "held_before": [
+              "BT-A",
+              "BT-D",
+              "FX-R"
+            ],
+            "held_after": [
+              "BT-B",
+              "BT-C",
+              "FX-R"
+            ],
+            "released": [
+              "BT-A",
+              "BT-D"
+            ],
+            "event_ids": [
+              "hold-full-0198",
+              "hold-full-0199",
+              "chip-full-1100"
+            ]
+          },
+          {
+            "quarter_beat": 476.0,
+            "measure": 120,
+            "beat_offset": 0,
+            "seconds_from_chart_start": 136.0,
+            "pressed": [
+              "BT-A",
+              "FX-L"
+            ],
+            "chips": [
+              "FX-L"
+            ],
+            "hold_starts": [
+              "BT-A"
+            ],
+            "held_before": [
+              "BT-B",
+              "BT-C",
+              "FX-R"
+            ],
+            "held_after": [
+              "BT-A",
+              "BT-C",
+              "FX-R"
+            ],
+            "released": [
+              "BT-B"
+            ],
+            "event_ids": [
+              "hold-full-0200",
+              "chip-full-1101"
+            ]
+          },
+          {
+            "quarter_beat": 476.5,
+            "measure": 120,
+            "beat_offset": 0.5,
+            "seconds_from_chart_start": 136.14285714,
+            "pressed": [
+              "BT-B"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "BT-B"
+            ],
+            "held_before": [
+              "BT-A",
+              "BT-C",
+              "FX-R"
+            ],
+            "held_after": [
+              "BT-B",
+              "BT-C",
+              "FX-R"
+            ],
+            "released": [
+              "BT-A"
+            ],
+            "event_ids": [
+              "hold-full-0201"
+            ]
+          },
+          {
+            "quarter_beat": 477.0,
+            "measure": 120,
+            "beat_offset": 1.0,
+            "seconds_from_chart_start": 136.28571429,
+            "pressed": [
+              "FX-L"
+            ],
+            "chips": [
+              "FX-L"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "BT-B",
+              "BT-C",
+              "FX-R"
+            ],
+            "held_after": [
+              "BT-B",
+              "BT-C",
+              "FX-R"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1102"
+            ]
+          },
+          {
+            "quarter_beat": 477.5,
+            "measure": 120,
+            "beat_offset": 1.5,
+            "seconds_from_chart_start": 136.42857143,
+            "pressed": [
+              "BT-A"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "BT-A"
+            ],
+            "held_before": [
+              "BT-B",
+              "BT-C",
+              "FX-R"
+            ],
+            "held_after": [
+              "BT-A",
+              "BT-C",
+              "FX-R"
+            ],
+            "released": [
+              "BT-B"
+            ],
+            "event_ids": [
+              "hold-full-0202"
+            ]
+          },
+          {
+            "quarter_beat": 478.0,
+            "measure": 120,
+            "beat_offset": 2.0,
+            "seconds_from_chart_start": 136.57142857,
+            "pressed": [
+              "BT-D",
+              "FX-L"
+            ],
+            "chips": [
+              "BT-D"
+            ],
+            "hold_starts": [
+              "FX-L"
+            ],
+            "held_before": [
+              "BT-A",
+              "BT-C",
+              "FX-R"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [
+              "BT-A",
+              "BT-C",
+              "FX-R"
+            ],
+            "event_ids": [
+              "chip-full-1103",
+              "hold-full-0203"
+            ]
+          },
+          {
+            "quarter_beat": 478.25,
+            "measure": 120,
+            "beat_offset": 2.25,
+            "seconds_from_chart_start": 136.64285714,
+            "pressed": [
+              "BT-C"
+            ],
+            "chips": [
+              "BT-C"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-L"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1104"
+            ]
+          },
+          {
+            "quarter_beat": 478.5,
+            "measure": 120,
+            "beat_offset": 2.5,
+            "seconds_from_chart_start": 136.71428571,
+            "pressed": [
+              "BT-B"
+            ],
+            "chips": [
+              "BT-B"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-L"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1105"
+            ]
+          },
+          {
+            "quarter_beat": 478.75,
+            "measure": 120,
+            "beat_offset": 2.75,
+            "seconds_from_chart_start": 136.78571429,
+            "pressed": [
+              "BT-A"
+            ],
+            "chips": [
+              "BT-A"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-L"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1106"
+            ]
+          }
+        ],
+        "interpretation_limits": [
+          "Release timing denotes raster hold endpoints, not measured player finger releases.",
+          "Pressed-set repetition excludes sustain; keep the held-state series alongside it.",
+          "No hand partition, fingering, failure cause, or difficulty weight has been confirmed."
+        ]
+      }
+    },
+    {
+      "id": "knob-and-hold-transition",
+      "measures": [
+        121,
+        124
+      ],
+      "primary": "노브·롱노트 복합",
+      "secondary": [
+        "노브 곡선·직각",
+        "BT·FX 홀드 교체"
+      ],
+      "description": "125마디의 버튼 구간 직전에 노브 경로와 BT·FX 홀드가 겹친다.",
+      "difficulty_hypothesis": "직전 구간의 노브와 버튼 사이 전환 부담이 후속 버튼 패턴 진입에 영향을 줄 가능성이 있다. 정확한 손 복귀 시점은 확정하지 않았다.",
+      "status": "assistant_hypothesis_pending_user_review",
+      "features": {
+        "measures": [
+          121,
+          124
+        ],
+        "first_beat_offset": 0,
+        "end_beat_offset_exclusive": null,
+        "input_start_count": 25,
+        "onset_count": 21,
+        "inter_onset_quarter_beats": {
+          "1": 10,
+          "1/2": 10
+        },
+        "distinct_pressed_sets": 6,
+        "two_step_pressed_set_matches": 3,
+        "two_step_comparisons": 19,
+        "two_step_definition": "Compare new chip/hold-head lane sets with the set two onsets earlier; this is descriptive, not a difficulty score.",
+        "overlapping_hold_objects": 25,
+        "hold_boundary_instants": 21,
+        "distinct_held_lane_sets": 6,
+        "maximum_simultaneous_holds": 2,
+        "onsets_with_hold_release": 20,
+        "minimum_same_lane_reinput_ms": {
+          "BT-B": 428.5714,
+          "BT-C": 428.5714,
+          "FX-L": 428.5714,
+          "FX-R": 857.1429
+        },
+        "same_lane_repetitions": [],
+        "onset_states": [
+          {
+            "quarter_beat": 480.0,
+            "measure": 121,
+            "beat_offset": 0,
+            "seconds_from_chart_start": 137.14285714,
+            "pressed": [
+              "FX-R"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "FX-R"
+            ],
+            "held_before": [],
+            "held_after": [
+              "FX-R"
+            ],
+            "released": [],
+            "event_ids": [
+              "hold-full-0204"
+            ]
+          },
+          {
+            "quarter_beat": 481.0,
+            "measure": 121,
+            "beat_offset": 1.0,
+            "seconds_from_chart_start": 137.42857143,
+            "pressed": [
+              "BT-C"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "BT-C"
+            ],
+            "held_before": [
+              "FX-R"
+            ],
+            "held_after": [
+              "BT-C"
+            ],
+            "released": [
+              "FX-R"
+            ],
+            "event_ids": [
+              "hold-full-0205"
+            ]
+          },
+          {
+            "quarter_beat": 481.5,
+            "measure": 121,
+            "beat_offset": 1.5,
+            "seconds_from_chart_start": 137.57142857,
+            "pressed": [
+              "FX-L"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "FX-L"
+            ],
+            "held_before": [
+              "BT-C"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [
+              "BT-C"
+            ],
+            "event_ids": [
+              "hold-full-0206"
+            ]
+          },
+          {
+            "quarter_beat": 482.5,
+            "measure": 121,
+            "beat_offset": 2.5,
+            "seconds_from_chart_start": 137.85714286,
+            "pressed": [
+              "BT-B"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "BT-B"
+            ],
+            "held_before": [
+              "FX-L"
+            ],
+            "held_after": [
+              "BT-B"
+            ],
+            "released": [
+              "FX-L"
+            ],
+            "event_ids": [
+              "hold-full-0207"
+            ]
+          },
+          {
+            "quarter_beat": 483.0,
+            "measure": 121,
+            "beat_offset": 3.0,
+            "seconds_from_chart_start": 138.0,
+            "pressed": [
+              "FX-R"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "FX-R"
+            ],
+            "held_before": [
+              "BT-B"
+            ],
+            "held_after": [
+              "FX-R"
+            ],
+            "released": [
+              "BT-B"
+            ],
+            "event_ids": [
+              "hold-full-0208"
+            ]
+          },
+          {
+            "quarter_beat": 484.0,
+            "measure": 122,
+            "beat_offset": 0,
+            "seconds_from_chart_start": 138.28571429,
+            "pressed": [
+              "BT-C"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "BT-C"
+            ],
+            "held_before": [
+              "FX-R"
+            ],
+            "held_after": [
+              "BT-C"
+            ],
+            "released": [
+              "FX-R"
+            ],
+            "event_ids": [
+              "hold-full-0209"
+            ]
+          },
+          {
+            "quarter_beat": 484.5,
+            "measure": 122,
+            "beat_offset": 0.5,
+            "seconds_from_chart_start": 138.42857143,
+            "pressed": [
+              "FX-L"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "FX-L"
+            ],
+            "held_before": [
+              "BT-C"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [
+              "BT-C"
+            ],
+            "event_ids": [
+              "hold-full-0210"
+            ]
+          },
+          {
+            "quarter_beat": 485.5,
+            "measure": 122,
+            "beat_offset": 1.5,
+            "seconds_from_chart_start": 138.71428571,
+            "pressed": [
+              "BT-B"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "BT-B"
+            ],
+            "held_before": [
+              "FX-L"
+            ],
+            "held_after": [
+              "BT-B"
+            ],
+            "released": [
+              "FX-L"
+            ],
+            "event_ids": [
+              "hold-full-0211"
+            ]
+          },
+          {
+            "quarter_beat": 486.0,
+            "measure": 122,
+            "beat_offset": 2.0,
+            "seconds_from_chart_start": 138.85714286,
+            "pressed": [
+              "FX-R"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "FX-R"
+            ],
+            "held_before": [
+              "BT-B"
+            ],
+            "held_after": [
+              "FX-R"
+            ],
+            "released": [
+              "BT-B"
+            ],
+            "event_ids": [
+              "hold-full-0212"
+            ]
+          },
+          {
+            "quarter_beat": 487.0,
+            "measure": 122,
+            "beat_offset": 3.0,
+            "seconds_from_chart_start": 139.14285714,
+            "pressed": [
+              "BT-B"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "BT-B"
+            ],
+            "held_before": [
+              "FX-R"
+            ],
+            "held_after": [
+              "BT-B"
+            ],
+            "released": [
+              "FX-R"
+            ],
+            "event_ids": [
+              "hold-full-0213"
+            ]
+          },
+          {
+            "quarter_beat": 487.5,
+            "measure": 122,
+            "beat_offset": 3.5,
+            "seconds_from_chart_start": 139.28571429,
+            "pressed": [
+              "FX-L"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "FX-L"
+            ],
+            "held_before": [
+              "BT-B"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [
+              "BT-B"
+            ],
+            "event_ids": [
+              "hold-full-0214"
+            ]
+          },
+          {
+            "quarter_beat": 488.5,
+            "measure": 123,
+            "beat_offset": 0.5,
+            "seconds_from_chart_start": 139.57142857,
+            "pressed": [
+              "BT-C"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "BT-C"
+            ],
+            "held_before": [
+              "FX-L"
+            ],
+            "held_after": [
+              "BT-C"
+            ],
+            "released": [
+              "FX-L"
+            ],
+            "event_ids": [
+              "hold-full-0215"
+            ]
+          },
+          {
+            "quarter_beat": 489.0,
+            "measure": 123,
+            "beat_offset": 1.0,
+            "seconds_from_chart_start": 139.71428571,
+            "pressed": [
+              "FX-R"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "FX-R"
+            ],
+            "held_before": [
+              "BT-C"
+            ],
+            "held_after": [
+              "FX-R"
+            ],
+            "released": [
+              "BT-C"
+            ],
+            "event_ids": [
+              "hold-full-0216"
+            ]
+          },
+          {
+            "quarter_beat": 490.0,
+            "measure": 123,
+            "beat_offset": 2.0,
+            "seconds_from_chart_start": 140.0,
+            "pressed": [
+              "BT-B"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "BT-B"
+            ],
+            "held_before": [
+              "FX-R"
+            ],
+            "held_after": [
+              "BT-B"
+            ],
+            "released": [
+              "FX-R"
+            ],
+            "event_ids": [
+              "hold-full-0217"
+            ]
+          },
+          {
+            "quarter_beat": 490.5,
+            "measure": 123,
+            "beat_offset": 2.5,
+            "seconds_from_chart_start": 140.14285714,
+            "pressed": [
+              "FX-L"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "FX-L"
+            ],
+            "held_before": [
+              "BT-B"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [
+              "BT-B"
+            ],
+            "event_ids": [
+              "hold-full-0218"
+            ]
+          },
+          {
+            "quarter_beat": 491.5,
+            "measure": 123,
+            "beat_offset": 3.5,
+            "seconds_from_chart_start": 140.42857143,
+            "pressed": [
+              "BT-B",
+              "BT-C"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "BT-B",
+              "BT-C"
+            ],
+            "held_before": [
+              "FX-L"
+            ],
+            "held_after": [
+              "BT-B",
+              "BT-C"
+            ],
+            "released": [
+              "FX-L"
+            ],
+            "event_ids": [
+              "hold-full-0219",
+              "hold-full-0220"
+            ]
+          },
+          {
+            "quarter_beat": 492.0,
+            "measure": 124,
+            "beat_offset": 0,
+            "seconds_from_chart_start": 140.57142857,
+            "pressed": [
+              "FX-R"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "FX-R"
+            ],
+            "held_before": [
+              "BT-B",
+              "BT-C"
+            ],
+            "held_after": [
+              "FX-R"
+            ],
+            "released": [
+              "BT-B",
+              "BT-C"
+            ],
+            "event_ids": [
+              "hold-full-0221"
+            ]
+          },
+          {
+            "quarter_beat": 493.0,
+            "measure": 124,
+            "beat_offset": 1.0,
+            "seconds_from_chart_start": 140.85714286,
+            "pressed": [
+              "BT-B",
+              "BT-C"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "BT-B",
+              "BT-C"
+            ],
+            "held_before": [
+              "FX-R"
+            ],
+            "held_after": [
+              "BT-B",
+              "BT-C"
+            ],
+            "released": [
+              "FX-R"
+            ],
+            "event_ids": [
+              "hold-full-0222",
+              "hold-full-0223"
+            ]
+          },
+          {
+            "quarter_beat": 493.5,
+            "measure": 124,
+            "beat_offset": 1.5,
+            "seconds_from_chart_start": 141.0,
+            "pressed": [
+              "FX-L"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "FX-L"
+            ],
+            "held_before": [
+              "BT-B",
+              "BT-C"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [
+              "BT-B",
+              "BT-C"
+            ],
+            "event_ids": [
+              "hold-full-0224"
+            ]
+          },
+          {
+            "quarter_beat": 494.5,
+            "measure": 124,
+            "beat_offset": 2.5,
+            "seconds_from_chart_start": 141.28571429,
+            "pressed": [
+              "BT-B",
+              "BT-C"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "BT-B",
+              "BT-C"
+            ],
+            "held_before": [
+              "FX-L"
+            ],
+            "held_after": [
+              "BT-B",
+              "BT-C"
+            ],
+            "released": [
+              "FX-L"
+            ],
+            "event_ids": [
+              "hold-full-0225",
+              "hold-full-0226"
+            ]
+          },
+          {
+            "quarter_beat": 495.0,
+            "measure": 124,
+            "beat_offset": 3.0,
+            "seconds_from_chart_start": 141.42857143,
+            "pressed": [
+              "FX-L",
+              "FX-R"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "FX-L",
+              "FX-R"
+            ],
+            "held_before": [
+              "BT-B",
+              "BT-C"
+            ],
+            "held_after": [
+              "FX-L",
+              "FX-R"
+            ],
+            "released": [
+              "BT-B",
+              "BT-C"
+            ],
+            "event_ids": [
+              "hold-full-0227",
+              "hold-full-0228"
+            ]
+          }
+        ],
+        "interpretation_limits": [
+          "Release timing denotes raster hold endpoints, not measured player finger releases.",
+          "Pressed-set repetition excludes sustain; keep the held-state series alongside it.",
+          "No hand partition, fingering, failure cause, or difficulty weight has been confirmed."
+        ]
+      }
+    },
+    {
+      "id": "hold-constrained-stairs-and-trills",
+      "measures": [
+        125,
+        128
+      ],
+      "primary": "롱잡·BT·FX 복합",
+      "secondary": [
+        "16분 계단·트릴 연결",
+        "BT 끝 레인과 FX 홀드 교체",
+        "128마디 후반 24분 계단"
+      ],
+      "description": "125마디는 A 롱→FX-L 롱→D 롱→FX-R 롱으로 유지 대상이 바뀌며, 그 사이 C-D-C-B-A 등의 16분 BT 입력이 이어진다. 128마디 3박부터 D-C-B-A-B-C가 24분 간격으로 나온다.",
+      "difficulty_hypothesis": "트릴 조합과 계단 방향이 바뀌는 동시에 유지 대상도 바뀐다. 고정된 운지로 반복할 수 있는지와 손가락 재배치 여유가 난점 후보이다.",
+      "status": "assistant_hypothesis_pending_user_review",
+      "features": {
+        "measures": [
+          125,
+          128
+        ],
+        "first_beat_offset": 0,
+        "end_beat_offset_exclusive": null,
+        "input_start_count": 81,
+        "onset_count": 66,
+        "inter_onset_quarter_beats": {
+          "1/4": 60,
+          "1/6": 5
+        },
+        "distinct_pressed_sets": 9,
+        "two_step_pressed_set_matches": 17,
+        "two_step_comparisons": 64,
+        "two_step_definition": "Compare new chip/hold-head lane sets with the set two onsets earlier; this is descriptive, not a difficulty score.",
+        "overlapping_hold_objects": 21,
+        "hold_boundary_instants": 21,
+        "distinct_held_lane_sets": 4,
+        "maximum_simultaneous_holds": 1,
+        "onsets_with_hold_release": 21,
+        "minimum_same_lane_reinput_ms": {
+          "BT-A": 142.8571,
+          "BT-B": 95.2383,
+          "BT-C": 119.0477,
+          "BT-D": 142.8571,
+          "FX-L": 714.2857,
+          "FX-R": 857.1429
+        },
+        "same_lane_repetitions": [
+          {
+            "primary": "동일 레인 반복",
+            "secondary": [
+              "BT-C"
+            ],
+            "lane": "BT-C",
+            "count": 4,
+            "start": {
+              "measure": 127,
+              "beat_offset": 0.25,
+              "quarter_beat": 504.25,
+              "seconds_from_chart_start": 144.07142857
+            },
+            "end": {
+              "measure": 127,
+              "beat_offset": 1.75,
+              "quarter_beat": 505.75,
+              "seconds_from_chart_start": 144.5
+            },
+            "interval_quarter_beats": 0.5,
+            "interval_notation": "1/2",
+            "observed_repeats_per_second": 7.0,
+            "event_ids": [
+              "chip-full-1134",
+              "chip-full-1136",
+              "chip-full-1138",
+              "chip-full-1140"
+            ],
+            "interpretation": "Other lanes may have concurrent or intervening inputs; this does not select a hand."
+          },
+          {
+            "primary": "동일 레인 반복",
+            "secondary": [
+              "BT-B"
+            ],
+            "lane": "BT-B",
+            "count": 4,
+            "start": {
+              "measure": 127,
+              "beat_offset": 2.0,
+              "quarter_beat": 506.0,
+              "seconds_from_chart_start": 144.57142857
+            },
+            "end": {
+              "measure": 127,
+              "beat_offset": 3.5,
+              "quarter_beat": 507.5,
+              "seconds_from_chart_start": 145.0
+            },
+            "interval_quarter_beats": 0.5,
+            "interval_notation": "1/2",
+            "observed_repeats_per_second": 7.0,
+            "event_ids": [
+              "chip-full-1141",
+              "chip-full-1143",
+              "chip-full-1145",
+              "chip-full-1147"
+            ],
+            "interpretation": "Other lanes may have concurrent or intervening inputs; this does not select a hand."
+          },
+          {
+            "primary": "동일 레인 반복",
+            "secondary": [
+              "BT-C"
+            ],
+            "lane": "BT-C",
+            "count": 4,
+            "start": {
+              "measure": 127,
+              "beat_offset": 3.25,
+              "quarter_beat": 507.25,
+              "seconds_from_chart_start": 144.92857143
+            },
+            "end": {
+              "measure": 128,
+              "beat_offset": 0.75,
+              "quarter_beat": 508.75,
+              "seconds_from_chart_start": 145.35714286
+            },
+            "interval_quarter_beats": 0.5,
+            "interval_notation": "1/2",
+            "observed_repeats_per_second": 7.0,
+            "event_ids": [
+              "chip-full-1146",
+              "chip-full-1148",
+              "chip-full-1150",
+              "chip-full-1152"
+            ],
+            "interpretation": "Other lanes may have concurrent or intervening inputs; this does not select a hand."
+          },
+          {
+            "primary": "동일 레인 반복",
+            "secondary": [
+              "BT-B"
+            ],
+            "lane": "BT-B",
+            "count": 4,
+            "start": {
+              "measure": 128,
+              "beat_offset": 1.0,
+              "quarter_beat": 509.0,
+              "seconds_from_chart_start": 145.42857143
+            },
+            "end": {
+              "measure": 128,
+              "beat_offset": 2.5,
+              "quarter_beat": 510.5,
+              "seconds_from_chart_start": 145.85714286
+            },
+            "interval_quarter_beats": 0.5,
+            "interval_notation": "1/2",
+            "observed_repeats_per_second": 7.0,
+            "event_ids": [
+              "chip-full-1153",
+              "chip-full-1155",
+              "chip-full-1157",
+              "chip-full-1159"
+            ],
+            "interpretation": "Other lanes may have concurrent or intervening inputs; this does not select a hand."
+          }
+        ],
+        "onset_states": [
+          {
+            "quarter_beat": 496.0,
+            "measure": 125,
+            "beat_offset": 0,
+            "seconds_from_chart_start": 141.71428571,
+            "pressed": [
+              "BT-A"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "BT-A"
+            ],
+            "held_before": [
+              "FX-L",
+              "FX-R"
+            ],
+            "held_after": [
+              "BT-A"
+            ],
+            "released": [
+              "FX-L",
+              "FX-R"
+            ],
+            "event_ids": [
+              "hold-full-0229"
+            ]
+          },
+          {
+            "quarter_beat": 496.25,
+            "measure": 125,
+            "beat_offset": 0.25,
+            "seconds_from_chart_start": 141.78571429,
+            "pressed": [
+              "BT-C"
+            ],
+            "chips": [
+              "BT-C"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "BT-A"
+            ],
+            "held_after": [
+              "BT-A"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1107"
+            ]
+          },
+          {
+            "quarter_beat": 496.5,
+            "measure": 125,
+            "beat_offset": 0.5,
+            "seconds_from_chart_start": 141.85714286,
+            "pressed": [
+              "BT-D",
+              "FX-L"
+            ],
+            "chips": [
+              "BT-D"
+            ],
+            "hold_starts": [
+              "FX-L"
+            ],
+            "held_before": [
+              "BT-A"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [
+              "BT-A"
+            ],
+            "event_ids": [
+              "chip-full-1108",
+              "hold-full-0230"
+            ]
+          },
+          {
+            "quarter_beat": 496.75,
+            "measure": 125,
+            "beat_offset": 0.75,
+            "seconds_from_chart_start": 141.92857143,
+            "pressed": [
+              "BT-C"
+            ],
+            "chips": [
+              "BT-C"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-L"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1109"
+            ]
+          },
+          {
+            "quarter_beat": 497.0,
+            "measure": 125,
+            "beat_offset": 1.0,
+            "seconds_from_chart_start": 142.0,
+            "pressed": [
+              "BT-B"
+            ],
+            "chips": [
+              "BT-B"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-L"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1110"
+            ]
+          },
+          {
+            "quarter_beat": 497.25,
+            "measure": 125,
+            "beat_offset": 1.25,
+            "seconds_from_chart_start": 142.07142857,
+            "pressed": [
+              "BT-A"
+            ],
+            "chips": [
+              "BT-A"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-L"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1111"
+            ]
+          },
+          {
+            "quarter_beat": 497.5,
+            "measure": 125,
+            "beat_offset": 1.5,
+            "seconds_from_chart_start": 142.14285714,
+            "pressed": [
+              "BT-D"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "BT-D"
+            ],
+            "held_before": [
+              "FX-L"
+            ],
+            "held_after": [
+              "BT-D"
+            ],
+            "released": [
+              "FX-L"
+            ],
+            "event_ids": [
+              "hold-full-0231"
+            ]
+          },
+          {
+            "quarter_beat": 497.75,
+            "measure": 125,
+            "beat_offset": 1.75,
+            "seconds_from_chart_start": 142.21428571,
+            "pressed": [
+              "BT-B"
+            ],
+            "chips": [
+              "BT-B"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "BT-D"
+            ],
+            "held_after": [
+              "BT-D"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1112"
+            ]
+          },
+          {
+            "quarter_beat": 498.0,
+            "measure": 125,
+            "beat_offset": 2.0,
+            "seconds_from_chart_start": 142.28571429,
+            "pressed": [
+              "BT-A",
+              "FX-R"
+            ],
+            "chips": [
+              "BT-A"
+            ],
+            "hold_starts": [
+              "FX-R"
+            ],
+            "held_before": [
+              "BT-D"
+            ],
+            "held_after": [
+              "FX-R"
+            ],
+            "released": [
+              "BT-D"
+            ],
+            "event_ids": [
+              "chip-full-1113",
+              "hold-full-0232"
+            ]
+          },
+          {
+            "quarter_beat": 498.25,
+            "measure": 125,
+            "beat_offset": 2.25,
+            "seconds_from_chart_start": 142.35714286,
+            "pressed": [
+              "BT-B"
+            ],
+            "chips": [
+              "BT-B"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-R"
+            ],
+            "held_after": [
+              "FX-R"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1114"
+            ]
+          },
+          {
+            "quarter_beat": 498.5,
+            "measure": 125,
+            "beat_offset": 2.5,
+            "seconds_from_chart_start": 142.42857143,
+            "pressed": [
+              "BT-C"
+            ],
+            "chips": [
+              "BT-C"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-R"
+            ],
+            "held_after": [
+              "FX-R"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1115"
+            ]
+          },
+          {
+            "quarter_beat": 498.75,
+            "measure": 125,
+            "beat_offset": 2.75,
+            "seconds_from_chart_start": 142.5,
+            "pressed": [
+              "BT-D"
+            ],
+            "chips": [
+              "BT-D"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-R"
+            ],
+            "held_after": [
+              "FX-R"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1116"
+            ]
+          },
+          {
+            "quarter_beat": 499.0,
+            "measure": 125,
+            "beat_offset": 3.0,
+            "seconds_from_chart_start": 142.57142857,
+            "pressed": [
+              "BT-A"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "BT-A"
+            ],
+            "held_before": [
+              "FX-R"
+            ],
+            "held_after": [
+              "BT-A"
+            ],
+            "released": [
+              "FX-R"
+            ],
+            "event_ids": [
+              "hold-full-0233"
+            ]
+          },
+          {
+            "quarter_beat": 499.25,
+            "measure": 125,
+            "beat_offset": 3.25,
+            "seconds_from_chart_start": 142.64285714,
+            "pressed": [
+              "BT-C"
+            ],
+            "chips": [
+              "BT-C"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "BT-A"
+            ],
+            "held_after": [
+              "BT-A"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1117"
+            ]
+          },
+          {
+            "quarter_beat": 499.5,
+            "measure": 125,
+            "beat_offset": 3.5,
+            "seconds_from_chart_start": 142.71428571,
+            "pressed": [
+              "BT-D",
+              "FX-L"
+            ],
+            "chips": [
+              "BT-D"
+            ],
+            "hold_starts": [
+              "FX-L"
+            ],
+            "held_before": [
+              "BT-A"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [
+              "BT-A"
+            ],
+            "event_ids": [
+              "chip-full-1118",
+              "hold-full-0234"
+            ]
+          },
+          {
+            "quarter_beat": 499.75,
+            "measure": 125,
+            "beat_offset": 3.75,
+            "seconds_from_chart_start": 142.78571429,
+            "pressed": [
+              "BT-C"
+            ],
+            "chips": [
+              "BT-C"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-L"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1119"
+            ]
+          },
+          {
+            "quarter_beat": 500.0,
+            "measure": 126,
+            "beat_offset": 0,
+            "seconds_from_chart_start": 142.85714286,
+            "pressed": [
+              "BT-B"
+            ],
+            "chips": [
+              "BT-B"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-L"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1120"
+            ]
+          },
+          {
+            "quarter_beat": 500.25,
+            "measure": 126,
+            "beat_offset": 0.25,
+            "seconds_from_chart_start": 142.92857143,
+            "pressed": [
+              "BT-A"
+            ],
+            "chips": [
+              "BT-A"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-L"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1121"
+            ]
+          },
+          {
+            "quarter_beat": 500.5,
+            "measure": 126,
+            "beat_offset": 0.5,
+            "seconds_from_chart_start": 143.0,
+            "pressed": [
+              "BT-D"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "BT-D"
+            ],
+            "held_before": [
+              "FX-L"
+            ],
+            "held_after": [
+              "BT-D"
+            ],
+            "released": [
+              "FX-L"
+            ],
+            "event_ids": [
+              "hold-full-0235"
+            ]
+          },
+          {
+            "quarter_beat": 500.75,
+            "measure": 126,
+            "beat_offset": 0.75,
+            "seconds_from_chart_start": 143.07142857,
+            "pressed": [
+              "BT-B"
+            ],
+            "chips": [
+              "BT-B"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "BT-D"
+            ],
+            "held_after": [
+              "BT-D"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1122"
+            ]
+          },
+          {
+            "quarter_beat": 501.0,
+            "measure": 126,
+            "beat_offset": 1.0,
+            "seconds_from_chart_start": 143.14285714,
+            "pressed": [
+              "BT-A",
+              "FX-R"
+            ],
+            "chips": [
+              "BT-A"
+            ],
+            "hold_starts": [
+              "FX-R"
+            ],
+            "held_before": [
+              "BT-D"
+            ],
+            "held_after": [
+              "FX-R"
+            ],
+            "released": [
+              "BT-D"
+            ],
+            "event_ids": [
+              "chip-full-1123",
+              "hold-full-0236"
+            ]
+          },
+          {
+            "quarter_beat": 501.25,
+            "measure": 126,
+            "beat_offset": 1.25,
+            "seconds_from_chart_start": 143.21428571,
+            "pressed": [
+              "BT-B"
+            ],
+            "chips": [
+              "BT-B"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-R"
+            ],
+            "held_after": [
+              "FX-R"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1124"
+            ]
+          },
+          {
+            "quarter_beat": 501.5,
+            "measure": 126,
+            "beat_offset": 1.5,
+            "seconds_from_chart_start": 143.28571429,
+            "pressed": [
+              "BT-C"
+            ],
+            "chips": [
+              "BT-C"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-R"
+            ],
+            "held_after": [
+              "FX-R"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1125"
+            ]
+          },
+          {
+            "quarter_beat": 501.75,
+            "measure": 126,
+            "beat_offset": 1.75,
+            "seconds_from_chart_start": 143.35714286,
+            "pressed": [
+              "BT-D"
+            ],
+            "chips": [
+              "BT-D"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-R"
+            ],
+            "held_after": [
+              "FX-R"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1126"
+            ]
+          },
+          {
+            "quarter_beat": 502.0,
+            "measure": 126,
+            "beat_offset": 2.0,
+            "seconds_from_chart_start": 143.42857143,
+            "pressed": [
+              "BT-A"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "BT-A"
+            ],
+            "held_before": [
+              "FX-R"
+            ],
+            "held_after": [
+              "BT-A"
+            ],
+            "released": [
+              "FX-R"
+            ],
+            "event_ids": [
+              "hold-full-0237"
+            ]
+          },
+          {
+            "quarter_beat": 502.25,
+            "measure": 126,
+            "beat_offset": 2.25,
+            "seconds_from_chart_start": 143.5,
+            "pressed": [
+              "BT-C"
+            ],
+            "chips": [
+              "BT-C"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "BT-A"
+            ],
+            "held_after": [
+              "BT-A"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1127"
+            ]
+          },
+          {
+            "quarter_beat": 502.5,
+            "measure": 126,
+            "beat_offset": 2.5,
+            "seconds_from_chart_start": 143.57142857,
+            "pressed": [
+              "BT-D",
+              "FX-L"
+            ],
+            "chips": [
+              "BT-D"
+            ],
+            "hold_starts": [
+              "FX-L"
+            ],
+            "held_before": [
+              "BT-A"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [
+              "BT-A"
+            ],
+            "event_ids": [
+              "chip-full-1128",
+              "hold-full-0238"
+            ]
+          },
+          {
+            "quarter_beat": 502.75,
+            "measure": 126,
+            "beat_offset": 2.75,
+            "seconds_from_chart_start": 143.64285714,
+            "pressed": [
+              "BT-C"
+            ],
+            "chips": [
+              "BT-C"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-L"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1129"
+            ]
+          },
+          {
+            "quarter_beat": 503.0,
+            "measure": 126,
+            "beat_offset": 3.0,
+            "seconds_from_chart_start": 143.71428571,
+            "pressed": [
+              "BT-B"
+            ],
+            "chips": [
+              "BT-B"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-L"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1130"
+            ]
+          },
+          {
+            "quarter_beat": 503.25,
+            "measure": 126,
+            "beat_offset": 3.25,
+            "seconds_from_chart_start": 143.78571429,
+            "pressed": [
+              "BT-A"
+            ],
+            "chips": [
+              "BT-A"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-L"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1131"
+            ]
+          },
+          {
+            "quarter_beat": 503.5,
+            "measure": 126,
+            "beat_offset": 3.5,
+            "seconds_from_chart_start": 143.85714286,
+            "pressed": [
+              "BT-D"
+            ],
+            "chips": [],
+            "hold_starts": [
+              "BT-D"
+            ],
+            "held_before": [
+              "FX-L"
+            ],
+            "held_after": [
+              "BT-D"
+            ],
+            "released": [
+              "FX-L"
+            ],
+            "event_ids": [
+              "hold-full-0239"
+            ]
+          },
+          {
+            "quarter_beat": 503.75,
+            "measure": 126,
+            "beat_offset": 3.75,
+            "seconds_from_chart_start": 143.92857143,
+            "pressed": [
+              "BT-A"
+            ],
+            "chips": [
+              "BT-A"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "BT-D"
+            ],
+            "held_after": [
+              "BT-D"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1132"
+            ]
+          },
+          {
+            "quarter_beat": 504.0,
+            "measure": 127,
+            "beat_offset": 0,
+            "seconds_from_chart_start": 144.0,
+            "pressed": [
+              "BT-B",
+              "FX-R"
+            ],
+            "chips": [
+              "BT-B"
+            ],
+            "hold_starts": [
+              "FX-R"
+            ],
+            "held_before": [
+              "BT-D"
+            ],
+            "held_after": [
+              "FX-R"
+            ],
+            "released": [
+              "BT-D"
+            ],
+            "event_ids": [
+              "chip-full-1133",
+              "hold-full-0240"
+            ]
+          },
+          {
+            "quarter_beat": 504.25,
+            "measure": 127,
+            "beat_offset": 0.25,
+            "seconds_from_chart_start": 144.07142857,
+            "pressed": [
+              "BT-C"
+            ],
+            "chips": [
+              "BT-C"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-R"
+            ],
+            "held_after": [
+              "FX-R"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1134"
+            ]
+          },
+          {
+            "quarter_beat": 504.5,
+            "measure": 127,
+            "beat_offset": 0.5,
+            "seconds_from_chart_start": 144.14285714,
+            "pressed": [
+              "BT-B"
+            ],
+            "chips": [
+              "BT-B"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-R"
+            ],
+            "held_after": [
+              "FX-R"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1135"
+            ]
+          },
+          {
+            "quarter_beat": 504.75,
+            "measure": 127,
+            "beat_offset": 0.75,
+            "seconds_from_chart_start": 144.21428571,
+            "pressed": [
+              "BT-C"
+            ],
+            "chips": [
+              "BT-C"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-R"
+            ],
+            "held_after": [
+              "FX-R"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1136"
+            ]
+          },
+          {
+            "quarter_beat": 505.0,
+            "measure": 127,
+            "beat_offset": 1.0,
+            "seconds_from_chart_start": 144.28571429,
+            "pressed": [
+              "BT-A",
+              "BT-D"
+            ],
+            "chips": [
+              "BT-D"
+            ],
+            "hold_starts": [
+              "BT-A"
+            ],
+            "held_before": [
+              "FX-R"
+            ],
+            "held_after": [
+              "BT-A"
+            ],
+            "released": [
+              "FX-R"
+            ],
+            "event_ids": [
+              "hold-full-0241",
+              "chip-full-1137"
+            ]
+          },
+          {
+            "quarter_beat": 505.25,
+            "measure": 127,
+            "beat_offset": 1.25,
+            "seconds_from_chart_start": 144.35714286,
+            "pressed": [
+              "BT-C"
+            ],
+            "chips": [
+              "BT-C"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "BT-A"
+            ],
+            "held_after": [
+              "BT-A"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1138"
+            ]
+          },
+          {
+            "quarter_beat": 505.5,
+            "measure": 127,
+            "beat_offset": 1.5,
+            "seconds_from_chart_start": 144.42857143,
+            "pressed": [
+              "BT-D",
+              "FX-L"
+            ],
+            "chips": [
+              "BT-D"
+            ],
+            "hold_starts": [
+              "FX-L"
+            ],
+            "held_before": [
+              "BT-A"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [
+              "BT-A"
+            ],
+            "event_ids": [
+              "chip-full-1139",
+              "hold-full-0242"
+            ]
+          },
+          {
+            "quarter_beat": 505.75,
+            "measure": 127,
+            "beat_offset": 1.75,
+            "seconds_from_chart_start": 144.5,
+            "pressed": [
+              "BT-C"
+            ],
+            "chips": [
+              "BT-C"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-L"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1140"
+            ]
+          },
+          {
+            "quarter_beat": 506.0,
+            "measure": 127,
+            "beat_offset": 2.0,
+            "seconds_from_chart_start": 144.57142857,
+            "pressed": [
+              "BT-B"
+            ],
+            "chips": [
+              "BT-B"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-L"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1141"
+            ]
+          },
+          {
+            "quarter_beat": 506.25,
+            "measure": 127,
+            "beat_offset": 2.25,
+            "seconds_from_chart_start": 144.64285714,
+            "pressed": [
+              "BT-A"
+            ],
+            "chips": [
+              "BT-A"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-L"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1142"
+            ]
+          },
+          {
+            "quarter_beat": 506.5,
+            "measure": 127,
+            "beat_offset": 2.5,
+            "seconds_from_chart_start": 144.71428571,
+            "pressed": [
+              "BT-B",
+              "BT-D"
+            ],
+            "chips": [
+              "BT-B"
+            ],
+            "hold_starts": [
+              "BT-D"
+            ],
+            "held_before": [
+              "FX-L"
+            ],
+            "held_after": [
+              "BT-D"
+            ],
+            "released": [
+              "FX-L"
+            ],
+            "event_ids": [
+              "chip-full-1143",
+              "hold-full-0243"
+            ]
+          },
+          {
+            "quarter_beat": 506.75,
+            "measure": 127,
+            "beat_offset": 2.75,
+            "seconds_from_chart_start": 144.78571429,
+            "pressed": [
+              "BT-A"
+            ],
+            "chips": [
+              "BT-A"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "BT-D"
+            ],
+            "held_after": [
+              "BT-D"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1144"
+            ]
+          },
+          {
+            "quarter_beat": 507.0,
+            "measure": 127,
+            "beat_offset": 3.0,
+            "seconds_from_chart_start": 144.85714286,
+            "pressed": [
+              "BT-B",
+              "FX-R"
+            ],
+            "chips": [
+              "BT-B"
+            ],
+            "hold_starts": [
+              "FX-R"
+            ],
+            "held_before": [
+              "BT-D"
+            ],
+            "held_after": [
+              "FX-R"
+            ],
+            "released": [
+              "BT-D"
+            ],
+            "event_ids": [
+              "chip-full-1145",
+              "hold-full-0244"
+            ]
+          },
+          {
+            "quarter_beat": 507.25,
+            "measure": 127,
+            "beat_offset": 3.25,
+            "seconds_from_chart_start": 144.92857143,
+            "pressed": [
+              "BT-C"
+            ],
+            "chips": [
+              "BT-C"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-R"
+            ],
+            "held_after": [
+              "FX-R"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1146"
+            ]
+          },
+          {
+            "quarter_beat": 507.5,
+            "measure": 127,
+            "beat_offset": 3.5,
+            "seconds_from_chart_start": 145.0,
+            "pressed": [
+              "BT-B"
+            ],
+            "chips": [
+              "BT-B"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-R"
+            ],
+            "held_after": [
+              "FX-R"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1147"
+            ]
+          },
+          {
+            "quarter_beat": 507.75,
+            "measure": 127,
+            "beat_offset": 3.75,
+            "seconds_from_chart_start": 145.07142857,
+            "pressed": [
+              "BT-C"
+            ],
+            "chips": [
+              "BT-C"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-R"
+            ],
+            "held_after": [
+              "FX-R"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1148"
+            ]
+          },
+          {
+            "quarter_beat": 508.0,
+            "measure": 128,
+            "beat_offset": 0,
+            "seconds_from_chart_start": 145.14285714,
+            "pressed": [
+              "BT-A",
+              "BT-D"
+            ],
+            "chips": [
+              "BT-D"
+            ],
+            "hold_starts": [
+              "BT-A"
+            ],
+            "held_before": [
+              "FX-R"
+            ],
+            "held_after": [
+              "BT-A"
+            ],
+            "released": [
+              "FX-R"
+            ],
+            "event_ids": [
+              "hold-full-0245",
+              "chip-full-1149"
+            ]
+          },
+          {
+            "quarter_beat": 508.25,
+            "measure": 128,
+            "beat_offset": 0.25,
+            "seconds_from_chart_start": 145.21428571,
+            "pressed": [
+              "BT-C"
+            ],
+            "chips": [
+              "BT-C"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "BT-A"
+            ],
+            "held_after": [
+              "BT-A"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1150"
+            ]
+          },
+          {
+            "quarter_beat": 508.5,
+            "measure": 128,
+            "beat_offset": 0.5,
+            "seconds_from_chart_start": 145.28571429,
+            "pressed": [
+              "BT-D",
+              "FX-L"
+            ],
+            "chips": [
+              "BT-D"
+            ],
+            "hold_starts": [
+              "FX-L"
+            ],
+            "held_before": [
+              "BT-A"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [
+              "BT-A"
+            ],
+            "event_ids": [
+              "chip-full-1151",
+              "hold-full-0246"
+            ]
+          },
+          {
+            "quarter_beat": 508.75,
+            "measure": 128,
+            "beat_offset": 0.75,
+            "seconds_from_chart_start": 145.35714286,
+            "pressed": [
+              "BT-C"
+            ],
+            "chips": [
+              "BT-C"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-L"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1152"
+            ]
+          },
+          {
+            "quarter_beat": 509.0,
+            "measure": 128,
+            "beat_offset": 1.0,
+            "seconds_from_chart_start": 145.42857143,
+            "pressed": [
+              "BT-B"
+            ],
+            "chips": [
+              "BT-B"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-L"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1153"
+            ]
+          },
+          {
+            "quarter_beat": 509.25,
+            "measure": 128,
+            "beat_offset": 1.25,
+            "seconds_from_chart_start": 145.5,
+            "pressed": [
+              "BT-A"
+            ],
+            "chips": [
+              "BT-A"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-L"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1154"
+            ]
+          },
+          {
+            "quarter_beat": 509.5,
+            "measure": 128,
+            "beat_offset": 1.5,
+            "seconds_from_chart_start": 145.57142857,
+            "pressed": [
+              "BT-B",
+              "BT-D"
+            ],
+            "chips": [
+              "BT-B"
+            ],
+            "hold_starts": [
+              "BT-D"
+            ],
+            "held_before": [
+              "FX-L"
+            ],
+            "held_after": [
+              "BT-D"
+            ],
+            "released": [
+              "FX-L"
+            ],
+            "event_ids": [
+              "chip-full-1155",
+              "hold-full-0247"
+            ]
+          },
+          {
+            "quarter_beat": 509.75,
+            "measure": 128,
+            "beat_offset": 1.75,
+            "seconds_from_chart_start": 145.64285714,
+            "pressed": [
+              "BT-A"
+            ],
+            "chips": [
+              "BT-A"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "BT-D"
+            ],
+            "held_after": [
+              "BT-D"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1156"
+            ]
+          },
+          {
+            "quarter_beat": 510.0,
+            "measure": 128,
+            "beat_offset": 2.0,
+            "seconds_from_chart_start": 145.71428571,
+            "pressed": [
+              "BT-B",
+              "FX-R"
+            ],
+            "chips": [
+              "BT-B"
+            ],
+            "hold_starts": [
+              "FX-R"
+            ],
+            "held_before": [
+              "BT-D"
+            ],
+            "held_after": [
+              "FX-R"
+            ],
+            "released": [
+              "BT-D"
+            ],
+            "event_ids": [
+              "chip-full-1157",
+              "hold-full-0248"
+            ]
+          },
+          {
+            "quarter_beat": 510.25,
+            "measure": 128,
+            "beat_offset": 2.25,
+            "seconds_from_chart_start": 145.78571429,
+            "pressed": [
+              "BT-C"
+            ],
+            "chips": [
+              "BT-C"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-R"
+            ],
+            "held_after": [
+              "FX-R"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1158"
+            ]
+          },
+          {
+            "quarter_beat": 510.5,
+            "measure": 128,
+            "beat_offset": 2.5,
+            "seconds_from_chart_start": 145.85714286,
+            "pressed": [
+              "BT-B"
+            ],
+            "chips": [
+              "BT-B"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-R"
+            ],
+            "held_after": [
+              "FX-R"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1159"
+            ]
+          },
+          {
+            "quarter_beat": 510.75,
+            "measure": 128,
+            "beat_offset": 2.75,
+            "seconds_from_chart_start": 145.92857143,
+            "pressed": [
+              "BT-C"
+            ],
+            "chips": [
+              "BT-C"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-R"
+            ],
+            "held_after": [
+              "FX-R"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1160"
+            ]
+          },
+          {
+            "quarter_beat": 511.0,
+            "measure": 128,
+            "beat_offset": 3.0,
+            "seconds_from_chart_start": 146.0,
+            "pressed": [
+              "BT-D",
+              "FX-L"
+            ],
+            "chips": [
+              "BT-D"
+            ],
+            "hold_starts": [
+              "FX-L"
+            ],
+            "held_before": [
+              "FX-R"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [
+              "FX-R"
+            ],
+            "event_ids": [
+              "chip-full-1161",
+              "hold-full-0249"
+            ]
+          },
+          {
+            "quarter_beat": 511.16667,
+            "measure": 128,
+            "beat_offset": 3.166667,
+            "seconds_from_chart_start": 146.04761914,
+            "pressed": [
+              "BT-C"
+            ],
+            "chips": [
+              "BT-C"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-L"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1162"
+            ]
+          },
+          {
+            "quarter_beat": 511.33333,
+            "measure": 128,
+            "beat_offset": 3.333333,
+            "seconds_from_chart_start": 146.095238,
+            "pressed": [
+              "BT-B"
+            ],
+            "chips": [
+              "BT-B"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-L"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1163"
+            ]
+          },
+          {
+            "quarter_beat": 511.5,
+            "measure": 128,
+            "beat_offset": 3.5,
+            "seconds_from_chart_start": 146.14285714,
+            "pressed": [
+              "BT-A"
+            ],
+            "chips": [
+              "BT-A"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-L"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1164"
+            ]
+          },
+          {
+            "quarter_beat": 511.66667,
+            "measure": 128,
+            "beat_offset": 3.666667,
+            "seconds_from_chart_start": 146.19047629,
+            "pressed": [
+              "BT-B"
+            ],
+            "chips": [
+              "BT-B"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-L"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1165"
+            ]
+          },
+          {
+            "quarter_beat": 511.83333,
+            "measure": 128,
+            "beat_offset": 3.833333,
+            "seconds_from_chart_start": 146.23809514,
+            "pressed": [
+              "BT-C"
+            ],
+            "chips": [
+              "BT-C"
+            ],
+            "hold_starts": [],
+            "held_before": [
+              "FX-L"
+            ],
+            "held_after": [
+              "FX-L"
+            ],
+            "released": [],
+            "event_ids": [
+              "chip-full-1166"
+            ]
+          }
+        ],
+        "interpretation_limits": [
+          "Release timing denotes raster hold endpoints, not measured player finger releases.",
+          "Pressed-set repetition excludes sustain; keep the held-state series alongside it.",
+          "No hand partition, fingering, failure cause, or difficulty weight has been confirmed."
+        ]
+      }
+    }
+  ],
+  "human_difficulty_labels": [],
+  "difficulty_ranking": null,
+  "limits": [
+    "The user supplied the difficult locations; this is not a blind prediction.",
+    "The exact portion intended by ULT early section is not user-confirmed; several early structures are included.",
+    "Measured differences support hypotheses, not validated causal explanations or numerical weights.",
+    "Source raster endpoints do not establish exact player release timing or mandatory fingering."
+  ]
+}

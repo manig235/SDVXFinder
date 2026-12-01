@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0.0",
+  "captured_at_kst": "2026-10-24T08:45:07.752264+09:00",
+  "phase": "manual_repair",
+  "manifest_sha256": "71ba5f4706c112494112bfdd0553ed1cc46630ba05eeca2bc4ec1f8e2e8a0bf7",
+  "status_snapshot_sha256": "bccdcdd134525f9c8473dbf9e66c4a5234962b30733fdddbfa5ba3ceeee978b5",
+  "unresolved_count": 0,
+  "records": [],
+  "prior_failures": "corpus/failure-queue.pre-manual-repair-20261024T084507386143.json",
+  "automatic_retry_passes": 1,
+  "retry_checkpoint_preserved": true,
+  "manual_repair_note": "All original 25 exceptions repaired with raster/source evidence; final merge and full source-hash audit completed"
+}

@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "review_status": "pending_user",
+  "summary": {
+    "chips": 1047,
+    "holds": 97,
+    "slams": 223,
+    "knob_paths": 159,
+    "knob_moves": 76,
+    "knob_connections": 71,
+    "rendered_measures": 167
+  },
+  "structural_errors": [],
+  "calibration": {
+    "printed_measure_labels_exactly_decoded": 167,
+    "quarter_grid_intervals_px": {
+      "36": 604
+    },
+    "unlabeled_major_grid_rows_not_treated_as_measures": [],
+    "tempo_labels_exactly_decoded": 1
+  },
+  "source_chip_count": 1047,
+  "chip_count_matches_source": true,
+  "buttons": {
+    "chips": {
+      "independent_template_runs": 1047,
+      "band_scan_runs": 1047,
+      "missing_from_band_scan": [],
+      "extra_in_band_scan": [],
+      "pixel_audit": {
+        "raw_runs": 1047,
+        "qualified_pixels": 33501,
+        "assigned_pixels": 33501,
+        "unassigned_pixel_count": 0,
+        "unassigned_bounds": null
+      }
+    },
+    "holds": {
+      "independent_template_runs": 97,
+      "band_scan_runs": 97,
+      "missing_from_band_scan": [],
+      "extra_in_band_scan": [],
+      "pixel_audit": {
+        "raw_runs": 97,
+        "qualified_pixels": 46080,
+        "assigned_pixels": 46080,
+        "unassigned_pixel_count": 0,
+        "unassigned_bounds": null
+      }
+    }
+  },
+  "endcap_chip_duplicates_removed": [],
+  "knobs": {
+    "columns": 1,
+    "counts": {
+      "slams": 223,
+      "paths": 159,
+      "moves": 76,
+      "connections": 71
+    },
+    "issues_by_kind": {
+      "post_slam_motion_onset_ambiguous": 15,
+      "unexplained_adjacent_path_discontinuity": 1
+    },
+    "unresolved_slam_directions": 0,
+    "maximum_simplification_residual_px": 1.176471,
+    "maximum_raw_rendered_center_residual_px": 1.176471,
+    "extrapolated_post_slam_paths": 0,
+    "ambiguous_post_slam_motion_onsets": 15,
+    "unrepresented_source_rows": 0,
+    "source_nonempty_rows": 15177,
+    "range_slam_counts": {
+      "35-40": 5,
+      "55-60": 3,
+      "91-100": 18,
+      "116-120": 8
+    },
+    "independent_icon_coverage": {
+      "owned_icons": 87,
+      "matched_slam": 76,
+      "matched_path_start": 11
+    },
+    "all_pending_user_review": true
+  },
+  "difficulty_prediction_validated": false
+}

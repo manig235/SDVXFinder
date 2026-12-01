@@ -1,0 +1,209 @@
+{
+  "scope": {
+    "generation": 2291,
+    "charts": 1904,
+    "onsets": 1307715,
+    "postings": 3917433
+  },
+  "mirror": false,
+  "hold_mode": "strict",
+  "source_times_quantized": false,
+  "algorithm_beat_tolerance": 1e-05,
+  "reference": {
+    "chart_key": "2327-mxm",
+    "song": "Circumzenith Arc",
+    "difficulty": "MXM",
+    "source_chart_sha256": "5e8592d096dcfd05f3b890bee842722593d637bbc3a5be070bc1ff3e28c34363",
+    "start": {
+      "measure": 93,
+      "beat_offset": 3.0,
+      "quarter_beat": 371,
+      "seconds_from_chart_start": 116.54450261780104
+    },
+    "end": {
+      "measure": 94,
+      "beat_offset": 1.0,
+      "quarter_beat": 373,
+      "seconds_from_chart_start": 117.17277486910994
+    },
+    "review_status": "pending_user"
+  },
+  "practice_candidates": [
+    {
+      "song": "CLOUDS FLYER -sdvx edit-",
+      "difficulty": "MXM",
+      "integer_level": 17,
+      "start": {
+        "measure": 41,
+        "beat_offset": 0.0,
+        "quarter_beat": 160.0,
+        "seconds_from_chart_start": 54.23728813559322
+      },
+      "last_input": {
+        "q": 162.75,
+        "seconds": 55.16949153,
+        "chips": [
+          "BT-A"
+        ],
+        "starts": [],
+        "ends": [],
+        "refs": [
+          "chips:chip-full-0344"
+        ],
+        "before": [],
+        "after": [],
+        "new": [
+          "BT-A"
+        ]
+      },
+      "sequence": "4R32L14R32L1",
+      "interval_ms": 84.74576000000411,
+      "slower_percent": 38.219776423037146,
+      "bpm": [
+        177
+      ],
+      "knob_context": {
+        "active_intervals": [],
+        "slams": [],
+        "refs": [],
+        "representation": "original_chart_connections_and_events",
+        "activity_basis": "union_of_original_connections_paths_moves",
+        "path_similarity_implemented": false
+      },
+      "source_url": "https://sdvxindex.com/s/1406/5/",
+      "source_chart_path": "corpus\\charts\\1406-mxm\\full\\chart-full.json",
+      "source_chart_sha256": "80571be32ea94671fe35523800ca7e7e1a9571780832e68fd0fa4fe8e98658f5",
+      "review_status": "pending_user"
+    },
+    {
+      "song": "Almandite",
+      "difficulty": "MXM",
+      "integer_level": 18,
+      "start": {
+        "measure": 22,
+        "beat_offset": 0.0,
+        "quarter_beat": 84.0,
+        "seconds_from_chart_start": 24.347826086956523
+      },
+      "last_input": {
+        "q": 86.75,
+        "seconds": 25.14492754,
+        "chips": [
+          "BT-A"
+        ],
+        "starts": [],
+        "ends": [],
+        "refs": [
+          "chips:chip-full-0316"
+        ],
+        "before": [],
+        "after": [],
+        "new": [
+          "BT-A"
+        ]
+      },
+      "sequence": "4R32L14R32L1",
+      "interval_ms": 72.46376999999882,
+      "slower_percent": 27.748556278537883,
+      "bpm": [
+        207
+      ],
+      "knob_context": {
+        "active_intervals": [],
+        "slams": [],
+        "refs": [],
+        "representation": "original_chart_connections_and_events",
+        "activity_basis": "union_of_original_connections_paths_moves",
+        "path_similarity_implemented": false
+      },
+      "source_url": "https://sdvxindex.com/s/2114/5/",
+      "source_chart_path": "corpus\\charts\\2114-mxm\\full\\chart-full.json",
+      "source_chart_sha256": "efe0d1fd40a9eeb52a2d89bdc69692545d871d48c0157e9d29a987bfb1b7c08f",
+      "review_status": "pending_user"
+    },
+    {
+      "song": "Everlasting Message",
+      "difficulty": "GRV",
+      "integer_level": 19,
+      "start": {
+        "measure": 101,
+        "beat_offset": 0.0,
+        "quarter_beat": 405.0,
+        "seconds_from_chart_start": 105.65217391304348
+      },
+      "last_input": {
+        "q": 407.75,
+        "seconds": 106.36956522,
+        "chips": [
+          "BT-A"
+        ],
+        "starts": [],
+        "ends": [],
+        "refs": [
+          "chips:chip-full-0710"
+        ],
+        "before": [],
+        "after": [],
+        "new": [
+          "BT-A"
+        ]
+      },
+      "sequence": "4R32L14R32L1",
+      "interval_ms": 65.21739000000082,
+      "slower_percent": 19.720614394414994,
+      "bpm": [
+        230
+      ],
+      "knob_context": {
+        "active_intervals": [],
+        "slams": [],
+        "refs": [],
+        "representation": "original_chart_connections_and_events",
+        "activity_basis": "union_of_original_connections_paths_moves",
+        "path_similarity_implemented": false
+      },
+      "source_url": "https://sdvxindex.com/s/636/4/",
+      "source_chart_path": "corpus\\charts\\0636-grv\\full\\chart-full.json",
+      "source_chart_sha256": "280ad83a4df94fa898310861c8747812fd519a1dd50400fcc97d8d402c76e41f",
+      "review_status": "pending_user"
+    }
+  ],
+  "search_cases": [
+    {
+      "name": "single-any-speed",
+      "sequence": "4R32L1",
+      "slower": false,
+      "median_seconds": 2.460108,
+      "min_seconds": 2.2790852999999998,
+      "max_seconds": 2.4717927999999993,
+      "matches": 174
+    },
+    {
+      "name": "repeat-any-speed",
+      "sequence": "4R32L14R32L1",
+      "slower": false,
+      "median_seconds": 0.4176713000000003,
+      "min_seconds": 0.41166400000000003,
+      "max_seconds": 0.4228259999999988,
+      "matches": 23
+    },
+    {
+      "name": "single-slower-than-circumzenith",
+      "sequence": "4R32L1",
+      "slower": true,
+      "median_seconds": 2.5883977000000016,
+      "min_seconds": 2.4321604000000008,
+      "max_seconds": 2.656084,
+      "matches": 209
+    },
+    {
+      "name": "repeat-slower-than-circumzenith",
+      "sequence": "4R32L14R32L1",
+      "slower": true,
+      "median_seconds": 0.40847319999999954,
+      "min_seconds": 0.4055550999999973,
+      "max_seconds": 0.4102400000000017,
+      "matches": 28
+    }
+  ]
+}

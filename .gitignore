@@ -1,0 +1,36 @@
+# Databases are local or live on the configured shared drive.
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.db
+*.db-*
+database-paths.local.json
+shared/
+
+# Reproducible collection output and local review snapshots.
+corpus/charts/
+corpus/status/
+corpus/history/
+corpus/logs/
+corpus/qa/
+corpus/merge-smoke/
+**/qa/
+deploy/oci/dist/
+__pycache__/
+*.py[cod]
+*.log
+*.lock
+*.tmp
+.venv/
+venv/
+node_modules/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p8
+*.p12
+*.pfx
+.DS_Store
+Thumbs.db

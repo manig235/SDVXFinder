@@ -1,0 +1,153 @@
+{
+  "schema_version": "0.2",
+  "song": "Bl∞min'",
+  "difficulty": "MXM",
+  "source_url": "https://sdvxindex.com/s/1889/5/",
+  "source_layer_base": "https://sdvxindexasset.com/img/1889_bloomin_misoilepunch/1889_bloomin_misoilepunch_5m_xl_columns/",
+  "sample": {
+    "measures": [
+      2,
+      3,
+      4
+    ],
+    "duration_beats": 12,
+    "beat_unit": "quarter_note",
+    "beats_per_measure": 4,
+    "tempo_bpm": 234,
+    "audio_offset_seconds": null
+  },
+  "review_status": "pending_user",
+  "patterns": null,
+  "fingering": null,
+  "calibration": {
+    "method": "manual_visual_geometry",
+    "crop": [
+      180,
+      396,
+      265,
+      978
+    ],
+    "measure2_start_y": 972,
+    "pixels_per_quarter": 48,
+    "position_left_x": 199,
+    "position_right_x": 245,
+    "source_boundary_uncertainty_px": 1
+  },
+  "chips": [],
+  "holds": [],
+  "knob_events": [],
+  "knob_moves": [
+    {
+      "id": "move-left-01",
+      "kind": "move",
+      "shape": "straight",
+      "knob": "left",
+      "direction": "right",
+      "start_relative_beat": 0.0,
+      "end_relative_beat": 10.0,
+      "start": {
+        "measure": 2,
+        "beat_offset": 0.0
+      },
+      "end": {
+        "measure": 4,
+        "beat_offset": 2.0
+      },
+      "control_points": [
+        {
+          "relative_beat": 0.0,
+          "position": 0
+        },
+        {
+          "relative_beat": 10.0,
+          "position": 1
+        }
+      ],
+      "extraction": "alpha_row_midpoint_and_least_squares_with_manual_grid",
+      "source_pixel_bounds": {
+        "start_y": 972,
+        "end_y": 492,
+        "fit_start_x": 198.9854,
+        "fit_end_x": 245.0146
+      },
+      "fit": {
+        "rows": 480,
+        "max_residual_px": 0.4597,
+        "rmse_px": 0.2568
+      },
+      "review_status": "pending_user"
+    },
+    {
+      "id": "move-right-01",
+      "kind": "move",
+      "shape": "straight",
+      "knob": "right",
+      "direction": "left",
+      "start_relative_beat": 0.0,
+      "end_relative_beat": 10.0,
+      "start": {
+        "measure": 2,
+        "beat_offset": 0.0
+      },
+      "end": {
+        "measure": 4,
+        "beat_offset": 2.0
+      },
+      "control_points": [
+        {
+          "relative_beat": 0.0,
+          "position": 1
+        },
+        {
+          "relative_beat": 10.0,
+          "position": 0
+        }
+      ],
+      "extraction": "alpha_row_midpoint_and_least_squares_with_manual_grid",
+      "source_pixel_bounds": {
+        "start_y": 972,
+        "end_y": 492,
+        "fit_start_x": 245.0146,
+        "fit_end_x": 198.9854
+      },
+      "fit": {
+        "rows": 480,
+        "max_residual_px": 0.4597,
+        "rmse_px": 0.2568
+      },
+      "review_status": "pending_user"
+    }
+  ],
+  "knob_connections": [
+    {
+      "id": "connection-left-01",
+      "knob": "left",
+      "start_relative_beat": 0.0,
+      "end_relative_beat": 10.0,
+      "entry": "observed_start_at_chart_column_boundary",
+      "exit": "visible_end",
+      "review_status": "pending_user"
+    },
+    {
+      "id": "connection-right-01",
+      "knob": "right",
+      "start_relative_beat": 0.0,
+      "end_relative_beat": 10.0,
+      "entry": "observed_start_at_chart_column_boundary",
+      "exit": "visible_end",
+      "review_status": "pending_user"
+    }
+  ],
+  "notes": [
+    "Knob identity comes from separate left/right source layers, not from position.",
+    "Time runs bottom to top. The crossing is not a direction reversal.",
+    "Rows after the visible endpoint contain no knob pixels, not a stationary continuation.",
+    "Stationary movement events are not stored. Connection intervals preserve activity.",
+    "This checks straight diagonals only; curved and reversing paths are not validated."
+  ],
+  "verification": {
+    "reconstruction_max_center_error_px": 0.4646,
+    "method": "all observed raster rows vs reconstructed segment",
+    "human_review": "pending"
+  }
+}

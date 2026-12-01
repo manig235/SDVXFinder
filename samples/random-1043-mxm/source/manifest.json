@@ -1,0 +1,87 @@
+{
+  "retrieved_at_kst": "2026-10-24T02:45:28.132261+09:00",
+  "metadata_url": "https://sdvxindex.com/song-data/1043xa.json",
+  "chart_url": "https://sdvxindex.com/s/1043/5/",
+  "files": [
+    {
+      "file": "lane.png",
+      "url": "https://sdvxindexasset.com/img/1043_legendary_road_kanone/1043_legendary_road_kanone_5m_xl_layers/lane.png",
+      "bytes": 72173,
+      "size": [
+        151,
+        24011
+      ],
+      "sha256": "2f668fcd8dcb55dcdfd7c37e379e1c7be36a2c896421b96bd79072a84568d943"
+    },
+    {
+      "file": "holds_normal.png",
+      "url": "https://sdvxindexasset.com/img/1043_legendary_road_kanone/1043_legendary_road_kanone_5m_xl_layers/holds_normal.png",
+      "bytes": 65987,
+      "size": [
+        151,
+        24011
+      ],
+      "sha256": "de66a9a8c56fcce774e02cf0f509d1fb98c64fae34b6718ca10e0fd7d6577c0a"
+    },
+    {
+      "file": "laser_left_normal.png",
+      "url": "https://sdvxindexasset.com/img/1043_legendary_road_kanone/1043_legendary_road_kanone_5m_xl_layers/laser_left_normal.png",
+      "bytes": 124473,
+      "size": [
+        151,
+        24011
+      ],
+      "sha256": "d1331b91265143d07438ba09b1d19bd69eebe9dfa1704b07d6a11c137b2c77cf"
+    },
+    {
+      "file": "laser_left_icon_normal.png",
+      "url": "https://sdvxindexasset.com/img/1043_legendary_road_kanone/1043_legendary_road_kanone_5m_xl_layers/laser_left_icon_normal.png",
+      "bytes": 69670,
+      "size": [
+        151,
+        24011
+      ],
+      "sha256": "141131b997b266b029a24d81072d295f41721fe21416a0c34b981978e1f97e9e"
+    },
+    {
+      "file": "laser_right_normal.png",
+      "url": "https://sdvxindexasset.com/img/1043_legendary_road_kanone/1043_legendary_road_kanone_5m_xl_layers/laser_right_normal.png",
+      "bytes": 128280,
+      "size": [
+        151,
+        24011
+      ],
+      "sha256": "534de6200befcb47929a37336856a43131c4bd776c71fc2aa50f05d25529686e"
+    },
+    {
+      "file": "laser_right_icon_normal.png",
+      "url": "https://sdvxindexasset.com/img/1043_legendary_road_kanone/1043_legendary_road_kanone_5m_xl_layers/laser_right_icon_normal.png",
+      "bytes": 68910,
+      "size": [
+        151,
+        24011
+      ],
+      "sha256": "a55682a23d0d7ce781901cdf3a83a2baa2ef9895bede1131ec9413318bc56e15"
+    },
+    {
+      "file": "text_normal.png",
+      "url": "https://sdvxindexasset.com/img/1043_legendary_road_kanone/1043_legendary_road_kanone_5m_xl_layers/text_normal.png",
+      "bytes": 67267,
+      "size": [
+        151,
+        24011
+      ],
+      "sha256": "c1c0ebbbd3b85ba4e71e1f9baec81057a8f1d662cac8fcfe7ec55b65eea07d7d"
+    },
+    {
+      "file": "buttons_normal.png",
+      "url": "https://sdvxindexasset.com/img/1043_legendary_road_kanone/1043_legendary_road_kanone_5m_xl_layers/buttons_normal.png",
+      "bytes": 74954,
+      "size": [
+        151,
+        24011
+      ],
+      "sha256": "27bc2f2066afca85727b4c9e90914aadc7ea1d1835b8e6a5f5b5b9f9a49e3c9c"
+    }
+  ]
+}

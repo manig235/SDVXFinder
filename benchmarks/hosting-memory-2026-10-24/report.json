@@ -1,0 +1,30 @@
+{
+  "created_at_utc": "2026-10-24T00:57:47.980601+00:00",
+  "source_db": "search_index\\index.sqlite",
+  "snapshot_bytes": 533020672,
+  "snapshot_sha256": null,
+  "target_vm_bytes": 2147483648,
+  "app_budget_bytes": 1073741824,
+  "reserved_for_os_web_and_file_cache_bytes": 1073741824,
+  "scope": "one sequential search process; includes JSON serialization; no HTTP stack",
+  "limitations": [
+    "Windows process private commit cap, not a 2 GiB physical Linux VM",
+    "OS file cache is outside the process ceiling; no cold-cache guarantee",
+    "Not a concurrency, full-web-service, ARM, or update/build benchmark"
+  ],
+  "runs": [
+    {
+      "label": "limit-probe",
+      "process_commit_limit_bytes": 67108864,
+      "exit_code": 0,
+      "timed_out": false,
+      "elapsed_seconds": 0.23500000000058208,
+      "events": [
+        {
+          "event": "probe",
+          "allocation_rejected": true
+        }
+      ]
+    }
+  ]
+}

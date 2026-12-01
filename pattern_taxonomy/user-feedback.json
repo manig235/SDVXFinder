@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "annotations": [
+    {
+      "pattern_id": "31b1c1a08ab0c4d459d4",
+      "chart_key": "0071-grv",
+      "chart_sha256": "be41c34560b58ae5649c4805f4b1c5c30d35a6fdb2c9069023ade93053a07eb5",
+      "recorded_date": "2026-10-24",
+      "source": "explicit_user_feedback",
+      "scope_resolution": "assistant_matched_to_current_report_staircase_example_53_3.25_to_54_3",
+      "primary": "BT·FX 복합",
+      "secondary": ["16분 왕복계단", "FX-L 동시입력"],
+      "message": "BT 왕복계단에 FX가 섞여 추가 처리가 필요해 더 어렵다는 사용자 피드백.",
+      "qualitative_effect": "added_processing_burden_from_FX_integrated_into_BT_return_stairs",
+      "difficulty_weight": null,
+      "whole_chart_difficulty_confirmed": false,
+      "source_transcription_human_review_completed": false,
+      "evidence_file": "samples/user-feedback/2026-10-24/freaky-freak-fx-staircase-feedback.json"
+    }
+  ]
+}

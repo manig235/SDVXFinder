@@ -1,0 +1,482 @@
+{
+  "schema_version": "1.0.0",
+  "recorded_date": "2026-10-24",
+  "source": "user_relayed_feedback_then_explicit_scope_clarification",
+  "user_statement": "Akasha 86~88마디, Feels sickness의42번 마디가 저속이라 인식이 어렵다는 얘기도 헀어",
+  "user_clarification": "저속은 Feels 42마디, 아카샤는 복합 처리 사례",
+  "difficulty_selection": "MXM selected from ongoing highest-chart context",
+  "expert_consensus_received": false,
+  "blind_prediction": false,
+  "personal_weakness_reported": false,
+  "difficulty_ranking": null,
+  "attachment": {
+    "path": "user-feedback/2026-10-24/low-speed-example.png",
+    "sha256": "c63d2fe1576da60d61175cc30b5330c882ad7a7b513ca21e53ca1967dd72a52d",
+    "matches": "Feels Seasickness MXM context around measures 40~44, including the printed 248 at measure 43"
+  },
+  "examples": [
+    {
+      "chart": "akasha-mxm",
+      "song": "Λkasha",
+      "difficulty": "MXM",
+      "measures": [
+        86,
+        88
+      ],
+      "source_url": "https://sdvxindex.com/s/2085/5/",
+      "chart_file": "akasha-mxm/full/chart-full.json",
+      "user_classification": "복합 처리 사례",
+      "low_speed_reading_reported": false,
+      "primary": "롱잡·BT·FX 복합 및 노브 전환",
+      "secondary": [
+        "86마디 24분 FX-L·R 트릴",
+        "BT 롱노트 D→C→B / A→B→C 이동",
+        "트릴 끝 FX 롱 전환",
+        "87~88마디 노브·BT 홀드 복합"
+      ],
+      "measured_evidence": {
+        "bpm": 180,
+        "FX_interval_quarter_beats": 0.16666666666666666,
+        "FX_interval_ms": 55.555556,
+        "phrases": [
+          {
+            "start_offset": 0,
+            "end_offset": 1.3333333333333333,
+            "FX_input_count_including_terminal_hold_head": 9,
+            "event_ids": [
+              "chip-full-0881",
+              "chip-full-0882",
+              "chip-full-0883",
+              "chip-full-0884",
+              "chip-full-0885",
+              "chip-full-0886",
+              "chip-full-0887",
+              "chip-full-0888",
+              "hold-full-0152"
+            ]
+          },
+          {
+            "start_offset": 2,
+            "end_offset": 3.3333333333333335,
+            "FX_input_count_including_terminal_hold_head": 9,
+            "event_ids": [
+              "chip-full-0889",
+              "chip-full-0890",
+              "chip-full-0891",
+              "chip-full-0892",
+              "chip-full-0893",
+              "chip-full-0894",
+              "chip-full-0895",
+              "chip-full-0896",
+              "hold-full-0156"
+            ]
+          }
+        ],
+        "measure_86_BT_holds": [
+          {
+            "id": "hold-full-0149",
+            "kind": "hold",
+            "lane": "BT-D",
+            "start": {
+              "measure": 86,
+              "beat_offset": 0,
+              "quarter_beat": 330.0,
+              "seconds_from_chart_start": 110.0
+            },
+            "end": {
+              "measure": 86,
+              "beat_offset": 0.666667,
+              "quarter_beat": 330.666667,
+              "seconds_from_chart_start": 110.22222233
+            },
+            "absolute_start_beat": 330.0,
+            "absolute_end_beat": 330.66666667,
+            "duration_beats": 0.66666667,
+            "source_spans": [
+              {
+                "layer": "holds_normal.png",
+                "raw_id": "raw-holds-00-BT-D-2111",
+                "column_id": 0,
+                "source_bbox": [
+                  87,
+                  2079,
+                  94,
+                  2111
+                ],
+                "clipped_bbox": [
+                  87,
+                  2079,
+                  94,
+                  2111
+                ],
+                "clipped_at_start": false,
+                "clipped_at_end": false
+              }
+            ],
+            "quality": {
+              "boundary_uncertainty_px": 1,
+              "issues": [],
+              "connectivity": "single_source_body"
+            },
+            "review_status": "pending_user"
+          },
+          {
+            "id": "hold-full-0150",
+            "kind": "hold",
+            "lane": "BT-C",
+            "start": {
+              "measure": 86,
+              "beat_offset": 0.666667,
+              "quarter_beat": 330.666667,
+              "seconds_from_chart_start": 110.22222233
+            },
+            "end": {
+              "measure": 86,
+              "beat_offset": 1.333333,
+              "quarter_beat": 331.333333,
+              "seconds_from_chart_start": 110.44444433
+            },
+            "absolute_start_beat": 330.66666667,
+            "absolute_end_beat": 331.33333333,
+            "duration_beats": 0.66666667,
+            "source_spans": [
+              {
+                "layer": "holds_normal.png",
+                "raw_id": "raw-holds-00-BT-C-2079",
+                "column_id": 0,
+                "source_bbox": [
+                  77,
+                  2047,
+                  84,
+                  2079
+                ],
+                "clipped_bbox": [
+                  77,
+                  2047,
+                  84,
+                  2079
+                ],
+                "clipped_at_start": false,
+                "clipped_at_end": false
+              }
+            ],
+            "quality": {
+              "boundary_uncertainty_px": 1,
+              "issues": [],
+              "connectivity": "single_source_body"
+            },
+            "review_status": "pending_user"
+          },
+          {
+            "id": "hold-full-0151",
+            "kind": "hold",
+            "lane": "BT-B",
+            "start": {
+              "measure": 86,
+              "beat_offset": 1.333333,
+              "quarter_beat": 331.333333,
+              "seconds_from_chart_start": 110.44444433
+            },
+            "end": {
+              "measure": 86,
+              "beat_offset": 2.0,
+              "quarter_beat": 332.0,
+              "seconds_from_chart_start": 110.66666667
+            },
+            "absolute_start_beat": 331.33333333,
+            "absolute_end_beat": 332.0,
+            "duration_beats": 0.66666667,
+            "source_spans": [
+              {
+                "layer": "holds_normal.png",
+                "raw_id": "raw-holds-00-BT-B-2047",
+                "column_id": 0,
+                "source_bbox": [
+                  67,
+                  2015,
+                  74,
+                  2047
+                ],
+                "clipped_bbox": [
+                  67,
+                  2015,
+                  74,
+                  2047
+                ],
+                "clipped_at_start": false,
+                "clipped_at_end": false
+              }
+            ],
+            "quality": {
+              "boundary_uncertainty_px": 1,
+              "issues": [],
+              "connectivity": "single_source_body"
+            },
+            "review_status": "pending_user"
+          },
+          {
+            "id": "hold-full-0153",
+            "kind": "hold",
+            "lane": "BT-A",
+            "start": {
+              "measure": 86,
+              "beat_offset": 2.0,
+              "quarter_beat": 332.0,
+              "seconds_from_chart_start": 110.66666667
+            },
+            "end": {
+              "measure": 86,
+              "beat_offset": 2.666667,
+              "quarter_beat": 332.666667,
+              "seconds_from_chart_start": 110.888889
+            },
+            "absolute_start_beat": 332.0,
+            "absolute_end_beat": 332.66666667,
+            "duration_beats": 0.66666667,
+            "source_spans": [
+              {
+                "layer": "holds_normal.png",
+                "raw_id": "raw-holds-00-BT-A-2015",
+                "column_id": 0,
+                "source_bbox": [
+                  57,
+                  1983,
+                  64,
+                  2015
+                ],
+                "clipped_bbox": [
+                  57,
+                  1983,
+                  64,
+                  2015
+                ],
+                "clipped_at_start": false,
+                "clipped_at_end": false
+              }
+            ],
+            "quality": {
+              "boundary_uncertainty_px": 1,
+              "issues": [],
+              "connectivity": "single_source_body"
+            },
+            "review_status": "pending_user"
+          },
+          {
+            "id": "hold-full-0154",
+            "kind": "hold",
+            "lane": "BT-B",
+            "start": {
+              "measure": 86,
+              "beat_offset": 2.666667,
+              "quarter_beat": 332.666667,
+              "seconds_from_chart_start": 110.888889
+            },
+            "end": {
+              "measure": 86,
+              "beat_offset": 3.333333,
+              "quarter_beat": 333.333333,
+              "seconds_from_chart_start": 111.111111
+            },
+            "absolute_start_beat": 332.66666667,
+            "absolute_end_beat": 333.33333333,
+            "duration_beats": 0.66666667,
+            "source_spans": [
+              {
+                "layer": "holds_normal.png",
+                "raw_id": "raw-holds-00-BT-B-1983",
+                "column_id": 0,
+                "source_bbox": [
+                  67,
+                  1951,
+                  74,
+                  1983
+                ],
+                "clipped_bbox": [
+                  67,
+                  1951,
+                  74,
+                  1983
+                ],
+                "clipped_at_start": false,
+                "clipped_at_end": false
+              }
+            ],
+            "quality": {
+              "boundary_uncertainty_px": 1,
+              "issues": [],
+              "connectivity": "single_source_body"
+            },
+            "review_status": "pending_user"
+          },
+          {
+            "id": "hold-full-0155",
+            "kind": "hold",
+            "lane": "BT-C",
+            "start": {
+              "measure": 86,
+              "beat_offset": 3.333333,
+              "quarter_beat": 333.333333,
+              "seconds_from_chart_start": 111.111111
+            },
+            "end": {
+              "measure": 87,
+              "beat_offset": 0,
+              "quarter_beat": 334.0,
+              "seconds_from_chart_start": 111.33333333
+            },
+            "absolute_start_beat": 333.33333333,
+            "absolute_end_beat": 334.0,
+            "duration_beats": 0.66666667,
+            "source_spans": [
+              {
+                "layer": "holds_normal.png",
+                "raw_id": "raw-holds-00-BT-C-1951",
+                "column_id": 0,
+                "source_bbox": [
+                  77,
+                  1919,
+                  84,
+                  1951
+                ],
+                "clipped_bbox": [
+                  77,
+                  1919,
+                  84,
+                  1951
+                ],
+                "clipped_at_start": false,
+                "clipped_at_end": false
+              }
+            ],
+            "quality": {
+              "boundary_uncertainty_px": 1,
+              "issues": [],
+              "connectivity": "single_source_body"
+            },
+            "review_status": "pending_user"
+          }
+        ],
+        "tempo_changes_in_range": []
+      },
+      "difficulty_hypothesis": "빠른 FX 트릴을 이어가는 동안 BT 유지 대상이 이동하고 마지막 FX 입력이 홀드로 바뀐다. 다음 마디는 노브와 BT 홀드를 함께 처리하는 형태로 전환된다.",
+      "hypothesis_status": "assistant_raster_analysis_pending_user_review"
+    },
+    {
+      "chart": "feels-seasickness-mxm",
+      "song": "*Feels Seasickness...*",
+      "difficulty": "MXM",
+      "measures": [
+        42,
+        42
+      ],
+      "source_url": "https://sdvxindex.com/s/1361/5/",
+      "chart_file": "feels-seasickness-mxm/full/chart-full.json",
+      "user_classification": "저속 인식 난점 사례",
+      "low_speed_reading_reported": true,
+      "primary": "저속 인식·양노브 직각 연쇄",
+      "secondary": [
+        "전반 24분 직각 12개",
+        "후반 BT 롱·FX 복합",
+        "43마디 시작 248 BPM 복귀"
+      ],
+      "measured_evidence": {
+        "bpm": 124,
+        "low_tempo_region": [
+          40,
+          42
+        ],
+        "return_to_248": {
+          "measure": 43,
+          "beat_offset": 0
+        },
+        "slam_count": 12,
+        "slam_offsets": [
+          0.0,
+          0.166667,
+          0.333333,
+          0.5,
+          0.666667,
+          0.833333,
+          1.0,
+          1.166667,
+          1.333333,
+          1.5,
+          1.666667,
+          1.833333
+        ],
+        "slam_interval_quarter_beats": 0.16666666666666666,
+        "slam_interval_ms": 80.645161,
+        "slam_ids": [
+          "slam-0051",
+          "slam-0052",
+          "slam-0053",
+          "slam-0054",
+          "slam-0055",
+          "slam-0056",
+          "slam-0057",
+          "slam-0058",
+          "slam-0059",
+          "slam-0060",
+          "slam-0061",
+          "slam-0062"
+        ],
+        "BT_hold_starts": [
+          "hold-full-0060",
+          "hold-full-0061",
+          "hold-full-0062",
+          "hold-full-0063"
+        ]
+      },
+      "display_context": {
+        "hi_speed_multiplier": null,
+        "scroll_mode": null,
+        "game_scroll_events": null,
+        "actual_screen_spacing": null,
+        "conditional_relative_scroll_speed": {
+          "ratio": 0.5,
+          "condition": "Only if the same multiplier is retained and game scroll speed is proportional to chart BPM. This is not an observed player setting."
+        },
+        "source_raster_pixels_per_quarter": 96,
+        "raster_warning": "SDVX INDEX expands raster resolution independently; this pixel spacing does not measure in-game visibility."
+      },
+      "difficulty_hypothesis": "사용자가 전해 준 저속 판독의 어려움을 기록한다. 전반 직각은 약 81ms 간격이며, 낮은 BPM만으로 입력 부담이 작다고 판단할 수 없다. 표시 속도와 실제 입력 간격을 별도 축으로 다룬다.",
+      "hypothesis_status": "reading_difficulty_reported_by_user_motor_and_display_mechanisms_pending_review"
+    }
+  ],
+  "model_design": {
+    "separate_axes": [
+      "motor_input_structure",
+      "visual_readability",
+      "tempo_or_control_transition"
+    ],
+    "preserve": [
+      "music_time_in_beats_and_seconds",
+      "button_and_knob_events",
+      "tempo_events",
+      "scroll_events_if_available",
+      "player_display_settings_if_available"
+    ],
+    "practice_selection": "Distinguish reduced input-speed practice from low-scroll reading practice; the user goal determines which should be matched.",
+    "timing_discrimination": {
+      "main_point": "시점이 서로 다르다는 사실보다, 차이가 작아 동시와 순차를 구분하기 어렵다는 점이 핵심이다.",
+      "feedback_file": "samples/user-feedback/2026-10-24/near-timing-feedback.json",
+      "proposed_measurements": [
+        "입력 시작·홀드 시작·홀드 종료 사이의 부호 있는 시간 차이(ms와 박 단위)",
+        "해당 구절의 기본 입력 간격에 대한 시간 차이의 비율",
+        "가까운 사건의 종류: 누르기–누르기, 누르기–떼기, 떼기–떼기",
+        "시간 차이를 판별할 수 있는 원본 해상도와 전사 불확실성",
+        "실제 스크롤·배속 정보가 있을 때의 화면상 거리"
+      ],
+      "numeric_threshold_ms": null,
+      "difficulty_weight": null,
+      "implementation_status": "analysis_criterion_recorded_event_pair_feature_extractor_not_yet_implemented",
+      "specific_event_pairs_confirmed": false
+    }
+  },
+  "limits": [
+    "No numerical difficulty score or player-wide agreement was inferred.",
+    "The user relayed opinions; neither example is a newly reported personal weakness.",
+    "Actual visual spacing cannot be inferred from BPM or SDVX INDEX raster spacing alone.",
+    "Source-transcribed knob continuity and post-slam onset uncertainties remain documented in each validation file."
+  ]
+}

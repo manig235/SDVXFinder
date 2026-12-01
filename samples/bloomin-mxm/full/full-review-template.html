@@ -1,0 +1,103 @@
+<div id="bloomin-full-chart">
+  <style>
+    #bloomin-full-chart .compare {display:grid;grid-template-columns:136px minmax(0,1fr);gap:16px;margin-top:12px;}
+    #bloomin-full-chart .original,#bloomin-full-chart .reconstructed {display:block;width:100%;height:424px;}
+    #bloomin-full-chart .original {max-width:126px;}
+    #bloomin-full-chart .reconstructed text {fill:var(--foreground);font-size:12px;}
+    #bloomin-full-chart .legend {display:flex;gap:12px;flex-wrap:wrap;margin:10px 0;}
+    #bloomin-full-chart .legend span {display:inline-flex;gap:5px;align-items:center;}
+    #bloomin-full-chart .key {display:inline-block;width:18px;height:4px;background:var(--foreground);}
+    #bloomin-full-chart .key.left {background:var(--viz-series-1);}
+    #bloomin-full-chart .key.right {background:var(--viz-series-2);}
+    #bloomin-full-chart .key.fx {background:var(--viz-series-3);}
+    #bloomin-full-chart .panel-label {font-weight:500;margin-bottom:6px;}
+    #bloomin-full-chart .readout {min-height:44px;margin:8px 0;overflow-wrap:anywhere;}
+    #bloomin-full-chart .window-values {margin:10px 0;}
+    #bloomin-full-chart .review-issues {margin-top:8px;overflow-wrap:anywhere;}
+    @media(max-width:480px){#bloomin-full-chart .compare{grid-template-columns:96px minmax(0,1fr);gap:8px;}}
+  </style>
+  <h3>Bl∞min’ MXM · 전곡 채보</h3>
+  <div class="text-small coverage-label"></div>
+  <div class="viz-controls">
+    <label class="form-label">시작 마디<select class="form-select measure-select" aria-label="시작 마디"></select></label>
+    <div class="viz-row"><button class="btn previous" type="button">이전</button><button class="btn next" type="button">다음</button></div>
+  </div>
+  <div class="window-values text-small tabular-nums" aria-live="polite"></div>
+  <div class="pattern-values text-small"></div>
+  <div class="legend text-small"><span><i class="key left"></i>L 노브 · 실선</span><span><i class="key right"></i>R 노브 · 점선</span><span><i class="key"></i>BT</span><span><i class="key fx"></i>FX</span></div>
+  <div class="compare">
+    <div><div class="panel-label">원본 · 박 기준 정렬</div><svg class="original" role="img" aria-label="선택한 마디의 원본 채보"></svg></div>
+    <div><div class="panel-label">저장 데이터 복원</div><svg class="reconstructed" role="img" aria-label="저장한 버튼 롱노트와 노브 데이터 복원"></svg></div>
+  </div>
+  <div class="readout text-small tabular-nums" aria-live="polite"></div>
+  <label class="form-label">확인할 시점 <span class="time-value tabular-nums"></span><input class="form-range time-select" aria-label="확인할 시점" type="range" min="0" max="1" step="1" value="0"></label>
+  <div class="review-issues text-small"></div>
+  <script type="application/json" class="full-data">__FULL_DATA__</script>
+  <script>
+  (()=>{
+    const root=document.getElementById('bloomin-full-chart');
+    const data=JSON.parse(root.querySelector('.full-data').textContent);
+    const select=root.querySelector('.measure-select'),slider=root.querySelector('.time-select');
+    const svg=root.querySelector('.reconstructed'),original=root.querySelector('.original');
+    const previous=root.querySelector('.previous'),next=root.querySelector('.next');
+    const NS='http://www.w3.org/2000/svg',lanes=['BT-A','BT-B','BT-C','BT-D','FX-L','FX-R'];
+    let measure=1,beat=0,timeline=[];
+    const drawElement=(parent,tag,attrs,text)=>{const el=document.createElementNS(NS,tag);for(const[k,v]of Object.entries(attrs))el.setAttribute(k,v);if(text!==undefined)el.textContent=text;parent.appendChild(el);return el;};
+    const rec=m=>data.measures[m-1];
+    function stamp(q){const r=[...data.measures].reverse().find(m=>m.q<=q+1e-6)||data.measures[0];return `${r.m}마디 ${Number((q-r.q+1).toFixed(3))}박`;}
+    function windowBounds(){const a=rec(measure).q;const last=Math.min(measure+1,data.measures.length);return[a,Math.min(data.end,rec(last).q+rec(last).beats),last];}
+    function configure(){
+      select.value=String(measure);const[a,z]=windowBounds();const moments=[a];
+      for(let q=a;q<z;q+=.25)moments.push(q);
+      data.chips.forEach(c=>moments.push(c[0]));data.slams.forEach(s=>moments.push(s[0]));
+      data.holds.forEach(h=>moments.push(h[0],h[1]));data.paths.forEach(p=>moments.push(p.points[0][0],p.points[p.points.length-1][0]));
+      timeline=[...new Set(moments.filter(q=>q>=a&&q<z).map(q=>Number(q.toFixed(6))))].sort((a,b)=>a-b);
+      if(!timeline.length)timeline=[a];let i=0;timeline.forEach((q,j)=>{if(Math.abs(q-a-beat)<Math.abs(timeline[i]-a-beat))i=j;});
+      beat=timeline[i]-a;slider.max=String(timeline.length-1);slider.value=String(i);previous.disabled=measure===1;next.disabled=measure>=data.measures.length;
+    }
+    function draw(){
+      const width=svg.getBoundingClientRect().width;if(width<1)return;
+      const[a,z,last]=windowBounds(),t=a+beat,top=28,bottom=414,scale=(bottom-top)/(z-a);
+      const y=q=>bottom-(q-a)*scale,axis=width<240?38:50,padding=8;
+      const paths=data.paths.filter(p=>p.points[0][0]<z&&p.points[p.points.length-1][0]>a);
+      const slams=data.slams.filter(s=>s[0]>=a&&s[0]<z);
+      const ext=paths.flatMap(p=>p.points.filter(v=>v[0]>=a&&v[0]<=z).map(v=>v[1])).concat(slams.flatMap(s=>[s[2],s[3]]),[0,1]);
+      const lo=Math.min(-.5,...ext),hi=Math.max(1.5,...ext),span=(width-axis-padding*2)/(hi-lo),x=p=>axis+padding+(p-lo)*span;
+      svg.setAttribute('viewBox',`0 0 ${width} 424`);svg.replaceChildren();original.setAttribute('viewBox','0 0 126 424');original.replaceChildren();
+      drawElement(svg,'title',{},`${measure}–${last}마디 저장 데이터 복원`);
+      const defs=drawElement(svg,'defs',{}),clip=drawElement(defs,'clipPath',{id:'bloomin-full-clip'});drawElement(clip,'rect',{x:axis,y:top-2,width:width-axis,height:bottom-top+4});
+      for(let i=0;i<=4;i++)drawElement(svg,'line',{x1:x(i/4),x2:x(i/4),y1:top,y2:bottom,stroke:'var(--border)'});
+      'ABCD'.split('').forEach((l,i)=>drawElement(svg,'text',{x:x((i+.5)/4),y:16,'text-anchor':'middle'},l));
+      for(let m=measure;m<=last;m++){
+        const r=rec(m);for(let b=0;b<r.beats;b++){const q=r.q+b;if(q>=z)break;drawElement(svg,'line',{x1:axis,x2:width-2,y1:y(q),y2:y(q),stroke:'var(--border)','stroke-width':b===0?1.5:.6});drawElement(svg,'text',{x:0,y:y(q)-4},`${m}:${b+1}`);}
+      }
+      for(const s of data.segments){if(s.m<measure||s.m>last)continue;const height=(s.q1-s.q0)*scale;const nested=drawElement(original,'svg',{x:0,y:y(s.q1),width:126,height,viewBox:`${s.x-39} ${s.y1} 126 ${s.y0-s.y1}`,preserveAspectRatio:'none'});drawElement(nested,'image',{href:data.source,width:4570,height:978});}
+      const group=drawElement(svg,'g',{'clip-path':'url(#bloomin-full-clip)'});
+      const center=l=>l===4?.25:l===5?.75:(l+.5)/4;
+      const holds=data.holds.filter(h=>h[0]<z&&h[1]>a).sort((a,b)=>(b[2]>=4)-(a[2]>=4));
+      for(const h of holds){const fx=h[2]>=4,w=span*(fx?.48:.21);drawElement(group,'rect',{x:x(center(h[2]))-w/2,y:y(Math.min(h[1],z)),width:w,height:(Math.min(h[1],z)-Math.max(h[0],a))*scale,fill:fx?'var(--viz-series-3)':'var(--foreground)',opacity:.32});}
+      for(const p of paths)drawElement(group,'path',{d:p.points.map((v,i)=>`${i?'L':'M'}${x(v[1])} ${y(v[0])}`).join(' '),fill:'none',stroke:p.k===0?'var(--viz-series-1)':'var(--viz-series-2)','stroke-width':3.5,'stroke-dasharray':p.k===1?'7 3':'none'});
+      for(const s of slams){const color=s[1]===0?'var(--viz-series-1)':'var(--viz-series-2)';drawElement(group,'line',{x1:x(s[2]),x2:x(s[3]),y1:y(s[0]),y2:y(s[0]),stroke:color,'stroke-width':5});drawElement(group,'text',{x:x(s[3]),y:y(s[0])+13,'text-anchor':'middle'},s[3]>s[2]?'→':'←');}
+      const chips=data.chips.filter(c=>c[0]>=a&&c[0]<z).sort((a,b)=>(b[1]>=4)-(a[1]>=4));
+      for(const c of chips){const fx=c[1]>=4,w=span*(fx?.48:.21);drawElement(group,'rect',{x:x(center(c[1]))-w/2,y:y(c[0])-2,width:w,height:3,fill:fx?'var(--viz-series-3)':'var(--foreground)'});}
+      drawElement(svg,'line',{x1:axis,x2:width-2,y1:y(t),y2:y(t),stroke:'var(--foreground)'});drawElement(original,'rect',{x:0,y:y(t)-3,width:126,height:6,fill:'none',stroke:'var(--foreground)'});
+      const currentChips=data.chips.filter(c=>Math.abs(c[0]-t)<.003).map(c=>lanes[c[1]]);
+      const currentHolds=holds.filter(h=>h[0]<=t&&t<h[1]).map(h=>`${lanes[h[2]]} 롱`);
+      const currentSlams=slams.filter(s=>Math.abs(s[0]-t)<.003).map(s=>`${s[1]===0?'L':'R'} 직각${s[3]>s[2]?'→':'←'}`);
+      const currentKnobs=[...new Set(paths.filter(p=>p.points[0][0]<=t&&t<p.points[p.points.length-1][0]).map(p=>p.k))].map(k=>{const move=data.moves.find(v=>v[2]===k&&v[0]<=t&&t<v[1]);return `${k===0?'L':'R'} ${move?(move[3]===1?'→':'←'):'연결'}`;});
+      root.querySelector('.readout').textContent=[...currentChips,...currentHolds,...currentSlams,...currentKnobs].join(' · ')||'이 시점의 입력 없음';root.querySelector('.time-value').textContent=stamp(t);
+      const tempo=[...data.tempos].reverse().find(v=>v[0]<=t+1e-6);
+      root.querySelector('.window-values').textContent=`${measure}–${last}마디 · 버튼 ${chips.length} · 롱 ${holds.length} · 직각 ${slams.length} · ${tempo?tempo[1]:'?'} BPM`;
+      root.querySelector('.pattern-values').textContent=(data.classifications||[]).filter(c=>c.m>=measure&&c.m<=last).map(c=>`${c.m}마디 · ${c.primary} · ${c.secondary.join(' / ')}`).join(' · ');
+      root.querySelector('.review-issues').textContent=data.issues.filter(v=>v.m>=measure&&v.m<=last).map(v=>v.text).join(' / ');
+    }
+    function save(){const[a,,last]=windowBounds();window.openai?.setWidgetState?.({modelContent:{song:"Bl∞min'",sample:'full-chart',visible_measures:[measure,last],selected_time:stamp(a+beat)},privateContent:{sample:'full-chart',measure,beat}})?.catch(()=>{});}
+    function restore(state){const p=state?.privateContent;if(p?.sample==='full-chart'&&Number.isInteger(p.measure)&&p.measure>=1&&p.measure<=data.measures.length){measure=p.measure;beat=Number(p.beat)||0;}configure();draw();}
+    for(const r of data.measures){const o=document.createElement('option');o.value=r.m;o.textContent=`${r.m}마디 · ${r.beats}박`;select.appendChild(o);}
+    root.querySelector('.coverage-label').textContent=`${data.measures.length}개 마디 렌더링 범위 · 검수 전 · 아래 → 위`;
+    select.addEventListener('change',()=>{measure=Number(select.value);beat=0;configure();draw();save();});previous.addEventListener('click',()=>{measure=Math.max(1,measure-2);beat=0;configure();draw();save();});next.addEventListener('click',()=>{measure=Math.min(data.measures.length,measure+2);beat=0;configure();draw();save();});
+    slider.addEventListener('input',()=>{beat=timeline[Number(slider.value)]-rec(measure).q;draw();});slider.addEventListener('change',save);
+    window.addEventListener('openai:set_globals',e=>{if(e.detail?.globals?.widgetState)restore(e.detail.globals.widgetState);});new ResizeObserver(draw).observe(svg);restore(window.openai?.widgetState);
+  })();
+  </script>
+</div>

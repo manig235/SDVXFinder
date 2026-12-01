@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0.0",
+  "prediction_file": "difficulty-prediction-v1.json",
+  "prediction_kept_unchanged": true,
+  "accuracy_result": null,
+  "feedback": [
+    {
+      "id": "simple-trill-density-is-not-difficulty",
+      "recorded_date": "2026-10-24",
+      "source": "explicit_user_feedback",
+      "observation": "Bl∞min' MXM 126~127마디는 밀도가 높지만 단순 트릴이라 난이도가 그리 높지 않다고 사용자가 확인했다.",
+      "measures": [
+        126,
+        127
+      ],
+      "status": "user_confirmed_reference_case",
+      "clear_vs_score": null,
+      "machine_candidates_seen_before_label": true,
+      "expert_consensus_received": false,
+      "assessment_update": "support_relative_ease_despite_density",
+      "new_hardness_rank": null
+    },
+    {
+      "id": "bloomin-96-99-difficulty-needs-reassessment",
+      "recorded_date": "2026-10-24",
+      "source": "explicit_user_feedback",
+      "observation": "사용자는 Bl∞min' MXM 96~99마디가 예상보다 어렵지는 않을 것 같다고 말했으며, 더 숙련된 플레이어에게 확인한 후 알려주기로 했다.",
+      "measures": [
+        96,
+        99
+      ],
+      "status": "tentative_user_assessment_expert_feedback_pending",
+      "clear_vs_score": null,
+      "machine_candidates_seen_before_label": true,
+      "expert_consensus_received": false,
+      "assessment_update": "reduce_confidence_in_previous_difficulty_hypothesis",
+      "new_hardness_rank": null
+    },
+    {
+      "id": "hold-overlap-needs-speed-and-sequence-context",
+      "recorded_date": "2026-10-24",
+      "source": "explicit_user_feedback",
+      "observation": "사용자는 롱잡에 계단이나 Mixxion BPM 276의 16분 트릴처럼 빠른 입력이 나오면 어렵지만, 96~99마디는 입력 간격에 여유가 있어 복합 처리 자체만으로 고난도라 보기는 어렵다고 설명했다.",
+      "measures": [96, 99],
+      "status": "additional_user_reasoning_expert_feedback_pending",
+      "clear_vs_score": null,
+      "machine_candidates_seen_before_label": true,
+      "expert_consensus_received": false,
+      "assessment_update": "evaluate_input_intervals_and_moving_sequence_before_hold_overlap_count",
+      "new_hardness_rank": null,
+      "personal_examples_file": "../../user-feedback/2026-10-24/pattern-feedback.json"
+    }
+  ]
+}

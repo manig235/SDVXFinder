@@ -1,0 +1,96 @@
+<div id="bloomin-review">
+  <style>
+    #bloomin-review .compare { display:grid; grid-template-columns:126px minmax(0,360px); gap:20px; margin-top:16px; }
+    #bloomin-review .source-chart { position:relative; width:111px; height:582px; }
+    #bloomin-review .source-chart img { display:block; width:111px; height:582px; }
+    #bloomin-review .source-highlight { position:absolute; left:0; right:0; height:12px; background:color-mix(in srgb,var(--viz-series-1) 25%,transparent); outline:1px solid var(--viz-series-1); pointer-events:none; }
+    #bloomin-review .panel-label { margin-bottom:8px; font-weight:500; }
+    #bloomin-review .axis-labels { display:grid; grid-template-columns:45px repeat(4,minmax(0,1fr)); padding-right:6px; height:24px; }
+    #bloomin-review .axis-labels span:not(:first-child) {text-align:center;}
+    #bloomin-review .axis-labels span:first-child {white-space:nowrap;}
+    #bloomin-review .source-axis {height:24px;}
+    #bloomin-review .reconstruction { display:block; width:100%; height:582px; }
+    #bloomin-review .reconstruction text { fill:var(--foreground); font-size:12px; }
+    #bloomin-review .sequence { margin-top:16px; }
+    #bloomin-review .sequence code { white-space:normal; }
+    #bloomin-review .source-label { max-width:126px; }
+    @media(max-width:420px) { #bloomin-review .compare {grid-template-columns:94px minmax(0,1fr);gap:8px;} #bloomin-review .source-chart {width:94px;} #bloomin-review .source-chart img {width:94px;object-fit:fill;} }
+  </style>
+  <h3>Bl∞min’ MXM · 6–7마디</h3>
+  <div class="viz-row text-small"><span>검수 전 초안</span><span>BT 31 · FX 1 · 직각 1</span><span>아래 → 위</span></div>
+  <div class="compare">
+    <div>
+      <div class="panel-label source-label">원본</div>
+      <div class="source-axis text-small">마디 번호</div>
+      <div class="source-chart"><img src="data:image/png;base64,__SOURCE_IMAGE__" alt="sdvxindex의 Bl∞min’ MXM 6~7마디 원본 레이어를 합친 이미지"><div class="source-highlight"></div></div>
+    </div>
+    <div>
+      <div class="panel-label">데이터로 복원</div>
+      <div class="axis-labels text-small"><span>마디:박</span><span>A</span><span>B</span><span>C</span><span>D</span></div>
+      <svg class="reconstruction" role="img" aria-label="6~7마디 입력 데이터 복원, 아래에서 위로 진행"></svg>
+    </div>
+  </div>
+  <div class="viz-controls">
+    <label class="form-label" style="width:100%"><span class="selected-detail tabular-nums" aria-live="polite"></span><input class="form-range" type="range" min="0" max="31" value="0" step="1" aria-label="확인할 버튼 입력"></label>
+  </div>
+  <table class="table table-sm sequence">
+    <thead><tr><th>마디</th><th>박</th><th>16분 간격의 입력 순서</th></tr></thead><tbody></tbody>
+  </table>
+  <div class="text-small">7마디 첫 박: FX-R + 왼쪽 노브 → 직각 · 롱노트/사선 없음으로 읽음</div>
+  <script type="application/json" class="chart-data">__SAMPLE_JSON__</script>
+  <script>
+  (() => {
+    const root=document.getElementById('bloomin-review');
+    const data=JSON.parse(root.querySelector('.chart-data').textContent);
+    const svg=root.querySelector('.reconstruction');
+    const slider=root.querySelector('input');
+    const detail=root.querySelector('.selected-detail');
+    const sourceGuide=root.querySelector('.source-highlight');
+    let selected=0;
+    const NS='http://www.w3.org/2000/svg';
+    function el(tag,attrs,text) { const e=document.createElementNS(NS,tag); for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v); if(text!==undefined)e.textContent=text;svg.appendChild(e);return e; }
+    function y(beat) { return (384-beat*48)*1.5; }
+    function draw() {
+      const w=svg.getBoundingClientRect().width;
+      if(!w)return;
+      svg.setAttribute('viewBox',`0 0 ${w} 582`); svg.replaceChildren();
+      const left=45,right=w-6,lane=(right-left)/4;
+      el('title',{},'Bl∞min’ MXM 6~7마디 입력 복원');
+      for(let i=0;i<=4;i++)el('line',{x1:left+i*lane,x2:left+i*lane,y1:0,y2:582,stroke:'var(--border)'});
+      for(let b=0;b<=8;b++){
+        const yy=y(b);
+        el('line',{x1:left,x2:right,y1:yy,y2:yy,stroke:'var(--border)','stroke-width':b%4===0?1.5:1});
+        if(b<8)el('text',{x:2,y:Math.max(12,yy-7)},`${6+Math.floor(b/4)}:${b%4+1}`);
+      }
+      const active=data.chips[selected];
+      el('rect',{x:left,y:y(active.relative_beat)-10,width:right-left,height:14,fill:'color-mix(in srgb,var(--viz-series-1) 16%,transparent)'});
+      const slamY=y(4)-3;
+      el('line',{x1:left,x2:right-1,y1:slamY,y2:slamY,stroke:'var(--blue)','stroke-width':3});
+      el('path',{d:`M ${right-8} ${slamY-5} L ${right-1} ${slamY} L ${right-8} ${slamY+5}`,fill:'none',stroke:'var(--blue)','stroke-width':2});
+      el('text',{x:left,y:slamY-8},'왼쪽 노브 →');
+      for(const n of data.chips){
+        const fx=n.lane.startsWith('FX');
+        const col=fx?(n.lane==='FX-L'?0:2):'ABCD'.indexOf(n.lane.slice(-1));
+        const width=lane*(fx?2:1)-4;
+        el('rect',{x:left+col*lane+2,y:y(n.relative_beat)-5,width,height:4,fill:fx?'var(--orange)':'var(--foreground)', 'data-tooltip':`${n.measure}마디 ${n.beat_offset+1}박 · ${n.lane}`});
+      }
+      el('text',{x:left+2*lane,y:y(4)+11},'FX-R');
+      detail.textContent=`${selected+1}/32 · ${active.measure}마디 ${active.beat_offset+1}박 · ${active.lane}${selected===16?' + 왼쪽 노브 → 직각':''}`;
+      sourceGuide.style.top=`${y(active.relative_beat)-8}px`;
+    }
+    const tbody=root.querySelector('tbody');
+    for(let m=6;m<=7;m++)for(let beat=0;beat<4;beat++){
+      const tr=document.createElement('tr');
+      for(const value of [m,beat+1,data.chips.filter(n=>n.measure===m&&Math.floor(n.beat_offset)===beat).map(n=>n.lane.replace('BT-','')).join(' → ')]){
+        const td=document.createElement('td');td.textContent=value;tr.appendChild(td);
+      }tbody.appendChild(tr);
+    }
+    function restore(state){const value=state?.privateContent?.selected;if(Number.isInteger(value)&&value>=0&&value<32){selected=value;slider.value=String(value);}draw();}
+    slider.addEventListener('input',()=>{selected=Number(slider.value);draw();});
+    slider.addEventListener('change',()=>{window.openai?.setWidgetState?.({modelContent:{song:data.song,sample:'6–7마디',selected_event:data.chips[selected]},privateContent:{selected}})?.catch(()=>{});});
+    window.addEventListener('openai:set_globals',event=>{if(event.detail?.globals?.widgetState)restore(event.detail.globals.widgetState);});
+    new ResizeObserver(draw).observe(svg);
+    restore(window.openai?.widgetState);
+  })();
+  </script>
+</div>

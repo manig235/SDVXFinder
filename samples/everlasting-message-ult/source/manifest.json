@@ -1,0 +1,87 @@
+{
+  "retrieved_date": "2026-10-24",
+  "metadata_url": "https://sdvxindex.com/song-data/0636xa.json",
+  "chart_url": "https://sdvxindex.com/s/636/6/",
+  "files": [
+    {
+      "file": "lane.png",
+      "url": "https://sdvxindexasset.com/img/0636_everlasting_penoreri/0636_everlasting_penoreri_6u_xl_layers/lane.png",
+      "bytes": 67643,
+      "size": [
+        151,
+        22523
+      ],
+      "sha256": "728ee7fcdf87b1ea67a148a137aca9218842ff7e9dd4eaeb60a19d650b7a94bb"
+    },
+    {
+      "file": "holds_normal.png",
+      "url": "https://sdvxindexasset.com/img/0636_everlasting_penoreri/0636_everlasting_penoreri_6u_xl_layers/holds_normal.png",
+      "bytes": 64109,
+      "size": [
+        151,
+        22523
+      ],
+      "sha256": "c3f8f3b97bc37dc7c3c6110aa4ffff151ac4c18e49e0f70a3a742f1a712d26b0"
+    },
+    {
+      "file": "laser_left_normal.png",
+      "url": "https://sdvxindexasset.com/img/0636_everlasting_penoreri/0636_everlasting_penoreri_6u_xl_layers/laser_left_normal.png",
+      "bytes": 162121,
+      "size": [
+        151,
+        22523
+      ],
+      "sha256": "4d586c85b87bd08862d5205d86a78048eb651b7949e7ede21be7e504186759cc"
+    },
+    {
+      "file": "laser_left_icon_normal.png",
+      "url": "https://sdvxindexasset.com/img/0636_everlasting_penoreri/0636_everlasting_penoreri_6u_xl_layers/laser_left_icon_normal.png",
+      "bytes": 67130,
+      "size": [
+        151,
+        22523
+      ],
+      "sha256": "92ae7e80f22817e5626431fd73fb6dbd0e0d78cef0efc522e53830eb3d5f82d1"
+    },
+    {
+      "file": "laser_right_normal.png",
+      "url": "https://sdvxindexasset.com/img/0636_everlasting_penoreri/0636_everlasting_penoreri_6u_xl_layers/laser_right_normal.png",
+      "bytes": 154397,
+      "size": [
+        151,
+        22523
+      ],
+      "sha256": "67418105934a97bb73c184009015eaa048c15e4110b9f1b945648acca297eaef"
+    },
+    {
+      "file": "laser_right_icon_normal.png",
+      "url": "https://sdvxindexasset.com/img/0636_everlasting_penoreri/0636_everlasting_penoreri_6u_xl_layers/laser_right_icon_normal.png",
+      "bytes": 65976,
+      "size": [
+        151,
+        22523
+      ],
+      "sha256": "4781f229396e8658ea5965626411d4eefed06386d8c5d7ba34a16b0c0c1b2f5d"
+    },
+    {
+      "file": "text_normal.png",
+      "url": "https://sdvxindexasset.com/img/0636_everlasting_penoreri/0636_everlasting_penoreri_6u_xl_layers/text_normal.png",
+      "bytes": 62915,
+      "size": [
+        151,
+        22523
+      ],
+      "sha256": "5918484578712a8948ac3e6eac3e5a782f5c47a62601a77b6996b7551a3fb2c5"
+    },
+    {
+      "file": "buttons_normal.png",
+      "url": "https://sdvxindexasset.com/img/0636_everlasting_penoreri/0636_everlasting_penoreri_6u_xl_layers/buttons_normal.png",
+      "bytes": 73042,
+      "size": [
+        151,
+        22523
+      ],
+      "sha256": "6214fedc01b11afd7a70b21c25886f0e161f4bb3e639e4b73b027363dd226f82"
+    }
+  ]
+}

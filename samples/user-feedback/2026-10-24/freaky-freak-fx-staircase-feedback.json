@@ -1,0 +1,49 @@
+{
+  "recorded_date": "2026-10-24",
+  "source": "explicit_user_feedback",
+  "raw_user_statement": "freakyfreak은 버튼 완복계산에 FX이 섞여나오는거라 좀 더 어려워",
+  "normalized_meaning": "BT 왕복계단에 FX가 섞여 추가 처리 부담이 커지는 사례",
+  "lesson": {
+    "id": "freaky-freak-return-stairs-with-fx-increase-processing-load",
+    "recorded_date": "2026-10-24",
+    "source": "explicit_user_feedback",
+    "observation": "사용자는 freaky freak의 버튼 왕복계단에 FX가 섞여 나오므로 더 어렵다고 설명했다.",
+    "reusable_rule": "이 사례는 BT 왕복계단의 반복 구조뿐 아니라 같은 구절의 FX 입력 통합을 난도 관련 질적 특징으로 기록한다. 주분류는 BT·FX 복합, 왕복계단과 FX 동시입력은 보조 특징으로 보존한다.",
+    "application_boundary": "해당 구절에 대한 사용자 보정이다. 모든 FX 혼합 패턴의 보편적 난도 순위·정확한 운지·수치 가중치로 확장하지 않는다. 16마디의 동시입력 조합 트릴에 자동 적용하거나 전사 전체를 사람 검토 완료로 바꾸지 않는다.",
+    "classification": {
+      "primary": "BT·FX 복합",
+      "secondary": [
+        "16분 왕복계단",
+        "FX-L 동시입력"
+      ]
+    },
+    "reference_cases": [
+      {
+        "song": "freaky freak",
+        "difficulty": "GRV",
+        "chart_key": "0071-grv",
+        "pattern_id": "31b1c1a08ab0c4d459d4",
+        "start": {
+          "measure": 53,
+          "beat_offset": 3.25
+        },
+        "last_event": {
+          "measure": 54,
+          "beat_offset": 3
+        },
+        "location_resolution": "assistant_matched_to_current_report_staircase_example; user did not independently specify measure numbers",
+        "measured_BT_onsets": 16,
+        "measured_FX_inputs": 4,
+        "measured_FX_with_BT_onsets": 4,
+        "measurement_provenance": "saved_source_transcription_not_user_supplied_counts"
+      }
+    ],
+    "related_lessons": [
+      "fx-integrated-staircase-is-compound",
+      "refine-stairs-by-fx-integration-count"
+    ],
+    "evidence_file": "samples/user-feedback/2026-10-24/freaky-freak-fx-staircase-feedback.json"
+  },
+  "difficulty_weight": null,
+  "expert_consensus": null
+}

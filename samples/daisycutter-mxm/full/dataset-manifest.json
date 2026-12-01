@@ -1,0 +1,55 @@
+{
+  "chart": "Daisycutter MXM",
+  "status": "full_raster_transcription_pending_human_review",
+  "source_manifest": "../source/manifest.json",
+  "rebuild": "python full/run_full_pipeline.py",
+  "scripts": [
+    "calibration_full.py",
+    "extract_buttons_full.py",
+    "extract_knobs_full.py",
+    "assemble_chart.py",
+    "render_qa.py"
+  ],
+  "files": [
+    {
+      "path": "calibration-full.json",
+      "sha256": "d4b4767fb953f3b37cc6fbf757028f7c300c953325e461c676e66d04e4702e3a",
+      "bytes": 87480
+    },
+    {
+      "path": "raw-buttons-full.json",
+      "sha256": "1e8e922b01cce2359dde675be29af283d1e584b226978396875fee5df7cc925d",
+      "bytes": 68420
+    },
+    {
+      "path": "buttons-full.json",
+      "sha256": "5a1a7428803bb5fc2cdc9c4fdb96f0a1b2aa82bb51ea652439aa0de10bed341c",
+      "bytes": 222295
+    },
+    {
+      "path": "knobs-full.json",
+      "sha256": "ae2c16803316b3e3fe9210a6181fd3b2bdeac60bb2bffffe928d01f8438311f6",
+      "bytes": 1072594
+    },
+    {
+      "path": "knob-traces-full.json",
+      "sha256": "50be52cbe0ff15632bd562093484a8878cbe4255bc0f73901edf6dd170cd6162",
+      "bytes": 414235
+    },
+    {
+      "path": "chart-full.json",
+      "sha256": "45ced4d7b08c10dbdf6fc87fa4ef734bacb24dc4994c87ac052cef5b73fec72a",
+      "bytes": 1892092
+    },
+    {
+      "path": "knob-simplification.json",
+      "sha256": "5c8cad65a28cdf1554df90df057873fd903f4761142e61c1768ec53a240d57be",
+      "bytes": 154601
+    },
+    {
+      "path": "validation-full.json",
+      "sha256": "b6f5dae402264dde0d811417ed753af3de0fe5e4c7390366c6c492091924a305",
+      "bytes": 2450
+    }
+  ]
+}

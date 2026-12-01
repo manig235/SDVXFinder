@@ -1,0 +1,68 @@
+{
+  "status": "passed",
+  "date_kst": "2026-10-25",
+  "taxonomy_version": "0.3.0",
+  "charts_scanned": 1922,
+  "excluded": [],
+  "category_chart_count": 1023,
+  "category_window_count": 3044,
+  "source_references": [
+    {
+      "chart_key": "1583-mxm",
+      "measure": 101,
+      "matching_pattern_ids": [
+        "f18a5d1bdac67851f8d8"
+      ]
+    },
+    {
+      "chart_key": "2397-mxm",
+      "measure": 36,
+      "matching_pattern_ids": [
+        "793d27ad8a60e6ec44ab"
+      ]
+    },
+    {
+      "chart_key": "2400-mxm",
+      "measure": 49,
+      "matching_pattern_ids": [
+        "4b444a4b108bd824bad3"
+      ]
+    },
+    {
+      "chart_key": "1822-mxm",
+      "measure": 73,
+      "matching_pattern_ids": [
+        "d5841e0a2596b93e62e5"
+      ]
+    },
+    {
+      "chart_key": "1345-grv",
+      "measure": 4,
+      "matching_pattern_ids": [
+        "807d12ebacbb2095b2fb"
+      ]
+    },
+    {
+      "chart_key": "1345-grv",
+      "measure": 8,
+      "matching_pattern_ids": [
+        "c74f67acc7b40f512aa0"
+      ]
+    }
+  ],
+  "short_selection": {
+    "start": "101:3",
+    "end_exclusive": "102:1",
+    "structure_candidates_same_rhythm_and_hold": 44
+  },
+  "live_ports_reloaded_and_verified": [
+    18766,
+    18768
+  ],
+  "unit_tests": {
+    "taxonomy": 22,
+    "search_index": 46
+  },
+  "browser_audit": "search_index/fx-compound-browser-audit.json",
+  "source_audit": "pattern_taxonomy/audit.json"
+}

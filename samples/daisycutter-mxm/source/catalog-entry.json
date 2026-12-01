@@ -1,0 +1,111 @@
+[
+  {
+    "songid": "1663",
+    "title": "Daisycutter",
+    "artist": "ETIA.",
+    "ascii": "daisycutter_etia",
+    "ascii_title": "daisycutter",
+    "ascii_artist": "etia",
+    "title_yomigana": "ﾃﾞｲｼﾞｰｶｯﾀｰ",
+    "artist_yomigana": "ｲｰｼｬ",
+    "title_yomigana_romaji": "deiji-katta-",
+    "artist_yomigana_romaji": "i-sha",
+    "version": "5",
+    "bpm": "191",
+    "genres": [
+      "SDVXオリジナル"
+    ],
+    "date": "2020-11-19",
+    "eac_exc": false,
+    "difficulties": [
+      {
+        "level": 7,
+        "type": "novice",
+        "imagePath": "/img/1663_daisycutter_etia/1663_daisycutter_etia_1n_cmod_rendered.png",
+        "columnPath": "/img/1663_daisycutter_etia/1663_daisycutter_etia_1n_column_rendered.png",
+        "effectorName": "The Hirayasu Matsudo",
+        "illustratorName": "スティンガー",
+        "max_exscore": "2235",
+        "radar": {
+          "notes": 16,
+          "peak": 37,
+          "tsumami": 53,
+          "tricky": 0,
+          "handtrip": 0,
+          "onehand": 12
+        },
+        "jacketArtPath": "https://sdvxindex.com//img/1663_daisycutter_etia/jk_1663_1_b.webp",
+        "chip_count": "103",
+        "hold_count": "210",
+        "tsumami_count": "650",
+        "max_chain": "963"
+      },
+      {
+        "level": 14,
+        "type": "advanced",
+        "imagePath": "/img/1663_daisycutter_etia/1663_daisycutter_etia_2a_cmod_rendered.png",
+        "columnPath": "/img/1663_daisycutter_etia/1663_daisycutter_etia_2a_column_rendered.png",
+        "effectorName": "The Hirayasu Matsudo",
+        "illustratorName": "スティンガー",
+        "max_exscore": "3416",
+        "radar": {
+          "notes": 5,
+          "peak": 28,
+          "tsumami": 122,
+          "tricky": 31,
+          "handtrip": 0,
+          "onehand": 3
+        },
+        "jacketArtPath": "https://sdvxindex.com//img/1663_daisycutter_etia/jk_1663_2_b.webp",
+        "chip_count": "28",
+        "hold_count": "117",
+        "tsumami_count": "1521",
+        "max_chain": "1666"
+      },
+      {
+        "level": 17.5,
+        "type": "exhaust",
+        "imagePath": "/img/1663_daisycutter_etia/1663_daisycutter_etia_3e_cmod_rendered.png",
+        "columnPath": "/img/1663_daisycutter_etia/1663_daisycutter_etia_3e_column_rendered.png",
+        "effectorName": "The Hirayasu Matsudo",
+        "illustratorName": "スティンガー",
+        "max_exscore": "5213",
+        "radar": {
+          "notes": 21,
+          "peak": 51,
+          "tsumami": 200,
+          "tricky": 53,
+          "handtrip": 36,
+          "onehand": 25
+        },
+        "jacketArtPath": "https://sdvxindex.com//img/1663_daisycutter_etia/jk_1663_3_b.webp",
+        "chip_count": "141",
+        "hold_count": "191",
+        "tsumami_count": "2063",
+        "max_chain": "2395"
+      },
+      {
+        "level": 19.5,
+        "type": "maximum",
+        "imagePath": "/img/1663_daisycutter_etia/1663_daisycutter_etia_5m_cmod_rendered.png",
+        "columnPath": "/img/1663_daisycutter_etia/1663_daisycutter_etia_5m_column_rendered.png",
+        "effectorName": "The Hirayasu Matsudo",
+        "illustratorName": "スティンガー",
+        "max_exscore": "6151",
+        "radar": {
+          "notes": 41,
+          "peak": 117,
+          "tsumami": 198,
+          "tricky": 53,
+          "handtrip": 150,
+          "onehand": 92
+        },
+        "jacketArtPath": "https://sdvxindex.com//img/1663_daisycutter_etia/jk_1663_5_b.webp",
+        "chip_count": "253",
+        "hold_count": "536",
+        "tsumami_count": "1907",
+        "max_chain": "2696"
+      }
+    ]
+  }
+]

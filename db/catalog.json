@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0.0",
+  "collected_date": "2026-10-24",
+  "database": "sdvx-patterns.sqlite",
+  "charts": [
+    {
+      "key": "daisycutter-mxm",
+      "title": "Daisycutter",
+      "difficulty": "MXM",
+      "source_level": 19.5,
+      "primary_classification": "노브 중심 복합",
+      "counts": {
+        "chips": 253,
+        "holds": 59,
+        "slams": 442,
+        "knob_paths": 381,
+        "knob_moves": 279,
+        "knob_connections": 66
+      },
+      "chart_json": "../samples/daisycutter-mxm/full/chart-full.json",
+      "analysis_json": "../samples/daisycutter-mxm/analysis.json",
+      "status": "raster_transcribed_pending_user_review",
+      "source_url": "https://sdvxindex.com/s/1663/5/"
+    },
+    {
+      "key": "dyscontrolled-galaxy-mxm",
+      "title": "Dyscontrolled Galaxy",
+      "difficulty": "MXM",
+      "source_level": 19.8,
+      "primary_classification": "BT·FX 및 노브 복합",
+      "counts": {
+        "chips": 1118,
+        "holds": 90,
+        "slams": 194,
+        "knob_paths": 144,
+        "knob_moves": 65,
+        "knob_connections": 50
+      },
+      "chart_json": "../samples/dyscontrolled-galaxy-mxm/full/chart-full.json",
+      "analysis_json": "../samples/dyscontrolled-galaxy-mxm/analysis.json",
+      "status": "raster_transcribed_pending_user_review",
+      "source_url": "https://sdvxindex.com/s/1103/5/"
+    },
+    {
+      "key": "bi-mxm",
+      "title": "び",
+      "difficulty": "MXM",
+      "source_level": 18.8,
+      "primary_classification": "노브 직각 연속과 장시간 단일 레인 연타의 결합",
+      "counts": {
+        "chips": 769,
+        "holds": 62,
+        "slams": 289,
+        "knob_paths": 212,
+        "knob_moves": 32,
+        "knob_connections": 83
+      },
+      "chart_json": "../samples/bi-mxm/full/chart-full.json",
+      "analysis_json": "../samples/bi-mxm/analysis.json",
+      "status": "raster_transcribed_pending_user_review",
+      "source_url": "https://sdvxindex.com/s/1389/5/"
+    },
+    {
+      "key": "chrono-diver-pendulums-mxm",
+      "title": "Chrono Diver -PENDULUMs-",
+      "difficulty": "MXM",
+      "source_level": 19.3,
+      "primary_classification": "BT·FX 복합",
+      "counts": {
+        "chips": 1100,
+        "holds": 109,
+        "slams": 106,
+        "knob_paths": 76,
+        "knob_moves": 26,
+        "knob_connections": 27
+      },
+      "chart_json": "../samples/chrono-diver-pendulums-mxm/full/chart-full.json",
+      "analysis_json": "../samples/chrono-diver-pendulums-mxm/analysis.json",
+      "status": "raster_transcribed_pending_user_review",
+      "source_url": "https://sdvxindex.com/s/1260/5/"
+    }
+  ]
+}

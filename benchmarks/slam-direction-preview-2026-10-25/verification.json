@@ -1,0 +1,12 @@
+{
+  "javascript_syntax_check": "passed",
+  "browser_preview": "Pure Ruby MXM 48 + explicitly labelled mirrored geometry",
+  "browser_warnings_errors": [],
+  "live_search_renderer_matches_file": true,
+  "web_tests": {
+    "run": 8,
+    "failures": 0,
+    "errors": 0,
+    "fixture_adjustment": "In-memory only: allowed actual ephemeral test Host. Unconfigured existing test command failed due to port-0 allowlist; production server and repository test sources unchanged."
+  }
+}

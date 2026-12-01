@@ -1,0 +1,1917 @@
+{
+  "captured_at_kst": "2026-10-24T04:16:13.638283+09:00",
+  "manifest_sha256": "71ba5f4706c112494112bfdd0553ed1cc46630ba05eeca2bc4ec1f8e2e8a0bf7",
+  "total_charts": 1922,
+  "counts": {
+    "success": 1847,
+    "failed": 75
+  },
+  "counts_by_level": {
+    "17": {
+      "success": 834,
+      "failed": 25
+    },
+    "18": {
+      "success": 763,
+      "failed": 30
+    },
+    "19": {
+      "success": 216,
+      "failed": 18
+    },
+    "20": {
+      "success": 34,
+      "failed": 2
+    }
+  },
+  "recorded_success": 1847,
+  "recorded_incomplete": 75,
+  "counts_are_recorded_status_not_deep_verification": true,
+  "unfinished": [
+    {
+      "chart_key": "0376-exh",
+      "integer_level": 17,
+      "shard": 2,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "0376-exh",
+        "shard": 2,
+        "source_url": "https://sdvxindex.com/s/376/3/",
+        "started_at_kst": "2026-10-24T03:06:07.925856+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:06:11.145022+09:00",
+        "timings": {
+          "collection_seconds": 3.156909
+        },
+        "elapsed_seconds": 3.222487,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    cal = calibrate(root, song)\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert (y-z)/tail_pitch <= length + 1e-6\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/0376-exh/error.log"
+      }
+    },
+    {
+      "chart_key": "0811-exh",
+      "integer_level": 17,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "0811-exh",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/811/3/",
+        "started_at_kst": "2026-10-24T03:09:24.048224+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:09:27.321772+09:00",
+        "timings": {
+          "collection_seconds": 3.231846
+        },
+        "elapsed_seconds": 3.276305,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    'columns': [{'id': 0, 'column_id': 0, 'xcol': xcol, 'start_measure': 1,\n      ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    # remainder borrows the final observed pitch. The enclosing integer\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/0811-exh/error.log"
+      }
+    },
+    {
+      "chart_key": "0834-mxm",
+      "integer_level": 17,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "0834-mxm",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/834/5/",
+        "started_at_kst": "2026-10-24T03:09:33.469209+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:09:37.060842+09:00",
+        "timings": {
+          "collection_seconds": 3.546812
+        },
+        "elapsed_seconds": 3.594412,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    'columns': [{'id': 0, 'column_id': 0, 'xcol': xcol, 'start_measure': 1,\n      ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 52, in calibrate\n    gs = glyph.glyphs(tp, (xcol - 30, y - 7, xcol - 1, y), gray)\n           ^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/0834-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "0836-exh",
+      "integer_level": 17,
+      "shard": 2,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "0836-exh",
+        "shard": 2,
+        "source_url": "https://sdvxindex.com/s/836/3/",
+        "started_at_kst": "2026-10-24T03:10:01.601812+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:10:04.962560+09:00",
+        "timings": {
+          "collection_seconds": 3.316233
+        },
+        "elapsed_seconds": 3.362592,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    'columns': [{'id': 0, 'column_id': 0, 'xcol': xcol, 'start_measure': 1,\n      ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 55, in calibrate\n    gs = glyph.glyphs(tp, (xcol - 30, anchors[9] - 7, xcol - 1, anchors[9]), gray)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/0836-exh/error.log"
+      }
+    },
+    {
+      "chart_key": "0914-exh",
+      "integer_level": 17,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "0914-exh",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/914/3/",
+        "started_at_kst": "2026-10-24T03:10:23.748480+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:10:27.624694+09:00",
+        "timings": {
+          "collection_seconds": 3.814585
+        },
+        "elapsed_seconds": 3.877845,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    'columns': [{'id': 0, 'column_id': 0, 'xcol': xcol, 'start_measure': 1,\n      ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    # remainder borrows the final observed pitch. The enclosing integer\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/0914-exh/error.log"
+      }
+    },
+    {
+      "chart_key": "1023-mxm",
+      "integer_level": 17,
+      "shard": 1,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "1023-mxm",
+        "shard": 1,
+        "source_url": "https://sdvxindex.com/s/1023/5/",
+        "started_at_kst": "2026-10-24T03:12:48.320248+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:12:52.401988+09:00",
+        "timings": {
+          "collection_seconds": 4.032268
+        },
+        "elapsed_seconds": 4.084693,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/1023-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "1038-exh",
+      "integer_level": 17,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "1038-exh",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/1038/3/",
+        "started_at_kst": "2026-10-24T03:12:33.688969+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:12:37.980344+09:00",
+        "timings": {
+          "collection_seconds": 4.246947
+        },
+        "elapsed_seconds": 4.294171,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 52, in calibrate\n    # Tempo changes may draw a major-colored grid line without a printed bar\n               ^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/1038-exh/error.log"
+      }
+    },
+    {
+      "chart_key": "1378-mxm",
+      "integer_level": 17,
+      "shard": 1,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "1378-mxm",
+        "shard": 1,
+        "source_url": "https://sdvxindex.com/s/1378/5/",
+        "started_at_kst": "2026-10-24T03:18:11.423972+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:18:14.673822+09:00",
+        "timings": {
+          "collection_seconds": 3.184511
+        },
+        "elapsed_seconds": 3.252164,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 62, in calibrate\n    gs = anchor_glyphs[template_anchors[9]]\n              ^^^^^^^^^^\nValueError: invalid literal for int() with base 10: '???'\n",
+        "error_log": "corpus/charts/1378-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "1488-mxm",
+      "integer_level": 17,
+      "shard": 2,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "1488-mxm",
+        "shard": 2,
+        "source_url": "https://sdvxindex.com/s/1488/5/",
+        "started_at_kst": "2026-10-24T03:19:57.659019+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:20:01.512617+09:00",
+        "timings": {
+          "collection_seconds": 3.791098
+        },
+        "elapsed_seconds": 3.856559,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/1488-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "1547-exh",
+      "integer_level": 17,
+      "shard": 1,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "1547-exh",
+        "shard": 1,
+        "source_url": "https://sdvxindex.com/s/1547/3/",
+        "started_at_kst": "2026-10-24T03:20:26.856834+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:20:30.010219+09:00",
+        "timings": {
+          "collection_seconds": 3.092169
+        },
+        "elapsed_seconds": 3.155983,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/1547-exh/error.log"
+      }
+    },
+    {
+      "chart_key": "1628-mxm",
+      "integer_level": 17,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "1628-mxm",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/1628/5/",
+        "started_at_kst": "2026-10-24T03:21:20.775157+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:21:24.468311+09:00",
+        "timings": {
+          "collection_seconds": 3.654946
+        },
+        "elapsed_seconds": 3.694916,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 55, in calibrate\n    # numbered row below before accepting the resulting consecutive measure map.\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/1628-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "1691-mxm",
+      "integer_level": 17,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "1691-mxm",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/1691/5/",
+        "started_at_kst": "2026-10-24T03:22:11.194881+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:22:14.743261+09:00",
+        "timings": {
+          "collection_seconds": 3.501076
+        },
+        "elapsed_seconds": 3.549637,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/1691-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "1702-exh",
+      "integer_level": 17,
+      "shard": 2,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "1702-exh",
+        "shard": 2,
+        "source_url": "https://sdvxindex.com/s/1702/3/",
+        "started_at_kst": "2026-10-24T03:23:02.731645+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:23:05.666690+09:00",
+        "timings": {
+          "collection_seconds": 2.87719
+        },
+        "elapsed_seconds": 2.937581,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/1702-exh/error.log"
+      }
+    },
+    {
+      "chart_key": "1880-mxm",
+      "integer_level": 17,
+      "shard": 2,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "1880-mxm",
+        "shard": 2,
+        "source_url": "https://sdvxindex.com/s/1880/5/",
+        "started_at_kst": "2026-10-24T03:25:38.827471+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:25:44.320769+09:00",
+        "timings": {
+          "collection_seconds": 3.198548,
+          "calibration_and_composite_seconds": 0.611251,
+          "button_extract_seconds": 0.076978,
+          "button_validation_seconds": 0.056315,
+          "button_timing_and_save_seconds": 0.025471,
+          "knob_transcription_and_validation_seconds": 1.460039
+        },
+        "elapsed_seconds": 5.495459,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 272, in transcribe\n    value['quarter_beat'] = round(q, 8)\nAssertionError\n",
+        "error_log": "corpus/charts/1880-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "2003-mxm",
+      "integer_level": 17,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2003-mxm",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/2003/5/",
+        "started_at_kst": "2026-10-24T03:26:40.873649+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:26:44.394378+09:00",
+        "timings": {
+          "collection_seconds": 3.288711
+        },
+        "elapsed_seconds": 3.523783,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 127, in calibrate\n    if len(set(pitches)) == 1:\n                     ^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 109, in at_y\n    measures.append({'measure': i + 1, 'beats_per_measure': length,\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nStopIteration\n",
+        "error_log": "corpus/charts/2003-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "2057-mxm",
+      "integer_level": 17,
+      "shard": 2,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2057-mxm",
+        "shard": 2,
+        "source_url": "https://sdvxindex.com/s/2057/5/",
+        "started_at_kst": "2026-10-24T03:28:09.156586+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:28:13.004373+09:00",
+        "timings": {
+          "collection_seconds": 3.79998
+        },
+        "elapsed_seconds": 3.850793,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2057-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "2068-mxm",
+      "integer_level": 17,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2068-mxm",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/2068/5/",
+        "started_at_kst": "2026-10-24T03:27:35.161202+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:27:38.319895+09:00",
+        "timings": {
+          "collection_seconds": 3.121109
+        },
+        "elapsed_seconds": 3.160443,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2068-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "2151-exh",
+      "integer_level": 17,
+      "shard": 1,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2151-exh",
+        "shard": 1,
+        "source_url": "https://sdvxindex.com/s/2151/3/",
+        "started_at_kst": "2026-10-24T03:28:54.929309+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:28:57.917527+09:00",
+        "timings": {
+          "collection_seconds": 2.932231
+        },
+        "elapsed_seconds": 2.990069,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2151-exh/error.log"
+      }
+    },
+    {
+      "chart_key": "2188-exh",
+      "integer_level": 17,
+      "shard": 1,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2188-exh",
+        "shard": 1,
+        "source_url": "https://sdvxindex.com/s/2188/3/",
+        "started_at_kst": "2026-10-24T03:29:31.120481+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:29:34.897021+09:00",
+        "timings": {
+          "collection_seconds": 3.722115
+        },
+        "elapsed_seconds": 3.778697,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2188-exh/error.log"
+      }
+    },
+    {
+      "chart_key": "2226-exh",
+      "integer_level": 17,
+      "shard": 1,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2226-exh",
+        "shard": 1,
+        "source_url": "https://sdvxindex.com/s/2226/3/",
+        "started_at_kst": "2026-10-24T03:30:15.052476+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:30:22.515047+09:00",
+        "timings": {
+          "collection_seconds": 3.921065,
+          "calibration_and_composite_seconds": 1.01056,
+          "button_extract_seconds": 0.134738,
+          "button_validation_seconds": 0.111445,
+          "button_timing_and_save_seconds": 0.02389,
+          "knob_transcription_and_validation_seconds": 2.162969
+        },
+        "elapsed_seconds": 7.46452,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 272, in transcribe\n    value['quarter_beat'] = round(q, 8)\nAssertionError\n",
+        "error_log": "corpus/charts/2226-exh/error.log"
+      }
+    },
+    {
+      "chart_key": "2323-exh",
+      "integer_level": 17,
+      "shard": 2,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2323-exh",
+        "shard": 2,
+        "source_url": "https://sdvxindex.com/s/2323/3/",
+        "started_at_kst": "2026-10-24T03:31:57.243904+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:32:01.055648+09:00",
+        "timings": {
+          "collection_seconds": 3.75332
+        },
+        "elapsed_seconds": 3.813749,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2323-exh/error.log"
+      }
+    },
+    {
+      "chart_key": "2325-exh",
+      "integer_level": 17,
+      "shard": 1,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2325-exh",
+        "shard": 1,
+        "source_url": "https://sdvxindex.com/s/2325/3/",
+        "started_at_kst": "2026-10-24T03:31:44.142439+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:31:48.448292+09:00",
+        "timings": {
+          "collection_seconds": 4.259398
+        },
+        "elapsed_seconds": 4.307853,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2325-exh/error.log"
+      }
+    },
+    {
+      "chart_key": "2351-mxm",
+      "integer_level": 17,
+      "shard": 2,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2351-mxm",
+        "shard": 2,
+        "source_url": "https://sdvxindex.com/s/2351/5/",
+        "started_at_kst": "2026-10-24T03:32:43.085242+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:32:47.763358+09:00",
+        "timings": {
+          "collection_seconds": 3.937947
+        },
+        "elapsed_seconds": 4.680181,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 126, in calibrate\n    else:\n          \nAssertionError: (4459, '???')\n",
+        "error_log": "corpus/charts/2351-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "2355-exh",
+      "integer_level": 17,
+      "shard": 2,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2355-exh",
+        "shard": 2,
+        "source_url": "https://sdvxindex.com/s/2355/3/",
+        "started_at_kst": "2026-10-24T03:32:47.772357+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:32:52.368135+09:00",
+        "timings": {
+          "collection_seconds": 4.548501
+        },
+        "elapsed_seconds": 4.598766,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2355-exh/error.log"
+      }
+    },
+    {
+      "chart_key": "2396-exh",
+      "integer_level": 17,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2396-exh",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/2396/3/",
+        "started_at_kst": "2026-10-24T03:32:48.086273+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:32:54.004270+09:00",
+        "timings": {
+          "collection_seconds": 2.921028,
+          "calibration_and_composite_seconds": 0.61974,
+          "button_extract_seconds": 0.072569,
+          "button_validation_seconds": 0.063735,
+          "button_timing_and_save_seconds": 0.036577,
+          "knob_transcription_and_validation_seconds": 2.112059
+        },
+        "elapsed_seconds": 5.920909,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 272, in transcribe\n    value['quarter_beat'] = round(q, 8)\nAssertionError\n",
+        "error_log": "corpus/charts/2396-exh/error.log"
+      }
+    },
+    {
+      "chart_key": "0348-xcd",
+      "integer_level": 18,
+      "shard": 2,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "0348-xcd",
+        "shard": 2,
+        "source_url": "https://sdvxindex.com/s/348/4/",
+        "started_at_kst": "2026-10-24T03:35:18.099434+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:35:20.652703+09:00",
+        "timings": {
+          "collection_seconds": 2.514571
+        },
+        "elapsed_seconds": 2.555367,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 52, in calibrate\n    # Tempo changes may draw a major-colored grid line without a printed bar\n               ^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/0348-xcd/error.log"
+      }
+    },
+    {
+      "chart_key": "0731-exh",
+      "integer_level": 18,
+      "shard": 1,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "0731-exh",
+        "shard": 1,
+        "source_url": "https://sdvxindex.com/s/731/3/",
+        "started_at_kst": "2026-10-24T03:37:34.656640+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:37:37.721188+09:00",
+        "timings": {
+          "collection_seconds": 3.003306
+        },
+        "elapsed_seconds": 3.067054,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/0731-exh/error.log"
+      }
+    },
+    {
+      "chart_key": "1038-mxm",
+      "integer_level": 18,
+      "shard": 1,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "1038-mxm",
+        "shard": 1,
+        "source_url": "https://sdvxindex.com/s/1038/5/",
+        "started_at_kst": "2026-10-24T03:39:49.512823+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:39:52.645457+09:00",
+        "timings": {
+          "collection_seconds": 3.083958
+        },
+        "elapsed_seconds": 3.134551,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 52, in calibrate\n    # Tempo changes may draw a major-colored grid line without a printed bar\n               ^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/1038-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "1062-mxm",
+      "integer_level": 18,
+      "shard": 1,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "1062-mxm",
+        "shard": 1,
+        "source_url": "https://sdvxindex.com/s/1062/5/",
+        "started_at_kst": "2026-10-24T03:40:05.793486+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:40:09.043641+09:00",
+        "timings": {
+          "collection_seconds": 3.183052
+        },
+        "elapsed_seconds": 3.253769,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/1062-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "1374-mxm",
+      "integer_level": 18,
+      "shard": 2,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "1374-mxm",
+        "shard": 2,
+        "source_url": "https://sdvxindex.com/s/1374/5/",
+        "started_at_kst": "2026-10-24T03:44:46.258886+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:44:49.178770+09:00",
+        "timings": {
+          "collection_seconds": 2.873084
+        },
+        "elapsed_seconds": 2.922681,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/1374-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "1485-mxm",
+      "integer_level": 18,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "1485-mxm",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/1485/5/",
+        "started_at_kst": "2026-10-24T03:46:08.836554+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:46:12.372506+09:00",
+        "timings": {
+          "collection_seconds": 3.485977
+        },
+        "elapsed_seconds": 3.537904,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/1485-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "1580-exh",
+      "integer_level": 18,
+      "shard": 2,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "1580-exh",
+        "shard": 2,
+        "source_url": "https://sdvxindex.com/s/1580/3/",
+        "started_at_kst": "2026-10-24T03:47:36.071214+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:47:39.745153+09:00",
+        "timings": {
+          "collection_seconds": 3.575265
+        },
+        "elapsed_seconds": 3.67588,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/1580-exh/error.log"
+      }
+    },
+    {
+      "chart_key": "1713-mxm",
+      "integer_level": 18,
+      "shard": 1,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "1713-mxm",
+        "shard": 1,
+        "source_url": "https://sdvxindex.com/s/1713/5/",
+        "started_at_kst": "2026-10-24T03:49:23.078788+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:49:26.031496+09:00",
+        "timings": {
+          "collection_seconds": 2.891444
+        },
+        "elapsed_seconds": 2.953983,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/1713-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "1788-mxm",
+      "integer_level": 18,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "1788-mxm",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/1788/5/",
+        "started_at_kst": "2026-10-24T03:50:34.158533+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:50:37.184031+09:00",
+        "timings": {
+          "collection_seconds": 2.969251
+        },
+        "elapsed_seconds": 3.027889,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/1788-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "1800-mxm",
+      "integer_level": 18,
+      "shard": 1,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "1800-mxm",
+        "shard": 1,
+        "source_url": "https://sdvxindex.com/s/1800/5/",
+        "started_at_kst": "2026-10-24T03:50:38.320725+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:50:41.531492+09:00",
+        "timings": {
+          "collection_seconds": 2.450795
+        },
+        "elapsed_seconds": 3.21388,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 126, in calibrate\n    else:\n          \nAssertionError: (1342, '?50')\n",
+        "error_log": "corpus/charts/1800-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "1888-exh",
+      "integer_level": 18,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "1888-exh",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/1888/3/",
+        "started_at_kst": "2026-10-24T03:51:52.596041+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:51:55.739809+09:00",
+        "timings": {
+          "collection_seconds": 3.09044
+        },
+        "elapsed_seconds": 3.14606,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/1888-exh/error.log"
+      }
+    },
+    {
+      "chart_key": "1955-mxm",
+      "integer_level": 18,
+      "shard": 2,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "1955-mxm",
+        "shard": 2,
+        "source_url": "https://sdvxindex.com/s/1955/5/",
+        "started_at_kst": "2026-10-24T03:53:38.707041+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:53:41.460357+09:00",
+        "timings": {
+          "collection_seconds": 2.697114
+        },
+        "elapsed_seconds": 2.754757,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/1955-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "1956-mxm",
+      "integer_level": 18,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "1956-mxm",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/1956/5/",
+        "started_at_kst": "2026-10-24T03:53:05.705651+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:53:07.990013+09:00",
+        "timings": {
+          "collection_seconds": 2.244076
+        },
+        "elapsed_seconds": 2.28732,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/1956-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "2002-mxm",
+      "integer_level": 18,
+      "shard": 1,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2002-mxm",
+        "shard": 1,
+        "source_url": "https://sdvxindex.com/s/2002/5/",
+        "started_at_kst": "2026-10-24T03:53:44.484636+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:53:47.568077+09:00",
+        "timings": {
+          "collection_seconds": 3.0442
+        },
+        "elapsed_seconds": 3.085634,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2002-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "2046-mxm",
+      "integer_level": 18,
+      "shard": 2,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2046-mxm",
+        "shard": 2,
+        "source_url": "https://sdvxindex.com/s/2046/5/",
+        "started_at_kst": "2026-10-24T03:55:09.018999+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:55:12.739026+09:00",
+        "timings": {
+          "collection_seconds": 3.661777
+        },
+        "elapsed_seconds": 3.722003,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2046-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "2081-mxm",
+      "integer_level": 18,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2081-mxm",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/2081/5/",
+        "started_at_kst": "2026-10-24T03:55:19.986691+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:55:23.273821+09:00",
+        "timings": {
+          "collection_seconds": 3.228407
+        },
+        "elapsed_seconds": 3.289062,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2081-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "2107-mxm",
+      "integer_level": 18,
+      "shard": 2,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2107-mxm",
+        "shard": 2,
+        "source_url": "https://sdvxindex.com/s/2107/5/",
+        "started_at_kst": "2026-10-24T03:56:16.964474+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:56:19.748182+09:00",
+        "timings": {
+          "collection_seconds": 2.736153
+        },
+        "elapsed_seconds": 2.785823,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2107-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "2115-mxm",
+      "integer_level": 18,
+      "shard": 1,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2115-mxm",
+        "shard": 1,
+        "source_url": "https://sdvxindex.com/s/2115/5/",
+        "started_at_kst": "2026-10-24T03:55:43.280597+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:55:51.577709+09:00",
+        "timings": {
+          "collection_seconds": 3.028859,
+          "calibration_and_composite_seconds": 0.878022,
+          "button_extract_seconds": 0.135606,
+          "button_validation_seconds": 0.102513,
+          "button_timing_and_save_seconds": 0.04499,
+          "knob_transcription_and_validation_seconds": 3.986864
+        },
+        "elapsed_seconds": 8.299088,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 272, in transcribe\n    value['quarter_beat'] = round(q, 8)\nAssertionError\n",
+        "error_log": "corpus/charts/2115-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "2120-mxm",
+      "integer_level": 18,
+      "shard": 2,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2120-mxm",
+        "shard": 2,
+        "source_url": "https://sdvxindex.com/s/2120/5/",
+        "started_at_kst": "2026-10-24T03:56:40.441242+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:56:46.071413+09:00",
+        "timings": {
+          "collection_seconds": 2.622213,
+          "calibration_and_composite_seconds": 0.91354,
+          "button_extract_seconds": 0.126012,
+          "button_validation_seconds": 0.093088,
+          "button_timing_and_save_seconds": 0.053766,
+          "knob_transcription_and_validation_seconds": 1.739333
+        },
+        "elapsed_seconds": 5.631285,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 272, in transcribe\n    value['quarter_beat'] = round(q, 8)\nAssertionError\n",
+        "error_log": "corpus/charts/2120-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "2145-mxm",
+      "integer_level": 18,
+      "shard": 2,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2145-mxm",
+        "shard": 2,
+        "source_url": "https://sdvxindex.com/s/2145/5/",
+        "started_at_kst": "2026-10-24T03:57:21.680581+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:57:27.757882+09:00",
+        "timings": {
+          "collection_seconds": 2.473419,
+          "calibration_and_composite_seconds": 0.666856,
+          "button_extract_seconds": 0.084114,
+          "button_validation_seconds": 0.062807,
+          "button_timing_and_save_seconds": 0.024809,
+          "knob_transcription_and_validation_seconds": 2.653406
+        },
+        "elapsed_seconds": 6.078778,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 272, in transcribe\n    value['quarter_beat'] = round(q, 8)\nAssertionError\n",
+        "error_log": "corpus/charts/2145-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "2198-exh",
+      "integer_level": 18,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2198-exh",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/2198/3/",
+        "started_at_kst": "2026-10-24T03:58:01.192991+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:58:04.681183+09:00",
+        "timings": {
+          "collection_seconds": 3.434327
+        },
+        "elapsed_seconds": 3.491265,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2198-exh/error.log"
+      }
+    },
+    {
+      "chart_key": "2206-mxm",
+      "integer_level": 18,
+      "shard": 2,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2206-mxm",
+        "shard": 2,
+        "source_url": "https://sdvxindex.com/s/2206/5/",
+        "started_at_kst": "2026-10-24T03:58:22.670381+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:58:25.354352+09:00",
+        "timings": {
+          "collection_seconds": 2.638124
+        },
+        "elapsed_seconds": 2.68623,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2206-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "2257-mxm",
+      "integer_level": 18,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2257-mxm",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/2257/5/",
+        "started_at_kst": "2026-10-24T03:58:48.477161+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:58:52.341825+09:00",
+        "timings": {
+          "collection_seconds": 3.826415
+        },
+        "elapsed_seconds": 3.866498,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2257-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "2261-mxm",
+      "integer_level": 18,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2261-mxm",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/2261/5/",
+        "started_at_kst": "2026-10-24T03:58:52.349737+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:58:57.306416+09:00",
+        "timings": {
+          "collection_seconds": 2.767511,
+          "calibration_and_composite_seconds": 0.836658,
+          "button_extract_seconds": 0.100132,
+          "button_validation_seconds": 0.071362,
+          "button_timing_and_save_seconds": 0.044581,
+          "knob_transcription_and_validation_seconds": 1.076899
+        },
+        "elapsed_seconds": 4.958646,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 272, in transcribe\n    value['quarter_beat'] = round(q, 8)\nAssertionError\n",
+        "error_log": "corpus/charts/2261-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "2271-mxm",
+      "integer_level": 18,
+      "shard": 2,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2271-mxm",
+        "shard": 2,
+        "source_url": "https://sdvxindex.com/s/2271/5/",
+        "started_at_kst": "2026-10-24T03:59:15.628914+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:59:18.686531+09:00",
+        "timings": {
+          "collection_seconds": 2.469379
+        },
+        "elapsed_seconds": 3.059584,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 126, in calibrate\n    else:\n          \nAssertionError: (671, '?6?')\n",
+        "error_log": "corpus/charts/2271-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "2313-mxm",
+      "integer_level": 18,
+      "shard": 1,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2313-mxm",
+        "shard": 1,
+        "source_url": "https://sdvxindex.com/s/2313/5/",
+        "started_at_kst": "2026-10-24T03:59:19.061180+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:59:21.641796+09:00",
+        "timings": {
+          "collection_seconds": 2.130642
+        },
+        "elapsed_seconds": 2.583404,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 126, in calibrate\n    else:\n          \nAssertionError: (1462, '?47')\n",
+        "error_log": "corpus/charts/2313-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "2318-mxm",
+      "integer_level": 18,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2318-mxm",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/2318/5/",
+        "started_at_kst": "2026-10-24T03:59:51.776938+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:59:57.627742+09:00",
+        "timings": {
+          "collection_seconds": 2.785846,
+          "calibration_and_composite_seconds": 0.858904,
+          "button_extract_seconds": 0.118545,
+          "button_validation_seconds": 0.098313,
+          "button_timing_and_save_seconds": 0.075699,
+          "knob_transcription_and_validation_seconds": 1.840644
+        },
+        "elapsed_seconds": 5.853257,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 272, in transcribe\n    value['quarter_beat'] = round(q, 8)\nAssertionError\n",
+        "error_log": "corpus/charts/2318-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "2332-mxm",
+      "integer_level": 18,
+      "shard": 1,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2332-mxm",
+        "shard": 1,
+        "source_url": "https://sdvxindex.com/s/2332/5/",
+        "started_at_kst": "2026-10-24T03:59:27.479793+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:59:31.309154+09:00",
+        "timings": {
+          "collection_seconds": 3.384113
+        },
+        "elapsed_seconds": 3.832128,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 126, in calibrate\n    else:\n          \nAssertionError: (9116, '8?')\n",
+        "error_log": "corpus/charts/2332-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "2384-mxm",
+      "integer_level": 18,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2384-mxm",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/2384/5/",
+        "started_at_kst": "2026-10-24T04:00:47.952593+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:00:54.749775+09:00",
+        "timings": {
+          "collection_seconds": 2.824598,
+          "calibration_and_composite_seconds": 1.051017,
+          "button_extract_seconds": 0.153081,
+          "button_validation_seconds": 0.117932,
+          "button_timing_and_save_seconds": 0.076213,
+          "knob_transcription_and_validation_seconds": 2.463833
+        },
+        "elapsed_seconds": 6.799683,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 272, in transcribe\n    value['quarter_beat'] = round(q, 8)\nAssertionError\n",
+        "error_log": "corpus/charts/2384-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "2416-mxm",
+      "integer_level": 18,
+      "shard": 2,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2416-mxm",
+        "shard": 2,
+        "source_url": "https://sdvxindex.com/s/2416/5/",
+        "started_at_kst": "2026-10-24T04:01:41.297724+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:01:43.684381+09:00",
+        "timings": {
+          "collection_seconds": 2.332917
+        },
+        "elapsed_seconds": 2.389682,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2416-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "0221-vvd",
+      "integer_level": 19,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "0221-vvd",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/221/4/",
+        "started_at_kst": "2026-10-24T04:01:55.869887+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:01:58.681390+09:00",
+        "timings": {
+          "collection_seconds": 2.766877
+        },
+        "elapsed_seconds": 2.813106,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/0221-vvd/error.log"
+      }
+    },
+    {
+      "chart_key": "0376-hvn",
+      "integer_level": 19,
+      "shard": 2,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "0376-hvn",
+        "shard": 2,
+        "source_url": "https://sdvxindex.com/s/376/4/",
+        "started_at_kst": "2026-10-24T04:02:22.763649+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:02:25.862731+09:00",
+        "timings": {
+          "collection_seconds": 3.039463
+        },
+        "elapsed_seconds": 3.102477,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/0376-hvn/error.log"
+      }
+    },
+    {
+      "chart_key": "0610-xcd",
+      "integer_level": 19,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "0610-xcd",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/610/4/",
+        "started_at_kst": "2026-10-24T04:02:37.945464+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:02:40.205964+09:00",
+        "timings": {
+          "collection_seconds": 2.203418
+        },
+        "elapsed_seconds": 2.263082,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/0610-xcd/error.log"
+      }
+    },
+    {
+      "chart_key": "0836-xcd",
+      "integer_level": 19,
+      "shard": 2,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "0836-xcd",
+        "shard": 2,
+        "source_url": "https://sdvxindex.com/s/836/4/",
+        "started_at_kst": "2026-10-24T04:03:37.168864+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:03:40.139605+09:00",
+        "timings": {
+          "collection_seconds": 2.934388
+        },
+        "elapsed_seconds": 2.973711,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 55, in calibrate\n    # numbered row below before accepting the resulting consecutive measure map.\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/0836-xcd/error.log"
+      }
+    },
+    {
+      "chart_key": "0914-grv",
+      "integer_level": 19,
+      "shard": 1,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "0914-grv",
+        "shard": 1,
+        "source_url": "https://sdvxindex.com/s/914/4/",
+        "started_at_kst": "2026-10-24T04:02:52.619212+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:02:56.155353+09:00",
+        "timings": {
+          "collection_seconds": 3.495599
+        },
+        "elapsed_seconds": 3.538514,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/0914-grv/error.log"
+      }
+    },
+    {
+      "chart_key": "1547-mxm",
+      "integer_level": 19,
+      "shard": 2,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "1547-mxm",
+        "shard": 2,
+        "source_url": "https://sdvxindex.com/s/1547/5/",
+        "started_at_kst": "2026-10-24T04:05:03.381173+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:05:07.254603+09:00",
+        "timings": {
+          "collection_seconds": 3.82109
+        },
+        "elapsed_seconds": 3.876084,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/1547-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "1702-mxm",
+      "integer_level": 19,
+      "shard": 1,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "1702-mxm",
+        "shard": 1,
+        "source_url": "https://sdvxindex.com/s/1702/5/",
+        "started_at_kst": "2026-10-24T04:04:53.601427+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:04:57.297314+09:00",
+        "timings": {
+          "collection_seconds": 3.651459
+        },
+        "elapsed_seconds": 3.698367,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/1702-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "2151-mxm",
+      "integer_level": 19,
+      "shard": 1,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2151-mxm",
+        "shard": 1,
+        "source_url": "https://sdvxindex.com/s/2151/5/",
+        "started_at_kst": "2026-10-24T04:07:15.197205+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:07:19.236398+09:00",
+        "timings": {
+          "collection_seconds": 3.972176
+        },
+        "elapsed_seconds": 4.041717,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2151-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "2188-mxm",
+      "integer_level": 19,
+      "shard": 2,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2188-mxm",
+        "shard": 2,
+        "source_url": "https://sdvxindex.com/s/2188/5/",
+        "started_at_kst": "2026-10-24T04:09:04.302876+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:09:08.196694+09:00",
+        "timings": {
+          "collection_seconds": 3.846746
+        },
+        "elapsed_seconds": 3.896476,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2188-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "2226-mxm",
+      "integer_level": 19,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2226-mxm",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/2226/5/",
+        "started_at_kst": "2026-10-24T04:08:50.513868+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:08:58.691040+09:00",
+        "timings": {
+          "collection_seconds": 3.461567,
+          "calibration_and_composite_seconds": 0.946836,
+          "button_extract_seconds": 0.154201,
+          "button_validation_seconds": 0.117125,
+          "button_timing_and_save_seconds": 0.058602,
+          "knob_transcription_and_validation_seconds": 3.324649
+        },
+        "elapsed_seconds": 8.179849,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 272, in transcribe\n    value['quarter_beat'] = round(q, 8)\nAssertionError\n",
+        "error_log": "corpus/charts/2226-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "2254-mxm",
+      "integer_level": 19,
+      "shard": 1,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2254-mxm",
+        "shard": 1,
+        "source_url": "https://sdvxindex.com/s/2254/5/",
+        "started_at_kst": "2026-10-24T04:08:13.407591+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:08:20.484866+09:00",
+        "timings": {
+          "collection_seconds": 3.982615,
+          "calibration_and_composite_seconds": 0.746895,
+          "button_extract_seconds": 0.101552,
+          "button_validation_seconds": 0.079551,
+          "button_timing_and_save_seconds": 0.050237,
+          "knob_transcription_and_validation_seconds": 2.034252
+        },
+        "elapsed_seconds": 7.079523,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 272, in transcribe\n    value['quarter_beat'] = round(q, 8)\nAssertionError\n",
+        "error_log": "corpus/charts/2254-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "2255-mxm",
+      "integer_level": 19,
+      "shard": 2,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2255-mxm",
+        "shard": 2,
+        "source_url": "https://sdvxindex.com/s/2255/5/",
+        "started_at_kst": "2026-10-24T04:09:27.929175+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:09:35.513365+09:00",
+        "timings": {
+          "collection_seconds": 3.288331,
+          "calibration_and_composite_seconds": 1.052721,
+          "button_extract_seconds": 0.138781,
+          "button_validation_seconds": 0.111368,
+          "button_timing_and_save_seconds": 0.080137,
+          "knob_transcription_and_validation_seconds": 2.548626
+        },
+        "elapsed_seconds": 7.586781,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 272, in transcribe\n    value['quarter_beat'] = round(q, 8)\nAssertionError\n",
+        "error_log": "corpus/charts/2255-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "2264-mxm",
+      "integer_level": 19,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2264-mxm",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/2264/5/",
+        "started_at_kst": "2026-10-24T04:09:21.183736+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:09:26.397092+09:00",
+        "timings": {
+          "collection_seconds": 2.088923,
+          "calibration_and_composite_seconds": 0.857861,
+          "button_extract_seconds": 0.120991,
+          "button_validation_seconds": 0.107106,
+          "button_timing_and_save_seconds": 0.090645,
+          "knob_transcription_and_validation_seconds": 1.882754
+        },
+        "elapsed_seconds": 5.216594,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 272, in transcribe\n    value['quarter_beat'] = round(q, 8)\nAssertionError\n",
+        "error_log": "corpus/charts/2264-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "2323-mxm",
+      "integer_level": 19,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2323-mxm",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/2323/5/",
+        "started_at_kst": "2026-10-24T04:09:31.934583+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:09:35.030796+09:00",
+        "timings": {
+          "collection_seconds": 3.031096
+        },
+        "elapsed_seconds": 3.099656,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2323-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "2325-mxm",
+      "integer_level": 19,
+      "shard": 2,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2325-mxm",
+        "shard": 2,
+        "source_url": "https://sdvxindex.com/s/2325/5/",
+        "started_at_kst": "2026-10-24T04:09:55.730110+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:09:59.502463+09:00",
+        "timings": {
+          "collection_seconds": 3.725146
+        },
+        "elapsed_seconds": 3.775102,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2325-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "2355-mxm",
+      "integer_level": 19,
+      "shard": 1,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2355-mxm",
+        "shard": 1,
+        "source_url": "https://sdvxindex.com/s/2355/5/",
+        "started_at_kst": "2026-10-24T04:09:07.485173+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:09:10.961487+09:00",
+        "timings": {
+          "collection_seconds": 3.405444
+        },
+        "elapsed_seconds": 3.477979,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 171, in transcribe\n    tempos.sort(key=lambda t: t['absolute_beat'])\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 81, in calibrate\n    assert nodes and nodes[0] == y\n               ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2355-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "2396-mxm",
+      "integer_level": 19,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2396-mxm",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/2396/5/",
+        "started_at_kst": "2026-10-24T04:10:13.206154+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:10:18.252084+09:00",
+        "timings": {
+          "collection_seconds": 2.162879,
+          "calibration_and_composite_seconds": 0.688259,
+          "button_extract_seconds": 0.111629,
+          "button_validation_seconds": 0.092854,
+          "button_timing_and_save_seconds": 0.033744,
+          "knob_transcription_and_validation_seconds": 1.867269
+        },
+        "elapsed_seconds": 5.047924,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 272, in transcribe\n    value['quarter_beat'] = round(q, 8)\nAssertionError\n",
+        "error_log": "corpus/charts/2396-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "2415-mxm",
+      "integer_level": 19,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2415-mxm",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/2415/5/",
+        "started_at_kst": "2026-10-24T04:10:30.272849+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:10:36.643840+09:00",
+        "timings": {
+          "collection_seconds": 2.527177,
+          "calibration_and_composite_seconds": 0.745107,
+          "button_extract_seconds": 0.131863,
+          "button_validation_seconds": 0.085373,
+          "button_timing_and_save_seconds": 0.063853,
+          "knob_transcription_and_validation_seconds": 2.702849
+        },
+        "elapsed_seconds": 6.373794,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 282, in process_chart\n    collection_start = perf_counter()\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 272, in transcribe\n    value['quarter_beat'] = round(q, 8)\nAssertionError\n",
+        "error_log": "corpus/charts/2415-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "2253-mxm",
+      "integer_level": 20,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2253-mxm",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/2253/5/",
+        "started_at_kst": "2026-10-24T03:14:51.218698+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:15:01.342952+09:00",
+        "timings": {
+          "collection_seconds": 4.384265,
+          "calibration_and_composite_seconds": 1.157239,
+          "button_extract_seconds": 0.152707,
+          "button_validation_seconds": 0.128505,
+          "button_timing_and_save_seconds": 0.097068,
+          "knob_transcription_and_validation_seconds": 4.099066
+        },
+        "elapsed_seconds": 10.126906,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2253-mxm/error.log"
+      }
+    },
+    {
+      "chart_key": "2406-mxm",
+      "integer_level": 20,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2406-mxm",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/2406/5/",
+        "started_at_kst": "2026-10-24T03:15:19.711558+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T03:15:26.588494+09:00",
+        "timings": {
+          "collection_seconds": 2.774632,
+          "calibration_and_composite_seconds": 1.060531,
+          "button_extract_seconds": 0.131712,
+          "button_validation_seconds": 0.090928,
+          "button_timing_and_save_seconds": 0.084265,
+          "knob_transcription_and_validation_seconds": 2.638148
+        },
+        "elapsed_seconds": 6.879031,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2406-mxm/error.log"
+      }
+    }
+  ]
+}

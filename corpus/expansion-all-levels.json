@@ -1,0 +1,33 @@
+{
+  "status": "extended",
+  "songs": 2320,
+  "previous_charts": 1922,
+  "added_charts": 6736,
+  "total_charts": 8658,
+  "counts_by_level": {
+    "1": 25,
+    "2": 102,
+    "3": 268,
+    "4": 413,
+    "5": 619,
+    "6": 697,
+    "7": 253,
+    "8": 171,
+    "9": 200,
+    "10": 354,
+    "11": 431,
+    "12": 608,
+    "13": 713,
+    "14": 563,
+    "15": 567,
+    "16": 752,
+    "17": 859,
+    "18": 793,
+    "19": 234,
+    "20": 36
+  },
+  "existing_entries_unchanged": true,
+  "catalog_sha256": "e864dcbc7d0c413ba1a572af9fbc98ed176885b5db23be6114d087c6183aab39",
+  "backup": "corpus/history/before-all-levels-2026-10-25T052013.258799_0900",
+  "created_at_kst": "2026-10-25T05:20:13.476142+09:00"
+}

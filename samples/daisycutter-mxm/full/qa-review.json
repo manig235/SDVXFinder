@@ -1,0 +1,25 @@
+{
+  "reviewer": "Codex subagent daisycutter",
+  "reviewed_date": "2026-10-24",
+  "scope": "all source/reconstruction comparison pages 1–4, measures 1–96",
+  "result": "No obvious missing raster phrase or displaced bar boundary detected. Source opacity, fills, and chips hidden under reconstructed FX rendering differ cosmetically. Original raster retained.",
+  "review_status": "agent_visual_review_complete_user_review_pending",
+  "files": [
+    {
+      "path": "full/qa-page-1.png",
+      "sha256": "18a73b730919158a7ec69aa089bb97d346457b2b633dcf6bd098c9c2cc2ba3f9"
+    },
+    {
+      "path": "full/qa-page-2.png",
+      "sha256": "21c770f1174adfcf0dd7ea5fd8783873fe8ab91a4e2818ca1f79007bf22aba4e"
+    },
+    {
+      "path": "full/qa-page-3.png",
+      "sha256": "c26cd6866eaeb74c5d37c8086f91c756b8d9121849c633e52ab18659e84333e1"
+    },
+    {
+      "path": "full/qa-page-4.png",
+      "sha256": "25d11fe5b4e4d818703f594da6f0784ae21b3bec4861c94085b4cd6d98e92ab8"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0",
+  "created_at_kst": "2026-10-24T03:00:19.501370+09:00",
+  "catalog_url": "https://sdvxindex.com/songsv1.4.7.json",
+  "catalog_sha256": "e864dcbc7d0c413ba1a572af9fbc98ed176885b5db23be6114d087c6183aab39",
+  "scope": "all chart difficulties with floor(source level) in [1..20]",
+  "source_level_semantics": "Unmodified catalog value; integer part selects level stratum.",
+  "shard_count": 3,
+  "total_charts": 3,
+  "counts_by_level": {
+    "1": 25,
+    "2": 102,
+    "3": 268,
+    "4": 413,
+    "5": 619,
+    "6": 697,
+    "7": 253,
+    "8": 171,
+    "9": 200,
+    "10": 354,
+    "11": 431,
+    "12": 608,
+    "13": 713,
+    "14": 563,
+    "15": 567,
+    "16": 752,
+    "17": 859,
+    "18": 793,
+    "19": 234,
+    "20": 36
+  },
+  "reused_existing": [
+    "0381-xcd",
+    "1043-mxm",
+    "1103-mxm",
+    "1260-mxm",
+    "1364-mxm",
+    "1389-mxm",
+    "1663-mxm",
+    "2060-mxm",
+    "2157-mxm",
+    "2229-mxm",
+    "2316-mxm",
+    "0636-ult",
+    "1361-mxm",
+    "2085-mxm"
+  ],
+  "existing_reuse_rejected": [
+    {
+      "chart_key": "1889-mxm",
+      "path": "samples/bloomin-mxm/full/chart-full.json",
+      "reason": "Missing existing validation or metrics"
+    }
+  ],
+  "charts": [
+    {
+      "chart_key": "0010-nov",
+      "songid": "0010",
+      "title": "It's over",
+      "artist": "ゆよゆっぺ feat.めらみぽっぷ",
+      "type": "novice",
+      "difficulty": "NOV",
+      "level": 1,
+      "integer_level": 1,
+      "source_url": "https://sdvxindex.com/s/10/1/",
+      "metadata_url": "https://sdvxindex.com/song-data/0010xa.json",
+      "sample_dir": "corpus/charts/0010-nov",
+      "chart_json": "corpus/charts/0010-nov/full/chart-full.json",
+      "validation_json": "corpus/charts/0010-nov/validation.json",
+      "metrics_json": "corpus/charts/0010-nov/metrics.json",
+      "source_reported_counts": {
+        "chip_count": 87,
+        "hold_count": 232,
+        "tsumami_count": 192,
+        "max_chain": 511
+      },
+      "shard": 0
+    },
+    {
+      "chart_key": "0007-exh",
+      "songid": "0007",
+      "title": "good high school",
+      "artist": "baker",
+      "type": "exhaust",
+      "difficulty": "EXH",
+      "level": 8,
+      "integer_level": 8,
+      "source_url": "https://sdvxindex.com/s/7/3/",
+      "metadata_url": "https://sdvxindex.com/song-data/0007xa.json",
+      "sample_dir": "corpus/charts/0007-exh",
+      "chart_json": "corpus/charts/0007-exh/full/chart-full.json",
+      "validation_json": "corpus/charts/0007-exh/validation.json",
+      "metrics_json": "corpus/charts/0007-exh/metrics.json",
+      "source_reported_counts": {
+        "chip_count": 255,
+        "hold_count": 146,
+        "tsumami_count": 555,
+        "max_chain": 956
+      },
+      "shard": 1
+    },
+    {
+      "chart_key": "0019-inf",
+      "songid": "0019",
+      "title": "「月風魔伝」龍骨鬼戦 yks Remix",
+      "artist": "yuukiss",
+      "type": "infinite",
+      "difficulty": "INF",
+      "level": 16,
+      "integer_level": 16,
+      "source_url": "https://sdvxindex.com/s/19/4/",
+      "metadata_url": "https://sdvxindex.com/song-data/0019xa.json",
+      "sample_dir": "corpus/charts/0019-inf",
+      "chart_json": "corpus/charts/0019-inf/full/chart-full.json",
+      "validation_json": "corpus/charts/0019-inf/validation.json",
+      "metrics_json": "corpus/charts/0019-inf/metrics.json",
+      "source_reported_counts": {
+        "chip_count": 142,
+        "hold_count": 214,
+        "tsumami_count": 1888,
+        "max_chain": 2244
+      },
+      "shard": 2
+    }
+  ],
+  "revision": 3,
+  "updated_at_kst": "2026-10-25T05:20:13.292316+09:00",
+  "revision_history": [
+    {
+      "revision": 1,
+      "manifest": "corpus/manifest-17-19.json",
+      "sha256": "eb7acbf38de469617a6525c7845ad6aa67814758f3d73c7375f7db7758b66cde",
+      "total_charts": 1886
+    },
+    {
+      "revision": 2,
+      "added_level": 20,
+      "added_charts": 36,
+      "updated_at_kst": "2026-10-24T03:10:36.806133+09:00"
+    },
+    {
+      "revision": 3,
+      "added_charts": 6736,
+      "scope": "all levels 1..20",
+      "updated_at_kst": "2026-10-25T05:20:13.294318+09:00",
+      "prior_manifest": "corpus/history/before-all-levels-2026-10-25T052013.258799_0900/manifest.json"
+    }
+  ],
+  "expansion": {
+    "added_levels": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "added_charts": 6736,
+    "catalog_song_count": 2320,
+    "prior_manifest": "corpus/history/before-all-levels-2026-10-25T052013.258799_0900/manifest.json",
+    "prior_manifest_sha256": "71ba5f4706c112494112bfdd0553ed1cc46630ba05eeca2bc4ec1f8e2e8a0bf7"
+  }
+}

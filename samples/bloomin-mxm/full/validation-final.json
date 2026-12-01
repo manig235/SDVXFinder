@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "chart_sha256": "ca12e6e518fde67cd6007df59a44a8a8949593041ea802b6a0cfd874bcbd139e",
+  "checks": 12188,
+  "errors": [],
+  "component_validation_files": [
+    "buttons-validation.json",
+    "knobs-validation.json",
+    "workload-validation.json"
+  ],
+  "independent_audit_statuses": {
+    "audit-001-080.json": {
+      "fixed": 1,
+      "mitigated": 1
+    },
+    "audit-081-135.json": {
+      "fixed_in_final_candidate_rechecked": 2,
+      "mitigated_for_storage": 1
+    }
+  },
+  "ambiguities_retained": 8,
+  "human_review_status": "pending_user",
+  "difficulty_prediction_accuracy": "not_evaluated"
+}

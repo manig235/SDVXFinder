@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "checks": [
+    "real structural match and side-by-side preview",
+    "dated, attributed feedback with source SHA",
+    "classification dispute excludes recommendation",
+    "failed play changes target and speed bound",
+    "useful feedback preserves reference pair and affects ranking",
+    "stable play retires candidate; historical failure does not override it",
+    "profiles isolate feedback and results",
+    "backup merge is idempotent",
+    "reload persistence",
+    "390px mobile layout"
+  ],
+  "page_errors": []
+}

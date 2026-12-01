@@ -1,0 +1,87 @@
+{
+  "retrieved_at_kst": "2026-10-24T02:45:26.141019+09:00",
+  "metadata_url": "https://sdvxindex.com/song-data/2060xa.json",
+  "chart_url": "https://sdvxindex.com/s/2060/5/",
+  "files": [
+    {
+      "file": "lane.png",
+      "url": "https://sdvxindexasset.com/img/2060_ruijounokarma_meto/2060_ruijounokarma_meto_5m_xl_layers/lane.png",
+      "bytes": 52570,
+      "size": [
+        151,
+        17483
+      ],
+      "sha256": "26bcb188769aab9edf1adfc149fa05e6219192c6941f44595278f86e73b959c5"
+    },
+    {
+      "file": "holds_normal.png",
+      "url": "https://sdvxindexasset.com/img/2060_ruijounokarma_meto/2060_ruijounokarma_meto_5m_xl_layers/holds_normal.png",
+      "bytes": 49218,
+      "size": [
+        151,
+        17483
+      ],
+      "sha256": "93659c5bb2de385044e128d78b40f41eba01ca5e469e8017d4b03b1831d41856"
+    },
+    {
+      "file": "laser_left_normal.png",
+      "url": "https://sdvxindexasset.com/img/2060_ruijounokarma_meto/2060_ruijounokarma_meto_5m_xl_layers/laser_left_normal.png",
+      "bytes": 115020,
+      "size": [
+        151,
+        17483
+      ],
+      "sha256": "ecffed0c5c1a6353e03f3c66693d8083ce7d9bdc629bd93ce01ac1ea9aad649b"
+    },
+    {
+      "file": "laser_left_icon_normal.png",
+      "url": "https://sdvxindexasset.com/img/2060_ruijounokarma_meto/2060_ruijounokarma_meto_5m_xl_layers/laser_left_icon_normal.png",
+      "bytes": 54766,
+      "size": [
+        151,
+        17483
+      ],
+      "sha256": "a7b865d140293eb17322a42543e8f58e0ff95fb0784e45f3cfe21b05f6f2ad52"
+    },
+    {
+      "file": "laser_right_normal.png",
+      "url": "https://sdvxindexasset.com/img/2060_ruijounokarma_meto/2060_ruijounokarma_meto_5m_xl_layers/laser_right_normal.png",
+      "bytes": 113769,
+      "size": [
+        151,
+        17483
+      ],
+      "sha256": "ffa881d6b0835ef9760c0f3a4d09695e5cafc48195bfb6021e14949c8ad33f13"
+    },
+    {
+      "file": "laser_right_icon_normal.png",
+      "url": "https://sdvxindexasset.com/img/2060_ruijounokarma_meto/2060_ruijounokarma_meto_5m_xl_layers/laser_right_icon_normal.png",
+      "bytes": 55131,
+      "size": [
+        151,
+        17483
+      ],
+      "sha256": "afcd8d891a638d1f82a455db3008eaf93ef9142884f7524337a6e425b7e3d5f1"
+    },
+    {
+      "file": "text_normal.png",
+      "url": "https://sdvxindexasset.com/img/2060_ruijounokarma_meto/2060_ruijounokarma_meto_5m_xl_layers/text_normal.png",
+      "bytes": 48824,
+      "size": [
+        151,
+        17483
+      ],
+      "sha256": "28b74eff9919591f586045a488d75fa85ed9d800eb07219df7663174bfdb466d"
+    },
+    {
+      "file": "buttons_normal.png",
+      "url": "https://sdvxindexasset.com/img/2060_ruijounokarma_meto/2060_ruijounokarma_meto_5m_xl_layers/buttons_normal.png",
+      "bytes": 55257,
+      "size": [
+        151,
+        17483
+      ],
+      "sha256": "55adbe5d696ab2c30785128e5c4aba85b3fb9879fe3f3574ad94205d5deebda8"
+    }
+  ]
+}

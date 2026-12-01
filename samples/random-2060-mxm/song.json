@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "id": "random-2060-mxm",
+  "title": "累乗のカルマ",
+  "artist": "めと（Metomate）",
+  "difficulty": "MXM",
+  "difficulty_type": "maximum",
+  "level": 18.3,
+  "integer_part_of_source_level": 18,
+  "bpm": "178",
+  "source_url": "https://sdvxindex.com/s/2060/5/",
+  "metadata_url": "https://sdvxindex.com/song-data/2060xa.json",
+  "retrieved_date": "2026-10-24",
+  "review_status": "pending_user",
+  "source_reported_counts": {
+    "chip_count": 697,
+    "hold_count": 766,
+    "tsumami_count": 724,
+    "max_chain": 2187
+  },
+  "count_semantics": "hold_count and tsumami_count are chain contributions, not physical objects."
+}

@@ -1,0 +1,2077 @@
+{
+  "engine_versions": {
+    "tokenizer": "1.0.1",
+    "index": "1.0.0"
+  },
+  "query": {
+    "chart_key": "1177-mxm",
+    "song": "Last Resort",
+    "difficulty": "MXM",
+    "level": 19.4,
+    "start": {
+      "measure": 5,
+      "beat_offset": 0.0,
+      "quarter_beat": 16.0,
+      "seconds_from_chart_start": 3.8095238095238093
+    },
+    "end": {
+      "measure": 5,
+      "beat_offset": 3.0,
+      "quarter_beat": 19.0,
+      "seconds_from_chart_start": 4.523809523809524
+    },
+    "range_semantics": "[start,end) new inputs; hold releases at end included",
+    "source_url": "https://sdvxindex.com/s/1177/5/",
+    "review_status": "pending_user",
+    "source_chart_sha256": "82c90233f03271076e5dbfc50c394c0a6fd20a8fb576cfb53d38f5b3fab0fd7e",
+    "source_chart_path": "corpus\\charts\\1177-mxm\\full\\chart-full.json",
+    "initial_held": [],
+    "button_points": [
+      {
+        "q": 16.0,
+        "seconds": 3.80952381,
+        "chips": [
+          "FX-R"
+        ],
+        "starts": [],
+        "ends": [],
+        "refs": [
+          "chips:chip-full-0016"
+        ],
+        "before": [],
+        "after": [],
+        "new": [
+          "FX-R"
+        ]
+      },
+      {
+        "q": 16.333333,
+        "seconds": 3.88888881,
+        "chips": [
+          "BT-D"
+        ],
+        "starts": [],
+        "ends": [],
+        "refs": [
+          "chips:chip-full-0017"
+        ],
+        "before": [],
+        "after": [],
+        "new": [
+          "BT-D"
+        ]
+      },
+      {
+        "q": 16.666667,
+        "seconds": 3.96825405,
+        "chips": [
+          "BT-C"
+        ],
+        "starts": [],
+        "ends": [],
+        "refs": [
+          "chips:chip-full-0018"
+        ],
+        "before": [],
+        "after": [],
+        "new": [
+          "BT-C"
+        ]
+      },
+      {
+        "q": 17.0,
+        "seconds": 4.04761905,
+        "chips": [
+          "FX-R"
+        ],
+        "starts": [],
+        "ends": [],
+        "refs": [
+          "chips:chip-full-0019"
+        ],
+        "before": [],
+        "after": [],
+        "new": [
+          "FX-R"
+        ]
+      },
+      {
+        "q": 17.333333,
+        "seconds": 4.12698405,
+        "chips": [
+          "BT-D"
+        ],
+        "starts": [],
+        "ends": [],
+        "refs": [
+          "chips:chip-full-0020"
+        ],
+        "before": [],
+        "after": [],
+        "new": [
+          "BT-D"
+        ]
+      },
+      {
+        "q": 17.666667,
+        "seconds": 4.20634929,
+        "chips": [
+          "BT-C"
+        ],
+        "starts": [],
+        "ends": [],
+        "refs": [
+          "chips:chip-full-0021"
+        ],
+        "before": [],
+        "after": [],
+        "new": [
+          "BT-C"
+        ]
+      },
+      {
+        "q": 18.0,
+        "seconds": 4.28571429,
+        "chips": [
+          "FX-R"
+        ],
+        "starts": [],
+        "ends": [],
+        "refs": [
+          "chips:chip-full-0022"
+        ],
+        "before": [],
+        "after": [],
+        "new": [
+          "FX-R"
+        ]
+      },
+      {
+        "q": 18.333333,
+        "seconds": 4.36507929,
+        "chips": [
+          "BT-D"
+        ],
+        "starts": [],
+        "ends": [],
+        "refs": [
+          "chips:chip-full-0023"
+        ],
+        "before": [],
+        "after": [],
+        "new": [
+          "BT-D"
+        ]
+      },
+      {
+        "q": 18.666667,
+        "seconds": 4.44444452,
+        "chips": [
+          "BT-C"
+        ],
+        "starts": [],
+        "ends": [],
+        "refs": [
+          "chips:chip-full-0024"
+        ],
+        "before": [],
+        "after": [],
+        "new": [
+          "BT-C"
+        ]
+      }
+    ],
+    "source_event_ids": [
+      "chips:chip-full-0016",
+      "chips:chip-full-0017",
+      "chips:chip-full-0018",
+      "chips:chip-full-0019",
+      "chips:chip-full-0020",
+      "chips:chip-full-0021",
+      "chips:chip-full-0022",
+      "chips:chip-full-0023",
+      "chips:chip-full-0024",
+      "knob_connections:knob-connection-0001",
+      "knob_moves:move-0003",
+      "knob_paths:knob-path-0007"
+    ],
+    "source_events": {
+      "chips:chip-full-0016": {
+        "id": "chip-full-0016",
+        "kind": "chip",
+        "lane": "FX-R",
+        "measure": 5,
+        "beat_offset": 0,
+        "absolute_beat": 16.0,
+        "source_bbox": [
+          76,
+          17996,
+          95,
+          17999
+        ],
+        "source_event_y": 17999,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-FX-R-17999",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 16.0,
+        "seconds_from_chart_start": 3.80952381
+      },
+      "chips:chip-full-0017": {
+        "id": "chip-full-0017",
+        "kind": "chip",
+        "lane": "BT-D",
+        "measure": 5,
+        "beat_offset": 0.333333,
+        "absolute_beat": 16.33333333,
+        "source_bbox": [
+          86,
+          17984,
+          95,
+          17987
+        ],
+        "source_event_y": 17987,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-D-17987",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 16.333333,
+        "seconds_from_chart_start": 3.88888881
+      },
+      "chips:chip-full-0018": {
+        "id": "chip-full-0018",
+        "kind": "chip",
+        "lane": "BT-C",
+        "measure": 5,
+        "beat_offset": 0.666667,
+        "absolute_beat": 16.66666667,
+        "source_bbox": [
+          76,
+          17972,
+          85,
+          17975
+        ],
+        "source_event_y": 17975,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-C-17975",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 16.666667,
+        "seconds_from_chart_start": 3.96825405
+      },
+      "chips:chip-full-0019": {
+        "id": "chip-full-0019",
+        "kind": "chip",
+        "lane": "FX-R",
+        "measure": 5,
+        "beat_offset": 1.0,
+        "absolute_beat": 17.0,
+        "source_bbox": [
+          76,
+          17960,
+          95,
+          17963
+        ],
+        "source_event_y": 17963,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-FX-R-17963",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 17.0,
+        "seconds_from_chart_start": 4.04761905
+      },
+      "chips:chip-full-0020": {
+        "id": "chip-full-0020",
+        "kind": "chip",
+        "lane": "BT-D",
+        "measure": 5,
+        "beat_offset": 1.333333,
+        "absolute_beat": 17.33333333,
+        "source_bbox": [
+          86,
+          17948,
+          95,
+          17951
+        ],
+        "source_event_y": 17951,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-D-17951",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 17.333333,
+        "seconds_from_chart_start": 4.12698405
+      },
+      "chips:chip-full-0021": {
+        "id": "chip-full-0021",
+        "kind": "chip",
+        "lane": "BT-C",
+        "measure": 5,
+        "beat_offset": 1.666667,
+        "absolute_beat": 17.66666667,
+        "source_bbox": [
+          76,
+          17936,
+          85,
+          17939
+        ],
+        "source_event_y": 17939,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-C-17939",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 17.666667,
+        "seconds_from_chart_start": 4.20634929
+      },
+      "chips:chip-full-0022": {
+        "id": "chip-full-0022",
+        "kind": "chip",
+        "lane": "FX-R",
+        "measure": 5,
+        "beat_offset": 2.0,
+        "absolute_beat": 18.0,
+        "source_bbox": [
+          76,
+          17924,
+          95,
+          17927
+        ],
+        "source_event_y": 17927,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-FX-R-17927",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 18.0,
+        "seconds_from_chart_start": 4.28571429
+      },
+      "chips:chip-full-0023": {
+        "id": "chip-full-0023",
+        "kind": "chip",
+        "lane": "BT-D",
+        "measure": 5,
+        "beat_offset": 2.333333,
+        "absolute_beat": 18.33333333,
+        "source_bbox": [
+          86,
+          17912,
+          95,
+          17915
+        ],
+        "source_event_y": 17915,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-D-17915",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 18.333333,
+        "seconds_from_chart_start": 4.36507929
+      },
+      "chips:chip-full-0024": {
+        "id": "chip-full-0024",
+        "kind": "chip",
+        "lane": "BT-C",
+        "measure": 5,
+        "beat_offset": 2.666667,
+        "absolute_beat": 18.66666667,
+        "source_bbox": [
+          76,
+          17900,
+          85,
+          17903
+        ],
+        "source_event_y": 17903,
+        "source": {
+          "layer": "buttons_normal.png",
+          "raw_id": "raw-chips-00-BT-C-17903",
+          "column_id": 0,
+          "xcol": 48
+        },
+        "quality": {
+          "detection": "lane_color_rows_with_independent_sprite_template_check",
+          "event_anchor_uncertainty_px": 1
+        },
+        "review_status": "pending_user",
+        "quarter_beat": 18.666667,
+        "seconds_from_chart_start": 4.44444452
+      },
+      "knob_connections:knob-connection-0001": {
+        "id": "knob-connection-0001",
+        "knob": "left",
+        "start": {
+          "measure": 2,
+          "beat_offset": 0.0,
+          "position": 0.5,
+          "quarter_beat": 4.0,
+          "seconds_from_chart_start": 0.95238095
+        },
+        "end": {
+          "measure": 5,
+          "beat_offset": 3.0,
+          "position": 1.0,
+          "quarter_beat": 19.0,
+          "seconds_from_chart_start": 4.52380952
+        },
+        "path_ids": [
+          "knob-path-0001",
+          "knob-path-0003",
+          "knob-path-0005",
+          "knob-path-0007"
+        ],
+        "column_ids": [
+          0
+        ],
+        "slam_ids": [
+          "slam-0003",
+          "slam-0005",
+          "slam-0007"
+        ],
+        "review_status": "pending_user"
+      },
+      "knob_moves:move-0003": {
+        "id": "move-0003",
+        "kind": "move",
+        "knob": "left",
+        "start": {
+          "measure": 4,
+          "beat_offset": 3.986111,
+          "position": 0.0,
+          "quarter_beat": 15.986111,
+          "seconds_from_chart_start": 3.8062169
+        },
+        "end": {
+          "measure": 5,
+          "beat_offset": 3.0,
+          "position": 1.0,
+          "quarter_beat": 19.0,
+          "seconds_from_chart_start": 4.52380952
+        },
+        "direction": "right",
+        "path_id": "knob-path-0007",
+        "column_id": 0,
+        "review_status": "pending_user"
+      },
+      "knob_paths:knob-path-0007": {
+        "knob": "left",
+        "shape": "polyline",
+        "direction": "variable",
+        "points": [
+          {
+            "measure": 4,
+            "beat_offset": 0.0,
+            "position": 1.0,
+            "quarter_beat": 12.0,
+            "seconds_from_chart_start": 2.85714286
+          },
+          {
+            "measure": 4,
+            "beat_offset": 1.013889,
+            "position": 1.0,
+            "quarter_beat": 13.013889,
+            "seconds_from_chart_start": 3.098545
+          },
+          {
+            "measure": 4,
+            "beat_offset": 3.986111,
+            "position": 0.0,
+            "quarter_beat": 15.986111,
+            "seconds_from_chart_start": 3.8062169
+          },
+          {
+            "measure": 5,
+            "beat_offset": 3.0,
+            "position": 1.0,
+            "quarter_beat": 19.0,
+            "seconds_from_chart_start": 4.52380952
+          }
+        ],
+        "column_id": 0,
+        "source_y_range": [
+          17891,
+          18137
+        ],
+        "quality": {
+          "source_rows": 246,
+          "simplification_tolerance_px": 1.2,
+          "measured_max_horizontal_residual_px": 0.599078,
+          "raw_rendered_center_residual_px": 0.599078,
+          "corner_time_uncertainty_px": null,
+          "timing_note": "Horizontal simplification error does not imply a temporal error bound; direction changes use raw extrema plateaus.",
+          "reversal_evidence": [
+            {
+              "time": {
+                "measure": 4,
+                "beat_offset": 3.986111,
+                "quarter_beat": 15.986111,
+                "seconds_from_chart_start": 3.8062169
+              },
+              "plateau_start": {
+                "measure": 4,
+                "beat_offset": 3.930556,
+                "quarter_beat": 15.930556,
+                "seconds_from_chart_start": 3.79298952
+              },
+              "plateau_end": {
+                "measure": 5,
+                "beat_offset": 0.069444,
+                "quarter_beat": 16.069444,
+                "seconds_from_chart_start": 3.8260581
+              },
+              "position": 0.0,
+              "time_uncertainty_source_rows": 3.5,
+              "basis": "median_center_trace_extremum_plateau_prominence_2px"
+            }
+          ],
+          "start_continuation_fit": null,
+          "post_slam_onset_ambiguity": null,
+          "max_source_row_width_px": 10
+        },
+        "review_status": "pending_user",
+        "id": "knob-path-0007"
+      }
+    },
+    "measures": [
+      {
+        "measure": 5,
+        "beats_per_measure": 4.0,
+        "absolute_beat_start": 16.0,
+        "absolute_beat_end": 20.0,
+        "quarter_beat_start": 16.0,
+        "pixels_per_beat": 36,
+        "source_y": 17999,
+        "source_label": 5,
+        "meter_status": "printed_grid_inference"
+      }
+    ],
+    "tempo_context": [
+      {
+        "measure": 1,
+        "beat_offset": 0.0,
+        "absolute_beat": 0.0,
+        "bpm": 252,
+        "source_y": 18575,
+        "evidence": "printed_color_glyph_exact_match",
+        "quarter_beat": 0.0,
+        "seconds_from_chart_start": 0
+      }
+    ],
+    "provenance": {
+      "source_files": [
+        {
+          "path": "../source/buttons_normal.png",
+          "sha256": "32209dc9a99d9b15c034370ac528427911dcbe954dc853e2dbec0180cde48d74"
+        },
+        {
+          "path": "../source/holds_normal.png",
+          "sha256": "0b5dbe74232a7a8c18d96d48fe2ec40b7b6e278ba5b4f2f2f287f52859c0dc9b"
+        },
+        {
+          "path": "../source/lane.png",
+          "sha256": "933a75d1d2ea4343f5156d5540d4e8bfa9fac1d356aaf25430cf2b84081ce954"
+        },
+        {
+          "path": "../source/laser_left_icon_normal.png",
+          "sha256": "594eb409a51662a1bae7a25d5d2eff3e1c986e96dd164e96eea0c763ce3a6254"
+        },
+        {
+          "path": "../source/laser_left_normal.png",
+          "sha256": "ea174421c2270f57e8720e2cf45ad0ad673d799688455b4efc77ebcc5f972255"
+        },
+        {
+          "path": "../source/laser_right_icon_normal.png",
+          "sha256": "081dd47f1e7b0d9d5ae58ea7d0578e10e0fded0ef6b4e784661ab0ebbc690e78"
+        },
+        {
+          "path": "../source/laser_right_normal.png",
+          "sha256": "d2ab208b122964b9ed42e1cfb67f96dedeaa9cdb334d0947ff3fe2a57182687d"
+        },
+        {
+          "path": "../source/text_normal.png",
+          "sha256": "c5d72094dc0d8bc170af3f790adfa60a4a8c7d01afec3663a05d1b494fe7e0d9"
+        }
+      ],
+      "button_extractor": "samples/daisycutter-mxm/full/extract_buttons_full.py",
+      "button_extractor_sha256": "47b6a1df5bf8b1be1e6c02e1f851d1f22ba193a149686a0c4208a5c08fbf32d3",
+      "knob_extractor_reference_sha256": "16800c57f5a900e104ba1dcdafba100f2aef3e1faf22d8f1f8357cac0c307d3e"
+    },
+    "import_provenance": {
+      "manifest_entry": {
+        "chart_key": "1177-mxm",
+        "songid": "1177",
+        "title": "Last Resort",
+        "artist": "xi",
+        "type": "maximum",
+        "difficulty": "MXM",
+        "level": 19.4,
+        "integer_level": 19,
+        "source_url": "https://sdvxindex.com/s/1177/5/",
+        "metadata_url": "https://sdvxindex.com/song-data/1177xa.json",
+        "sample_dir": "corpus/charts/1177-mxm",
+        "chart_json": "corpus/charts/1177-mxm/full/chart-full.json",
+        "validation_json": "corpus/charts/1177-mxm/validation.json",
+        "metrics_json": "corpus/charts/1177-mxm/metrics.json",
+        "source_reported_counts": {
+          "chip_count": 1096,
+          "hold_count": 658,
+          "tsumami_count": 1228,
+          "max_chain": 2982
+        },
+        "shard": 0
+      },
+      "status": {
+        "schema_version": "1.0",
+        "chart_key": "1177-mxm",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/1177/5/",
+        "started_at_kst": "2026-10-24T04:03:51.758951+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "success",
+        "finished_at_kst": "2026-10-24T04:03:58.029129+09:00",
+        "chart_json": "corpus/charts/1177-mxm/full/chart-full.json",
+        "validation_json": "corpus/charts/1177-mxm/validation.json",
+        "metrics_json": "corpus/charts/1177-mxm/metrics.json",
+        "chart_sha256": "82c90233f03271076e5dbfc50c394c0a6fd20a8fb576cfb53d38f5b3fab0fd7e",
+        "validation_sha256": "7cb886e1cd55a16141dfd8bc5f78c2e53959cd72d621846eb68016ff64dcb490",
+        "metrics_sha256": "5ed506c1f42a7e2fbb552b71ef12c2b204b3d50de37a0de71c4a8324f20a0d12",
+        "timings": {
+          "collection_seconds": 3.009587,
+          "calibration_and_composite_seconds": 0.637598,
+          "button_extract_seconds": 0.091222,
+          "button_validation_seconds": 0.083699,
+          "button_timing_and_save_seconds": 0.076691,
+          "knob_transcription_and_validation_seconds": 2.153903,
+          "assembly_and_validation_seconds": 0.112142,
+          "total_seconds": 3.155266,
+          "feature_extraction_seconds": 0.099644,
+          "analysis_seconds": 3.255988,
+          "elapsed_seconds": 6.270407
+        },
+        "collection": {
+          "source_bytes": 649570,
+          "cached_images": 0,
+          "metadata_cache_reused": false
+        },
+        "summary": {
+          "chips": 1096,
+          "holds": 135,
+          "slams": 205,
+          "knob_paths": 148,
+          "knob_moves": 54,
+          "knob_connections": 56,
+          "rendered_measures": 129
+        },
+        "quality": {
+          "human_review": "pending",
+          "knob_issue_counts": {
+            "post_slam_motion_onset_ambiguous": 2
+          }
+        }
+      },
+      "status_path": "corpus\\status\\1177-mxm.json",
+      "validation": [
+        {
+          "path": "corpus\\charts\\1177-mxm\\validation.json",
+          "sha256": "7cb886e1cd55a16141dfd8bc5f78c2e53959cd72d621846eb68016ff64dcb490",
+          "review_status": "pending_user"
+        }
+      ],
+      "chart_path": "corpus\\charts\\1177-mxm\\full\\chart-full.json",
+      "source_chart_sha256": "82c90233f03271076e5dbfc50c394c0a6fd20a8fb576cfb53d38f5b3fab0fd7e",
+      "origin": "manifest_success",
+      "songid": "1177"
+    },
+    "source_issues": [
+      {
+        "kind": "post_slam_motion_onset_ambiguous",
+        "knob": "left",
+        "column_id": 0,
+        "measure": 124,
+        "beat_offset": 1.0,
+        "source_y_range": [
+          575,
+          821
+        ],
+        "detail": {
+          "slam_time": {
+            "measure": 124,
+            "beat_offset": 1.0,
+            "quarter_beat": 493.0,
+            "seconds_from_chart_start": 117.38095238
+          },
+          "interior_fit": {
+            "slope_position_per_pixel_y": 0.009716446124763706,
+            "through_y": 791,
+            "fit_residual_px": 0.3902898550724443,
+            "extrapolated_endpoint_error_px": 2.64362318840581,
+            "basis": "straight_interior_trace_extrapolated_to_slam_time"
+          },
+          "decision": "Measured geometry retained; actual pause versus renderer end-cap timing needs user review."
+        },
+        "quarter_beat": 493.0,
+        "seconds_from_chart_start": 117.38095238
+      },
+      {
+        "kind": "post_slam_motion_onset_ambiguous",
+        "knob": "right",
+        "column_id": 0,
+        "measure": 66,
+        "beat_offset": 3.0,
+        "source_y_range": [
+          8927,
+          9101
+        ],
+        "detail": {
+          "slam_time": {
+            "measure": 66,
+            "beat_offset": 3.0,
+            "quarter_beat": 263.0,
+            "seconds_from_chart_start": 62.61904762
+          },
+          "interior_fit": {
+            "slope_position_per_pixel_y": -0.007296786389413989,
+            "through_y": 9071,
+            "fit_residual_px": 0.1886956521739477,
+            "extrapolated_endpoint_error_px": 2.055652173912989,
+            "basis": "straight_interior_trace_extrapolated_to_slam_time"
+          },
+          "decision": "Measured geometry retained; actual pause versus renderer end-cap timing needs user review."
+        },
+        "quarter_beat": 263.0,
+        "seconds_from_chart_start": 62.61904762
+      },
+      "The final rendered measure has no following barline; its full meter is unconfirmed.",
+      "Raster-derived seconds are not synchronized to audio; stop events are unconfirmed.",
+      "Raster pixels per beat are measured from the printed grid and are not game scroll speed."
+    ],
+    "time_basis": {
+      "beat_unit": "quarter_note",
+      "meter": "printed_grid_inference",
+      "seconds_origin": "measure_1_start_not_audio_sync"
+    }
+  },
+  "options": {
+    "hold_mode": "strict",
+    "mirror": false,
+    "slower": true,
+    "speed_min": null,
+    "speed_max": null,
+    "allow_same_song": false,
+    "include_self": false,
+    "knob": "any",
+    "algorithm_beat_tolerance": 1e-05,
+    "source_times_quantized": false
+  },
+  "metrics": {
+    "generation": 2291,
+    "retrieval": "rarest_positional_gram",
+    "charts_decoded": 1504,
+    "candidate_positions": 3977,
+    "phrases_compared": 3953,
+    "identity_excluded_positions": 5,
+    "matches_before_limit": 1,
+    "elapsed_seconds": 28.704003
+  },
+  "results": [
+    {
+      "candidate": {
+        "chart_key": "1646-mxm",
+        "song": "Pure Ruby",
+        "difficulty": "MXM",
+        "level": 18.3,
+        "start": {
+          "measure": 48,
+          "beat_offset": 0.75,
+          "quarter_beat": 188.75,
+          "seconds_from_chart_start": 63.62359550561798
+        },
+        "end": {
+          "measure": 48,
+          "beat_offset": 3.0000022500022396,
+          "quarter_beat": 191.00000225000224,
+          "seconds_from_chart_start": 64.38202323033784
+        },
+        "range_semantics": "[start,end) new inputs; hold releases at end included",
+        "source_url": "https://sdvxindex.com/s/1646/5/",
+        "review_status": "pending_user",
+        "source_chart_sha256": "04d2ffe7d37210263d1e9f60e5a2c22b00ed15aa580931a011cbdaa731031068",
+        "source_chart_path": "corpus\\charts\\1646-mxm\\full\\chart-full.json",
+        "initial_held": [],
+        "button_points": [
+          {
+            "q": 188.75,
+            "seconds": 63.62359551,
+            "chips": [
+              "FX-R"
+            ],
+            "starts": [],
+            "ends": [],
+            "refs": [
+              "chips:chip-full-0432"
+            ],
+            "before": [],
+            "after": [],
+            "new": [
+              "FX-R"
+            ]
+          },
+          {
+            "q": 189.0,
+            "seconds": 63.70786517,
+            "chips": [
+              "BT-D"
+            ],
+            "starts": [],
+            "ends": [],
+            "refs": [
+              "chips:chip-full-0433"
+            ],
+            "before": [],
+            "after": [],
+            "new": [
+              "BT-D"
+            ]
+          },
+          {
+            "q": 189.25,
+            "seconds": 63.79213483,
+            "chips": [
+              "BT-C"
+            ],
+            "starts": [],
+            "ends": [],
+            "refs": [
+              "chips:chip-full-0434"
+            ],
+            "before": [],
+            "after": [],
+            "new": [
+              "BT-C"
+            ]
+          },
+          {
+            "q": 189.5,
+            "seconds": 63.87640449,
+            "chips": [
+              "FX-R"
+            ],
+            "starts": [],
+            "ends": [],
+            "refs": [
+              "chips:chip-full-0435"
+            ],
+            "before": [],
+            "after": [],
+            "new": [
+              "FX-R"
+            ]
+          },
+          {
+            "q": 189.75,
+            "seconds": 63.96067416,
+            "chips": [
+              "BT-D"
+            ],
+            "starts": [],
+            "ends": [],
+            "refs": [
+              "chips:chip-full-0436"
+            ],
+            "before": [],
+            "after": [],
+            "new": [
+              "BT-D"
+            ]
+          },
+          {
+            "q": 190.0,
+            "seconds": 64.04494382,
+            "chips": [
+              "BT-C"
+            ],
+            "starts": [],
+            "ends": [],
+            "refs": [
+              "chips:chip-full-0437"
+            ],
+            "before": [],
+            "after": [],
+            "new": [
+              "BT-C"
+            ]
+          },
+          {
+            "q": 190.25,
+            "seconds": 64.12921348,
+            "chips": [
+              "FX-R"
+            ],
+            "starts": [],
+            "ends": [],
+            "refs": [
+              "chips:chip-full-0438"
+            ],
+            "before": [],
+            "after": [],
+            "new": [
+              "FX-R"
+            ]
+          },
+          {
+            "q": 190.5,
+            "seconds": 64.21348315,
+            "chips": [
+              "BT-D"
+            ],
+            "starts": [],
+            "ends": [],
+            "refs": [
+              "chips:chip-full-0439"
+            ],
+            "before": [],
+            "after": [],
+            "new": [
+              "BT-D"
+            ]
+          },
+          {
+            "q": 190.75,
+            "seconds": 64.29775281,
+            "chips": [
+              "BT-C"
+            ],
+            "starts": [],
+            "ends": [],
+            "refs": [
+              "chips:chip-full-0440"
+            ],
+            "before": [],
+            "after": [],
+            "new": [
+              "BT-C"
+            ]
+          }
+        ],
+        "source_event_ids": [
+          "chips:chip-full-0432",
+          "chips:chip-full-0433",
+          "chips:chip-full-0434",
+          "chips:chip-full-0435",
+          "chips:chip-full-0436",
+          "chips:chip-full-0437",
+          "chips:chip-full-0438",
+          "chips:chip-full-0439",
+          "chips:chip-full-0440",
+          "knob_connections:knob-connection-0007",
+          "knob_paths:knob-path-0032",
+          "slams:slam-0041",
+          "slams:slam-0042",
+          "slams:slam-0043",
+          "slams:slam-0044"
+        ],
+        "source_events": {
+          "chips:chip-full-0432": {
+            "id": "chip-full-0432",
+            "kind": "chip",
+            "lane": "FX-R",
+            "measure": 48,
+            "beat_offset": 0.75,
+            "absolute_beat": 188.75,
+            "source_bbox": [
+              76,
+              8216,
+              95,
+              8219
+            ],
+            "source_event_y": 8219,
+            "source": {
+              "layer": "buttons_normal.png",
+              "raw_id": "raw-chips-00-FX-R-8219",
+              "column_id": 0,
+              "xcol": 48
+            },
+            "quality": {
+              "detection": "lane_color_rows_with_independent_sprite_template_check",
+              "event_anchor_uncertainty_px": 1
+            },
+            "review_status": "pending_user",
+            "quarter_beat": 188.75,
+            "seconds_from_chart_start": 63.62359551
+          },
+          "chips:chip-full-0433": {
+            "id": "chip-full-0433",
+            "kind": "chip",
+            "lane": "BT-D",
+            "measure": 48,
+            "beat_offset": 1.0,
+            "absolute_beat": 189.0,
+            "source_bbox": [
+              86,
+              8204,
+              95,
+              8207
+            ],
+            "source_event_y": 8207,
+            "source": {
+              "layer": "buttons_normal.png",
+              "raw_id": "raw-chips-00-BT-D-8207",
+              "column_id": 0,
+              "xcol": 48
+            },
+            "quality": {
+              "detection": "lane_color_rows_with_independent_sprite_template_check",
+              "event_anchor_uncertainty_px": 1
+            },
+            "review_status": "pending_user",
+            "quarter_beat": 189.0,
+            "seconds_from_chart_start": 63.70786517
+          },
+          "chips:chip-full-0434": {
+            "id": "chip-full-0434",
+            "kind": "chip",
+            "lane": "BT-C",
+            "measure": 48,
+            "beat_offset": 1.25,
+            "absolute_beat": 189.25,
+            "source_bbox": [
+              76,
+              8192,
+              85,
+              8195
+            ],
+            "source_event_y": 8195,
+            "source": {
+              "layer": "buttons_normal.png",
+              "raw_id": "raw-chips-00-BT-C-8195",
+              "column_id": 0,
+              "xcol": 48
+            },
+            "quality": {
+              "detection": "lane_color_rows_with_independent_sprite_template_check",
+              "event_anchor_uncertainty_px": 1
+            },
+            "review_status": "pending_user",
+            "quarter_beat": 189.25,
+            "seconds_from_chart_start": 63.79213483
+          },
+          "chips:chip-full-0435": {
+            "id": "chip-full-0435",
+            "kind": "chip",
+            "lane": "FX-R",
+            "measure": 48,
+            "beat_offset": 1.5,
+            "absolute_beat": 189.5,
+            "source_bbox": [
+              76,
+              8180,
+              95,
+              8183
+            ],
+            "source_event_y": 8183,
+            "source": {
+              "layer": "buttons_normal.png",
+              "raw_id": "raw-chips-00-FX-R-8183",
+              "column_id": 0,
+              "xcol": 48
+            },
+            "quality": {
+              "detection": "lane_color_rows_with_independent_sprite_template_check",
+              "event_anchor_uncertainty_px": 1
+            },
+            "review_status": "pending_user",
+            "quarter_beat": 189.5,
+            "seconds_from_chart_start": 63.87640449
+          },
+          "chips:chip-full-0436": {
+            "id": "chip-full-0436",
+            "kind": "chip",
+            "lane": "BT-D",
+            "measure": 48,
+            "beat_offset": 1.75,
+            "absolute_beat": 189.75,
+            "source_bbox": [
+              86,
+              8168,
+              95,
+              8171
+            ],
+            "source_event_y": 8171,
+            "source": {
+              "layer": "buttons_normal.png",
+              "raw_id": "raw-chips-00-BT-D-8171",
+              "column_id": 0,
+              "xcol": 48
+            },
+            "quality": {
+              "detection": "lane_color_rows_with_independent_sprite_template_check",
+              "event_anchor_uncertainty_px": 1
+            },
+            "review_status": "pending_user",
+            "quarter_beat": 189.75,
+            "seconds_from_chart_start": 63.96067416
+          },
+          "chips:chip-full-0437": {
+            "id": "chip-full-0437",
+            "kind": "chip",
+            "lane": "BT-C",
+            "measure": 48,
+            "beat_offset": 2.0,
+            "absolute_beat": 190.0,
+            "source_bbox": [
+              76,
+              8156,
+              85,
+              8159
+            ],
+            "source_event_y": 8159,
+            "source": {
+              "layer": "buttons_normal.png",
+              "raw_id": "raw-chips-00-BT-C-8159",
+              "column_id": 0,
+              "xcol": 48
+            },
+            "quality": {
+              "detection": "lane_color_rows_with_independent_sprite_template_check",
+              "event_anchor_uncertainty_px": 1
+            },
+            "review_status": "pending_user",
+            "quarter_beat": 190.0,
+            "seconds_from_chart_start": 64.04494382
+          },
+          "chips:chip-full-0438": {
+            "id": "chip-full-0438",
+            "kind": "chip",
+            "lane": "FX-R",
+            "measure": 48,
+            "beat_offset": 2.25,
+            "absolute_beat": 190.25,
+            "source_bbox": [
+              76,
+              8144,
+              95,
+              8147
+            ],
+            "source_event_y": 8147,
+            "source": {
+              "layer": "buttons_normal.png",
+              "raw_id": "raw-chips-00-FX-R-8147",
+              "column_id": 0,
+              "xcol": 48
+            },
+            "quality": {
+              "detection": "lane_color_rows_with_independent_sprite_template_check",
+              "event_anchor_uncertainty_px": 1
+            },
+            "review_status": "pending_user",
+            "quarter_beat": 190.25,
+            "seconds_from_chart_start": 64.12921348
+          },
+          "chips:chip-full-0439": {
+            "id": "chip-full-0439",
+            "kind": "chip",
+            "lane": "BT-D",
+            "measure": 48,
+            "beat_offset": 2.5,
+            "absolute_beat": 190.5,
+            "source_bbox": [
+              86,
+              8132,
+              95,
+              8135
+            ],
+            "source_event_y": 8135,
+            "source": {
+              "layer": "buttons_normal.png",
+              "raw_id": "raw-chips-00-BT-D-8135",
+              "column_id": 0,
+              "xcol": 48
+            },
+            "quality": {
+              "detection": "lane_color_rows_with_independent_sprite_template_check",
+              "event_anchor_uncertainty_px": 1
+            },
+            "review_status": "pending_user",
+            "quarter_beat": 190.5,
+            "seconds_from_chart_start": 64.21348315
+          },
+          "chips:chip-full-0440": {
+            "id": "chip-full-0440",
+            "kind": "chip",
+            "lane": "BT-C",
+            "measure": 48,
+            "beat_offset": 2.75,
+            "absolute_beat": 190.75,
+            "source_bbox": [
+              76,
+              8120,
+              85,
+              8123
+            ],
+            "source_event_y": 8123,
+            "source": {
+              "layer": "buttons_normal.png",
+              "raw_id": "raw-chips-00-BT-C-8123",
+              "column_id": 0,
+              "xcol": 48
+            },
+            "quality": {
+              "detection": "lane_color_rows_with_independent_sprite_template_check",
+              "event_anchor_uncertainty_px": 1
+            },
+            "review_status": "pending_user",
+            "quarter_beat": 190.75,
+            "seconds_from_chart_start": 64.29775281
+          },
+          "knob_connections:knob-connection-0007": {
+            "id": "knob-connection-0007",
+            "knob": "left",
+            "start": {
+              "measure": 48,
+              "beat_offset": 3.0,
+              "position": 0.5,
+              "quarter_beat": 191.0,
+              "seconds_from_chart_start": 64.38202247
+            },
+            "end": {
+              "measure": 48,
+              "beat_offset": 3.5,
+              "position": 0.5,
+              "quarter_beat": 191.5,
+              "seconds_from_chart_start": 64.5505618
+            },
+            "path_ids": [
+              "knob-path-0032"
+            ],
+            "column_ids": [
+              0
+            ],
+            "slam_ids": [],
+            "review_status": "pending_user"
+          },
+          "knob_paths:knob-path-0032": {
+            "knob": "left",
+            "shape": "stationary",
+            "direction": "stationary",
+            "points": [
+              {
+                "measure": 48,
+                "beat_offset": 3.0,
+                "position": 0.5,
+                "quarter_beat": 191.0,
+                "seconds_from_chart_start": 64.38202247
+              },
+              {
+                "measure": 48,
+                "beat_offset": 3.5,
+                "position": 0.5,
+                "quarter_beat": 191.5,
+                "seconds_from_chart_start": 64.5505618
+              }
+            ],
+            "column_id": 0,
+            "source_y_range": [
+              8087,
+              8105
+            ],
+            "quality": {
+              "source_rows": 18,
+              "simplification_tolerance_px": 1.2,
+              "measured_max_horizontal_residual_px": 0,
+              "raw_rendered_center_residual_px": 0,
+              "corner_time_uncertainty_px": null,
+              "timing_note": "Horizontal simplification error does not imply a temporal error bound; direction changes use raw extrema plateaus.",
+              "reversal_evidence": [],
+              "start_continuation_fit": null,
+              "post_slam_onset_ambiguity": null,
+              "max_source_row_width_px": 9
+            },
+            "review_status": "pending_user",
+            "id": "knob-path-0032"
+          },
+          "slams:slam-0041": {
+            "kind": "slam",
+            "knob": "left",
+            "measure": 48,
+            "beat_offset": 0.75,
+            "from_position": -0.375,
+            "to_position": 0.125,
+            "direction": "right",
+            "source_bbox": [
+              31,
+              8213,
+              63,
+              8219
+            ],
+            "column_id": 0,
+            "event_y": 8219,
+            "position_extents": [
+              -0.375,
+              0.125
+            ],
+            "quality": {
+              "time_uncertainty_px": 1,
+              "position_uncertainty_px": 1.25,
+              "direction_evidence": "after_trace",
+              "direction_score_margin_px": 23.0,
+              "before_position": null,
+              "after_position": 0.130435
+            },
+            "review_status": "pending_user",
+            "id": "slam-0041",
+            "quarter_beat": 188.75,
+            "seconds_from_chart_start": 63.62359551
+          },
+          "slams:slam-0042": {
+            "kind": "slam",
+            "knob": "left",
+            "measure": 48,
+            "beat_offset": 1.5,
+            "from_position": -0.25,
+            "to_position": 0.25,
+            "direction": "right",
+            "source_bbox": [
+              37,
+              8177,
+              68,
+              8183
+            ],
+            "column_id": 0,
+            "event_y": 8183,
+            "position_extents": [
+              -0.25,
+              0.25
+            ],
+            "quality": {
+              "time_uncertainty_px": 1,
+              "position_uncertainty_px": 1.25,
+              "direction_evidence": "after_trace",
+              "direction_score_margin_px": 22.0,
+              "before_position": null,
+              "after_position": 0.23913
+            },
+            "review_status": "pending_user",
+            "id": "slam-0042",
+            "quarter_beat": 189.5,
+            "seconds_from_chart_start": 63.87640449
+          },
+          "slams:slam-0043": {
+            "kind": "slam",
+            "knob": "left",
+            "measure": 48,
+            "beat_offset": 2.25,
+            "from_position": -0.125,
+            "to_position": 0.375,
+            "direction": "right",
+            "source_bbox": [
+              42,
+              8141,
+              74,
+              8147
+            ],
+            "column_id": 0,
+            "event_y": 8147,
+            "position_extents": [
+              -0.125,
+              0.375
+            ],
+            "quality": {
+              "time_uncertainty_px": 1,
+              "position_uncertainty_px": 1.25,
+              "direction_evidence": "after_trace",
+              "direction_score_margin_px": 22.5,
+              "before_position": null,
+              "after_position": 0.369565
+            },
+            "review_status": "pending_user",
+            "id": "slam-0043",
+            "quarter_beat": 190.25,
+            "seconds_from_chart_start": 64.12921348
+          },
+          "slams:slam-0044": {
+            "kind": "slam",
+            "knob": "left",
+            "measure": 48,
+            "beat_offset": 3.0,
+            "from_position": 0.0,
+            "to_position": 0.5,
+            "direction": "right",
+            "source_bbox": [
+              48,
+              8105,
+              80,
+              8111
+            ],
+            "column_id": 0,
+            "event_y": 8111,
+            "position_extents": [
+              0.0,
+              0.5
+            ],
+            "quality": {
+              "time_uncertainty_px": 1,
+              "position_uncertainty_px": 1.25,
+              "direction_evidence": "after_trace",
+              "direction_score_margin_px": 23.0,
+              "before_position": null,
+              "after_position": 0.5
+            },
+            "review_status": "pending_user",
+            "id": "slam-0044",
+            "quarter_beat": 191.0,
+            "seconds_from_chart_start": 64.38202247
+          }
+        },
+        "measures": [
+          {
+            "measure": 48,
+            "beats_per_measure": 4.0,
+            "absolute_beat_start": 188.0,
+            "absolute_beat_end": 192.0,
+            "quarter_beat_start": 188.0,
+            "pixels_per_beat": 48,
+            "source_y": 8255,
+            "source_label": 48,
+            "meter_status": "printed_grid_inference"
+          }
+        ],
+        "tempo_context": [
+          {
+            "measure": 1,
+            "beat_offset": 0.0,
+            "absolute_beat": 0.0,
+            "bpm": 178,
+            "source_y": 17279,
+            "evidence": "printed_color_glyph_exact_match",
+            "quarter_beat": 0.0,
+            "seconds_from_chart_start": 0
+          }
+        ],
+        "provenance": {
+          "source_files": [
+            {
+              "path": "../source/buttons_normal.png",
+              "sha256": "b0e3f869a33c393cdf14218a2f3bd89a7c35a0bcb72fd29ef4ed1ec2f375a2a9"
+            },
+            {
+              "path": "../source/holds_normal.png",
+              "sha256": "e8eca50b9b157b67507819647ccaf56a8204cd03bf063015c2803bdafb323f99"
+            },
+            {
+              "path": "../source/lane.png",
+              "sha256": "0efa7ec3b219844516fbe54e5a4d2abb682d9e31996bfd91058f4340d0e9aa0b"
+            },
+            {
+              "path": "../source/laser_left_icon_normal.png",
+              "sha256": "c84ba6c8b7fc0ca8c5d074142207d44728e4f77168c211fbe6e791edd83eb96d"
+            },
+            {
+              "path": "../source/laser_left_normal.png",
+              "sha256": "008115e670fe0fe18cbb34751ce535711fde02e512e7d3d5b86ea3cd0f180426"
+            },
+            {
+              "path": "../source/laser_right_icon_normal.png",
+              "sha256": "d08795eef5158043eb5a79d4e87d0de3270a260d1ce8efd5d600c68a32accf89"
+            },
+            {
+              "path": "../source/laser_right_normal.png",
+              "sha256": "b339f589016021ae1ee06f71bf36f1274ed951b2a4353f6d0b66b9e0194e3ca6"
+            },
+            {
+              "path": "../source/text_normal.png",
+              "sha256": "9301ec4c29833c0ac37013119259f8a6b08296067a416d40cec1f24368f24d7f"
+            }
+          ],
+          "button_extractor": "samples/daisycutter-mxm/full/extract_buttons_full.py",
+          "button_extractor_sha256": "47b6a1df5bf8b1be1e6c02e1f851d1f22ba193a149686a0c4208a5c08fbf32d3",
+          "knob_extractor_reference_sha256": "16800c57f5a900e104ba1dcdafba100f2aef3e1faf22d8f1f8357cac0c307d3e"
+        },
+        "import_provenance": {
+          "manifest_entry": {
+            "chart_key": "1646-mxm",
+            "songid": "1646",
+            "title": "Pure Ruby",
+            "artist": "SHIKI",
+            "type": "maximum",
+            "difficulty": "MXM",
+            "level": 18.3,
+            "integer_level": 18,
+            "source_url": "https://sdvxindex.com/s/1646/5/",
+            "metadata_url": "https://sdvxindex.com/song-data/1646xa.json",
+            "sample_dir": "corpus/charts/1646-mxm",
+            "chart_json": "corpus/charts/1646-mxm/full/chart-full.json",
+            "validation_json": "corpus/charts/1646-mxm/validation.json",
+            "metrics_json": "corpus/charts/1646-mxm/metrics.json",
+            "source_reported_counts": {
+              "chip_count": 921,
+              "hold_count": 470,
+              "tsumami_count": 798,
+              "max_chain": 2189
+            },
+            "shard": 2
+          },
+          "status": {
+            "schema_version": "1.0",
+            "chart_key": "1646-mxm",
+            "shard": 2,
+            "source_url": "https://sdvxindex.com/s/1646/5/",
+            "started_at_kst": "2026-10-24T03:49:01.010577+09:00",
+            "review_status": "pending_user",
+            "difficulty_prediction_validated": false,
+            "status": "success",
+            "finished_at_kst": "2026-10-24T03:49:06.228394+09:00",
+            "chart_json": "corpus/charts/1646-mxm/full/chart-full.json",
+            "validation_json": "corpus/charts/1646-mxm/validation.json",
+            "metrics_json": "corpus/charts/1646-mxm/metrics.json",
+            "chart_sha256": "04d2ffe7d37210263d1e9f60e5a2c22b00ed15aa580931a011cbdaa731031068",
+            "validation_sha256": "3a430497371339a81fa339ed96137155721ddd599677b8834b9adbd09dce86c5",
+            "metrics_sha256": "ee903871d591f1a88c2d0a59e3460b2d2d991e8448defd48881e1d5cd08d28a1",
+            "timings": {
+              "collection_seconds": 2.234578,
+              "calibration_and_composite_seconds": 0.837989,
+              "button_extract_seconds": 0.136426,
+              "button_validation_seconds": 0.102497,
+              "button_timing_and_save_seconds": 0.073708,
+              "knob_transcription_and_validation_seconds": 1.673898,
+              "assembly_and_validation_seconds": 0.100741,
+              "total_seconds": 2.925269,
+              "feature_extraction_seconds": 0.052394,
+              "analysis_seconds": 2.978378,
+              "elapsed_seconds": 5.217838
+            },
+            "collection": {
+              "source_bytes": 580672,
+              "cached_images": 0,
+              "metadata_cache_reused": false
+            },
+            "summary": {
+              "chips": 921,
+              "holds": 105,
+              "slams": 103,
+              "knob_paths": 60,
+              "knob_moves": 44,
+              "knob_connections": 33,
+              "rendered_measures": 90
+            },
+            "quality": {
+              "human_review": "pending",
+              "knob_issue_counts": {
+                "post_slam_motion_onset_ambiguous": 1
+              }
+            }
+          },
+          "status_path": "corpus\\status\\1646-mxm.json",
+          "validation": [
+            {
+              "path": "corpus\\charts\\1646-mxm\\validation.json",
+              "sha256": "3a430497371339a81fa339ed96137155721ddd599677b8834b9adbd09dce86c5",
+              "review_status": "pending_user"
+            }
+          ],
+          "chart_path": "corpus\\charts\\1646-mxm\\full\\chart-full.json",
+          "source_chart_sha256": "04d2ffe7d37210263d1e9f60e5a2c22b00ed15aa580931a011cbdaa731031068",
+          "origin": "manifest_success",
+          "songid": "1646"
+        },
+        "source_issues": [
+          {
+            "kind": "post_slam_motion_onset_ambiguous",
+            "knob": "right",
+            "column_id": 0,
+            "measure": 85,
+            "beat_offset": 3.0,
+            "source_y_range": [
+              959,
+              1001
+            ],
+            "detail": {
+              "slam_time": {
+                "measure": 85,
+                "beat_offset": 3.0,
+                "quarter_beat": 339.0,
+                "seconds_from_chart_start": 114.26966292
+              },
+              "interior_fit": {
+                "slope_position_per_pixel_y": 0.01197069943289225,
+                "through_y": 971,
+                "fit_residual_px": 0.37702898550726893,
+                "extrapolated_endpoint_error_px": 3.3614855072463463,
+                "basis": "straight_interior_trace_extrapolated_to_slam_time"
+              },
+              "decision": "Measured geometry retained; actual pause versus renderer end-cap timing needs user review."
+            },
+            "quarter_beat": 339.0,
+            "seconds_from_chart_start": 114.26966292
+          },
+          "The final rendered measure has no following barline; its full meter is unconfirmed.",
+          "Raster-derived seconds are not synchronized to audio; stop events are unconfirmed.",
+          "Raster pixels per beat are measured from the printed grid and are not game scroll speed."
+        ],
+        "time_basis": {
+          "beat_unit": "quarter_note",
+          "meter": "printed_grid_inference",
+          "seconds_origin": "measure_1_start_not_audio_sync"
+        }
+      },
+      "mirrored": false,
+      "structure": {
+        "input_sequence_match": true,
+        "hold_conditions_match": true,
+        "match_kind": "within_algorithm_tolerance",
+        "beat_scale_candidate_over_query": 0.7500007500007507,
+        "max_alignment_residual_query_beats": 3.000000003083869e-06,
+        "onset_residual_query_beats": [
+          0.0,
+          0.0,
+          -1.0000000010279564e-06,
+          -1.000000000916934e-06,
+          -1.0000000010279564e-06,
+          -2.0000000020559128e-06,
+          -2.000000001833868e-06,
+          -2.0000000020559128e-06,
+          -3.000000003083869e-06
+        ],
+        "transition_residual_query_beats": [
+          0.0,
+          0.0,
+          -1.0000000010279564e-06,
+          -1.000000000916934e-06,
+          -1.0000000010279564e-06,
+          -2.0000000020559128e-06,
+          -2.000000001833868e-06,
+          -2.0000000020559128e-06,
+          -3.000000003083869e-06
+        ],
+        "differences": []
+      },
+      "speed": {
+        "definition": "query_interval_seconds / candidate_interval_seconds; <1 is slower",
+        "precision_note": "ratios use stored source seconds; near-unity differences can reflect source rounding",
+        "relation": "all_input_intervals_slower",
+        "per_interval_rate_ratios": [
+          0.9417980326490357,
+          0.9418008806490535,
+          0.9417980326490305,
+          0.9417979208889232,
+          0.9418008806491383,
+          0.9417980326489458,
+          0.9417979208890026,
+          0.9418007619823887
+        ],
+        "min_rate_ratio": 0.9417979208889232,
+        "max_rate_ratio": 0.9418008806491383,
+        "median_rate_ratio": 0.9417980326490332,
+        "query": {
+          "new_input_intervals": [
+            {
+              "from_beat": 16.0,
+              "to_beat": 16.333333,
+              "beats": 0.33333299999999966,
+              "seconds": 0.07936500000000013
+            },
+            {
+              "from_beat": 16.333333,
+              "to_beat": 16.666667,
+              "beats": 0.3333340000000007,
+              "seconds": 0.07936524
+            },
+            {
+              "from_beat": 16.666667,
+              "to_beat": 17.0,
+              "beats": 0.33333299999999966,
+              "seconds": 0.07936499999999969
+            },
+            {
+              "from_beat": 17.0,
+              "to_beat": 17.333333,
+              "beats": 0.33333299999999966,
+              "seconds": 0.07936500000000013
+            },
+            {
+              "from_beat": 17.333333,
+              "to_beat": 17.666667,
+              "beats": 0.3333340000000007,
+              "seconds": 0.07936524000000045
+            },
+            {
+              "from_beat": 17.666667,
+              "to_beat": 18.0,
+              "beats": 0.33333299999999966,
+              "seconds": 0.07936499999999924
+            },
+            {
+              "from_beat": 18.0,
+              "to_beat": 18.333333,
+              "beats": 0.33333299999999966,
+              "seconds": 0.07936500000000013
+            },
+            {
+              "from_beat": 18.333333,
+              "to_beat": 18.666667,
+              "beats": 0.3333340000000007,
+              "seconds": 0.07936523000000051
+            }
+          ],
+          "same_lane_reinput_intervals": {
+            "FX-R": [
+              {
+                "from_beat": 16.0,
+                "to_beat": 17.0,
+                "seconds": 0.23809523999999982,
+                "beats": 1.0
+              },
+              {
+                "from_beat": 17.0,
+                "to_beat": 18.0,
+                "seconds": 0.23809523999999982,
+                "beats": 1.0
+              }
+            ],
+            "BT-D": [
+              {
+                "from_beat": 16.333333,
+                "to_beat": 17.333333,
+                "seconds": 0.23809523999999982,
+                "beats": 1.0
+              },
+              {
+                "from_beat": 17.333333,
+                "to_beat": 18.333333,
+                "seconds": 0.23809523999999982,
+                "beats": 1.0
+              }
+            ],
+            "BT-C": [
+              {
+                "from_beat": 16.666667,
+                "to_beat": 17.666667,
+                "seconds": 0.23809524000000026,
+                "beats": 1.0
+              },
+              {
+                "from_beat": 17.666667,
+                "to_beat": 18.666667,
+                "seconds": 0.23809522999999988,
+                "beats": 1.0
+              }
+            ]
+          },
+          "button_transition_intervals": [
+            {
+              "from_beat": 16.0,
+              "to_beat": 16.333333,
+              "beats": 0.33333299999999966,
+              "seconds": 0.07936500000000013
+            },
+            {
+              "from_beat": 16.333333,
+              "to_beat": 16.666667,
+              "beats": 0.3333340000000007,
+              "seconds": 0.07936524
+            },
+            {
+              "from_beat": 16.666667,
+              "to_beat": 17.0,
+              "beats": 0.33333299999999966,
+              "seconds": 0.07936499999999969
+            },
+            {
+              "from_beat": 17.0,
+              "to_beat": 17.333333,
+              "beats": 0.33333299999999966,
+              "seconds": 0.07936500000000013
+            },
+            {
+              "from_beat": 17.333333,
+              "to_beat": 17.666667,
+              "beats": 0.3333340000000007,
+              "seconds": 0.07936524000000045
+            },
+            {
+              "from_beat": 17.666667,
+              "to_beat": 18.0,
+              "beats": 0.33333299999999966,
+              "seconds": 0.07936499999999924
+            },
+            {
+              "from_beat": 18.0,
+              "to_beat": 18.333333,
+              "beats": 0.33333299999999966,
+              "seconds": 0.07936500000000013
+            },
+            {
+              "from_beat": 18.333333,
+              "to_beat": 18.666667,
+              "beats": 0.3333340000000007,
+              "seconds": 0.07936523000000051
+            }
+          ]
+        },
+        "candidate": {
+          "new_input_intervals": [
+            {
+              "from_beat": 188.75,
+              "to_beat": 189.0,
+              "beats": 0.25,
+              "seconds": 0.0842696599999968
+            },
+            {
+              "from_beat": 189.0,
+              "to_beat": 189.25,
+              "beats": 0.25,
+              "seconds": 0.08426966000000391
+            },
+            {
+              "from_beat": 189.25,
+              "to_beat": 189.5,
+              "beats": 0.25,
+              "seconds": 0.0842696599999968
+            },
+            {
+              "from_beat": 189.5,
+              "to_beat": 189.75,
+              "beats": 0.25,
+              "seconds": 0.08426967000000474
+            },
+            {
+              "from_beat": 189.75,
+              "to_beat": 190.0,
+              "beats": 0.25,
+              "seconds": 0.0842696599999968
+            },
+            {
+              "from_beat": 190.0,
+              "to_beat": 190.25,
+              "beats": 0.25,
+              "seconds": 0.08426966000000391
+            },
+            {
+              "from_beat": 190.25,
+              "to_beat": 190.5,
+              "beats": 0.25,
+              "seconds": 0.08426966999999763
+            },
+            {
+              "from_beat": 190.5,
+              "to_beat": 190.75,
+              "beats": 0.25,
+              "seconds": 0.08426966000000391
+            }
+          ],
+          "same_lane_reinput_intervals": {
+            "FX-R": [
+              {
+                "from_beat": 188.75,
+                "to_beat": 189.5,
+                "seconds": 0.2528089799999975,
+                "beats": 0.75
+              },
+              {
+                "from_beat": 189.5,
+                "to_beat": 190.25,
+                "seconds": 0.25280899000000545,
+                "beats": 0.75
+              }
+            ],
+            "BT-D": [
+              {
+                "from_beat": 189.0,
+                "to_beat": 189.75,
+                "seconds": 0.25280899000000545,
+                "beats": 0.75
+              },
+              {
+                "from_beat": 189.75,
+                "to_beat": 190.5,
+                "seconds": 0.25280898999999835,
+                "beats": 0.75
+              }
+            ],
+            "BT-C": [
+              {
+                "from_beat": 189.25,
+                "to_beat": 190.0,
+                "seconds": 0.25280898999999835,
+                "beats": 0.75
+              },
+              {
+                "from_beat": 190.0,
+                "to_beat": 190.75,
+                "seconds": 0.25280899000000545,
+                "beats": 0.75
+              }
+            ]
+          },
+          "button_transition_intervals": [
+            {
+              "from_beat": 188.75,
+              "to_beat": 189.0,
+              "beats": 0.25,
+              "seconds": 0.0842696599999968
+            },
+            {
+              "from_beat": 189.0,
+              "to_beat": 189.25,
+              "beats": 0.25,
+              "seconds": 0.08426966000000391
+            },
+            {
+              "from_beat": 189.25,
+              "to_beat": 189.5,
+              "beats": 0.25,
+              "seconds": 0.0842696599999968
+            },
+            {
+              "from_beat": 189.5,
+              "to_beat": 189.75,
+              "beats": 0.25,
+              "seconds": 0.08426967000000474
+            },
+            {
+              "from_beat": 189.75,
+              "to_beat": 190.0,
+              "beats": 0.25,
+              "seconds": 0.0842696599999968
+            },
+            {
+              "from_beat": 190.0,
+              "to_beat": 190.25,
+              "beats": 0.25,
+              "seconds": 0.08426966000000391
+            },
+            {
+              "from_beat": 190.25,
+              "to_beat": 190.5,
+              "beats": 0.25,
+              "seconds": 0.08426966999999763
+            },
+            {
+              "from_beat": 190.5,
+              "to_beat": 190.75,
+              "beats": 0.25,
+              "seconds": 0.08426966000000391
+            }
+          ]
+        }
+      },
+      "knob_context": {
+        "activity_match": false,
+        "candidate_additional_knob_activity": true,
+        "query": {
+          "active_intervals": [
+            [
+              "left",
+              0.0,
+              3.0
+            ]
+          ],
+          "slams": [],
+          "refs": [
+            "knob_connections:knob-connection-0001",
+            "knob_moves:move-0003",
+            "knob_paths:knob-path-0007"
+          ],
+          "representation": "original_chart_connections_and_events",
+          "activity_basis": "union_of_original_connections_paths_moves",
+          "path_similarity_implemented": false
+        },
+        "candidate": {
+          "active_intervals": [
+            [
+              "left",
+              2.25,
+              2.2500022500022396
+            ]
+          ],
+          "slams": [
+            [
+              "left",
+              0.0,
+              "right"
+            ],
+            [
+              "left",
+              0.75,
+              "right"
+            ],
+            [
+              "left",
+              1.5,
+              "right"
+            ],
+            [
+              "left",
+              2.25,
+              "right"
+            ]
+          ],
+          "refs": [
+            "knob_connections:knob-connection-0007",
+            "knob_paths:knob-path-0032",
+            "slams:slam-0041",
+            "slams:slam-0042",
+            "slams:slam-0043",
+            "slams:slam-0044"
+          ],
+          "representation": "original_chart_connections_and_events",
+          "activity_basis": "union_of_original_connections_paths_moves",
+          "path_similarity_implemented": false
+        },
+        "precision_scope": "connection activity and slam timestamps only; no path/direction similarity"
+      },
+      "practice_claim": "slower input intervals do not establish lower overall difficulty or practice efficacy"
+    }
+  ]
+}

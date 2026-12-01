@@ -1,0 +1,1221 @@
+{
+  "schema_version": "1.0",
+  "song": "Daisycutter",
+  "difficulty": "MXM",
+  "review_status": "raster_evidence_pending_human_review",
+  "primary_classification": "노브 중심 복합",
+  "secondary_features": [
+    "다수 직각 연쇄",
+    "양노브 곡선과 위치 교차",
+    "홀드·칩·노브 중첩",
+    "BT·FX 누적 동시치기",
+    "16분 트릴"
+  ],
+  "summary_ko": "버튼 칩 253개에 비해 노브 직각 이벤트가 442개로 많이 관측된다. 노브 경로와 홀드·칩이 겹치는 구간, 노브의 논리 L/R과 화면 위치가 다른 구간을 별도로 기록했다. 버튼만으로는 92마디 16분 C–B 트릴과 초반 누적 BT·FX 동시치기가 뚜렷하다.",
+  "statistics": {
+    "physical_objects": {
+      "chips": 253,
+      "holds": 59,
+      "slams": 442,
+      "knob_paths": 381,
+      "knob_moves": 279,
+      "knob_connections": 66,
+      "rendered_measures": 96,
+      "rendered_timeline_seconds": 120.621728,
+      "last_observed_action_seconds": 116.858639
+    },
+    "chip_lanes": {
+      "BT-A": 14,
+      "FX-L": 56,
+      "FX-R": 63,
+      "BT-B": 50,
+      "BT-C": 56,
+      "BT-D": 14
+    },
+    "hold_lanes": {
+      "BT-C": 12,
+      "BT-B": 12,
+      "BT-A": 3,
+      "BT-D": 3,
+      "FX-L": 15,
+      "FX-R": 14
+    },
+    "slam_knobs": {
+      "right": 220,
+      "left": 222
+    },
+    "peak_chip_measures": [
+      2,
+      4
+    ],
+    "peak_chips_per_measure": 18,
+    "peak_slam_measures": [
+      16
+    ],
+    "peak_slams_per_measure": 16,
+    "path_active_beats_by_knob": {
+      "left": 231.5,
+      "right": 224.5
+    },
+    "slam_display_dispositions": {
+      "absorb_into_diagonal": 50,
+      "short_diagonal": 351,
+      "retain_counter_slam": 41
+    }
+  },
+  "sections": [
+    {
+      "measures": [
+        2,
+        8
+      ],
+      "primary": "BT·FX 복합",
+      "secondary": [
+        "4분 동시치기 누적",
+        "BT 홀드와 누적 동시치기"
+      ],
+      "evidence": "2마디 A→AB→ABC→ABCD에 매 박 FX-L·R이 동시에 붙고, 4마디는 반대 순서로 확장된다. 6·8마디는 BT 홀드가 한 박씩 이동한다.",
+      "difficulty_inference": null
+    },
+    {
+      "measures": [
+        9,
+        9
+      ],
+      "primary": "노브·버튼 복합",
+      "secondary": [
+        "16분 C–B 트릴",
+        "16분 FX-R–L 트릴",
+        "좌노브 사선과 버튼 겹침"
+      ],
+      "evidence": "9마디 0.5~1.75박 C–B 6타, 2~2.75박 FX-R–L 4타. 같은 마디의 좌노브 경로가 버튼 구간에 걸친다.",
+      "difficulty_inference": null
+    },
+    {
+      "measures": [
+        55,
+        60
+      ],
+      "primary": "노브·버튼 전환 복합",
+      "secondary": [
+        "BT·FX 동시치기",
+        "16분 간격 직각 연결",
+        "동일 BT 16분 연타"
+      ],
+      "evidence": "55·57마디 3~3.75박에 0.25박 간격 직각 4개. 60마디 B 4연타와 C 4연타에 FX 칩·홀드가 연결된다.",
+      "difficulty_inference": null
+    },
+    {
+      "measures": [
+        61,
+        69
+      ],
+      "primary": "노브 중심 복합",
+      "secondary": [
+        "양노브 경로",
+        "BT-C·FX-L 홀드",
+        "노브 좌우 정체성과 화면 위치 분리"
+      ],
+      "evidence": "62·63마디 0~2박 BT-C와 FX-L 홀드가 지속되는 동안 양쪽 노브 이벤트가 등장한다. 화면상 교차만으로 필수 손배치를 단정하지 않는다.",
+      "difficulty_inference": null
+    },
+    {
+      "measures": [
+        78,
+        83
+      ],
+      "primary": "홀드·노브·버튼 복합",
+      "secondary": [
+        "홀드 중 단일 BT 반복",
+        "0.5·0.75박 간격",
+        "BT 칩과 직각 동시"
+      ],
+      "evidence": "78~79마디 BT-B·D 홀드 중 C 반복, 80~81마디 BT-A·C 홀드 중 B 반복. 82~83마디 양 FX 홀드 중 B/C와 양노브 이벤트가 이어진다.",
+      "difficulty_inference": null
+    },
+    {
+      "measures": [
+        92,
+        94
+      ],
+      "primary": "홀드·노브·버튼 복합",
+      "secondary": [
+        "16분 C–B 트릴",
+        "양 FX 홀드",
+        "양노브 곡선"
+      ],
+      "evidence": "92마디 전구간 0.25박 간격 C–B 트릴 16타와 FX-L·R 홀드가 겹친다. 93마디는 BT 홀드와 양노브 곡선으로 전환되고 94마디 첫 박 양노브 직각으로 끝난다.",
+      "difficulty_inference": null
+    }
+  ],
+  "per_measure": [
+    {
+      "measure": 1,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 0,
+      "left_path_active_beats": 0,
+      "right_path_active_beats": 0,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 2,
+      "chips": 18,
+      "bt_chips": 10,
+      "fx_chips": 8,
+      "hold_starts": 0,
+      "slams": 0,
+      "left_path_active_beats": 0,
+      "right_path_active_beats": 0,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 3,
+      "chips": 2,
+      "bt_chips": 0,
+      "fx_chips": 2,
+      "hold_starts": 0,
+      "slams": 2,
+      "left_path_active_beats": 3.5,
+      "right_path_active_beats": 3.0,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 4,
+      "chips": 18,
+      "bt_chips": 10,
+      "fx_chips": 8,
+      "hold_starts": 0,
+      "slams": 0,
+      "left_path_active_beats": 0,
+      "right_path_active_beats": 0,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 5,
+      "chips": 2,
+      "bt_chips": 0,
+      "fx_chips": 2,
+      "hold_starts": 0,
+      "slams": 9,
+      "left_path_active_beats": 2.75,
+      "right_path_active_beats": 3.5,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 6,
+      "chips": 14,
+      "bt_chips": 6,
+      "fx_chips": 8,
+      "hold_starts": 3,
+      "slams": 0,
+      "left_path_active_beats": 0,
+      "right_path_active_beats": 0,
+      "button_hold_active_beats_union": 3.0
+    },
+    {
+      "measure": 7,
+      "chips": 2,
+      "bt_chips": 0,
+      "fx_chips": 2,
+      "hold_starts": 0,
+      "slams": 2,
+      "left_path_active_beats": 3.0,
+      "right_path_active_beats": 3.5,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 8,
+      "chips": 14,
+      "bt_chips": 6,
+      "fx_chips": 8,
+      "hold_starts": 3,
+      "slams": 0,
+      "left_path_active_beats": 0,
+      "right_path_active_beats": 0,
+      "button_hold_active_beats_union": 3.0
+    },
+    {
+      "measure": 9,
+      "chips": 10,
+      "bt_chips": 6,
+      "fx_chips": 4,
+      "hold_starts": 0,
+      "slams": 4,
+      "left_path_active_beats": 3.0,
+      "right_path_active_beats": 0.5,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 10,
+      "chips": 8,
+      "bt_chips": 3,
+      "fx_chips": 5,
+      "hold_starts": 0,
+      "slams": 0,
+      "left_path_active_beats": 0,
+      "right_path_active_beats": 4,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 11,
+      "chips": 7,
+      "bt_chips": 4,
+      "fx_chips": 3,
+      "hold_starts": 0,
+      "slams": 2,
+      "left_path_active_beats": 1.0,
+      "right_path_active_beats": 3.0,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 12,
+      "chips": 8,
+      "bt_chips": 3,
+      "fx_chips": 5,
+      "hold_starts": 0,
+      "slams": 0,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 0,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 13,
+      "chips": 9,
+      "bt_chips": 3,
+      "fx_chips": 6,
+      "hold_starts": 0,
+      "slams": 2,
+      "left_path_active_beats": 2.0,
+      "right_path_active_beats": 0,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 14,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 10,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 4,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 15,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 11,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 3.5,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 16,
+      "chips": 4,
+      "bt_chips": 0,
+      "fx_chips": 4,
+      "hold_starts": 0,
+      "slams": 16,
+      "left_path_active_beats": 1.75,
+      "right_path_active_beats": 1.75,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 17,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 1,
+      "left_path_active_beats": 0,
+      "right_path_active_beats": 0,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 18,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 0,
+      "left_path_active_beats": 3.5,
+      "right_path_active_beats": 3.5,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 19,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 11,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 3.25,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 20,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 6,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 4,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 21,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 4,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 3.0,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 22,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 0,
+      "left_path_active_beats": 3.5,
+      "right_path_active_beats": 3.5,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 23,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 11,
+      "left_path_active_beats": 3.25,
+      "right_path_active_beats": 4,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 24,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 4,
+      "left_path_active_beats": 3.0,
+      "right_path_active_beats": 4,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 25,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 2,
+      "slams": 6,
+      "left_path_active_beats": 1.5,
+      "right_path_active_beats": 2.5,
+      "button_hold_active_beats_union": 4
+    },
+    {
+      "measure": 26,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 0,
+      "left_path_active_beats": 3.5,
+      "right_path_active_beats": 4,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 27,
+      "chips": 1,
+      "bt_chips": 0,
+      "fx_chips": 1,
+      "hold_starts": 0,
+      "slams": 7,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 4,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 28,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 5,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 4,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 29,
+      "chips": 4,
+      "bt_chips": 0,
+      "fx_chips": 4,
+      "hold_starts": 0,
+      "slams": 7,
+      "left_path_active_beats": 2.0,
+      "right_path_active_beats": 2.0,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 30,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 0,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 3.5,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 31,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 15,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 4,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 32,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 4,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 3.0,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 33,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 2,
+      "slams": 6,
+      "left_path_active_beats": 1.5,
+      "right_path_active_beats": 2.5,
+      "button_hold_active_beats_union": 2.5
+    },
+    {
+      "measure": 34,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 1,
+      "left_path_active_beats": 0,
+      "right_path_active_beats": 0,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 35,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 0,
+      "left_path_active_beats": 0,
+      "right_path_active_beats": 0,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 36,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 4,
+      "slams": 0,
+      "left_path_active_beats": 0,
+      "right_path_active_beats": 0,
+      "button_hold_active_beats_union": 4
+    },
+    {
+      "measure": 37,
+      "chips": 8,
+      "bt_chips": 8,
+      "fx_chips": 0,
+      "hold_starts": 2,
+      "slams": 0,
+      "left_path_active_beats": 0,
+      "right_path_active_beats": 0,
+      "button_hold_active_beats_union": 4
+    },
+    {
+      "measure": 38,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 5,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 4,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 39,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 6,
+      "left_path_active_beats": 3.0,
+      "right_path_active_beats": 4,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 40,
+      "chips": 2,
+      "bt_chips": 0,
+      "fx_chips": 2,
+      "hold_starts": 0,
+      "slams": 5,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 4,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 41,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 6,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 3.0,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 42,
+      "chips": 2,
+      "bt_chips": 0,
+      "fx_chips": 2,
+      "hold_starts": 0,
+      "slams": 5,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 4,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 43,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 6,
+      "left_path_active_beats": 3.0,
+      "right_path_active_beats": 4,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 44,
+      "chips": 2,
+      "bt_chips": 0,
+      "fx_chips": 2,
+      "hold_starts": 0,
+      "slams": 5,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 4,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 45,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 6,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 4,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 46,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 6,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 4,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 47,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 8,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 4,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 48,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 8,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 4,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 49,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 6,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 4,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 50,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 6,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 4,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 51,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 6,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 4,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 52,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 6,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 3.0,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 53,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 6,
+      "slams": 2,
+      "left_path_active_beats": 1.0,
+      "right_path_active_beats": 2.0,
+      "button_hold_active_beats_union": 2.0
+    },
+    {
+      "measure": 54,
+      "chips": 11,
+      "bt_chips": 6,
+      "fx_chips": 5,
+      "hold_starts": 0,
+      "slams": 0,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 0,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 55,
+      "chips": 9,
+      "bt_chips": 6,
+      "fx_chips": 3,
+      "hold_starts": 0,
+      "slams": 4,
+      "left_path_active_beats": 3.25,
+      "right_path_active_beats": 0.5,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 56,
+      "chips": 11,
+      "bt_chips": 6,
+      "fx_chips": 5,
+      "hold_starts": 0,
+      "slams": 0,
+      "left_path_active_beats": 0,
+      "right_path_active_beats": 4,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 57,
+      "chips": 9,
+      "bt_chips": 6,
+      "fx_chips": 3,
+      "hold_starts": 0,
+      "slams": 4,
+      "left_path_active_beats": 0.5,
+      "right_path_active_beats": 3.25,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 58,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 10,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 4,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 59,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 11,
+      "left_path_active_beats": 3.5,
+      "right_path_active_beats": 3.5,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 60,
+      "chips": 12,
+      "bt_chips": 8,
+      "fx_chips": 4,
+      "hold_starts": 2,
+      "slams": 0,
+      "left_path_active_beats": 0,
+      "right_path_active_beats": 0,
+      "button_hold_active_beats_union": 2.0
+    },
+    {
+      "measure": 61,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 1,
+      "left_path_active_beats": 0,
+      "right_path_active_beats": 0,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 62,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 2,
+      "slams": 5,
+      "left_path_active_beats": 0,
+      "right_path_active_beats": 1.25,
+      "button_hold_active_beats_union": 2.0
+    },
+    {
+      "measure": 63,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 2,
+      "slams": 5,
+      "left_path_active_beats": 0.75,
+      "right_path_active_beats": 0,
+      "button_hold_active_beats_union": 2.0
+    },
+    {
+      "measure": 64,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 2,
+      "slams": 5,
+      "left_path_active_beats": 1.25,
+      "right_path_active_beats": 0,
+      "button_hold_active_beats_union": 2.0
+    },
+    {
+      "measure": 65,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 2,
+      "slams": 5,
+      "left_path_active_beats": 2.0,
+      "right_path_active_beats": 0,
+      "button_hold_active_beats_union": 2.0
+    },
+    {
+      "measure": 66,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 2,
+      "slams": 4,
+      "left_path_active_beats": 1.0,
+      "right_path_active_beats": 0.5,
+      "button_hold_active_beats_union": 2.0
+    },
+    {
+      "measure": 67,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 2,
+      "slams": 5,
+      "left_path_active_beats": 0.75,
+      "right_path_active_beats": 0,
+      "button_hold_active_beats_union": 2.0
+    },
+    {
+      "measure": 68,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 2,
+      "slams": 5,
+      "left_path_active_beats": 1.25,
+      "right_path_active_beats": 0,
+      "button_hold_active_beats_union": 2.0
+    },
+    {
+      "measure": 69,
+      "chips": 3,
+      "bt_chips": 0,
+      "fx_chips": 3,
+      "hold_starts": 2,
+      "slams": 4,
+      "left_path_active_beats": 0.5,
+      "right_path_active_beats": 0,
+      "button_hold_active_beats_union": 1.25
+    },
+    {
+      "measure": 70,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 2,
+      "slams": 5,
+      "left_path_active_beats": 2.75,
+      "right_path_active_beats": 4,
+      "button_hold_active_beats_union": 4
+    },
+    {
+      "measure": 71,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 5,
+      "left_path_active_beats": 3.0,
+      "right_path_active_beats": 3.0,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 72,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 2,
+      "slams": 5,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 2.75,
+      "button_hold_active_beats_union": 3.25
+    },
+    {
+      "measure": 73,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 7,
+      "left_path_active_beats": 3.0,
+      "right_path_active_beats": 3.0,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 74,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 2,
+      "slams": 4,
+      "left_path_active_beats": 2.0,
+      "right_path_active_beats": 2.0,
+      "button_hold_active_beats_union": 4
+    },
+    {
+      "measure": 75,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 6,
+      "left_path_active_beats": 0.5,
+      "right_path_active_beats": 3.75,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 76,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 5,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 0.5,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 77,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 1,
+      "left_path_active_beats": 0,
+      "right_path_active_beats": 0,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 78,
+      "chips": 7,
+      "bt_chips": 5,
+      "fx_chips": 2,
+      "hold_starts": 2,
+      "slams": 5,
+      "left_path_active_beats": 1.25,
+      "right_path_active_beats": 1.25,
+      "button_hold_active_beats_union": 3.0
+    },
+    {
+      "measure": 79,
+      "chips": 5,
+      "bt_chips": 5,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 5,
+      "left_path_active_beats": 1.0,
+      "right_path_active_beats": 1.25,
+      "button_hold_active_beats_union": 3.0
+    },
+    {
+      "measure": 80,
+      "chips": 7,
+      "bt_chips": 5,
+      "fx_chips": 2,
+      "hold_starts": 2,
+      "slams": 5,
+      "left_path_active_beats": 1.25,
+      "right_path_active_beats": 1.25,
+      "button_hold_active_beats_union": 3.0
+    },
+    {
+      "measure": 81,
+      "chips": 7,
+      "bt_chips": 3,
+      "fx_chips": 4,
+      "hold_starts": 0,
+      "slams": 4,
+      "left_path_active_beats": 0.25,
+      "right_path_active_beats": 1.0,
+      "button_hold_active_beats_union": 1.75
+    },
+    {
+      "measure": 82,
+      "chips": 4,
+      "bt_chips": 4,
+      "fx_chips": 0,
+      "hold_starts": 4,
+      "slams": 5,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 2.25,
+      "button_hold_active_beats_union": 4
+    },
+    {
+      "measure": 83,
+      "chips": 5,
+      "bt_chips": 5,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 5,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 4,
+      "button_hold_active_beats_union": 3.0
+    },
+    {
+      "measure": 84,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 10,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 4,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 85,
+      "chips": 3,
+      "bt_chips": 0,
+      "fx_chips": 3,
+      "hold_starts": 0,
+      "slams": 5,
+      "left_path_active_beats": 2.0,
+      "right_path_active_beats": 2.0,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 86,
+      "chips": 2,
+      "bt_chips": 0,
+      "fx_chips": 2,
+      "hold_starts": 0,
+      "slams": 11,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 4,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 87,
+      "chips": 2,
+      "bt_chips": 0,
+      "fx_chips": 2,
+      "hold_starts": 0,
+      "slams": 10,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 4,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 88,
+      "chips": 2,
+      "bt_chips": 0,
+      "fx_chips": 2,
+      "hold_starts": 0,
+      "slams": 11,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 4,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 89,
+      "chips": 3,
+      "bt_chips": 0,
+      "fx_chips": 3,
+      "hold_starts": 1,
+      "slams": 7,
+      "left_path_active_beats": 2.0,
+      "right_path_active_beats": 2.0,
+      "button_hold_active_beats_union": 1.0
+    },
+    {
+      "measure": 90,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 6,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 4,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 91,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 7,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 4,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 92,
+      "chips": 16,
+      "bt_chips": 16,
+      "fx_chips": 0,
+      "hold_starts": 2,
+      "slams": 0,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 4,
+      "button_hold_active_beats_union": 4
+    },
+    {
+      "measure": 93,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 2,
+      "slams": 0,
+      "left_path_active_beats": 4,
+      "right_path_active_beats": 4,
+      "button_hold_active_beats_union": 3.0
+    },
+    {
+      "measure": 94,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 2,
+      "left_path_active_beats": 0,
+      "right_path_active_beats": 0,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 95,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 0,
+      "left_path_active_beats": 0,
+      "right_path_active_beats": 0,
+      "button_hold_active_beats_union": 0
+    },
+    {
+      "measure": 96,
+      "chips": 0,
+      "bt_chips": 0,
+      "fx_chips": 0,
+      "hold_starts": 0,
+      "slams": 0,
+      "left_path_active_beats": 0,
+      "right_path_active_beats": 0,
+      "button_hold_active_beats_union": 0
+    }
+  ],
+  "source_reported_counts": {
+    "chip_count": 253,
+    "hold_chain_count": 536,
+    "tsumami_chain_count": 1907,
+    "max_chain": 2696,
+    "meaning": "Source site chain categories; hold and tsumami counts are not physical object counts."
+  },
+  "limits": [
+    "특정 운지·필수 손교차·정량 난이도는 래스터만으로 확정하지 않았다.",
+    "41개 직각 직후 사선 시작점은 그래픽 겹침에 따른 불확실성이 남는다.",
+    "마지막 빈 96마디는 화면 상단에서 부분적으로 잘리며 실제 오디오 종료가 아니다."
+  ]
+}

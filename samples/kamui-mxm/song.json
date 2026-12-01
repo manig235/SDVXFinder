@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "id": "kamui-mxm",
+  "title": "神威",
+  "artist": "TJ.hangneil",
+  "difficulty": "MXM",
+  "difficulty_type": "maximum",
+  "level": 19.6,
+  "displayed_level": 19.6,
+  "bpm": "210",
+  "source_url": "https://sdvxindex.com/s/2229/5/",
+  "metadata_url": "https://sdvxindex.com/song-data/2229xa.json",
+  "retrieved_date": "2026-10-24",
+  "review_status": "pending_user",
+  "source_reported_counts": {
+    "chip_count": 1166,
+    "hold_count": 1106,
+    "tsumami_count": 1206,
+    "max_chain": 3478
+  },
+  "count_semantics": "hold_count and tsumami_count are chain contributions, not physical object counts."
+}

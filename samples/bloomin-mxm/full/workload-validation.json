@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0.0",
+  "source_sha256": "ca12e6e518fde67cd6007df59a44a8a8949593041ea802b6a0cfd874bcbd139e",
+  "errors": [],
+  "algorithm_checks_passed": [
+    "ABAB regular single BT sequence retained",
+    "FX interrupts ABAB",
+    "chord interrupts ABAB",
+    "sustained equal-interval single-lane repetition retained",
+    "touching hold intervals do not create false concurrency",
+    "overlapping hold duration is integrated"
+  ],
+  "maximum_canonical_seconds_error": 0.0,
+  "partition_totals": {
+    "chips": 1226,
+    "holds": 90,
+    "slams": 175
+  },
+  "tempo_events": 7,
+  "same_lane_duplicate_input_starts": [],
+  "non_four_beat_measures": [
+    21,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    77,
+    130
+  ],
+  "empty_tail_after_measure": 131,
+  "human_difficulty_labels": 0,
+  "prediction_accuracy_measured": false
+}

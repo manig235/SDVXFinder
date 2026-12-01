@@ -1,0 +1,1032 @@
+{
+  "measured_at_utc": "2026-10-23T18:23:24.702205+00:00",
+  "scope": "existing samples only; no 1886/2000-chart performance claim",
+  "environment": {
+    "python": "3.9.7 (default, Sep 16 2021, 16:59:28) [MSC v.1916 64 bit (AMD64)]",
+    "sqlite": "3.36.0",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "processor": "AMD64 Family 25 Model 33 Stepping 0, AuthenticAMD",
+    "logical_cpus": 12,
+    "clock": "time.perf_counter"
+  },
+  "method": {
+    "fresh_db_build_repeats": 3,
+    "unchanged_update_repeats": 3,
+    "warm_query_repeats_per_case": 5,
+    "query_cases": 12,
+    "os_cache_flushed": false,
+    "cli_startup_and_json_serialization_timed": false,
+    "candidate_decode_and_evidence_construction_timed": true,
+    "oracle": "all onset positions; same precise predicate, no inverted-index filtering",
+    "query_options": {
+      "allow_same_song": true,
+      "mirror": true,
+      "limit": 0
+    }
+  },
+  "snapshot": [
+    {
+      "chart_key": "sample:akasha-mxm",
+      "path": "samples\\akasha-mxm\\full\\chart-full.json",
+      "sha256": "b200f5862f26bddc82c125bfa507221aa2240da297ce1f8c83bca8bc037d2c56",
+      "onsets": 839
+    },
+    {
+      "chart_key": "sample:bi-mxm",
+      "path": "samples\\bi-mxm\\full\\chart-full.json",
+      "sha256": "2e34d46131b2e47d796bb05086ef09edd21c1c62b4d7c351c595ca9b5cb12ab8",
+      "onsets": 671
+    },
+    {
+      "chart_key": "sample:bloomin-mxm",
+      "path": "samples\\bloomin-mxm\\full\\chart-full.json",
+      "sha256": "ca12e6e518fde67cd6007df59a44a8a8949593041ea802b6a0cfd874bcbd139e",
+      "onsets": 1021
+    },
+    {
+      "chart_key": "sample:chrono-diver-pendulums-mxm",
+      "path": "samples\\chrono-diver-pendulums-mxm\\full\\chart-full.json",
+      "sha256": "811a139a191793bc86101acf836b1c84b315f390b9a737c3f498a644b207ea1c",
+      "onsets": 976
+    },
+    {
+      "chart_key": "sample:daisycutter-mxm",
+      "path": "samples\\daisycutter-mxm\\full\\chart-full.json",
+      "sha256": "45ced4d7b08c10dbdf6fc87fa4ef734bacb24dc4994c87ac052cef5b73fec72a",
+      "onsets": 174
+    },
+    {
+      "chart_key": "sample:dyscontrolled-galaxy-mxm",
+      "path": "samples\\dyscontrolled-galaxy-mxm\\full\\chart-full.json",
+      "sha256": "417d8022df575e6f9adc0d54e5fa26baeca24874c4c2530fcafccc109a956acf",
+      "onsets": 895
+    },
+    {
+      "chart_key": "sample:everlasting-message-ult",
+      "path": "samples\\everlasting-message-ult\\full\\chart-full.json",
+      "sha256": "548070309665911793eab8b4c9d0ae2e304594344d9c2709258adb0316bdb8c6",
+      "onsets": 935
+    },
+    {
+      "chart_key": "sample:feels-seasickness-mxm",
+      "path": "samples\\feels-seasickness-mxm\\full\\chart-full.json",
+      "sha256": "bc74f99fabfd30e9c30bf1c2e570237b7ae326bdbaf40b5533b804e6aa8e15cb",
+      "onsets": 600
+    },
+    {
+      "chart_key": "sample:kamui-mxm",
+      "path": "samples\\kamui-mxm\\full\\chart-full.json",
+      "sha256": "10616607c2f8748e1db73cdd13a36548dfd2755cd96a86949e764c16be11347a",
+      "onsets": 1038
+    },
+    {
+      "chart_key": "sample:random-0381-xcd",
+      "path": "samples\\random-0381-xcd\\full\\chart-full.json",
+      "sha256": "b2387b53e8cdce86b132aef13b3cc65d5a59180724e4aa8f11ba9d0b1087bdda",
+      "onsets": 648
+    },
+    {
+      "chart_key": "sample:random-1043-mxm",
+      "path": "samples\\random-1043-mxm\\full\\chart-full.json",
+      "sha256": "332ae47215d3a89d11c84cbe0437e27e4e564153193be13a2cbe6bbad10d95f5",
+      "onsets": 882
+    },
+    {
+      "chart_key": "sample:random-1364-mxm",
+      "path": "samples\\random-1364-mxm\\full\\chart-full.json",
+      "sha256": "863edc4bc728aaa62c8b5c8b7462074ea09c2dfd9de58893ba2967bd903fa1a1",
+      "onsets": 607
+    },
+    {
+      "chart_key": "sample:random-2060-mxm",
+      "path": "samples\\random-2060-mxm\\full\\chart-full.json",
+      "sha256": "3f21bc16f9cb21059395808af7fc3245d70c813ab80138795bb33e22d5305f56",
+      "onsets": 590
+    },
+    {
+      "chart_key": "sample:random-2157-mxm",
+      "path": "samples\\random-2157-mxm\\full\\chart-full.json",
+      "sha256": "ba9da4d08dab1c870b71a3cd7b80407e7ec0e6c7f19bcb67e2a27eda66e0e243",
+      "onsets": 938
+    },
+    {
+      "chart_key": "sample:random-2316-mxm",
+      "path": "samples\\random-2316-mxm\\full\\chart-full.json",
+      "sha256": "a51832fdf88495002a4a8e027be21e762eeb591eaf6d7e3c9b9f4d9c2778745f",
+      "onsets": 811
+    }
+  ],
+  "snapshot_stats": {
+    "generation": 15,
+    "charts": 15,
+    "onsets": 11625,
+    "postings": 34830
+  },
+  "build_trials": [
+    {
+      "elapsed_seconds": 0.9909581999999999,
+      "charts": 15,
+      "onsets": 11625,
+      "postings": 34830,
+      "db_bytes": 5640192,
+      "source_bytes_read": 21667704,
+      "charts_read": 15,
+      "updated": 15,
+      "input_snapshot_sha256": "9e289a040f9ec48062a8f4c3844501948c8194d0ba45a58899bf382c18e0954d"
+    },
+    {
+      "elapsed_seconds": 0.9887519,
+      "charts": 15,
+      "onsets": 11625,
+      "postings": 34830,
+      "db_bytes": 5640192,
+      "source_bytes_read": 21667704,
+      "charts_read": 15,
+      "updated": 15,
+      "input_snapshot_sha256": "9e289a040f9ec48062a8f4c3844501948c8194d0ba45a58899bf382c18e0954d"
+    },
+    {
+      "elapsed_seconds": 1.1088613999999999,
+      "charts": 15,
+      "onsets": 11625,
+      "postings": 34830,
+      "db_bytes": 5640192,
+      "source_bytes_read": 21667704,
+      "charts_read": 15,
+      "updated": 15,
+      "input_snapshot_sha256": "9e289a040f9ec48062a8f4c3844501948c8194d0ba45a58899bf382c18e0954d"
+    }
+  ],
+  "build_seconds": {
+    "n": 3,
+    "min": 0.9887519,
+    "median": 0.9909581999999999,
+    "p95_nearest_rank": 1.1088613999999999,
+    "max": 1.1088613999999999
+  },
+  "incremental_trials": [
+    {
+      "elapsed_seconds": 0.05958479999999966,
+      "updated": 0,
+      "unchanged": 15,
+      "charts_read": 15
+    },
+    {
+      "elapsed_seconds": 0.06065120000000013,
+      "updated": 0,
+      "unchanged": 15,
+      "charts_read": 15
+    },
+    {
+      "elapsed_seconds": 0.05318990000000001,
+      "updated": 0,
+      "unchanged": 15,
+      "charts_read": 15
+    }
+  ],
+  "incremental_seconds": {
+    "n": 3,
+    "min": 0.05318990000000001,
+    "median": 0.05958479999999966,
+    "p95_nearest_rank": 0.06065120000000013,
+    "max": 0.06065120000000013
+  },
+  "audits": [
+    {
+      "chart_key": "sample:dyscontrolled-galaxy-mxm",
+      "start": 60,
+      "end": 60.4375,
+      "onset_length": 4,
+      "indexed_matches": 1,
+      "exhaustive_matches": 1,
+      "missing": [],
+      "extra": [],
+      "match_locations": [
+        [
+          "sample:dyscontrolled-galaxy-mxm",
+          212.0,
+          212.4375,
+          false
+        ]
+      ],
+      "recall": 1.0,
+      "indexed_metrics": {
+        "generation": 15,
+        "retrieval": "rarest_positional_gram",
+        "charts_decoded": 2,
+        "candidate_positions": 3,
+        "phrases_compared": 2,
+        "identity_excluded_positions": 1,
+        "matches_before_limit": 1,
+        "elapsed_seconds": 0.060353800000000124
+      },
+      "exhaustive_metrics": {
+        "generation": 15,
+        "retrieval": "exhaustive",
+        "charts_decoded": 15,
+        "candidate_positions": 23250,
+        "phrases_compared": 23140,
+        "identity_excluded_positions": 16,
+        "matches_before_limit": 1,
+        "elapsed_seconds": 4.655463999999999
+      },
+      "query_seconds": {
+        "n": 5,
+        "min": 0.05832949999999926,
+        "median": 0.06670599999999993,
+        "p95_nearest_rank": 0.07729289999999978,
+        "max": 0.07729289999999978
+      }
+    },
+    {
+      "chart_key": "sample:dyscontrolled-galaxy-mxm",
+      "start": 60,
+      "end": 60.9375,
+      "onset_length": 8,
+      "indexed_matches": 1,
+      "exhaustive_matches": 1,
+      "missing": [],
+      "extra": [],
+      "match_locations": [
+        [
+          "sample:dyscontrolled-galaxy-mxm",
+          212.0,
+          212.9375,
+          false
+        ]
+      ],
+      "recall": 1.0,
+      "indexed_metrics": {
+        "generation": 15,
+        "retrieval": "rarest_positional_gram",
+        "charts_decoded": 2,
+        "candidate_positions": 3,
+        "phrases_compared": 2,
+        "identity_excluded_positions": 1,
+        "matches_before_limit": 1,
+        "elapsed_seconds": 0.07845540000000106
+      },
+      "exhaustive_metrics": {
+        "generation": 15,
+        "retrieval": "exhaustive",
+        "charts_decoded": 15,
+        "candidate_positions": 23250,
+        "phrases_compared": 22988,
+        "identity_excluded_positions": 30,
+        "matches_before_limit": 1,
+        "elapsed_seconds": 6.6216259
+      },
+      "query_seconds": {
+        "n": 5,
+        "min": 0.05361939999999876,
+        "median": 0.06881669999999929,
+        "p95_nearest_rank": 0.08492820000000023,
+        "max": 0.08492820000000023
+      }
+    },
+    {
+      "chart_key": "sample:dyscontrolled-galaxy-mxm",
+      "start": 60,
+      "end": 61.9375,
+      "onset_length": 16,
+      "indexed_matches": 1,
+      "exhaustive_matches": 1,
+      "missing": [],
+      "extra": [],
+      "match_locations": [
+        [
+          "sample:dyscontrolled-galaxy-mxm",
+          212.0,
+          213.9375,
+          false
+        ]
+      ],
+      "recall": 1.0,
+      "indexed_metrics": {
+        "generation": 15,
+        "retrieval": "rarest_positional_gram",
+        "charts_decoded": 2,
+        "candidate_positions": 3,
+        "phrases_compared": 2,
+        "identity_excluded_positions": 1,
+        "matches_before_limit": 1,
+        "elapsed_seconds": 0.08363509999999863
+      },
+      "exhaustive_metrics": {
+        "generation": 15,
+        "retrieval": "exhaustive",
+        "charts_decoded": 15,
+        "candidate_positions": 23250,
+        "phrases_compared": 22684,
+        "identity_excluded_positions": 68,
+        "matches_before_limit": 1,
+        "elapsed_seconds": 9.3172089
+      },
+      "query_seconds": {
+        "n": 5,
+        "min": 0.05563929999999928,
+        "median": 0.07500409999999746,
+        "p95_nearest_rank": 0.08934330000000301,
+        "max": 0.08934330000000301
+      }
+    },
+    {
+      "chart_key": "sample:bloomin-mxm",
+      "start": 217,
+      "end": 217.875,
+      "onset_length": 4,
+      "indexed_matches": 46,
+      "exhaustive_matches": 46,
+      "missing": [],
+      "extra": [],
+      "match_locations": [
+        [
+          "sample:akasha-mxm",
+          71.0,
+          71.875,
+          true
+        ],
+        [
+          "sample:bloomin-mxm",
+          82.0,
+          82.875,
+          true
+        ],
+        [
+          "sample:bloomin-mxm",
+          85.0,
+          85.875,
+          false
+        ],
+        [
+          "sample:bloomin-mxm",
+          218.5,
+          219.375,
+          true
+        ],
+        [
+          "sample:bloomin-mxm",
+          220.0,
+          220.875,
+          false
+        ],
+        [
+          "sample:bloomin-mxm",
+          221.5,
+          222.375,
+          true
+        ],
+        [
+          "sample:bloomin-mxm",
+          225.0,
+          225.875,
+          false
+        ],
+        [
+          "sample:bloomin-mxm",
+          226.5,
+          227.375,
+          true
+        ],
+        [
+          "sample:bloomin-mxm",
+          228.0,
+          228.875,
+          false
+        ],
+        [
+          "sample:bloomin-mxm",
+          229.5,
+          230.375,
+          true
+        ],
+        [
+          "sample:bloomin-mxm",
+          280.0,
+          280.875,
+          false
+        ],
+        [
+          "sample:bloomin-mxm",
+          368.25,
+          369.125,
+          true
+        ],
+        [
+          "sample:bloomin-mxm",
+          371.0,
+          371.875,
+          false
+        ],
+        [
+          "sample:bloomin-mxm",
+          373.0,
+          373.875,
+          false
+        ],
+        [
+          "sample:bloomin-mxm",
+          386.0,
+          386.875,
+          true
+        ],
+        [
+          "sample:bloomin-mxm",
+          389.0,
+          389.875,
+          true
+        ],
+        [
+          "sample:bloomin-mxm",
+          487.0,
+          488.75,
+          false
+        ],
+        [
+          "sample:bloomin-mxm",
+          491.0,
+          492.75,
+          false
+        ],
+        [
+          "sample:bloomin-mxm",
+          495.0,
+          496.75,
+          false
+        ],
+        [
+          "sample:chrono-diver-pendulums-mxm",
+          60.0,
+          61.75,
+          true
+        ],
+        [
+          "sample:chrono-diver-pendulums-mxm",
+          256.75,
+          257.625,
+          true
+        ],
+        [
+          "sample:chrono-diver-pendulums-mxm",
+          307.0,
+          307.875,
+          true
+        ],
+        [
+          "sample:chrono-diver-pendulums-mxm",
+          308.5,
+          309.375,
+          false
+        ],
+        [
+          "sample:chrono-diver-pendulums-mxm",
+          323.0,
+          323.875,
+          false
+        ],
+        [
+          "sample:chrono-diver-pendulums-mxm",
+          324.5,
+          325.375,
+          true
+        ],
+        [
+          "sample:everlasting-message-ult",
+          17.0,
+          18.75,
+          true
+        ],
+        [
+          "sample:everlasting-message-ult",
+          370.75,
+          371.625,
+          false
+        ],
+        [
+          "sample:random-0381-xcd",
+          212.0,
+          212.875,
+          false
+        ],
+        [
+          "sample:random-0381-xcd",
+          213.25,
+          214.125,
+          false
+        ],
+        [
+          "sample:random-0381-xcd",
+          214.75,
+          215.625,
+          false
+        ],
+        [
+          "sample:random-0381-xcd",
+          216.0,
+          216.875,
+          true
+        ],
+        [
+          "sample:random-0381-xcd",
+          217.25,
+          218.125,
+          true
+        ],
+        [
+          "sample:random-0381-xcd",
+          220.0,
+          220.875,
+          true
+        ],
+        [
+          "sample:random-0381-xcd",
+          221.25,
+          222.125,
+          true
+        ],
+        [
+          "sample:random-0381-xcd",
+          222.75,
+          223.625,
+          true
+        ],
+        [
+          "sample:random-0381-xcd",
+          224.0,
+          224.875,
+          false
+        ],
+        [
+          "sample:random-0381-xcd",
+          225.25,
+          226.125,
+          false
+        ],
+        [
+          "sample:random-1043-mxm",
+          371.5,
+          373.25,
+          true
+        ],
+        [
+          "sample:random-1043-mxm",
+          476.0,
+          476.875,
+          true
+        ],
+        [
+          "sample:random-1043-mxm",
+          477.0,
+          477.875,
+          true
+        ],
+        [
+          "sample:random-1043-mxm",
+          478.0,
+          478.875,
+          false
+        ],
+        [
+          "sample:random-1043-mxm",
+          479.0,
+          479.875,
+          false
+        ],
+        [
+          "sample:random-1364-mxm",
+          269.5,
+          270.375,
+          true
+        ],
+        [
+          "sample:random-2157-mxm",
+          252.5,
+          254.25,
+          false
+        ],
+        [
+          "sample:random-2316-mxm",
+          22.0,
+          22.875,
+          true
+        ],
+        [
+          "sample:random-2316-mxm",
+          351.0,
+          351.875,
+          false
+        ]
+      ],
+      "recall": 1.0,
+      "indexed_metrics": {
+        "generation": 15,
+        "retrieval": "rarest_positional_gram",
+        "charts_decoded": 14,
+        "candidate_positions": 148,
+        "phrases_compared": 147,
+        "identity_excluded_positions": 1,
+        "matches_before_limit": 46,
+        "elapsed_seconds": 0.4574077999999986
+      },
+      "exhaustive_metrics": {
+        "generation": 15,
+        "retrieval": "exhaustive",
+        "charts_decoded": 15,
+        "candidate_positions": 23250,
+        "phrases_compared": 23138,
+        "identity_excluded_positions": 18,
+        "matches_before_limit": 46,
+        "elapsed_seconds": 4.786240800000002
+      },
+      "query_seconds": {
+        "n": 5,
+        "min": 0.4225555000000014,
+        "median": 0.4691933000000006,
+        "p95_nearest_rank": 0.5461540000000014,
+        "max": 0.5461540000000014
+      }
+    },
+    {
+      "chart_key": "sample:bloomin-mxm",
+      "start": 217,
+      "end": 218.875,
+      "onset_length": 8,
+      "indexed_matches": 8,
+      "exhaustive_matches": 8,
+      "missing": [],
+      "extra": [],
+      "match_locations": [
+        [
+          "sample:bloomin-mxm",
+          220.0,
+          221.875,
+          false
+        ],
+        [
+          "sample:bloomin-mxm",
+          225.0,
+          226.875,
+          false
+        ],
+        [
+          "sample:bloomin-mxm",
+          226.5,
+          228.375,
+          true
+        ],
+        [
+          "sample:bloomin-mxm",
+          228.0,
+          229.875,
+          false
+        ],
+        [
+          "sample:chrono-diver-pendulums-mxm",
+          307.0,
+          308.875,
+          true
+        ],
+        [
+          "sample:chrono-diver-pendulums-mxm",
+          308.5,
+          310.375,
+          false
+        ],
+        [
+          "sample:chrono-diver-pendulums-mxm",
+          323.0,
+          324.875,
+          false
+        ],
+        [
+          "sample:chrono-diver-pendulums-mxm",
+          324.5,
+          326.375,
+          true
+        ]
+      ],
+      "recall": 1.0,
+      "indexed_metrics": {
+        "generation": 15,
+        "retrieval": "rarest_positional_gram",
+        "charts_decoded": 14,
+        "candidate_positions": 68,
+        "phrases_compared": 66,
+        "identity_excluded_positions": 2,
+        "matches_before_limit": 8,
+        "elapsed_seconds": 0.4489227000000042
+      },
+      "exhaustive_metrics": {
+        "generation": 15,
+        "retrieval": "exhaustive",
+        "charts_decoded": 15,
+        "candidate_positions": 23250,
+        "phrases_compared": 22992,
+        "identity_excluded_positions": 26,
+        "matches_before_limit": 8,
+        "elapsed_seconds": 6.541434600000002
+      },
+      "query_seconds": {
+        "n": 5,
+        "min": 0.422051500000002,
+        "median": 0.4563719000000006,
+        "p95_nearest_rank": 0.5333433999999997,
+        "max": 0.5333433999999997
+      }
+    },
+    {
+      "chart_key": "sample:bloomin-mxm",
+      "start": 217,
+      "end": 220.875,
+      "onset_length": 16,
+      "indexed_matches": 2,
+      "exhaustive_matches": 2,
+      "missing": [],
+      "extra": [],
+      "match_locations": [
+        [
+          "sample:bloomin-mxm",
+          225.0,
+          228.875,
+          false
+        ],
+        [
+          "sample:bloomin-mxm",
+          226.5,
+          230.375,
+          true
+        ]
+      ],
+      "recall": 1.0,
+      "indexed_metrics": {
+        "generation": 15,
+        "retrieval": "rarest_positional_gram",
+        "charts_decoded": 12,
+        "candidate_positions": 64,
+        "phrases_compared": 60,
+        "identity_excluded_positions": 3,
+        "matches_before_limit": 2,
+        "elapsed_seconds": 0.43042489999999844
+      },
+      "exhaustive_metrics": {
+        "generation": 15,
+        "retrieval": "exhaustive",
+        "charts_decoded": 15,
+        "candidate_positions": 23250,
+        "phrases_compared": 22704,
+        "identity_excluded_positions": 48,
+        "matches_before_limit": 2,
+        "elapsed_seconds": 8.951662599999999
+      },
+      "query_seconds": {
+        "n": 5,
+        "min": 0.3932909000000038,
+        "median": 0.44960069999999774,
+        "p95_nearest_rank": 0.4668332000000035,
+        "max": 0.4668332000000035
+      }
+    },
+    {
+      "chart_key": "sample:bi-mxm",
+      "start": 73.5,
+      "end": 75.875,
+      "onset_length": 4,
+      "indexed_matches": 0,
+      "exhaustive_matches": 0,
+      "missing": [],
+      "extra": [],
+      "match_locations": [],
+      "recall": 1,
+      "indexed_metrics": {
+        "generation": 15,
+        "retrieval": "rarest_positional_gram",
+        "charts_decoded": 8,
+        "candidate_positions": 13,
+        "phrases_compared": 12,
+        "identity_excluded_positions": 1,
+        "matches_before_limit": 0,
+        "elapsed_seconds": 0.23887730000000573
+      },
+      "exhaustive_metrics": {
+        "generation": 15,
+        "retrieval": "exhaustive",
+        "charts_decoded": 15,
+        "candidate_positions": 23250,
+        "phrases_compared": 23138,
+        "identity_excluded_positions": 16,
+        "matches_before_limit": 0,
+        "elapsed_seconds": 5.0272144999999995
+      },
+      "query_seconds": {
+        "n": 5,
+        "min": 0.2347773999999987,
+        "median": 0.2912618000000009,
+        "p95_nearest_rank": 0.31252250000000004,
+        "max": 0.31252250000000004
+      }
+    },
+    {
+      "chart_key": "sample:bi-mxm",
+      "start": 73.5,
+      "end": 78.125,
+      "onset_length": 8,
+      "indexed_matches": 0,
+      "exhaustive_matches": 0,
+      "missing": [],
+      "extra": [],
+      "match_locations": [],
+      "recall": 1,
+      "indexed_metrics": {
+        "generation": 15,
+        "retrieval": "rarest_positional_gram",
+        "charts_decoded": 8,
+        "candidate_positions": 13,
+        "phrases_compared": 12,
+        "identity_excluded_positions": 1,
+        "matches_before_limit": 0,
+        "elapsed_seconds": 0.240714600000004
+      },
+      "exhaustive_metrics": {
+        "generation": 15,
+        "retrieval": "exhaustive",
+        "charts_decoded": 15,
+        "candidate_positions": 23250,
+        "phrases_compared": 22974,
+        "identity_excluded_positions": 40,
+        "matches_before_limit": 0,
+        "elapsed_seconds": 7.055182699999996
+      },
+      "query_seconds": {
+        "n": 5,
+        "min": 0.22205909999999562,
+        "median": 0.24160119999999097,
+        "p95_nearest_rank": 0.266404399999999,
+        "max": 0.266404399999999
+      }
+    },
+    {
+      "chart_key": "sample:bi-mxm",
+      "start": 73.5,
+      "end": 80.125,
+      "onset_length": 16,
+      "indexed_matches": 0,
+      "exhaustive_matches": 0,
+      "missing": [],
+      "extra": [],
+      "match_locations": [],
+      "recall": 1,
+      "indexed_metrics": {
+        "generation": 15,
+        "retrieval": "rarest_positional_gram",
+        "charts_decoded": 1,
+        "candidate_positions": 1,
+        "phrases_compared": 0,
+        "identity_excluded_positions": 1,
+        "matches_before_limit": 0,
+        "elapsed_seconds": 0.02802970000000471
+      },
+      "exhaustive_metrics": {
+        "generation": 15,
+        "retrieval": "exhaustive",
+        "charts_decoded": 15,
+        "candidate_positions": 23250,
+        "phrases_compared": 22700,
+        "identity_excluded_positions": 62,
+        "matches_before_limit": 0,
+        "elapsed_seconds": 8.845105099999998
+      },
+      "query_seconds": {
+        "n": 5,
+        "min": 0.020347099999995066,
+        "median": 0.021793900000005806,
+        "p95_nearest_rank": 0.03448489999999538,
+        "max": 0.03448489999999538
+      }
+    },
+    {
+      "chart_key": "sample:everlasting-message-ult",
+      "start": 101.0,
+      "end": 102.75,
+      "onset_length": 4,
+      "indexed_matches": 0,
+      "exhaustive_matches": 0,
+      "missing": [],
+      "extra": [],
+      "match_locations": [],
+      "recall": 1,
+      "indexed_metrics": {
+        "generation": 15,
+        "retrieval": "rarest_positional_gram",
+        "charts_decoded": 3,
+        "candidate_positions": 3,
+        "phrases_compared": 2,
+        "identity_excluded_positions": 1,
+        "matches_before_limit": 0,
+        "elapsed_seconds": 0.09645440000001315
+      },
+      "exhaustive_metrics": {
+        "generation": 15,
+        "retrieval": "exhaustive",
+        "charts_decoded": 15,
+        "candidate_positions": 23250,
+        "phrases_compared": 23142,
+        "identity_excluded_positions": 14,
+        "matches_before_limit": 0,
+        "elapsed_seconds": 4.621190900000002
+      },
+      "query_seconds": {
+        "n": 5,
+        "min": 0.10229119999999625,
+        "median": 0.1105526999999995,
+        "p95_nearest_rank": 0.1397952000000089,
+        "max": 0.1397952000000089
+      }
+    },
+    {
+      "chart_key": "sample:everlasting-message-ult",
+      "start": 101.0,
+      "end": 104.75,
+      "onset_length": 8,
+      "indexed_matches": 0,
+      "exhaustive_matches": 0,
+      "missing": [],
+      "extra": [],
+      "match_locations": [],
+      "recall": 1,
+      "indexed_metrics": {
+        "generation": 15,
+        "retrieval": "rarest_positional_gram",
+        "charts_decoded": 1,
+        "candidate_positions": 1,
+        "phrases_compared": 0,
+        "identity_excluded_positions": 1,
+        "matches_before_limit": 0,
+        "elapsed_seconds": 0.044623399999991875
+      },
+      "exhaustive_metrics": {
+        "generation": 15,
+        "retrieval": "exhaustive",
+        "charts_decoded": 15,
+        "candidate_positions": 23250,
+        "phrases_compared": 22988,
+        "identity_excluded_positions": 30,
+        "matches_before_limit": 0,
+        "elapsed_seconds": 6.402022000000002
+      },
+      "query_seconds": {
+        "n": 5,
+        "min": 0.025687500000003638,
+        "median": 0.03504230000000064,
+        "p95_nearest_rank": 0.037023900000008325,
+        "max": 0.037023900000008325
+      }
+    },
+    {
+      "chart_key": "sample:everlasting-message-ult",
+      "start": 101.0,
+      "end": 108.75,
+      "onset_length": 16,
+      "indexed_matches": 0,
+      "exhaustive_matches": 0,
+      "missing": [],
+      "extra": [],
+      "match_locations": [],
+      "recall": 1,
+      "indexed_metrics": {
+        "generation": 15,
+        "retrieval": "rarest_positional_gram",
+        "charts_decoded": 1,
+        "candidate_positions": 1,
+        "phrases_compared": 0,
+        "identity_excluded_positions": 1,
+        "matches_before_limit": 0,
+        "elapsed_seconds": 0.032617299999998295
+      },
+      "exhaustive_metrics": {
+        "generation": 15,
+        "retrieval": "exhaustive",
+        "charts_decoded": 15,
+        "candidate_positions": 23250,
+        "phrases_compared": 22682,
+        "identity_excluded_positions": 70,
+        "matches_before_limit": 0,
+        "elapsed_seconds": 9.512652200000005
+      },
+      "query_seconds": {
+        "n": 5,
+        "min": 0.021574299999997493,
+        "median": 0.02861740000000168,
+        "p95_nearest_rank": 0.05850310000001002,
+        "max": 0.05850310000001002
+      }
+    }
+  ],
+  "all_oracle_results_equal": true,
+  "query_trial_medians_seconds": {
+    "n": 12,
+    "min": 0.021793900000005806,
+    "median": 0.09277839999999848,
+    "p95_nearest_rank": 0.4691933000000006,
+    "max": 0.4691933000000006
+  }
+}

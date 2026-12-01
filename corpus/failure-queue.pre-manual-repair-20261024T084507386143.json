@@ -1,0 +1,925 @@
+{
+  "schema_version": "1.0.0",
+  "captured_at_kst": "2026-10-24T04:22:37.815383+09:00",
+  "manifest_sha256": "71ba5f4706c112494112bfdd0553ed1cc46630ba05eeca2bc4ec1f8e2e8a0bf7",
+  "unresolved_count": 25,
+  "records": [
+    {
+      "chart_key": "1378-mxm",
+      "integer_level": 17,
+      "shard": 1,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "1378-mxm",
+        "shard": 1,
+        "source_url": "https://sdvxindex.com/s/1378/5/",
+        "started_at_kst": "2026-10-24T04:16:17.721014+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:16:17.825090+09:00",
+        "timings": {
+          "collection_seconds": 0.030963
+        },
+        "elapsed_seconds": 0.105969,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 215, in transcribe\n    cal = calibrate(root, song)\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 70, in calibrate\n    labels = [int(label) for y,label in decoded if label]\n              ^^^^^^^^^^\nValueError: invalid literal for int() with base 10: '???'\n",
+        "error_log": "corpus/charts/1378-mxm/error.log"
+      },
+      "verification": {
+        "chart_key": "1378-mxm",
+        "shard": 1,
+        "integer_level": 17,
+        "recorded_status": "failed",
+        "verification_status": "incomplete",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 215, in transcribe\n    cal = calibrate(root, song)\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 70, in calibrate\n    labels = [int(label) for y,label in decoded if label]\n              ^^^^^^^^^^\nValueError: invalid literal for int() with base 10: '???'\n",
+        "stage": "transcription"
+      }
+    },
+    {
+      "chart_key": "1880-mxm",
+      "integer_level": 17,
+      "shard": 2,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "1880-mxm",
+        "shard": 2,
+        "source_url": "https://sdvxindex.com/s/1880/5/",
+        "started_at_kst": "2026-10-24T04:16:27.258812+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:16:29.942398+09:00",
+        "timings": {
+          "collection_seconds": 0.033739,
+          "calibration_and_composite_seconds": 0.785678,
+          "button_extract_seconds": 0.114152,
+          "button_validation_seconds": 0.067697,
+          "button_timing_and_save_seconds": 0.025085,
+          "knob_transcription_and_validation_seconds": 1.590925
+        },
+        "elapsed_seconds": 2.684976,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/1880-mxm/error.log"
+      },
+      "verification": {
+        "chart_key": "1880-mxm",
+        "shard": 2,
+        "integer_level": 17,
+        "recorded_status": "failed",
+        "verification_status": "incomplete",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "stage": "transcription"
+      }
+    },
+    {
+      "chart_key": "2003-mxm",
+      "integer_level": 17,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2003-mxm",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/2003/5/",
+        "started_at_kst": "2026-10-24T04:16:35.030223+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:16:35.406060+09:00",
+        "timings": {
+          "collection_seconds": 0.032673
+        },
+        "elapsed_seconds": 0.377704,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 215, in transcribe\n    cal = calibrate(root, song)\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 169, in calibrate\n    tempos.append({**at_y(y), 'bpm': int(value), 'source_y': y,\n                     ^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 151, in at_y\n    segment = next(s for s in segments if s['y_end']-1e-7 <= y <= s['y_start']+1e-7)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nStopIteration\n",
+        "error_log": "corpus/charts/2003-mxm/error.log"
+      },
+      "verification": {
+        "chart_key": "2003-mxm",
+        "shard": 0,
+        "integer_level": 17,
+        "recorded_status": "failed",
+        "verification_status": "incomplete",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 215, in transcribe\n    cal = calibrate(root, song)\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 169, in calibrate\n    tempos.append({**at_y(y), 'bpm': int(value), 'source_y': y,\n                     ^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 151, in at_y\n    segment = next(s for s in segments if s['y_end']-1e-7 <= y <= s['y_start']+1e-7)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nStopIteration\n",
+        "stage": "transcription"
+      }
+    },
+    {
+      "chart_key": "2188-exh",
+      "integer_level": 17,
+      "shard": 1,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2188-exh",
+        "shard": 1,
+        "source_url": "https://sdvxindex.com/s/2188/3/",
+        "started_at_kst": "2026-10-24T04:16:23.765993+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:16:26.252020+09:00",
+        "timings": {
+          "collection_seconds": 0.031103,
+          "calibration_and_composite_seconds": 0.887666,
+          "button_extract_seconds": 0.16015,
+          "button_validation_seconds": 0.112743,
+          "button_timing_and_save_seconds": 0.071986,
+          "knob_transcription_and_validation_seconds": 1.162909
+        },
+        "elapsed_seconds": 2.488779,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2188-exh/error.log"
+      },
+      "verification": {
+        "chart_key": "2188-exh",
+        "shard": 1,
+        "integer_level": 17,
+        "recorded_status": "failed",
+        "verification_status": "incomplete",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "stage": "transcription"
+      }
+    },
+    {
+      "chart_key": "2226-exh",
+      "integer_level": 17,
+      "shard": 1,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2226-exh",
+        "shard": 1,
+        "source_url": "https://sdvxindex.com/s/2226/3/",
+        "started_at_kst": "2026-10-24T04:16:26.270527+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:16:30.039941+09:00",
+        "timings": {
+          "collection_seconds": 0.030805,
+          "calibration_and_composite_seconds": 0.948255,
+          "button_extract_seconds": 0.119165,
+          "button_validation_seconds": 0.071495,
+          "button_timing_and_save_seconds": 0.023332,
+          "knob_transcription_and_validation_seconds": 2.490044
+        },
+        "elapsed_seconds": 3.770992,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2226-exh/error.log"
+      },
+      "verification": {
+        "chart_key": "2226-exh",
+        "shard": 1,
+        "integer_level": 17,
+        "recorded_status": "failed",
+        "verification_status": "incomplete",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "stage": "transcription"
+      }
+    },
+    {
+      "chart_key": "2351-mxm",
+      "integer_level": 17,
+      "shard": 2,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2351-mxm",
+        "shard": 2,
+        "source_url": "https://sdvxindex.com/s/2351/5/",
+        "started_at_kst": "2026-10-24T04:16:36.415190+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:16:37.121501+09:00",
+        "timings": {
+          "collection_seconds": 0.0293
+        },
+        "elapsed_seconds": 0.707726,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 215, in transcribe\n    cal = calibrate(root, song)\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 168, in calibrate\n    assert value.isdigit(), (y, value)\n           ^^^^^^^^^^^^^^^\nAssertionError: (4459, '???')\n",
+        "error_log": "corpus/charts/2351-mxm/error.log"
+      },
+      "verification": {
+        "chart_key": "2351-mxm",
+        "shard": 2,
+        "integer_level": 17,
+        "recorded_status": "failed",
+        "verification_status": "incomplete",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 215, in transcribe\n    cal = calibrate(root, song)\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 168, in calibrate\n    assert value.isdigit(), (y, value)\n           ^^^^^^^^^^^^^^^\nAssertionError: (4459, '???')\n",
+        "stage": "transcription"
+      }
+    },
+    {
+      "chart_key": "2396-exh",
+      "integer_level": 17,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2396-exh",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/2396/3/",
+        "started_at_kst": "2026-10-24T04:16:37.934893+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:16:41.390405+09:00",
+        "timings": {
+          "collection_seconds": 0.03016,
+          "calibration_and_composite_seconds": 0.880177,
+          "button_extract_seconds": 0.115865,
+          "button_validation_seconds": 0.089322,
+          "button_timing_and_save_seconds": 0.032988,
+          "knob_transcription_and_validation_seconds": 2.216127
+        },
+        "elapsed_seconds": 3.457373,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2396-exh/error.log"
+      },
+      "verification": {
+        "chart_key": "2396-exh",
+        "shard": 0,
+        "integer_level": 17,
+        "recorded_status": "failed",
+        "verification_status": "incomplete",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "stage": "transcription"
+      }
+    },
+    {
+      "chart_key": "1800-mxm",
+      "integer_level": 18,
+      "shard": 1,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "1800-mxm",
+        "shard": 1,
+        "source_url": "https://sdvxindex.com/s/1800/5/",
+        "started_at_kst": "2026-10-24T04:16:51.838664+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:16:52.600915+09:00",
+        "timings": {
+          "collection_seconds": 0.031325
+        },
+        "elapsed_seconds": 0.764204,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 215, in transcribe\n    cal = calibrate(root, song)\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 168, in calibrate\n    assert value.isdigit(), (y, value)\n           ^^^^^^^^^^^^^^^\nAssertionError: (1342, '?50')\n",
+        "error_log": "corpus/charts/1800-mxm/error.log"
+      },
+      "verification": {
+        "chart_key": "1800-mxm",
+        "shard": 1,
+        "integer_level": 18,
+        "recorded_status": "failed",
+        "verification_status": "incomplete",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 215, in transcribe\n    cal = calibrate(root, song)\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 168, in calibrate\n    assert value.isdigit(), (y, value)\n           ^^^^^^^^^^^^^^^\nAssertionError: (1342, '?50')\n",
+        "stage": "transcription"
+      }
+    },
+    {
+      "chart_key": "2115-mxm",
+      "integer_level": 18,
+      "shard": 1,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2115-mxm",
+        "shard": 1,
+        "source_url": "https://sdvxindex.com/s/2115/5/",
+        "started_at_kst": "2026-10-24T04:16:55.300673+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:17:00.544915+09:00",
+        "timings": {
+          "collection_seconds": 0.030488,
+          "calibration_and_composite_seconds": 1.100991,
+          "button_extract_seconds": 0.136878,
+          "button_validation_seconds": 0.091801,
+          "button_timing_and_save_seconds": 0.046451,
+          "knob_transcription_and_validation_seconds": 3.734816
+        },
+        "elapsed_seconds": 5.244923,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2115-mxm/error.log"
+      },
+      "verification": {
+        "chart_key": "2115-mxm",
+        "shard": 1,
+        "integer_level": 18,
+        "recorded_status": "failed",
+        "verification_status": "incomplete",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "stage": "transcription"
+      }
+    },
+    {
+      "chart_key": "2120-mxm",
+      "integer_level": 18,
+      "shard": 2,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2120-mxm",
+        "shard": 2,
+        "source_url": "https://sdvxindex.com/s/2120/5/",
+        "started_at_kst": "2026-10-24T04:17:04.032927+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:17:06.975756+09:00",
+        "timings": {
+          "collection_seconds": 0.028323,
+          "calibration_and_composite_seconds": 0.90238,
+          "button_extract_seconds": 0.1416,
+          "button_validation_seconds": 0.097088,
+          "button_timing_and_save_seconds": 0.073223,
+          "knob_transcription_and_validation_seconds": 1.632477
+        },
+        "elapsed_seconds": 2.944166,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2120-mxm/error.log"
+      },
+      "verification": {
+        "chart_key": "2120-mxm",
+        "shard": 2,
+        "integer_level": 18,
+        "recorded_status": "failed",
+        "verification_status": "incomplete",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "stage": "transcription"
+      }
+    },
+    {
+      "chart_key": "2145-mxm",
+      "integer_level": 18,
+      "shard": 2,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2145-mxm",
+        "shard": 2,
+        "source_url": "https://sdvxindex.com/s/2145/5/",
+        "started_at_kst": "2026-10-24T04:17:06.993272+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:17:10.653149+09:00",
+        "timings": {
+          "collection_seconds": 0.028022,
+          "calibration_and_composite_seconds": 0.850391,
+          "button_extract_seconds": 0.10037,
+          "button_validation_seconds": 0.062588,
+          "button_timing_and_save_seconds": 0.033942,
+          "knob_transcription_and_validation_seconds": 2.492344
+        },
+        "elapsed_seconds": 3.660856,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2145-mxm/error.log"
+      },
+      "verification": {
+        "chart_key": "2145-mxm",
+        "shard": 2,
+        "integer_level": 18,
+        "recorded_status": "failed",
+        "verification_status": "incomplete",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "stage": "transcription"
+      }
+    },
+    {
+      "chart_key": "2261-mxm",
+      "integer_level": 18,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2261-mxm",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/2261/5/",
+        "started_at_kst": "2026-10-24T04:17:05.722152+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:17:08.342039+09:00",
+        "timings": {
+          "collection_seconds": 0.028985,
+          "calibration_and_composite_seconds": 0.800102,
+          "button_extract_seconds": 0.120853,
+          "button_validation_seconds": 0.087043,
+          "button_timing_and_save_seconds": 0.062068,
+          "knob_transcription_and_validation_seconds": 1.453769
+        },
+        "elapsed_seconds": 2.622576,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2261-mxm/error.log"
+      },
+      "verification": {
+        "chart_key": "2261-mxm",
+        "shard": 0,
+        "integer_level": 18,
+        "recorded_status": "failed",
+        "verification_status": "incomplete",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "stage": "transcription"
+      }
+    },
+    {
+      "chart_key": "2271-mxm",
+      "integer_level": 18,
+      "shard": 2,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2271-mxm",
+        "shard": 2,
+        "source_url": "https://sdvxindex.com/s/2271/5/",
+        "started_at_kst": "2026-10-24T04:17:14.925717+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:17:15.472738+09:00",
+        "timings": {
+          "collection_seconds": 0.028458
+        },
+        "elapsed_seconds": 0.549015,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 215, in transcribe\n    cal = calibrate(root, song)\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 168, in calibrate\n    assert value.isdigit(), (y, value)\n           ^^^^^^^^^^^^^^^\nAssertionError: (671, '?6?')\n",
+        "error_log": "corpus/charts/2271-mxm/error.log"
+      },
+      "verification": {
+        "chart_key": "2271-mxm",
+        "shard": 2,
+        "integer_level": 18,
+        "recorded_status": "failed",
+        "verification_status": "incomplete",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 215, in transcribe\n    cal = calibrate(root, song)\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 168, in calibrate\n    assert value.isdigit(), (y, value)\n           ^^^^^^^^^^^^^^^\nAssertionError: (671, '?6?')\n",
+        "stage": "transcription"
+      }
+    },
+    {
+      "chart_key": "2313-mxm",
+      "integer_level": 18,
+      "shard": 1,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2313-mxm",
+        "shard": 1,
+        "source_url": "https://sdvxindex.com/s/2313/5/",
+        "started_at_kst": "2026-10-24T04:17:00.610942+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:17:01.106334+09:00",
+        "timings": {
+          "collection_seconds": 0.029819
+        },
+        "elapsed_seconds": 0.497057,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 215, in transcribe\n    cal = calibrate(root, song)\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 168, in calibrate\n    assert value.isdigit(), (y, value)\n           ^^^^^^^^^^^^^^^\nAssertionError: (1462, '?47')\n",
+        "error_log": "corpus/charts/2313-mxm/error.log"
+      },
+      "verification": {
+        "chart_key": "2313-mxm",
+        "shard": 1,
+        "integer_level": 18,
+        "recorded_status": "failed",
+        "verification_status": "incomplete",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 215, in transcribe\n    cal = calibrate(root, song)\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 168, in calibrate\n    assert value.isdigit(), (y, value)\n           ^^^^^^^^^^^^^^^\nAssertionError: (1462, '?47')\n",
+        "stage": "transcription"
+      }
+    },
+    {
+      "chart_key": "2318-mxm",
+      "integer_level": 18,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2318-mxm",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/2318/5/",
+        "started_at_kst": "2026-10-24T04:17:08.366122+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:17:11.526709+09:00",
+        "timings": {
+          "collection_seconds": 0.029816,
+          "calibration_and_composite_seconds": 0.860271,
+          "button_extract_seconds": 0.115581,
+          "button_validation_seconds": 0.092598,
+          "button_timing_and_save_seconds": 0.076505,
+          "knob_transcription_and_validation_seconds": 1.883373
+        },
+        "elapsed_seconds": 3.161996,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2318-mxm/error.log"
+      },
+      "verification": {
+        "chart_key": "2318-mxm",
+        "shard": 0,
+        "integer_level": 18,
+        "recorded_status": "failed",
+        "verification_status": "incomplete",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "stage": "transcription"
+      }
+    },
+    {
+      "chart_key": "2332-mxm",
+      "integer_level": 18,
+      "shard": 1,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2332-mxm",
+        "shard": 1,
+        "source_url": "https://sdvxindex.com/s/2332/5/",
+        "started_at_kst": "2026-10-24T04:17:01.118856+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:17:01.575493+09:00",
+        "timings": {
+          "collection_seconds": 0.030259
+        },
+        "elapsed_seconds": 0.459116,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 215, in transcribe\n    cal = calibrate(root, song)\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 168, in calibrate\n    assert value.isdigit(), (y, value)\n           ^^^^^^^^^^^^^^^\nAssertionError: (9116, '8?')\n",
+        "error_log": "corpus/charts/2332-mxm/error.log"
+      },
+      "verification": {
+        "chart_key": "2332-mxm",
+        "shard": 1,
+        "integer_level": 18,
+        "recorded_status": "failed",
+        "verification_status": "incomplete",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 215, in transcribe\n    cal = calibrate(root, song)\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 168, in calibrate\n    assert value.isdigit(), (y, value)\n           ^^^^^^^^^^^^^^^\nAssertionError: (9116, '8?')\n",
+        "stage": "transcription"
+      }
+    },
+    {
+      "chart_key": "2384-mxm",
+      "integer_level": 18,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2384-mxm",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/2384/5/",
+        "started_at_kst": "2026-10-24T04:17:11.553709+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:17:15.378688+09:00",
+        "timings": {
+          "collection_seconds": 0.030869,
+          "calibration_and_composite_seconds": 0.942006,
+          "button_extract_seconds": 0.142774,
+          "button_validation_seconds": 0.119491,
+          "button_timing_and_save_seconds": 0.0647,
+          "knob_transcription_and_validation_seconds": 2.424779
+        },
+        "elapsed_seconds": 3.826616,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2384-mxm/error.log"
+      },
+      "verification": {
+        "chart_key": "2384-mxm",
+        "shard": 0,
+        "integer_level": 18,
+        "recorded_status": "failed",
+        "verification_status": "incomplete",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "stage": "transcription"
+      }
+    },
+    {
+      "chart_key": "2226-mxm",
+      "integer_level": 19,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2226-mxm",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/2226/5/",
+        "started_at_kst": "2026-10-24T04:17:21.840623+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:17:26.738021+09:00",
+        "timings": {
+          "collection_seconds": 0.030365,
+          "calibration_and_composite_seconds": 0.917983,
+          "button_extract_seconds": 0.122068,
+          "button_validation_seconds": 0.098735,
+          "button_timing_and_save_seconds": 0.059418,
+          "knob_transcription_and_validation_seconds": 3.556459
+        },
+        "elapsed_seconds": 4.898906,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2226-mxm/error.log"
+      },
+      "verification": {
+        "chart_key": "2226-mxm",
+        "shard": 0,
+        "integer_level": 19,
+        "recorded_status": "failed",
+        "verification_status": "incomplete",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "stage": "transcription"
+      }
+    },
+    {
+      "chart_key": "2254-mxm",
+      "integer_level": 19,
+      "shard": 1,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2254-mxm",
+        "shard": 1,
+        "source_url": "https://sdvxindex.com/s/2254/5/",
+        "started_at_kst": "2026-10-24T04:17:12.310033+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:17:15.956360+09:00",
+        "timings": {
+          "collection_seconds": 0.02908,
+          "calibration_and_composite_seconds": 0.968277,
+          "button_extract_seconds": 0.14042,
+          "button_validation_seconds": 0.09879,
+          "button_timing_and_save_seconds": 0.070728,
+          "knob_transcription_and_validation_seconds": 2.277171
+        },
+        "elapsed_seconds": 3.647978,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2254-mxm/error.log"
+      },
+      "verification": {
+        "chart_key": "2254-mxm",
+        "shard": 1,
+        "integer_level": 19,
+        "recorded_status": "failed",
+        "verification_status": "incomplete",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "stage": "transcription"
+      }
+    },
+    {
+      "chart_key": "2255-mxm",
+      "integer_level": 19,
+      "shard": 2,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2255-mxm",
+        "shard": 2,
+        "source_url": "https://sdvxindex.com/s/2255/5/",
+        "started_at_kst": "2026-10-24T04:17:33.012846+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:17:37.954777+09:00",
+        "timings": {
+          "collection_seconds": 0.02755,
+          "calibration_and_composite_seconds": 1.132001,
+          "button_extract_seconds": 0.157278,
+          "button_validation_seconds": 0.124749,
+          "button_timing_and_save_seconds": 0.077382,
+          "knob_transcription_and_validation_seconds": 2.901387
+        },
+        "elapsed_seconds": 4.943222,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2255-mxm/error.log"
+      },
+      "verification": {
+        "chart_key": "2255-mxm",
+        "shard": 2,
+        "integer_level": 19,
+        "recorded_status": "failed",
+        "verification_status": "incomplete",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "stage": "transcription"
+      }
+    },
+    {
+      "chart_key": "2264-mxm",
+      "integer_level": 19,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2264-mxm",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/2264/5/",
+        "started_at_kst": "2026-10-24T04:17:26.753061+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:17:29.951517+09:00",
+        "timings": {
+          "collection_seconds": 0.031726,
+          "calibration_and_composite_seconds": 0.889197,
+          "button_extract_seconds": 0.141612,
+          "button_validation_seconds": 0.106652,
+          "button_timing_and_save_seconds": 0.07361,
+          "knob_transcription_and_validation_seconds": 1.886588
+        },
+        "elapsed_seconds": 3.200124,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2264-mxm/error.log"
+      },
+      "verification": {
+        "chart_key": "2264-mxm",
+        "shard": 0,
+        "integer_level": 19,
+        "recorded_status": "failed",
+        "verification_status": "incomplete",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "stage": "transcription"
+      }
+    },
+    {
+      "chart_key": "2396-mxm",
+      "integer_level": 19,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2396-mxm",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/2396/5/",
+        "started_at_kst": "2026-10-24T04:17:33.812105+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:17:37.860744+09:00",
+        "timings": {
+          "collection_seconds": 0.030454,
+          "calibration_and_composite_seconds": 0.883185,
+          "button_extract_seconds": 0.088061,
+          "button_validation_seconds": 0.080764,
+          "button_timing_and_save_seconds": 0.043664,
+          "knob_transcription_and_validation_seconds": 2.801705
+        },
+        "elapsed_seconds": 4.050891,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2396-mxm/error.log"
+      },
+      "verification": {
+        "chart_key": "2396-mxm",
+        "shard": 0,
+        "integer_level": 19,
+        "recorded_status": "failed",
+        "verification_status": "incomplete",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "stage": "transcription"
+      }
+    },
+    {
+      "chart_key": "2415-mxm",
+      "integer_level": 19,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2415-mxm",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/2415/5/",
+        "started_at_kst": "2026-10-24T04:17:37.873743+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:17:42.252338+09:00",
+        "timings": {
+          "collection_seconds": 0.028817,
+          "calibration_and_composite_seconds": 0.972285,
+          "button_extract_seconds": 0.15885,
+          "button_validation_seconds": 0.119321,
+          "button_timing_and_save_seconds": 0.070104,
+          "knob_transcription_and_validation_seconds": 2.964564
+        },
+        "elapsed_seconds": 4.380537,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2415-mxm/error.log"
+      },
+      "verification": {
+        "chart_key": "2415-mxm",
+        "shard": 0,
+        "integer_level": 19,
+        "recorded_status": "failed",
+        "verification_status": "incomplete",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "stage": "transcription"
+      }
+    },
+    {
+      "chart_key": "2253-mxm",
+      "integer_level": 20,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2253-mxm",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/2253/5/",
+        "started_at_kst": "2026-10-24T04:17:42.276854+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:17:46.218895+09:00",
+        "timings": {
+          "collection_seconds": 0.032721,
+          "calibration_and_composite_seconds": 0.816203,
+          "button_extract_seconds": 0.123451,
+          "button_validation_seconds": 0.099894,
+          "button_timing_and_save_seconds": 0.08317,
+          "knob_transcription_and_validation_seconds": 2.709638
+        },
+        "elapsed_seconds": 3.944073,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2253-mxm/error.log"
+      },
+      "verification": {
+        "chart_key": "2253-mxm",
+        "shard": 0,
+        "integer_level": 20,
+        "recorded_status": "failed",
+        "verification_status": "incomplete",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "stage": "transcription"
+      }
+    },
+    {
+      "chart_key": "2406-mxm",
+      "integer_level": 20,
+      "shard": 0,
+      "status": "failed",
+      "status_record": {
+        "schema_version": "1.0",
+        "chart_key": "2406-mxm",
+        "shard": 0,
+        "source_url": "https://sdvxindex.com/s/2406/5/",
+        "started_at_kst": "2026-10-24T04:17:46.225895+09:00",
+        "review_status": "pending_user",
+        "difficulty_prediction_validated": false,
+        "status": "failed",
+        "stage": "transcription",
+        "finished_at_kst": "2026-10-24T04:17:49.234649+09:00",
+        "timings": {
+          "collection_seconds": 0.029075,
+          "calibration_and_composite_seconds": 0.748557,
+          "button_extract_seconds": 0.102585,
+          "button_validation_seconds": 0.08368,
+          "button_timing_and_save_seconds": 0.066293,
+          "knob_transcription_and_validation_seconds": 1.915573
+        },
+        "elapsed_seconds": 3.010007,
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "error_log": "corpus/charts/2406-mxm/error.log"
+      },
+      "verification": {
+        "chart_key": "2406-mxm",
+        "shard": 0,
+        "integer_level": 20,
+        "recorded_status": "failed",
+        "verification_status": "incomplete",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\build_corpus.py\", line 291, in process_chart\n    chart = pipeline.transcribe(candidate['chart_key'], timings=timings, root_override=root)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Manig\\SDVX_HELPER\\tools\\transcribe_continuous_chart.py\", line 316, in transcribe\n    assert kv['unrepresented_source_rows'] == kv['unresolved_slam_directions'] == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+        "stage": "transcription"
+      }
+    }
+  ],
+  "prior_failures": "corpus/retry-before.json",
+  "automatic_retry_passes": 1
+}

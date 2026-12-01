@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0.0",
+  "chart": "Bl∞min' MXM20",
+  "primary_file": "chart-full.json",
+  "rebuild_command": "python run_full_pipeline.py",
+  "source_files_directory": "../source",
+  "status": "image_transcribed_pending_user_review",
+  "difficulty_prediction_accuracy_measured": false,
+  "files": [
+    {
+      "path": "chart-full.json",
+      "bytes": 1640308,
+      "sha256": "ca12e6e518fde67cd6007df59a44a8a8949593041ea802b6a0cfd874bcbd139e"
+    },
+    {
+      "path": "chart-full.schema.json",
+      "bytes": 2696,
+      "sha256": "728ea464803ffbbc6e7e815190b98b26f44cd81097605fc42d93b45d31979d66"
+    },
+    {
+      "path": "calibration-full.json",
+      "bytes": 173410,
+      "sha256": "ea9f43816b81e5a4271aaf1e18caaef80600cc956f1d4aa7fb434e1e638d95cf"
+    },
+    {
+      "path": "buttons-full.json",
+      "bytes": 883498,
+      "sha256": "dec34d7d35e88555215e397f846978d79f9d65d8d9f700296b6ba657cd74e908"
+    },
+    {
+      "path": "raw-buttons-full.json",
+      "bytes": 294352,
+      "sha256": "676898f5b3639c780f008ef8c1b99a6369d94f3724a5c74d6ca647b940f1e508"
+    },
+    {
+      "path": "knobs-full.json",
+      "bytes": 347933,
+      "sha256": "b7529da16f950c35fcc75de8aed03bc361c44dd07235e277a9ba810e53057ef7"
+    },
+    {
+      "path": "knob-traces-full.json",
+      "bytes": 582172,
+      "sha256": "f278a7dbe2e1a90fc3a70d6f74309eb7c8674bb01fa03f7582ac37ac06ebbf36"
+    },
+    {
+      "path": "workload-features.json",
+      "bytes": 1280164,
+      "sha256": "c6c6c41c1c5b3cd658fbf182c398fcbe130446873d3f4513a3b3d4e331b22426"
+    },
+    {
+      "path": "difficulty-evaluation-template.json",
+      "bytes": 2019,
+      "sha256": "bcb7190ba6bf9d4ac831b5cee33fef2e5c559b6ae1e76148d1a247feff35a15a"
+    },
+    {
+      "path": "validation-final.json",
+      "bytes": 655,
+      "sha256": "e1381bc4e9dac85f0c875158edddfefc6d851538553a64c8fbe9e3097f65d671"
+    },
+    {
+      "path": "audit-001-080.json",
+      "bytes": 14695,
+      "sha256": "3ed2900e07c75fe7cbfe6fabd8052cdfaacc1a2ab3a90089056636670dde99bc"
+    },
+    {
+      "path": "audit-081-135.json",
+      "bytes": 15571,
+      "sha256": "cb6f32e67f3853966d4b3e4e061842d3e776b3b5920c6b35ab9ef3be81ffaabd"
+    }
+  ],
+  "pipeline_scripts": [
+    "calibration_full.py",
+    "extract_buttons_full.py",
+    "extract_knobs_full.py",
+    "assemble_chart.py",
+    "analyze_workload_full.py",
+    "validate_full.py",
+    "build_full_review.py"
+  ]
+}

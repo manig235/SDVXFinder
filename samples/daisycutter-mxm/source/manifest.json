@@ -1,0 +1,117 @@
+{
+  "retrieved_date": "2026-10-24",
+  "chart_url": "https://sdvxindex.com/s/1663/5/",
+  "metadata_url": "https://sdvxindex.com/song-data/1663xa.json",
+  "files": [
+    {
+      "file": "lane.png",
+      "url": "https://sdvxindexasset.com/img/1663_daisycutter_etia/1663_daisycutter_etia_5m_xl_layers/lane.png",
+      "bytes": 55443,
+      "size": [
+        151,
+        18443
+      ],
+      "sha256": "4ac3d5615531c320f8ee7737586c94b36edc0f8a357bc73cc8cacc4d9d45f6b8"
+    },
+    {
+      "file": "holds_normal.png",
+      "url": "https://sdvxindexasset.com/img/1663_daisycutter_etia/1663_daisycutter_etia_5m_xl_layers/holds_normal.png",
+      "bytes": 48403,
+      "size": [
+        151,
+        18443
+      ],
+      "sha256": "d142067e75b7c36b9792698f2de693f35db846f5ce272fc41f6014ea1445c2b3"
+    },
+    {
+      "file": "chain_events_holds_normal.png",
+      "url": "https://sdvxindexasset.com/img/1663_daisycutter_etia/1663_daisycutter_etia_5m_xl_layers/chain_events_holds_normal.png",
+      "bytes": 12685,
+      "size": [
+        151,
+        18443
+      ],
+      "sha256": "b3a6943e7ea6c1ce15c48a15eed88ad42595e600a1cb655fc7f4de007b744243"
+    },
+    {
+      "file": "laser_left_normal.png",
+      "url": "https://sdvxindexasset.com/img/1663_daisycutter_etia/1663_daisycutter_etia_5m_xl_layers/laser_left_normal.png",
+      "bytes": 268168,
+      "size": [
+        151,
+        18443
+      ],
+      "sha256": "7f7bb61f42449312557bbee8d5ed49c842db843fae05b37dfd823ce66e2c6815"
+    },
+    {
+      "file": "laser_left_icon_normal.png",
+      "url": "https://sdvxindexasset.com/img/1663_daisycutter_etia/1663_daisycutter_etia_5m_xl_layers/laser_left_icon_normal.png",
+      "bytes": 59992,
+      "size": [
+        151,
+        18443
+      ],
+      "sha256": "722ed2d1aa67557fdf01e9ff89eb4278145a23c529c7658590633c050d932b1d"
+    },
+    {
+      "file": "chain_events_track1_normal.png",
+      "url": "https://sdvxindexasset.com/img/1663_daisycutter_etia/1663_daisycutter_etia_5m_xl_layers/chain_events_track1_normal.png",
+      "bytes": 73300,
+      "size": [
+        151,
+        18443
+      ],
+      "sha256": "bd6afccae4491c617d7501ff590d039a7f6961e0e77bbef9f2b8e83c00b4cacb"
+    },
+    {
+      "file": "laser_right_normal.png",
+      "url": "https://sdvxindexasset.com/img/1663_daisycutter_etia/1663_daisycutter_etia_5m_xl_layers/laser_right_normal.png",
+      "bytes": 287742,
+      "size": [
+        151,
+        18443
+      ],
+      "sha256": "577bcf90f9b310646247b1d617f9b7ee82fe7df5bc87ccee0616e78ef756e413"
+    },
+    {
+      "file": "laser_right_icon_normal.png",
+      "url": "https://sdvxindexasset.com/img/1663_daisycutter_etia/1663_daisycutter_etia_5m_xl_layers/laser_right_icon_normal.png",
+      "bytes": 60134,
+      "size": [
+        151,
+        18443
+      ],
+      "sha256": "2a8d03d316e0def5c8281f34759a32baec5c4f2dfa908ac0e6605dbc0fc74d22"
+    },
+    {
+      "file": "chain_events_track8_normal.png",
+      "url": "https://sdvxindexasset.com/img/1663_daisycutter_etia/1663_daisycutter_etia_5m_xl_layers/chain_events_track8_normal.png",
+      "bytes": 80378,
+      "size": [
+        151,
+        18443
+      ],
+      "sha256": "27e0afb2a114ddb728f4ba0fb4ef2603dd5070e281d82494db7a44f091abf953"
+    },
+    {
+      "file": "text_normal.png",
+      "url": "https://sdvxindexasset.com/img/1663_daisycutter_etia/1663_daisycutter_etia_5m_xl_layers/text_normal.png",
+      "bytes": 51524,
+      "size": [
+        151,
+        18443
+      ],
+      "sha256": "d2794a082172514cb974e87e45b8481c2237d0f4de5334d94bd67137fa98f132"
+    },
+    {
+      "file": "buttons_normal.png",
+      "url": "https://sdvxindexasset.com/img/1663_daisycutter_etia/1663_daisycutter_etia_5m_xl_layers/buttons_normal.png",
+      "bytes": 50055,
+      "size": [
+        151,
+        18443
+      ],
+      "sha256": "6d84798139175495a56fb2419cb19e79bee5ce6c2da244b0754f3f972a9c3f74"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "id": "feels-seasickness-mxm",
+  "title": "*Feels Seasickness...*",
+  "artist": "かめりあ",
+  "difficulty": "MXM",
+  "difficulty_type": "maximum",
+  "level": 20,
+  "displayed_level": 20,
+  "bpm": "82–248",
+  "source_url": "https://sdvxindex.com/s/1361/5/",
+  "metadata_url": "https://sdvxindex.com/song-data/1361xa.json",
+  "retrieved_date": "2026-10-24",
+  "review_status": "pending_user",
+  "source_reported_counts": {
+    "chip_count": 722,
+    "hold_count": 1178,
+    "tsumami_count": 1293,
+    "max_chain": 3193
+  },
+  "count_semantics": "hold_count and tsumami_count are chain contributions, not physical object counts."
+}

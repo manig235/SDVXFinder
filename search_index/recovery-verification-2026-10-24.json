@@ -1,0 +1,119 @@
+{
+  "verified_at_utc": "2026-10-24T11:02:12.943243+00:00",
+  "manifest_charts": 1922,
+  "indexed_charts": 1923,
+  "missing_manifest_charts": [],
+  "extra_sample_charts": [
+    "sample:bloomin-mxm"
+  ],
+  "candidate_features": {
+    "version": "1.0.0",
+    "ready_charts": 1923,
+    "total_charts": 1923,
+    "complete": true
+  },
+  "foreign_key_errors": [],
+  "recovered_chart_checks": [
+    {
+      "chart_key": "1378-mxm",
+      "self_search_found": true,
+      "postings": 1914
+    },
+    {
+      "chart_key": "1800-mxm",
+      "self_search_found": true,
+      "postings": 2535
+    },
+    {
+      "chart_key": "1880-mxm",
+      "self_search_found": true,
+      "postings": 1122
+    },
+    {
+      "chart_key": "2003-mxm",
+      "self_search_found": true,
+      "postings": 1743
+    },
+    {
+      "chart_key": "2115-mxm",
+      "self_search_found": true,
+      "postings": 1323
+    },
+    {
+      "chart_key": "2120-mxm",
+      "self_search_found": true,
+      "postings": 2142
+    },
+    {
+      "chart_key": "2145-mxm",
+      "self_search_found": true,
+      "postings": 972
+    },
+    {
+      "chart_key": "2188-exh",
+      "self_search_found": true,
+      "postings": 2157
+    },
+    {
+      "chart_key": "2226-exh",
+      "self_search_found": true,
+      "postings": 933
+    },
+    {
+      "chart_key": "2253-mxm",
+      "self_search_found": true,
+      "postings": 3162
+    },
+    {
+      "chart_key": "2261-mxm",
+      "self_search_found": true,
+      "postings": 1725
+    },
+    {
+      "chart_key": "2271-mxm",
+      "self_search_found": true,
+      "postings": 2133
+    },
+    {
+      "chart_key": "2313-mxm",
+      "self_search_found": true,
+      "postings": 2142
+    },
+    {
+      "chart_key": "2318-mxm",
+      "self_search_found": true,
+      "postings": 2481
+    },
+    {
+      "chart_key": "2332-mxm",
+      "self_search_found": true,
+      "postings": 1521
+    },
+    {
+      "chart_key": "2351-mxm",
+      "self_search_found": true,
+      "postings": 1293
+    },
+    {
+      "chart_key": "2384-mxm",
+      "self_search_found": true,
+      "postings": 1863
+    },
+    {
+      "chart_key": "2396-exh",
+      "self_search_found": true,
+      "postings": 1191
+    },
+    {
+      "chart_key": "2406-mxm",
+      "self_search_found": true,
+      "postings": 2373
+    }
+  ],
+  "build_report": "search_index/recovery-build-report-2026-10-24.json",
+  "web_catalog": {
+    "indexed": 1923,
+    "collected": 1922,
+    "recovered_present": true
+  }
+}

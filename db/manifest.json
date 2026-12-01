@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "rebuild": "python tools/build_chart_db.py",
+  "files": [
+    {
+      "path": "analysis-report.md",
+      "sha256": "33ccf488499ce80dadc58a4e42cbee89eaa6222b1400a82dca7bcd3976e86b05",
+      "bytes": 12272
+    },
+    {
+      "path": "audit-connectivity.json",
+      "sha256": "830f868847f204e479cbb5a0a128abf2254e8ae58bb31b70f98406a691e2e7a8",
+      "bytes": 8553
+    },
+    {
+      "path": "audit-database.json",
+      "sha256": "fc051dc2a15f72cd8cc2183ddd0ed56c3c075bf5a3a39913362ef5ac9bfbea97",
+      "bytes": 9071
+    },
+    {
+      "path": "audit-patterns.json",
+      "sha256": "9299f052d2993f784d57872bb78fababe20ac2b301fea8f0b9040291f21a23b1",
+      "bytes": 14062
+    },
+    {
+      "path": "catalog.json",
+      "sha256": "96238510241d1a348d676430341a41d9d4ac2f2da45b71d48f5440f3debb606d",
+      "bytes": 2742
+    },
+    {
+      "path": "queries.sql",
+      "sha256": "9aec4065a2b1853c9f9fdbd2116b79f48e15cf46dd04b153cfa51a3bad726545",
+      "bytes": 1322
+    },
+    {
+      "path": "report.html",
+      "sha256": "65db653481364c366c8419b8da7681c0ec84d93c2cf26907d1f663f1a60ea136",
+      "bytes": 358024
+    },
+    {
+      "path": "review-status.json",
+      "sha256": "b2d0326171fc355e93705267e73e905548f7aa5107d410b7105c1ac24cc51b64",
+      "bytes": 2623
+    },
+    {
+      "path": "sdvx-patterns.sqlite",
+      "sha256": "a2118b59382a1e471b9166074232999e86c2e516e0c4fccec4dac621e958e59d",
+      "bytes": 9478144
+    },
+    {
+      "path": "validation.json",
+      "sha256": "b59e6f3ebc511b6cfff775b8a8eb7a123e28b026bc122496bde5c0965c8623f8",
+      "bytes": 2219
+    }
+  ]
+}

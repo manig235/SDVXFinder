@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "id": "daisycutter-mxm",
+  "title": "Daisycutter",
+  "artist": "ETIA.",
+  "difficulty": "MXM",
+  "level": 19.5,
+  "bpm": 191,
+  "effector": "The Hirayasu Matsudo",
+  "illustrator": "スティンガー",
+  "release_date": "2020-11-19",
+  "catalog_songid": "1663",
+  "catalog_diffnum": 5,
+  "source_url": "https://sdvxindex.com/s/1663/5/",
+  "metadata_url": "https://sdvxindex.com/song-data/1663xa.json",
+  "secondary_verification_url": "https://sdvx.in/05/05281m.htm",
+  "retrieved_date": "2026-10-24",
+  "highest_difficulty_verified_from_catalog": true,
+  "source_reported_radar": {
+    "notes": 41,
+    "peak": 117,
+    "tsumami": 198,
+    "tricky": 53,
+    "handtrip": 150,
+    "onehand": 92
+  },
+  "source_reported_counts": {
+    "chip_count": 253,
+    "hold_chain_count": 536,
+    "tsumami_chain_count": 1907,
+    "max_chain": 2696,
+    "meaning": "Source site chain categories; hold and tsumami counts are not physical object counts."
+  },
+  "chart_file": "full/chart-full.json",
+  "analysis_file": "analysis.json",
+  "validation_file": "validation.json",
+  "status": "full_raster_transcription_pending_human_review"
+}

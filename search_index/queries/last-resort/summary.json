@@ -1,0 +1,331 @@
+{
+  "indexed_charts": 1904,
+  "generation": 2291,
+  "reference": {
+    "chart": "1177-mxm",
+    "song": "Last Resort",
+    "difficulty": "MXM",
+    "measure": 5,
+    "sequence": "R43R43R43",
+    "bpm": 252,
+    "quarter_beat_interval": "1/3 (serialized to 6 decimals)",
+    "interval_ms": [
+      79.365,
+      79.36524
+    ],
+    "knob": "left continuous activity"
+  },
+  "algorithm_beat_tolerance": 1e-05,
+  "tolerance_note": "Alignment tolerance covers serialized quarter-beat rounding only; source times and uncertainty remain unchanged. This is not a user-calibrated timing threshold.",
+  "candidates": [
+    {
+      "song": "Pure Ruby",
+      "difficulty": "MXM",
+      "level": 18,
+      "chart_key": "1646-mxm",
+      "start": {
+        "measure": 48,
+        "beat_offset": 0.75,
+        "quarter_beat": 188.75,
+        "seconds_from_chart_start": 63.62359550561798
+      },
+      "end": {
+        "measure": 48,
+        "beat_offset": 3.0000022500022396,
+        "quarter_beat": 191.00000225000224,
+        "seconds_from_chart_start": 64.38202323033784
+      },
+      "sequence": "R43R43R43",
+      "interval_ms": [
+        84.2696599999968,
+        84.26966000000391,
+        84.2696599999968,
+        84.26967000000474,
+        84.2696599999968,
+        84.26966000000391,
+        84.26966999999763,
+        84.26966000000391
+      ],
+      "rate_ratio": 0.9417980326490332,
+      "slower_percent": 5.820196735096683,
+      "source_url": "https://sdvxindex.com/s/1646/5/",
+      "source_chart_sha256": "04d2ffe7d37210263d1e9f60e5a2c22b00ed15aa580931a011cbdaa731031068",
+      "review_status": "pending_user",
+      "knob_context": {
+        "activity_match": false,
+        "candidate_additional_knob_activity": true,
+        "query": {
+          "active_intervals": [
+            [
+              "left",
+              0.0,
+              3.0
+            ]
+          ],
+          "slams": [],
+          "refs": [
+            "knob_connections:knob-connection-0001",
+            "knob_moves:move-0003",
+            "knob_paths:knob-path-0007"
+          ],
+          "representation": "original_chart_connections_and_events",
+          "activity_basis": "union_of_original_connections_paths_moves",
+          "path_similarity_implemented": false
+        },
+        "candidate": {
+          "active_intervals": [
+            [
+              "left",
+              2.25,
+              2.2500022500022396
+            ]
+          ],
+          "slams": [
+            [
+              "left",
+              0.0,
+              "right"
+            ],
+            [
+              "left",
+              0.75,
+              "right"
+            ],
+            [
+              "left",
+              1.5,
+              "right"
+            ],
+            [
+              "left",
+              2.25,
+              "right"
+            ]
+          ],
+          "refs": [
+            "knob_connections:knob-connection-0007",
+            "knob_paths:knob-path-0032",
+            "slams:slam-0041",
+            "slams:slam-0042",
+            "slams:slam-0043",
+            "slams:slam-0044"
+          ],
+          "representation": "original_chart_connections_and_events",
+          "activity_basis": "union_of_original_connections_paths_moves",
+          "path_similarity_implemented": false
+        },
+        "precision_scope": "connection activity and slam timestamps only; no path/direction similarity"
+      },
+      "source_crop": "search_index\\queries\\last-resort\\1646-mxm-measure-48.png"
+    },
+    {
+      "song": "Sparkle Smilin'",
+      "difficulty": "MXM",
+      "level": 17,
+      "chart_key": "1624-mxm",
+      "start": {
+        "measure": 80,
+        "beat_offset": 0.0,
+        "quarter_beat": 316.0,
+        "seconds_from_chart_start": 105.33333333333333
+      },
+      "end": {
+        "measure": 80,
+        "beat_offset": 1.9999999999998863,
+        "quarter_beat": 317.9999999999999,
+        "seconds_from_chart_start": 105.99999999999996
+      },
+      "sequence": "R43R43",
+      "interval_ms": [
+        111.11099999999396,
+        111.11134000000789,
+        111.11099999999396,
+        111.11100000000818,
+        111.11132999999995
+      ],
+      "rate_ratio": 0.7142857142857503,
+      "slower_percent": 28.571428571424974,
+      "source_url": "https://sdvxindex.com/s/1624/5/",
+      "source_chart_sha256": "e014fe6e3d38fda3d37c1b562db51e9f3ff6073a0acea54cefdb84825836069f",
+      "review_status": "pending_user",
+      "knob_context": {
+        "activity_match": true,
+        "candidate_additional_knob_activity": false,
+        "query": {
+          "active_intervals": [
+            [
+              "left",
+              0.0,
+              2.0
+            ]
+          ],
+          "slams": [],
+          "refs": [
+            "knob_connections:knob-connection-0001",
+            "knob_moves:move-0003",
+            "knob_paths:knob-path-0007"
+          ],
+          "representation": "original_chart_connections_and_events",
+          "activity_basis": "union_of_original_connections_paths_moves",
+          "path_similarity_implemented": false
+        },
+        "candidate": {
+          "active_intervals": [
+            [
+              "left",
+              0.0,
+              1.9999999999998863
+            ]
+          ],
+          "slams": [],
+          "refs": [
+            "knob_connections:knob-connection-0019",
+            "knob_moves:move-0055",
+            "knob_paths:knob-path-0094"
+          ],
+          "representation": "original_chart_connections_and_events",
+          "activity_basis": "union_of_original_connections_paths_moves",
+          "path_similarity_implemented": false
+        },
+        "precision_scope": "connection activity and slam timestamps only; no path/direction similarity"
+      },
+      "source_crop": "search_index\\queries\\last-resort\\1624-mxm-measure-80.png"
+    },
+    {
+      "song": "Divine's or Deal",
+      "difficulty": "MXM",
+      "level": 18,
+      "chart_key": "1192-mxm",
+      "start": {
+        "measure": 108,
+        "beat_offset": 1.0,
+        "quarter_beat": 429.0,
+        "seconds_from_chart_start": 115.42600896860986
+      },
+      "end": {
+        "measure": 108,
+        "beat_offset": 2.9999999999998863,
+        "quarter_beat": 430.9999999999999,
+        "seconds_from_chart_start": 115.96412556053808
+      },
+      "sequence": "R43R43",
+      "interval_ms": [
+        89.68601000000831,
+        89.68627999999512,
+        89.68600000000038,
+        89.6860099999941,
+        89.68628000000933
+      ],
+      "rate_ratio": 0.8849206366903856,
+      "slower_percent": 11.507936330961444,
+      "source_url": "https://sdvxindex.com/s/1192/5/",
+      "source_chart_sha256": "0934ee79fd6cd2053260a87a0c8cb8fb4b1bfcb12cd908de1ddf61f2ce92fe42",
+      "review_status": "pending_user",
+      "knob_context": {
+        "activity_match": false,
+        "candidate_additional_knob_activity": false,
+        "query": {
+          "active_intervals": [
+            [
+              "left",
+              0.0,
+              2.0
+            ]
+          ],
+          "slams": [],
+          "refs": [
+            "knob_connections:knob-connection-0001",
+            "knob_moves:move-0003",
+            "knob_paths:knob-path-0007"
+          ],
+          "representation": "original_chart_connections_and_events",
+          "activity_basis": "union_of_original_connections_paths_moves",
+          "path_similarity_implemented": false
+        },
+        "candidate": {
+          "active_intervals": [
+            [
+              "left",
+              0.0,
+              0.6666670000000181
+            ]
+          ],
+          "slams": [],
+          "refs": [
+            "knob_connections:knob-connection-0010",
+            "knob_moves:move-0024",
+            "knob_paths:knob-path-0034"
+          ],
+          "representation": "original_chart_connections_and_events",
+          "activity_basis": "union_of_original_connections_paths_moves",
+          "path_similarity_implemented": false
+        },
+        "precision_scope": "connection activity and slam timestamps only; no path/direction similarity"
+      },
+      "source_crop": "search_index\\queries\\last-resort\\1192-mxm-measure-108.png"
+    },
+    {
+      "song": "NO SURRENDER",
+      "difficulty": "MXM",
+      "level": 18,
+      "chart_key": "2127-mxm",
+      "start": {
+        "measure": 13,
+        "beat_offset": 0.0,
+        "quarter_beat": 48.0,
+        "seconds_from_chart_start": 18.0
+      },
+      "end": {
+        "measure": 13,
+        "beat_offset": 1.5,
+        "quarter_beat": 49.5,
+        "seconds_from_chart_start": 18.5625
+      },
+      "sequence": "R34R34",
+      "interval_ms": [
+        93.75,
+        93.75,
+        93.75,
+        93.75,
+        93.75
+      ],
+      "rate_ratio": 0.8465608465608456,
+      "slower_percent": 15.343915343915437,
+      "source_url": "https://sdvxindex.com/s/2127/5/",
+      "source_chart_sha256": "80d829bb5994fef4b928a1037c195a1bf5cc67459de17323d4a50bd5af6c2d57",
+      "review_status": "pending_user",
+      "knob_context": {
+        "activity_match": false,
+        "candidate_additional_knob_activity": true,
+        "query": {
+          "active_intervals": [],
+          "slams": [],
+          "refs": [],
+          "representation": "original_chart_connections_and_events",
+          "activity_basis": "union_of_original_connections_paths_moves",
+          "path_similarity_implemented": false
+        },
+        "candidate": {
+          "active_intervals": [
+            [
+              "left",
+              0.0,
+              1.5
+            ]
+          ],
+          "slams": [],
+          "refs": [
+            "knob_connections:knob-connection-0004",
+            "knob_moves:move-0009",
+            "knob_paths:knob-path-0014"
+          ],
+          "representation": "original_chart_connections_and_events",
+          "activity_basis": "union_of_original_connections_paths_moves",
+          "path_similarity_implemented": false
+        },
+        "precision_scope": "connection activity and slam timestamps only; no path/direction similarity"
+      },
+      "source_crop": "search_index\\queries\\last-resort\\2127-mxm-measure-13.png"
+    }
+  ]
+}

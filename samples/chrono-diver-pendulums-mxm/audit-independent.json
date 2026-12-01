@@ -1,0 +1,201 @@
+{
+  "schema_version": "1.0",
+  "recorded_date": "2026-10-24",
+  "auditor": "independent_subagent_audit_chrono",
+  "song": "Chrono Diver -PENDULUMs-",
+  "difficulty": "MXM",
+  "overall_status": "structural_pass_with_interpretation_limits",
+  "audited_files_sha256": {
+    "build_dataset.py": "81a5a3a204fd525d17befd116abff2b2d79d0bde683c29023cf4122b0bd1337c",
+    "analyze_chart.py": "26c01ccd87284c51408181457740b721a893e17bd34c96d678df9f9c89b7fa46",
+    "full\\chart-full.json": "811a139a191793bc86101acf836b1c84b315f390b9a737c3f498a644b207ea1c",
+    "source\\song-detail.json": "ad62092c313400a22cc560cb4be6047f6e49f8441582ff4c09ee3e42e0571e5f"
+  },
+  "knowledge_read": [
+    "AGENTS.md",
+    "pattern-knowledge.json"
+  ],
+  "checks": {
+    "chips_independent_centerline_scan": {
+      "status": "pass",
+      "count": 1100,
+      "missing_source_intervals": [],
+      "extra_source_intervals": [],
+      "method": "Fixed lane center pixel scan and contiguous y runs; independent from the production multi-pixel width gate."
+    },
+    "holds_independent_centerline_scan": {
+      "status": "pass",
+      "count": 109,
+      "missing_source_intervals": [],
+      "extra_source_intervals": [],
+      "method": "Fixed lane center pixel scan and contiguous y runs; independent from the production multi-pixel width gate."
+    },
+    "chip_source_count": {
+      "status": "pass",
+      "source_chip_count": 1100,
+      "database_chips": 1100
+    },
+    "hold_endcaps": {
+      "status": "pass",
+      "same_lane_chip_at_hold_start_or_end_count": 0,
+      "overlaps": [],
+      "positive_duration_holds": 109,
+      "limit": "This verifies layer-derived objects and no duplicated endpoint chips; semantic gameplay count is still pending human review."
+    },
+    "grid_and_time": {
+      "status": "pass",
+      "source_anchor_count": 104,
+      "all_measure_source_y_match": true,
+      "grid_pixel_step_histogram": {
+        "48": 415
+      },
+      "max_chip_source_time_error_quarters": 3.333354925416643e-09,
+      "max_hold_source_time_error_quarters": 0.0,
+      "max_measure_absolute_time_error_quarters": 0.0,
+      "max_seconds_time_error_seconds": 5.714284156965732e-09,
+      "visually_confirmed_printed_bpm": 196,
+      "time_origin": "measure_1_start; no audio synchronization verified",
+      "partial_final_measure": 104
+    },
+    "knob_bounds_and_geometry": {
+      "status": "pass",
+      "source_bounds": {
+        "left": {
+          "alpha_threshold": 80,
+          "source_bbox": [
+            25,
+            2291,
+            126,
+            19775
+          ],
+          "pixels_outside_extraction_x24_to129": 0
+        },
+        "right": {
+          "alpha_threshold": 80,
+          "source_bbox": [
+            25,
+            2303,
+            126,
+            19007
+          ],
+          "pixels_outside_extraction_x24_to129": 0
+        }
+      },
+      "preserved_position_range": [
+        -0.5,
+        1.5
+      ],
+      "independently_compared_source_rows": 10614,
+      "max_interpolated_center_residual_px": 1.000022761906422,
+      "max_residual_evidence": {
+        "path_id": "knob-path-0005",
+        "source_y": 15036,
+        "source_center_x": 83.0,
+        "database_center_x": 81.99997723809358
+      },
+      "stationary_paths": 68,
+      "polyline_paths": 8,
+      "all_path_ids_referenced_by_connections": true,
+      "limit": "Counts and bounded raster geometry pass; exact musical reversal/onset times retain raster uncertainty and two flagged post-slam onsets."
+    }
+  },
+  "summary_counts": {
+    "chips": 1100,
+    "holds": 109,
+    "slams": 106,
+    "knob_paths": 76,
+    "knob_moves": 26,
+    "knob_connections": 27
+  },
+  "catalog_metadata": {
+    "source_snapshot": "source/song-detail.json",
+    "source_url": "https://sdvxindex.com/s/1260/5/",
+    "maximum_type": "maximum",
+    "maximum_level_in_snapshot": 19.3,
+    "bpm_in_snapshot": "196",
+    "meaning_of_decimal_level": "Snapshot match verified; semantics or official in-game display not independently verified.",
+    "highest_difficulty_selection": "MXM matches maximum entry; no GRV entry is present."
+  },
+  "visual_reviews": [
+    {
+      "range": [
+        42,
+        47
+      ],
+      "image": "audit-m42-47.png",
+      "status": "raster_supported",
+      "primary": "BT·FX 복합",
+      "evidence": "Moving BT chords and FX inserted within the same phrase; m46 has 28 individual button starts at 14 distinct timestamps.",
+      "m46_button_starts": 28,
+      "m46_onset_groups": 14,
+      "m46_individual_button_starts_per_second": 22.866666666666667
+    },
+    {
+      "range": [
+        53,
+        55
+      ],
+      "image": "audit-m53-55.png",
+      "status": "raster_supported",
+      "primary": "노브·버튼 복합",
+      "evidence": "12 equally spaced 16px events per measure; C/B and FX-R/FX-L trill phrases are interrupted by same-button repeats at offsets 1.6667→2 and 3→3.3333. Knob motion overlaps."
+    },
+    {
+      "range": [
+        85,
+        92
+      ],
+      "image": "audit-m85-92.png",
+      "status": "raster_supported",
+      "primary": "BT·FX 복합",
+      "evidence": "m85/m89 staircase phrases include FX at offsets 0, 1.5, 3; m86/m90 have FX+BT at 0.5 and FX holds during later BT motion. Broader range also includes holds, chords and m91 BT+both-FX chords.",
+      "knowledge_rule": "fx-integrated-staircase-is-compound"
+    },
+    {
+      "range": [
+        95,
+        98
+      ],
+      "image": "audit-m95-98.png",
+      "status": "raster_supported_with_wording_caveat",
+      "primary": "불규칙 리듬",
+      "evidence": "Broad slowing interval trend then 4px A→B→C→D burst at m98; no additional printed BPM.",
+      "m98_event_y": [
+        1299,
+        1295,
+        1291,
+        1287
+      ],
+      "m98_interval_quarter_beats": 0.08333333333333333,
+      "nonmonotonic_gap_examples_px": {
+        "m96": [
+          36,
+          36,
+          42,
+          36
+        ],
+        "m97": [
+          54,
+          51,
+          56
+        ]
+      }
+    }
+  ],
+  "boundary_review_image": "audit-boundaries.png",
+  "findings": [
+    {
+      "severity": "minor_wording",
+      "location": "analyze_chart.py ending-interval-95-98 description",
+      "finding": "95–97 gaps broadly expand but do not grow monotonically.",
+      "suggestion": "Use 대체로 확대 or explicitly describe the overall trend."
+    }
+  ],
+  "remaining_uncertainties": [
+    "Audio synchronization and hidden timing behavior are not independently verified.",
+    "Final printed m104 has no next barline; full meter remains unconfirmed.",
+    "Post-slam musical motion onset in m27 right and m31 left remains flagged.",
+    "Structural source agreement does not establish exact fingering, numeric difficulty or expert consensus."
+  ],
+  "human_review_status": "pending_user"
+}

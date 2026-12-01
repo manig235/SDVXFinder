@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0",
+  "source_geometry_modified": false,
+  "before_path_connections": 84,
+  "after_path_connections": 83,
+  "actual_merge_count": 1,
+  "merges": [
+    {
+      "original_connection_ids": [
+        "knob-connection-0052",
+        "knob-connection-0053"
+      ],
+      "knob": "right",
+      "start": {
+        "measure": 34,
+        "beat_offset": 3.0,
+        "position": 0.0
+      },
+      "end": {
+        "measure": 35,
+        "beat_offset": 0.75,
+        "position": 0.0
+      },
+      "path_ids": [
+        "knob-path-0055",
+        "knob-path-0056",
+        "knob-path-0057",
+        "knob-path-0058"
+      ],
+      "source_alpha_evidence": {
+        "basis": "source_alpha_proven_merge_of_existing_path_connections",
+        "source_components": [
+          {
+            "column_id": 8,
+            "component_index": 0,
+            "source_y_range": [
+              264,
+              324
+            ],
+            "source_x_extent": [
+              1070,
+              1125
+            ],
+            "owned_start": {
+              "measure": 34,
+              "beat_offset": 3.0
+            },
+            "owned_end": {
+              "measure": 35,
+              "beat_offset": 0.0
+            },
+            "incoming_start_edge_relative_x": [
+              0,
+              55
+            ],
+            "incoming_end_edge_relative_x": [
+              46,
+              55
+            ],
+            "alpha_row_count": 60
+          },
+          {
+            "column_id": 9,
+            "component_index": 4,
+            "source_y_range": [
+              996,
+              1050
+            ],
+            "source_x_extent": [
+              1195,
+              1250
+            ],
+            "owned_start": {
+              "measure": 35,
+              "beat_offset": 0.0
+            },
+            "owned_end": {
+              "measure": 35,
+              "beat_offset": 1.0
+            },
+            "incoming_start_edge_relative_x": [
+              46,
+              55
+            ],
+            "incoming_end_edge_relative_x": [
+              46,
+              55
+            ],
+            "alpha_row_count": 54
+          }
+        ],
+        "source_alpha_connection_extent": {
+          "start": {
+            "measure": 34,
+            "beat_offset": 3.0
+          },
+          "end": {
+            "measure": 35,
+            "beat_offset": 1.0
+          }
+        },
+        "original_connection_ids": [
+          "knob-connection-0052",
+          "knob-connection-0053"
+        ],
+        "timing_semantics": "envelope_of_original_path_connections; source_tails_preserved_only_as_evidence",
+        "seam_rule": "exact_owned_time_boundary_and_touching_source_pixel_extents"
+      }
+    }
+  ],
+  "path_connection_timing_semantics_preserved": true,
+  "alpha_component_audit": {
+    "basis": "source_alpha_8_connected_components",
+    "connections": 113,
+    "by_knob": {
+      "left": 54,
+      "right": 59
+    },
+    "path_membership_counts": {
+      "1": 212
+    },
+    "slam_membership_counts": {
+      "1": 289
+    },
+    "omitted_decoration_components": [],
+    "issues": [],
+    "source_geometry_modified": false,
+    "beat_gap_used_to_bridge_source_gaps": false
+  },
+  "alpha_component_count_is_not_path_connection_count": true,
+  "unconnected_gaps_bridged_without_source_evidence": false,
+  "issues": []
+}
