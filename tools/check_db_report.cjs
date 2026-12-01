@@ -12,15 +12,17 @@ const assert = require('node:assert/strict');
 const root = path.resolve(__dirname, '..');
 const output = path.join(root, 'db');
 const python = process.env.SDVX_PYTHON || 'python';
+const databaseFile = execFileSync(python, ['-c', 'from tools.database_paths import ROOT,database_path; print(database_path(ROOT/"db/sdvx-patterns.sqlite"))'], {cwd:root, encoding:'utf8'}).trim();
 const databaseCheck = String.raw`
 import hashlib,json,math,sqlite3,sys
 from pathlib import Path
 from collections import Counter
 root=Path(sys.argv[1]);sys.path.insert(0,str(root/'tools'))
 from chart_metrics import measure_metrics
+from database_paths import database_path,sqlite_uri
 keys=['daisycutter-mxm','dyscontrolled-galaxy-mxm','bi-mxm','chrono-diver-pendulums-mxm']
 kinds={'chips':'chip','holds':'hold','slams':'slam','knob_paths':'knob_path','knob_moves':'knob_move','knob_connections':'knob_connection'}
-con=sqlite3.connect((root/'db/sdvx-patterns.sqlite').as_uri()+'?mode=ro',uri=True)
+con=sqlite3.connect(sqlite_uri(database_path(root/'db/sdvx-patterns.sqlite')),uri=True)
 con.row_factory=sqlite3.Row
 errors=[];summaries=[];checks=Counter()
 def read(p):return json.loads(p.read_text(encoding='utf-8'))
@@ -145,7 +147,7 @@ print(json.dumps({'status':'pass' if not errors else 'fail','sqlite_integrity':i
 function sha(file) {return crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');}
 function snapshot() {
   const names=['db/sdvx-patterns.sqlite','db/report.html','db/queries.sql','tools/build_chart_db.py','tools/chart_metrics.py','tools/db-report-template.html',...['daisycutter-mxm','dyscontrolled-galaxy-mxm','bi-mxm','chrono-diver-pendulums-mxm'].flatMap(k=>[`samples/${k}/full/chart-full.json`,`samples/${k}/song.json`,`samples/${k}/analysis.json`,`samples/${k}/metrics.json`])];
-  return Object.fromEntries(names.map(p=>[p,sha(path.join(root,p))]));
+  return Object.fromEntries(names.map(p=>[p,sha(p === 'db/sdvx-patterns.sqlite' ? databaseFile : path.join(root,p))]));
 }
 async function browserCheck() {
   const playwright = require(process.env.SDVX_PLAYWRIGHT_MODULE || 'C:/Users/Manig/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');

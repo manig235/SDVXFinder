@@ -4,6 +4,9 @@ The bundle builder resolves primary database sources through
 `database-paths.local.json` or `SDVX_DATABASE_ROOT` when configured locally.
 Machine-specific settings stay out of Git and deployment archives; the bundle
 still contains self-contained databases at the original server-relative paths.
+Use `build_bundle.py` and `update.sh` to deploy this revision, including the new
+database path helper. The dated one-off patch scripts below target historical
+server revisions and do not package all dependencies of the current source.
 
 The library displays its first 48 cards from `/api/catalog?initial=48`, then fetches the remainder with the returned generation and cursor. The small prepared catalog cache avoids scanning the chart-source table on page loads. Run `python -m tools.build_catalog_cache` after rebuilding the search index or song metadata and deploy `search_index/catalog-cache.json` with those files; the full bundle prepares it automatically. Runtime caches validate the index generation and metadata/summary fingerprints. A missing or stale cache is rebuilt in memory once; it never serves stale index data. The initial candidate set includes a complete release-date boundary so the existing browser Korean title sort keeps the first 48 cards stable.
 
